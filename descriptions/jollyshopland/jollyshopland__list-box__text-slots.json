@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/text-slots",
+  "name": "list-box",
+  "slug": "list-box/text-slots",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/text-slots.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/text-slots",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The text-slots variant demonstrates composing ListBoxItem with react-aria-components Text slots (e.g., description, label) for richer item layout — consumers nest Text children inside each ListBoxItem. The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style listbox with composed text slots per item — each ListBoxItem hosts a label and optional description Text slot, with hover/focus accent applying to the whole row.",
+  "aesthetic": "Two-line list items with label + description.",
+  "components_breakdown": [
+    "ListBox: aria listbox",
+    "ListBoxItem: aria item hosting nested Text slots (label, description)",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "ListBoxItem supports nested Text slots for label + description",
+    "Built on react-aria-components Text for proper aria-describedby wiring",
+    "All selection/hover/focus styling still applies",
+    "Compatible with dynamic items and sections"
+  ],
+  "interactions": [
+    "Hover/focus accent applies to the whole item row",
+    "Description Text announced to screen readers via aria-describedby",
+    "Selection (if enabled) toggles the whole item"
+  ],
+  "when_to_use": [
+    "Lists where each item needs a primary label and secondary description",
+    "Search results with title + snippet",
+    "Anywhere richer per-item text layout is needed"
+  ],
+  "when_not_to_use": [
+    "Single-line item lists (omit the description slot)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Nested Text slots wire proper aria-describedby on each option for screen readers.",
+  "customization_guide": "Nest <Text slot=\"label\"> and <Text slot=\"description\"> inside each ListBoxItem. Style via className overrides.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "text-slots",
+    "description",
+    "selection",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "two-line"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "shadcn/command"
+  ]
+}

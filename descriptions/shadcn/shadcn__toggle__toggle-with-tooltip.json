@@ -1,0 +1,61 @@
+{
+  "uid": "shadcn/components/shadcn/toggle/toggle-with-tooltip",
+  "name": "Toggle",
+  "slug": "toggle",
+  "author": "shadcn",
+  "source_path": "components/shadcn/toggle/toggle-with-tooltip.tsx",
+  "url": "https://21st.dev/@shadcn/components/toggle/toggle-with-tooltip",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the toggle-with-tooltip file name, the source is the base shadcn Toggle primitive: a two-state button wrapping Radix TogglePrimitive.Root with cva variants (default transparent, outline bordered) and three sizes. No Tooltip wrapper is pre-applied; consumers compose their own toggle-with-tooltip by wrapping the Toggle in a Tooltip.",
+  "design_language": "Flat shadcn toggle — rounded-md pill, transparent by default, with hover:bg-muted. The outline variant adds border-input. Active state uses bg-accent + text-accent-foreground.",
+  "aesthetic": "SaaS toolbar toggle, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Toggle — forwardRef Radix TogglePrimitive.Root with variant/size props",
+    "toggleVariants — exported cva helper"
+  ],
+  "key_features": [
+    "Built on Radix TogglePrimitive for aria-pressed semantics",
+    "Two variants: default and outline",
+    "Three sizes: default, sm, lg",
+    "Active state flips to bg-accent + text-accent-foreground",
+    "No Tooltip wrapping bundled"
+  ],
+  "interactions": [
+    "Click toggles on/off",
+    "Space toggles when focused",
+    "Hover shows bg-muted",
+    "Focus-visible shows 2px ring with offset",
+    "Disabled dims opacity"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Toggle (no tooltip is bundled)",
+    "As a starting point for composing a toggle-with-tooltip layout",
+    "Toolbar formatting buttons"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built toggle wrapped in a Tooltip — this file does not provide it"
+  ],
+  "accessibility_notes": "Radix TogglePrimitive renders role=\"button\" with aria-pressed. When wrapping in a Tooltip, ensure the tooltip's content is announced via aria-describedby and doesn't trap focus.",
+  "customization_guide": "Compose a toggle-with-tooltip by wrapping the Toggle in shadcn TooltipProvider > Tooltip > TooltipTrigger (asChild) > Toggle, then TooltipContent with the hint text. This pattern works well for icon-only toolbar toggles.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-toggle", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 46,
+  "tags": ["toggle", "shadcn", "primitive", "radix", "button", "tailwind", "ui-primitive", "minimalist", "accessibility", "tooltip"],
+  "similar_components": ["shadcn/components/shadcn/toggle", "shadcn/components/shadcn/toggle/theme-toggle", "shadcn/components/shadcn/tooltip"]
+}

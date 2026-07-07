@@ -1,0 +1,74 @@
+{
+  "uid": "untitledui/components/untitledui/button-1/icon-leading-buttons",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1/icon-leading-buttons.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1/icon-leading-buttons",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI Button primitive — this entry showcases the `iconLeading` (and `iconTrailing`) prop. Pass an icon as a React component, forwardRef component, class component, or ReactNode and the button renders it before the text content (or after for trailing) using `data-icon` attributes for targeted styling. When no children are passed but an icon is, the button automatically enters icon-only mode with reduced padding.",
+  "design_language": "Untitled UI design system. Icons inherit the button's text color via `text-current` and a `transition-inherit-all` so they shift smoothly on hover. Icons are sized at `size-5` with `pointer-events-none` and `shrink-0` to prevent layout drift.",
+  "aesthetic": "Enterprise SaaS design-system primitive — icon-text buttons are a staple of SaaS UIs.",
+  "components_breakdown": [
+    "Button: polymorphic component that renders iconLeading before children and iconTrailing after",
+    "styles: nested object with common, sizes, and nine color variants",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces"
+  ],
+  "key_features": [
+    "iconLeading / iconTrailing props accept any icon component or ReactNode",
+    "Icon-only mode auto-enabled when icon is set and no children are present",
+    "Icons inherit currentColor so they recolor with button state",
+    "Icons are non-interactive (`pointer-events-none`) and sized consistently (`size-5`)",
+    "Nine color variants and four sizes supported",
+    "Loading state with inline SVG spinner replaces normal icon visually"
+  ],
+  "interactions": [
+    "Hover: icon color shifts with text color (e.g. fg-quaternary → fg-quaternary_hover)",
+    "Focus-visible: 2px outline in brand color",
+    "Disabled: icons drop to text-fg-disabled_subtle",
+    "Click: native button/anchor behavior via react-aria"
+  ],
+  "when_to_use": [
+    "Search buttons, filter buttons, download/upload actions where icon + label improves scannability",
+    "Icon-only toolbars when text would clutter",
+    "Form submit buttons with a leading arrow or check icon"
+  ],
+  "when_not_to_use": [
+    "When the icon adds no meaning beyond decoration (use text-only)",
+    "For extremely space-constrained mobile UIs where icon-only might be ambiguous",
+    "Outside an Untitled UI Tailwind theme"
+  ],
+  "accessibility_notes": "Built on react-aria-components for correct semantics. Icon-only buttons should always have an `aria-label` since the icon is decorative — the component doesn't auto-supply one. Icons are marked pointer-events-none so they don't intercept clicks.",
+  "customization_guide": "Pass `iconLeading` and/or `iconTrailing` with any icon component (e.g., a lucide-react icon). Override icon size or color via the `*:data-icon:` Tailwind selectors in the `styles.common.root` class string. For deeper restyling, edit the `styles` object.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "design-system", "untitledui", "tailwind", "react-aria",
+    "icon-leading", "icon-button", "polymorphic", "skeuomorphic",
+    "saas", "primitive", "accessibility"
+  ],
+  "similar_components": [
+    "untitledui/button-1",
+    "untitledui/button-1__loading-buttons",
+    "untitledui/button-1__secondary-buttons"
+  ]
+}

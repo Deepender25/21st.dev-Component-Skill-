@@ -1,0 +1,76 @@
+{
+  "uid": "intentui/components/intentui/button7/button-disabled",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7/button-disabled.tsx",
+  "url": "https://21st.dev/@intentui/components/button7/button-disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Ships the IntentUI Button primitive intended to be demonstrated in its disabled state. The source defines an accessible Button on react-aria-components ButtonPrimitive with intent, size, isCircle, isDisabled, and isPending variants, plus dedicated icon and loader slot styling. The disabled variant (intent/size/isCircle selectable, isDisabled true) renders at opacity-50 with inset-ring-0 and forced-colors GrayText.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, focus-visible ring, icon and loader slot styling via data-slot attributes, and forced-colors fallbacks. The isDisabled variant produces a 50%-opacity, ringless, GrayText-styled button for high-contrast theme compatibility.",
+  "aesthetic": "Design-system button / react-aria accessible primitive (disabled variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "isCircle toggle for rounded-lg vs rounded-full",
+    "Dedicated icon and loader slot styling via data-slot=icon / data-slot=loader",
+    "isDisabled visual state: opacity-50, inset-ring-0, forced-colors GrayText",
+    "Children can be a render prop receiving react-aria button values"
+  ],
+  "interactions": [
+    "Disabled buttons are non-interactive and render at 50% opacity",
+    "Forced-colors mode remaps disabled text to GrayText",
+    "Hover/pressed states are inert when isDisabled is true"
+  ],
+  "when_to_use": [
+    "Showcasing the disabled appearance of the IntentUI Button",
+    "Form submit buttons that should be inert until the form is valid",
+    "Any IntentUI app needing the canonical disabled-button visual"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Cases needing a fully bespoke disabled visual that fights the IntentUI token system",
+    "Showing the active/hover/pending states (use other button7 variants)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so disabled is conveyed to assistive tech via aria-disabled and the button is removed from interaction. Forced-colors mode remaps disabled text to GrayText for Windows high-contrast users.",
+  "customization_guide": "Pass isDisabled to render this variant; combine with any intent/size/isCircle combination. For loading-disabled buttons pair isDisabled with isPending and swap the icon for a Loader data-slot='loader'.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "disabled-state",
+    "forced-colors",
+    "variants",
+    "intent",
+    "icon-slot",
+    "loader-slot"
+  ],
+  "similar_components": []
+}

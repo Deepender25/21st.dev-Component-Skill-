@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-list-box/custom-render-function",
+  "name": "heroui-list-box",
+  "slug": "heroui-list-box",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-list-box/custom-render-function.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-list-box/custom-render-function",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ListBox — accessible selectable list with controlled/uncontrolled state, multi-select, sections, virtualization, custom icons and render functions.",
+  "what_it_does": "Re-exports HeroUI v3's ListBox and supporting primitives in the custom-render-function variant, which demonstrates rendering each item via a custom function for full control over the row layout. This is a thin client wrapper that imports HeroUI styles and re-exports ListBox, Label, Description, Header, Separator, Surface, Avatar, Kbd, Virtualizer, and ListLayout.",
+  "design_language": "HeroUI v3 token-driven list styling with item rendering delegated to a custom render function supplied at the call site. Row spacing and selection states are still governed by HeroUI tokens.",
+  "aesthetic": "modern saas custom-rendered selectable list",
+  "components_breakdown": [
+    "ListBox — HeroUI accessible selectable list primitive",
+    "Label — field label element",
+    "Description — secondary description text for list items",
+    "Header — section header element",
+    "Separator — visual divider between sections",
+    "Surface — HeroUI container primitive",
+    "Avatar — HeroUI avatar element for list items",
+    "Kbd — keyboard shortcut indicator element",
+    "Virtualizer — virtualization helper for long lists",
+    "ListLayout — layout helper for list content"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ListBox with custom item render support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Includes Virtualizer and ListLayout helpers"
+  ],
+  "interactions": [
+    "Custom render function drives the visual layout of each item",
+    "Keyboard navigation and selection handled by the underlying primitive"
+  ],
+  "when_to_use": [
+    "Lists with rich item layouts (avatar + title + description + kbd)",
+    "Cases where the default item renderer doesn't fit",
+    "HeroUI v3 apps needing fully custom list rows"
+  ],
+  "when_not_to_use": [
+    "Simple text-only lists (the default renderer is fine)",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI ListBox primitive. Custom render functions should preserve semantic structure (label, description) so screen readers can announce items correctly.",
+  "customization_guide": "The render function and item data are supplied at the call site; theme tokens control spacing and selection colors. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 29,
+  "tags": ["list-box", "selectable-list", "render-function", "heroui", "client-component", "ui-primitive", "re-export", "accessible-list"],
+  "similar_components": ["hero_ui/heroui-list-box", "hero_ui/heroui-select"]
+}

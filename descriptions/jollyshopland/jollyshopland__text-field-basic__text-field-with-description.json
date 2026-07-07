@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/text-field-basic/text-field-with-description",
+  "name": "text-field-basic",
+  "slug": "text-field-basic/text-field-with-description",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/text-field-basic/text-field-with-description.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/text-field-basic/text-field-with-description",
+  "preview_url": "https://cdn.21st.dev/larsen66/text-field-basic/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TextField component",
+  "what_it_does": "Variant registry entry for the jollyshopland text-field primitive library. The text-field-with-description variant highlights the FormDescription slot on JollyTextField, which renders a muted-foreground helper text below the input via react-aria-components Text slot=description. The file is byte-identical to text-field-basic.tsx and ships the same Label, FormDescription, FieldError, FieldGroup, TextField, Input, TextArea, JollyTextField exports.",
+  "design_language": "shadcn-style form field with helper text — the input keeps its h-10 bordered rounded-md shape, and a muted-foreground description line renders below it.",
+  "aesthetic": "Enterprise SaaS form input with helper text.",
+  "components_breakdown": [
+    "Label: aria label with disabled/invalid styling",
+    "Input: aria input with h-10 border and focus ring",
+    "FormDescription: aria Text slot=description with muted-foreground",
+    "JollyTextField: composed with description prop to render helper text"
+  ],
+  "key_features": [
+    "Helper text via FormDescription slot=description",
+    "Built on react-aria-components Text for proper aria-describedby wiring",
+    "Compatible with label and error slots simultaneously",
+    "All input variants (default, disabled, read-only, multi-line) compatible"
+  ],
+  "interactions": [
+    "Helper text persists under the input",
+    "Focus input shows ring-2 ring-ring ring-offset-2",
+    "Description is announced to screen readers as aria-describedby"
+  ],
+  "when_to_use": [
+    "Fields needing contextual hints (e.g., password requirements)",
+    "Settings panels with explanatory copy",
+    "Forms where users need guidance on expected input format"
+  ],
+  "when_not_to_use": [
+    "Minimal fields with no helper text",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "FormDescription uses react-aria-components Text slot=description, which wires proper aria-describedby on the input for screen readers.",
+  "customization_guide": "Pass a description prop to JollyTextField to render the helper text. Style via the FormDescription className in the underlying primitives.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 194,
+  "tags": [
+    "text-field",
+    "input",
+    "description",
+    "helper-text",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/text-field-basic",
+    "shadcn/input"
+  ]
+}

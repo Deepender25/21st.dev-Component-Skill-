@@ -1,0 +1,84 @@
+{
+  "uid": "shadcn/components/shadcn/breadcrumb/arrow-separator",
+  "name": "Breadcrumb",
+  "slug": "breadcrumb",
+  "author": "shadcn",
+  "source_path": "components/shadcn/breadcrumb/arrow-separator.tsx",
+  "url": "https://21st.dev/@shadcn/components/breadcrumb/arrow-separator",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/breadcrumb.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2024-12-21T13:56:19.399098",
+  "original_prompt": "Displays the path to the current resource using a hierarchy of links.",
+  "what_it_does": "Variant of the shadcn Breadcrumb that uses an explicit arrow separator between items. The shipped source is identical to the base breadcrumb module — it exports Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator, and BreadcrumbEllipsis. The arrow-separator variant is composed by passing a custom arrow icon (e.g., lucide ArrowRight or ChevronRight) as children to BreadcrumbSeparator instead of relying on the default ChevronRight.",
+  "design_language": "shadcn/ui minimal flat. BreadcrumbList uses flex flex-wrap items-center gap-1.5 sm:gap-2.5 with text-sm muted-foreground. BreadcrumbSeparator uses [&>svg]:size-3.5 so any passed icon (ChevronRight, ArrowRight, Slash, etc.) scales consistently. Links have transition-colors hover:text-foreground.",
+  "aesthetic": "Minimal SaaS navigation breadcrumb with explicit arrow separators, dark-mode ready.",
+  "components_breakdown": [
+    "Breadcrumb — nav element with aria-label=breadcrumb",
+    "BreadcrumbList — ol element with flex-wrap layout",
+    "BreadcrumbItem — li element with inline-flex items-center gap",
+    "BreadcrumbLink — anchor (or Slot) with hover:text-foreground transition",
+    "BreadcrumbPage — current-page span with aria-current=page",
+    "BreadcrumbSeparator — li with role=presentation; accepts custom icon children",
+    "BreadcrumbEllipsis — span with MoreHorizontal icon and sr-only More label"
+  ],
+  "key_features": [
+    "BreadcrumbSeparator accepts any children (defaults to ChevronRight)",
+    "Separator icon scales via [&>svg]:size-3.5 utility",
+    "Semantic nav > ol > li HTML for accessibility",
+    "aria-label=breadcrumb on the nav element",
+    "BreadcrumbLink supports asChild via Radix Slot",
+    "BreadcrumbEllipsis for collapsing long trails"
+  ],
+  "interactions": [
+    "Hover on BreadcrumbLink triggers text-foreground color",
+    "Click on BreadcrumbLink navigates (when wired to a router)",
+    "Separator and Ellipsis are aria-hidden (presentation only)"
+  ],
+  "when_to_use": [
+    "Navigation trails where a forward-arrow metaphor fits (wizards, step flows)",
+    "Branded breadcrumbs with a custom separator icon (slash, dot, chevron)",
+    "Documentation sites that want a distinct visual rhythm between crumbs",
+    "Anywhere the default ChevronRight feels too generic"
+  ],
+  "when_not_to_use": [
+    "Cases where the default ChevronRight is sufficient (use base breadcrumb)",
+    "Mobile layouts where separator width eats crumb space",
+    "Trails with only one or two items (separators add visual noise)"
+  ],
+  "accessibility_notes": "Uses semantic nav > ol > li HTML and aria-label=breadcrumb on the nav. BreadcrumbSeparator is aria-hidden=true so screen readers skip the decorative icon regardless of which icon is rendered.",
+  "customization_guide": "Pass any lucide icon (ArrowRight, ChevronRight, Slash, Dot, etc.) as children to BreadcrumbSeparator — it will scale via [&>svg]:size-3.5. BreadcrumbLink accepts asChild to render as a router Link. Override gap-1.5 sm:gap-2.5 on BreadcrumbList to change spacing.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": [
+    "breadcrumb",
+    "navigation",
+    "arrow-separator",
+    "shadcn",
+    "tailwind",
+    "accessibility",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "radix-slot",
+    "hierarchy"
+  ],
+  "similar_components": [
+    "shadcn/breadcrumb",
+    "shadcn/pagination",
+    "shadcn/tabs"
+  ]
+}

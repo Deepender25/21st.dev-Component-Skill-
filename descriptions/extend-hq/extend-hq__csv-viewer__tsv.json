@@ -1,0 +1,78 @@
+{
+  "uid": "extend-hq/components/extend-hq/csv-viewer/tsv",
+  "name": "csv-viewer",
+  "slug": "csv-viewer",
+  "author": "extend-hq",
+  "source_path": "components/extend-hq/csv-viewer/tsv.tsx",
+  "url": "https://21st.dev/@extend-hq/components/csv-viewer",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Tab-separated variant of the extend-hq CSV viewer, reusing the same @glideapps/glide-data-grid rendering, Papa.parse pipeline, debounced batched search, zoom controls and upload/download actions. Despite the file name, the parsing uses Papa.parse with default comma delimiter — this file appears to be a TSV-specific copy that shares the same implementation as the CSV viewer; consumers should configure Papa.parse delimiter for true TSV parsing.",
+  "design_language": "Identical to the CSV viewer — shadcn-styled chrome with Hugeicons toolbar, themed Popover for search, DropdownMenu for actions, and a Glide data grid. Dark mode auto-detected via prefers-color-scheme.",
+  "aesthetic": "enterprise data-grid viewer (TSV variant of CSV viewer)",
+  "components_breakdown": [
+    "CsvViewer — exported viewer (same as csv-viewer.tsx)",
+    "CsvFileActionsMenu, ToolbarTooltip, CsvSearchPopover — internal components",
+    "useIsDarkTheme — internal theme hook",
+    "Helper functions — parseDelimitedText, findCsvSearchResults, cellAddressToA1, downloadTextFile"
+  ],
+  "key_features": [
+    "Same feature set as csv-viewer (Glide data grid, Papa.parse, batched search, zoom)",
+    "Intended for TSV/tab-delimited data (caller should configure Papa delimiter)",
+    "Debounced 300ms search across 500-row batches with A1 navigation",
+    "Zoom 0.75x-2x via dropdown",
+    "Auto dark/light theme detection",
+    "Upload from file and download current data"
+  ],
+  "interactions": [
+    "Click cells to select",
+    "Upload/download via toolbar",
+    "Type to search (debounced) with prev/next navigation",
+    "Zoom via dropdown or +/- buttons"
+  ],
+  "when_to_use": [
+    "Apps needing to preview TSV/tab-delimited exports",
+    "Data pipelines that want a styled grid viewer for delimited text",
+    "Anywhere the CSV viewer is used but tab is the delimiter"
+  ],
+  "when_not_to_use": [
+    "Apps already using csv-viewer.tsx (largely identical)",
+    "Read-write grid editing (viewer only)",
+    "Apps not using @glideapps/glide-data-grid"
+  ],
+  "accessibility_notes": "Same as csv-viewer: shadcn primitives provide keyboard support and ARIA; the data grid provides cell navigation. Search results are not announced via aria-live.",
+  "customization_guide": "Pass TSV text via the data prop; configure Papa.parse delimiter if true TSV parsing is required (the current code uses default comma). Override styling via className. Constants for zoom, search batch size and debounce are top-level.",
+  "dependencies": {
+    "runtime": ["@glideapps/glide-data-grid", "@hugeicons/react", "@hugeicons/core-free-icons", "papaparse"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 928,
+  "tags": [
+    "tsv",
+    "csv",
+    "data-grid",
+    "document-viewer",
+    "glide-data-grid",
+    "shadcn",
+    "hugeicons",
+    "papaparse",
+    "tailwind",
+    "use-client",
+    "search",
+    "file-viewer"
+  ],
+  "similar_components": ["extend-hq/csv-viewer"]
+}

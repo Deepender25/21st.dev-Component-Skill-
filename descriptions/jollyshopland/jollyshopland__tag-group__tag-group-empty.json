@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/tag-group/tag-group-empty",
+  "name": "tag-group",
+  "slug": "tag-group/tag-group-empty",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/tag-group/tag-group-empty.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/tag-group/tag-group-empty",
+  "preview_url": "https://cdn.21st.dev/larsen66/tag-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TagGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland tag-group primitive library. The tag-group-empty variant highlights the renderEmptyState prop on JollyTagGroup and the data-[empty] styling on TagList (muted-foreground text-sm). When the items collection is empty, the consumer-provided renderEmptyState renders inside the list. The file is byte-identical to tag-group.tsx and ships the same TagGroup, TagList, Tag, badgeVariants, JollyTagGroup exports.",
+  "design_language": "shadcn-style tag group with empty-state affordance — when no tags are present, the list shows consumer-defined muted-foreground text via renderEmptyState.",
+  "aesthetic": "Enterprise SaaS tag selector, empty state.",
+  "components_breakdown": [
+    "TagGroup: re-export of AriaTagGroup",
+    "TagList: aria tag list with data-[empty] muted-foreground styling",
+    "Tag: aria tag with badgeVariants",
+    "JollyTagGroup: composed with renderEmptyState prop passthrough"
+  ],
+  "key_features": [
+    "renderEmptyState prop on JollyTagGroup for empty collection UI",
+    "data-[empty] Tailwind variants on TagList for muted styling",
+    "Built on react-aria-components for proper empty-state semantics",
+    "Compatible with label, description, error, items slots"
+  ],
+  "interactions": [
+    "Empty state renders consumer-defined content when items is empty",
+    "No tag selection possible until items populate",
+    "Empty-state text uses muted-foreground"
+  ],
+  "when_to_use": [
+    "Tag selectors that may start empty (e.g., user-added keywords)",
+    "Filter panels where empty state needs explanation",
+    "Anywhere the tag list may have zero items initially"
+  ],
+  "when_not_to_use": [
+    "Tag groups that always have items",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "renderEmptyState content is announced by react-aria as the empty state of the tag list, so screen readers know the collection has no items.",
+  "customization_guide": "Pass a renderEmptyState function to JollyTagGroup returning ReactNode. Style via the data-[empty] utilities on TagList or className overrides.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 159,
+  "tags": [
+    "tag-group",
+    "chips",
+    "empty-state",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter",
+    "no-data"
+  ],
+  "similar_components": [
+    "jollyshopland/tag-group",
+    "shadcn/badge"
+  ]
+}

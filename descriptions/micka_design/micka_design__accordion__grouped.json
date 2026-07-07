@@ -1,0 +1,83 @@
+{
+  "uid": "micka_design/components/micka_design/accordion/grouped",
+  "name": "Accordion",
+  "slug": "accordion",
+  "author": "micka_design",
+  "source_path": "components/micka_design/accordion/grouped.tsx",
+  "url": "https://21st.dev/@micka_design/components/accordion",
+  "preview_url": "https://cdn.21st.dev/larsen66/accordion/demos/default/preview.1773165393889.png",
+  "video_url": "https://cdn.21st.dev/larsen66/accordion/demos/default/video.1773165393889.webm",
+  "license": "",
+  "registry": "ui",
+  "downloads": 18,
+  "likes": 0,
+  "bookmarks": 29,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": "A fluid accordion with spring animations, collapsible sections, proximity hover effects in grouped mode, and smooth content transitions. Built on Radix UI with Framer Motion.",
+  "what_it_does": "A compound accordion with the grouped-mode variant showcased — multiple AccordionItem rows wrapped in AccordionGroup share a single proximity-hover tracking layer that highlights the row nearest the cursor with an animated pill background. Open sections animate their tinted background pill, and a custom focus ring snaps between focused items. Built on Radix UI primitives with Framer Motion springs.",
+  "design_language": "Soft-functional pill-based UI with rounded-[20px] containers, subtle accent tints, font-variation-settings for weight transitions, and spring physics tuned to fast (0.08s) and moderate (0.16s) timings. The look is restrained and modern, reminiscent of macOS sidebar lists with proximity-driven hover affordances.",
+  "aesthetic": "Refined SaaS sidebar with fluid spring physics and pill backgrounds.",
+  "components_breakdown": [
+    "AccordionGroup — grouped root with proximity hover tracking, open-item background pills, hover highlight, and focus ring",
+    "Accordion — standalone root supporting single or multiple open values via context",
+    "AccordionItem — wraps each row, registers with group for measurement, exposes isOpen/onToggle through context",
+    "AccordionTrigger — header with chevron rotation, font weight animation, optional standalone hover pill",
+    "AccordionContent — animated height-collapse content panel that toggles on click and triggers group remeasure",
+    "useProximityHover — inline hook measuring item rects and tracking closest item via rAF"
+  ],
+  "key_features": [
+    "Grouped mode with shared proximity-hover layer",
+    "Single and multiple open modes via type prop",
+    "Framer Motion spring animations for height, chevron, and background position",
+    "Animated focus ring that snaps between focused items",
+    "Variable font weight transitions for trigger labels",
+    "Built on Radix UI Accordion primitives",
+    "Dark mode aware via dark: utilities"
+  ],
+  "interactions": [
+    "Click trigger toggles section open/closed",
+    "Mouse move over group highlights nearest item with animated pill background",
+    "Hover over standalone item shows local hover background",
+    "Keyboard focus triggers focus ring that animates between items",
+    "Open content can be clicked to collapse"
+  ],
+  "when_to_use": [
+    "FAQ sections with grouped visual coherence",
+    "Sidebar navigation menus with fluid hover feedback",
+    "Settings panels with several grouped collapsible sections",
+    "Premium documentation-style collapsible content"
+  ],
+  "when_not_to_use": [
+    "Tiny mobile screens where proximity hover has no cursor",
+    "Highly dense lists where many simultaneous backgrounds become visually noisy",
+    "Apps without Framer Motion or Radix UI available as dependencies"
+  ],
+  "accessibility_notes": "Built on Radix UI Accordion primitives which provide ARIA roles, arrow-key navigation, and focus management. Custom animated focus-visible rings complement Radix's default focus indicators.",
+  "customization_guide": "Tweak the `springs`, `fontWeights`, and `shape` constants at the top of the file to change motion timing, label weight, and corner radius. The accent tint comes from Tailwind's `--accent` token so theming happens through CSS variables. Adjust proximity behavior by modifying the inlined `useProximityHover` options.",
+  "dependencies": {
+    "runtime": ["framer-motion", "@radix-ui/react-accordion", "lucide-react", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 638,
+  "tags": [
+    "accordion",
+    "collapse",
+    "proximity-hover",
+    "spring-animation",
+    "radix-ui",
+    "framer-motion",
+    "compound-component",
+    "minimalist",
+    "saas",
+    "sidebar",
+    "keyboard-nav",
+    "dark-mode"
+  ],
+  "similar_components": []
+}

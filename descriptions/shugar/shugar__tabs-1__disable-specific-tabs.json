@@ -1,0 +1,62 @@
+{
+  "uid": "shugar/components/shugar/tabs-1/disable-specific-tabs",
+  "name": "tabs-1",
+  "slug": "tabs-1",
+  "author": "shugar",
+  "source_path": "components/shugar/tabs-1/disable-specific-tabs.tsx",
+  "url": "https://21st.dev/@shugar/components/tabs-1/disable-specific-tabs",
+  "preview_url": "https://cdn.21st.dev/shugar/tabs-1/default/preview.1752063369532.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 31,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-09T12:16:21.410056",
+  "original_prompt": "Display tab content.",
+  "what_it_does": "Source file for the Tabs component used in the 'disable specific tabs' example, demonstrating per-tab disabled flags within an otherwise-interactive strip. Implementation matches the base Tabs: primary/secondary variants, per-tab title/icon/tooltip, controlled selection, and a disabled flag on individual tabs (overriding the group-level disabled flag).",
+  "design_language": "Geist flat tabs — 14px sans-serif, hairline accents, hover-darken on inactive. The 'disable specific tabs' variant shows how individual tabs grey out via cursor-not-allowed and reduced text contrast while siblings remain interactive.",
+  "aesthetic": "SaaS settings page tab bar with mixed enabled/disabled tabs",
+  "components_breakdown": [
+    "Tabs — main export, takes selected/setSelected/tabs/disabled/variant",
+    "Tab — internal per-tab component honoring per-tab disabled flag",
+    "getClasses — helper computing per-tab classes including disabled styling"
+  ],
+  "key_features": [
+    "Per-tab disabled flag independent of group-level disabled",
+    "Two variants: primary (underline) and secondary (pill)",
+    "Per-tab icon and tooltip support",
+    "Controlled selection model",
+    "Mixed enabled/disabled tab styling within one strip"
+  ],
+  "interactions": [
+    "Click an enabled tab → calls setSelected with its value",
+    "Click a per-tab-disabled tab → ignored, cursor-not-allowed",
+    "Hover state has no effect on disabled tabs"
+  ],
+  "when_to_use": [
+    "Tabs gated by permissions or feature flags (some locked, some open)",
+    "Multi-section forms where downstream tabs are locked until upstream is complete",
+    "Tiered pricing pages where higher-tier tabs are locked for free users",
+    "Settings surfaces where one section is unavailable in the current context"
+  ],
+  "when_not_to_use": [
+    "When the entire tab strip should be disabled (use group-level disabled)",
+    "Where locked tabs need an explanatory tooltip — pair with the tooltip prop"
+  ],
+  "accessibility_notes": "Tabs are <div> elements with onClick — no ARIA tab semantics. Per-tab disabled state changes cursor and styling but doesn't set aria-disabled on the tab element.",
+  "customization_guide": "Set disabled:true on individual ITab objects in the tabs array to disable specific tabs. The Tooltip prop on each tab can explain why it's locked.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/tooltip-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 128,
+  "tags": ["tabs", "navigation", "tab-bar", "per-tab-disabled", "tailwind", "vercel", "design-system", "minimalist", "ui", "controlled", "shadcn", "tooltip"],
+  "similar_components": ["shugar/tabs-1", "shugar/tabs-1/disabled", "shugar/tabs"]
+}

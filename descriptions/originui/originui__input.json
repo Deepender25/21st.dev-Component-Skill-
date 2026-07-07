@@ -1,0 +1,84 @@
+{
+  "uid": "originui/components/originui/input",
+  "name": "Input",
+  "slug": "input",
+  "author": "originui",
+  "source_path": "components/originui/input.tsx",
+  "url": "https://21st.dev/@originui/components/input",
+  "preview_url": "https://cdn.21st.dev/user_originui/input/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 3278,
+  "likes": 32,
+  "bookmarks": 70,
+  "created_at": "2025-01-20T12:39:28.971868",
+  "original_prompt": "Upgaraded shadcn/ui Input",
+  "what_it_does": "A polymorphic Input primitive that wraps a native <input> element with Tailwind classes for a shadcn/ui-style look \u2014 h-9 height, rounded-lg, hairline border, 3px focus ring at /20 opacity, and disabled-state styling. It includes special-cased styles for type='search' (hides native WebKit decoration buttons) and type='file' (renders the file button as a bordered inline segment). It forwards refs and accepts all native input props.",
+  "design_language": "Shadcn/ui flat form primitive with CSS-variable theming, hairline border-input, subtle shadow-sm/black-5, rounded-lg corners, and a 3px focus ring at /20 opacity. Special handling for search and file types keeps the native browser chrome consistent.",
+  "aesthetic": "Clean SaaS design-system form field",
+  "components_breakdown": [
+    "Input (forwardRef) \u2014 single <input> wrapper applying Tailwind classes plus type-specific overrides"
+  ],
+  "key_features": [
+    "Standard h-9 height, full-width, rounded-lg, px-3 py-2 padding",
+    "3px focus-visible ring at /20 opacity with border-ring color",
+    "Search type: hides native WebKit cancel/decoration buttons for a clean look",
+    "File type: styles file button as a bordered inline segment with me-3 margin",
+    "Disabled state uses cursor-not-allowed + opacity-50",
+    "Placeholder color: muted-foreground at /70 opacity",
+    "CSS-variable theming via Tailwind tokens (border-input, bg-background)"
+  ],
+  "interactions": [
+    "Focus shows 3px ring plus border color change",
+    "Disabled state changes cursor and dims opacity",
+    "Search inputs suppress native WebKit decoration buttons",
+    "File inputs render the native file picker"
+  ],
+  "when_to_use": [
+    "Standard text, email, password, number, and URL form fields",
+    "Search bars where native browser chrome should be suppressed",
+    "File upload fields using the native picker",
+    "Base primitive for composing more complex inputs (with prefixes, suffixes, icons, or buttons)",
+    "Any SaaS form needing a consistent, themeable input look"
+  ],
+  "when_not_to_use": [
+    "Inputs requiring masks, OTP, or complex validation (use specialized inputs)",
+    "Composite fields needing prefix/suffix slots (wrap this Input with addons)",
+    "Heavy real-time formatting needs (extend with a formatter)"
+  ],
+  "accessibility_notes": "Native <input> element with focus-visible ring; placeholder uses muted-foreground/70. No built-in label, aria-describedby, or error wiring \u2014 pair with a Label and field-message component for accessible forms.",
+  "customization_guide": "Override className to extend or replace styles. For new input types, add another conditional class branch following the search/file pattern. To add prefix/suffix slots, wrap Input in a relative container and absolutely-position adornments.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 26,
+  "tags": [
+    "input",
+    "text-field",
+    "form",
+    "shadcn",
+    "tailwind",
+    "design-system",
+    "primitive",
+    "react",
+    "search",
+    "file-upload",
+    "focus-ring",
+    "css-variables"
+  ],
+  "similar_components": [
+    "shadcn/ui input",
+    "magicui input"
+  ]
+}

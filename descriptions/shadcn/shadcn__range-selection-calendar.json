@@ -1,0 +1,74 @@
+{
+  "uid": "shadcn/components/shadcn/range-selection-calendar",
+  "name": "range-selection-calendar",
+  "slug": "range-selection-calendar",
+  "author": "shadcn",
+  "source_path": "components/shadcn/range-selection-calendar.tsx",
+  "url": "https://21st.dev/@shadcn/components/range-selection-calendar",
+  "preview_url": "https://cdn.21st.dev/larsen66/range-selection-calendar/default/preview.1749427723153.png",
+  "video_url": "https://cdn.21st.dev/larsen66/range-selection-calendar/default/video.1749427723153.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 49,
+  "likes": 0,
+  "bookmarks": 45,
+  "created_at": "2025-06-09T00:08:48.837686",
+  "original_prompt": "Here is shadcn range selection calendar",
+  "what_it_does": "Intended to render a shadcn Calendar with range selection mode (start + end date). The preview image and original prompt confirm a single-month range-selection calendar. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar dependency.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual calendar visual in the preview follows shadcn Calendar aesthetic — bg-background, rounded-md, primary-tinted range highlight between selected dates, ring-1 on hover for the range endpoints.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn single-month range calendar.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual calendar implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a range-selection shadcn Calendar"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended calendar: click start date then end date to select a range; hover shows preview range"
+  ],
+  "when_to_use": [
+    "Hotel and flight booking with date-range selection",
+    "Reporting dashboards with date-range filters",
+    "Analytics tools with custom date-range pickers",
+    "Vacation request forms with start and end dates"
+  ],
+  "when_not_to_use": [
+    "Single-date pickers (use the base shadcn Calendar)",
+    "Multi-month range pickers (use multiple-months-range variant)",
+    "Cases where the source file's placeholder counter is the only thing needed"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended calendar (built on react-day-picker) provides keyboard navigation, aria-labels for dates, and announces the selected range to screen readers.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real calendar, import Calendar from @/components/ui/calendar and set mode=\"range\". Style the range highlight by overriding the rd-day-range_* utilities. Pass selected and onSelect props to control the range externally.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "range-selection",
+    "date-range",
+    "booking",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "date-picker",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/calendar-with-range-selection",
+    "shadcn/multiple-months-range",
+    "shadcn/dual-calendar"
+  ]
+}

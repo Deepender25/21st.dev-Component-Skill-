@@ -1,0 +1,67 @@
+{
+  "uid": "RayMethula/components/RayMethula/testimonial-carousel",
+  "name": "TestimonialCarousel",
+  "slug": "TestimonialCarousel",
+  "author": "RayMethula",
+  "source_path": "components/RayMethula/testimonial-carousel.tsx",
+  "url": "https://21st.dev/@RayMethula/components/TestimonialCarousel",
+  "preview_url": "https://cdn.21st.dev/raymethula/testimonial-carousel/default/preview.1778550004317.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T00:00:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Renders a fully data-driven testimonial carousel built on the shadcn Carousel (Embla). Each slide shows a company logo, the review text (large balance-wrapped), the author's name, role, and a circular avatar image. Below the carousel is a row of clickable pagination dots that track and jump to the active slide via Embla's select/scrollTo APIs.",
+  "design_language": "Modern minimalist SaaS testimonial carousel. Centered max-w-screen-xl layout with py-16 vertical rhythm. Each slide stacks logo (h-8 w-32 object-contain) → review (max-w-xl text-xl sm:text-2xl text-balance) → name (text-muted-foreground) → role (text-foreground/40) → 12px circular avatar. Pagination dots are size-1.5 rounded-full with the active dot in bg-primary and inactive in bg-primary/35 — a clean indicator pattern.",
+  "aesthetic": "Modern minimalist SaaS testimonial carousel — large balanced quote, logo, avatar, and dot pagination.",
+  "components_breakdown": [
+    "TestimonialCarousel (forwardRef, named export): client component wiring Embla api state to dot pagination",
+    "Testimonial interface: { company, avatar, name, role, review }",
+    "TestimonialCarouselProps: testimonials, companyLogoPath?, avatarPath?",
+    "Carousel / CarouselContent / CarouselItem / CarouselApi: shadcn Carousel primitives",
+    "Pagination dots: row of size-1.5 rounded-full buttons with active/inactive bg-primary variants"
+  ],
+  "key_features": [
+    "Fully data-driven via `testimonials` prop (Testimonial[])",
+    "Company logos and avatars assembled from `companyLogoPath`/`avatarPath` prefixes + filename (e.g. `${companyLogoPath}${company}.svg`)",
+    "Active-slide tracking via Embla 'select' event -> setCurrent state",
+    "Clickable pagination dots that scroll to a specific slide via `api?.scrollTo(index)`",
+    "Cursor-grab hint on slides (className 'cursor-grab')",
+    "Uses next/image for both company logos and author avatars",
+    "Responsive text sizing (text-xl on mobile, sm:text-2xl on desktop)"
+  ],
+  "interactions": [
+    "Drag/swipe to navigate slides (Embla native)",
+    "Click a pagination dot to jump to that slide (api.scrollTo(index))",
+    "Active dot updates automatically on slide change via 'select' event listener",
+    "Carousel arrows (if rendered by shadcn Carousel) are not surfaced here — only dots"
+  ],
+  "when_to_use": [
+    "Marketing homepage testimonial section showing customer quotes one at a time",
+    "SaaS landing page highlighting customer logos and reviewer headshots",
+    "Case-study carousel where each slide is one quote + author + company"
+  ],
+  "when_not_to_use": [
+    "Apps without the shadcn Carousel primitive and next/image installed",
+    "Multi-quote-per-screen carousels — this is one-slide-at-a-time only",
+    "Cases where logos and avatars aren't available as static SVG/PNG assets — the path-prefix assembly pattern assumes asset URLs"
+  ],
+  "accessibility_notes": "Pagination dots have aria-label=`Go to slide N` and are real <button> elements. The carousel itself inherits shadcn/Embla a11y (role=region, aria-roledescription=carousel, sr-only 'Previous'/'Next' on arrow buttons if rendered). Drag interaction (cursor-grab) has no keyboard equivalent via dots — only the arrows (if present) and the dots themselves.",
+  "customization_guide": "Pass a `testimonials` array (Testimonial[]) and configure `companyLogoPath`/`avatarPath` prefixes to assemble asset URLs. Override `className` for padding adjustments (default py-16). Theme tokens (primary, muted-foreground, foreground) flow through Tailwind. To add prev/next arrows, compose in shadcn CarouselPrevious/CarouselNext as children of Carousel.",
+  "dependencies": {
+    "runtime": ["embla-carousel-react", "next"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": ["testimonial", "carousel", "embla", "marketing", "social-proof", "shadcn", "next-image", "client-component", "pagination-dots", "data-driven"],
+  "similar_components": ["RayMethula/Testimonial", "OrcDev/8bit-carousel"]
+}

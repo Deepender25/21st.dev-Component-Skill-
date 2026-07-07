@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/light-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/light-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/light-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo with a light visual treatment — minimal borders, no heavy header background, and an airy feel suitable for embedding inside cards or lighter-themed dashboards. The base grid source supports this look via tableLayout flags (no headerBackground, no rowBorder, lighter shadows).",
+  "design_language": "Light, airy data grid — minimal chrome, no heavy header fills, hairline or no row borders, subtle hover-only row tint. Pairs well with light-themed dashboards and embedded widgets.",
+  "aesthetic": "Minimalist SaaS grid — light treatment.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBase: <table> with light-mode classes",
+    "DataGridTableHead / Body / Row / Cell: chrome slots with minimal borders",
+    "DataGridPagination: footer pagination",
+    "DataGridTableDnd family: drag-and-drop variants"
+  ],
+  "key_features": [
+    "Light visual treatment with minimal borders",
+    "No heavy header background fill",
+    "Subtle hover-only row tint",
+    "All TanStack features remain available",
+    "Pairs well with light-themed dashboards"
+  ],
+  "interactions": [
+    "Hover row for subtle tint",
+    "Click header to sort",
+    "Open filter popover to filter values",
+    "Click pagination controls"
+  ],
+  "when_to_use": [
+    "Light-themed marketing or product sites embedding a small grid",
+    "Dashboards where the grid sits beside other light elements",
+    "Cards/widgets where heavy table chrome would dominate"
+  ],
+  "when_not_to_use": [
+    "Dark-themed dashboards (use a darker variant)",
+    "Dense power-user admin screens (use dense-table for more rows)"
+  ],
+  "accessibility_notes": "Light treatment reduces border contrast, so ensure row hover tint meets WCAG AA contrast against the background. Built on TanStack Table with proper ARIA roles.",
+  "customization_guide": "Achieve the light look by setting tableLayout.headerBackground=false and tableLayout.rowBorder=false. Override the hover tint via tableClassNames.bodyRow. Combine with dense for a light + dense combo.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "light", "minimal", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table/auto-width-table", "sean0205/data-grid-table/dense-table", "sean0205/data-grid-table/card-container-table"]
+}

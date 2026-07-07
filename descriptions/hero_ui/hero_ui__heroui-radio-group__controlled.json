@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-radio-group/controlled",
+  "name": "heroui-radio-group",
+  "slug": "heroui-radio-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-radio-group/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-radio-group/controlled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-radio-group/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-radio-group/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 RadioGroup — accessible radio group with orientation, validation, variants, custom indicator, and disabled options.",
+  "what_it_does": "Re-exports HeroUI v3's RadioGroup and Radio primitives in the controlled variant, where the selected value is driven by React state via the value/onChange props. This is a thin client wrapper that imports HeroUI styles and re-exports the primitives.",
+  "design_language": "HeroUI v3 token-driven form-field styling with bordered/filled variants and consistent focus rings. The controlled pattern is purely a prop convention; visual treatment is identical to other RadioGroup variants.",
+  "aesthetic": "minimalist controlled radio group",
+  "components_breakdown": [
+    "RadioGroup — HeroUI accessible single-select radio group container, controlled mode",
+    "Radio — individual radio option element"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 RadioGroup and Radio with controlled-state support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Value flows from React state via value/onChange props"
+  ],
+  "interactions": [
+    "Selecting an option updates the controlled value",
+    "Arrow keys move between options per WAI-ARIA"
+  ],
+  "when_to_use": [
+    "Forms where the parent must read or validate the current selection live",
+    "Conditional forms that reveal fields based on the selection",
+    "HeroUI v3 apps wanting controlled-state radio groups"
+  ],
+  "when_not_to_use": [
+    "Simple uncontrolled radio groups that don't need parent state",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI RadioGroup primitive (radiogroup role, arrow-key navigation, selection announcements).",
+  "customization_guide": "Value, onChange handler, and option list are configured at the call site; theme tokens control visual treatment. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["radio-group", "single-select", "controlled", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-radio-group", "hero_ui/heroui-list-box__controlled"]
+}

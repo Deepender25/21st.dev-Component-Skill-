@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/mono",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/mono.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/mono",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 highlighting `variant='mono'`. The CVA primitive renders a black-on-white (light mode) / white-on-black (dark mode) button with no tinted primary color — a high-contrast monochrome alternative to variant='primary'. Hover dims to /90 alpha and shadow-xs black/5 lift applies in default appearance.",
+  "design_language": "Editorial monochrome button — pure black/white surface, no brand tint. Useful for design systems that need a neutral default button (e.g., documentation sites, marketing pages, or brand-light UIs). The dark-mode inversion (bg-zinc-300 / text-black) keeps contrast consistent across themes.",
+  "aesthetic": "Editorial / monochrome SaaS button — high-contrast, brand-agnostic.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with variant='mono'",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "bg-zinc-950 text-white in light mode, bg-zinc-300 text-black in dark mode",
+    "/90 hover dim and shadow-xs black/5 lift in default appearance",
+    "Pairs with appearance='ghost' for transparent monochrome ghosting",
+    "Available in all sizes and the icon mode",
+    "Selected/open state mirrors hover"
+  ],
+  "interactions": [
+    "Hover — bg dims to zinc-950/90 (or zinc-300/90 in dark mode)",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 60% opacity"
+  ],
+  "when_to_use": [
+    "Documentation sites and content-first products where brand color is too loud",
+    "Editorial / portfolio CTAs with a black-and-white aesthetic",
+    "Mono-themed onboarding flows",
+    "Dark-mode-first apps where zinc-300 reads better than a tinted primary"
+  ],
+  "when_not_to_use": [
+    "SaaS dashboards that rely on brand-color primary buttons for visual hierarchy",
+    "Forms where destructive vs primary needs to be unambiguous — mono lacks semantic color",
+    "Marketing pages with vibrant brand palettes — mono will look out of place"
+  ],
+  "accessibility_notes": "Black-on-white and white-on-black both pass WCAG AAA contrast. Inherits the parent's focus-visible ring and disabled handling.",
+  "customization_guide": "Swap zinc-950/zinc-300 for any neutral pair (neutral, stone, slate) by editing the mono variant in buttonVariants. The dark-mode auto-inversion happens via the dark: prefix.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "mono",
+    "monochrome",
+    "high-contrast",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "editorial",
+    "brand-agnostic",
+    "dark-mode"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/secondary",
+    "sean0205/button-1/outline",
+    "sean0205/button-1/destructive"
+  ]
+}

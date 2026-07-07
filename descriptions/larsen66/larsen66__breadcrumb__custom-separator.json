@@ -1,0 +1,65 @@
+{
+  "uid": "larsen66/components/larsen66/breadcrumb/custom-separator",
+  "name": "breadcrumb",
+  "slug": "breadcrumb",
+  "author": "larsen66",
+  "source_path": "components/larsen66/breadcrumb/custom-separator.tsx",
+  "url": "https://21st.dev/@reapollo/components/breadcrumb/custom-separator",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "A shadcn-style Breadcrumb primitive set: Breadcrumb (nav wrapper with aria-label='breadcrumb'), BreadcrumbList (ol), BreadcrumbItem (li), BreadcrumbLink (a), BreadcrumbPage (span with aria-current='page'), BreadcrumbSeparator (li that defaults to a ChevronRight icon but accepts custom children), and BreadcrumbEllipsis (span with MoreHorizontal icon and sr-only 'More'). The 'custom-separator' variant supports passing custom children to BreadcrumbSeparator.",
+  "design_language": "Default shadcn/ui Breadcrumb: muted-foreground text-sm list with gap-1.5 (mobile) / gap-2.5 (sm+), opacity-80 separators that size child svgs to size-4. Minimal, consistent with shadcn design tokens.",
+  "aesthetic": "Default shadcn/ui Breadcrumb primitive with custom-separator support.",
+  "components_breakdown": [
+    "Breadcrumb — nav wrapper with aria-label='breadcrumb'",
+    "BreadcrumbList — ol with flex flex-wrap items-center gap-1.5 sm:gap-2.5",
+    "BreadcrumbItem — li inline-flex items-center gap-1.5",
+    "BreadcrumbLink — a with hover:text-foreground transition",
+    "BreadcrumbPage — span with aria-current='page' and font-normal text-foreground",
+    "BreadcrumbSeparator — li that defaults to ChevronRight but accepts custom children",
+    "BreadcrumbEllipsis — span with MoreHorizontal icon and sr-only 'More'"
+  ],
+  "key_features": [
+    "Semantic <nav aria-label='breadcrumb'> with <ol> list",
+    "aria-current='page' on the active page span",
+    "Custom separator support via children prop on BreadcrumbSeparator",
+    "Ellipsis component for truncated breadcrumbs with sr-only 'More'",
+    "data-slot attributes for theming hooks",
+    "Responsive gap (1.5 / 2.5)"
+  ],
+  "interactions": [
+    "Hover a BreadcrumbLink to change color to foreground",
+    "Click a BreadcrumbLink to navigate"
+  ],
+  "when_to_use": [
+    "Page hierarchies in apps built on shadcn/ui",
+    "Product detail pages with category > subcategory > product trails",
+    "Anywhere you need a custom separator breadcrumb"
+  ],
+  "when_not_to_use": [
+    "Apps not using shadcn conventions",
+    "Single-page apps without a meaningful hierarchy"
+  ],
+  "accessibility_notes": "Breadcrumb nav has aria-label='breadcrumb'. BreadcrumbPage has aria-current='page'. BreadcrumbEllipsis has sr-only 'More'. The list is a real <ol> so screen readers announce item count.",
+  "customization_guide": "Pass custom children to BreadcrumbSeparator (e.g. a Slash icon) for a custom separator. Use BreadcrumbEllipsis when truncating long trails. Style via className overrides on any primitive.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 104,
+  "tags": ["breadcrumb", "navigation", "shadcn", "primitive", "accessible", "custom-separator", "minimal", "hierarchy", "aria", "responsive"],
+  "similar_components": ["larsen66/breadcrumb"]
+}

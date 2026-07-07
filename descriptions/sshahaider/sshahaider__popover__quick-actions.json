@@ -1,0 +1,65 @@
+{
+  "uid": "sshahaider/components/sshahaider/popover/quick-actions",
+  "name": "popover",
+  "slug": "popover",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/popover/quick-actions.tsx",
+  "url": "https://21st.dev/@efferd/components/popover/quick-actions",
+  "preview_url": "https://cdn.21st.dev/sshahaider/popover/default/preview.1753470878115.png",
+  "video_url": "https://cdn.21st.dev/sshahaider/popover/default/video.1753470878115.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 152,
+  "likes": 0,
+  "bookmarks": 71,
+  "created_at": "2025-07-25T19:15:03.648354",
+  "original_prompt": "A beautifully wrapped Radix Popover with custom slots, animations, and sections like header, body, and footer — all styled for seamless integration.\nEasily build interactive popups with consistent UI and flexible layout support.",
+  "what_it_does": "The shared shadcn-style Radix Popover primitive set (Popover, Trigger, Content, Header, Title, Description, Body, Footer, Anchor, Close) intended as the base for quick-action menus. Content has built-in fade/zoom/slide animations and sectioned header/body/footer areas so a consumer can drop in a list of quick actions (e.g. Edit, Duplicate, Archive) on top of the same primitives.",
+  "design_language": "Minimal shadcn popover aesthetic — bordered rounded surface, hairline divider borders between header/body/footer, muted-foreground description text. Content uses Tailwind data-state animations (fade + zoom-95 + directional slide) driven by Radix state attributes.",
+  "aesthetic": "Clean shadcn/Radix popover primitive set tuned for quick-action menus.",
+  "components_breakdown": [
+    "Popover — Root wrapper forwarding to RadixPrimitive.Root",
+    "PopoverTrigger / PopoverAnchor / PopoverClose — Radix passthroughs",
+    "PopoverContent — Portal-rendered animated content (default w-72)",
+    "PopoverHeader / PopoverTitle / PopoverDescription — labeled top section",
+    "PopoverBody — padded middle area for the action list",
+    "PopoverFooter — bottom grid for secondary actions or shortcuts"
+  ],
+  "key_features": [
+    "Full Radix Popover primitive passthrough with data-slot attributes",
+    "Built-in open/close animations (fade + zoom-95 + slide from active side)",
+    "Composable header/body/footer structure ideal for quick-action menus",
+    "Origin-aware transforms via --radix-popover-content-transform-origin",
+    "Tailwind + shadcn theming tokens (bg-popover, text-popover-foreground)"
+  ],
+  "interactions": [
+    "Trigger opens the popover with animated entrance",
+    "Outside click or PopoverClose dismisses with animated exit",
+    "Body/Footer hold the action buttons the consumer renders"
+  ],
+  "when_to_use": [
+    "Row-level quick actions (Edit, Duplicate, Archive) in tables or lists",
+    "Card hover menus with grouped shortcuts",
+    "Apps already on shadcn/Radix needing consistent popover primitives"
+  ],
+  "when_not_to_use": [
+    "Full navigation menus (use a dropdown menu primitive instead)",
+    "Tooltips or hover-only hints",
+    "Mobile-first contexts where a drawer/sheet is preferred"
+  ],
+  "accessibility_notes": "Built on Radix Popover, which provides ARIA roles, focus trap, and restore-focus automatically. Use PopoverTitle/PopoverDescription to label the menu, and ensure each action item is a real button or link with a clear accessible name.",
+  "customization_guide": "Put the action list inside PopoverBody and use PopoverFooter for shortcuts or a 'See all' link. Width, alignment, and sideOffset are configurable on PopoverContent; swap the data-[state=*] Tailwind animation utilities to restyle motion.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-popover"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": ["popover", "radix", "shadcn", "quick-actions", "menu", "overlay", "primitive", "animation", "tailwind", "saas", "dashboard"],
+  "similar_components": ["sshahaider/popover", "sshahaider/smart-popover"]
+}

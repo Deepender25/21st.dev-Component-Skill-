@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/snippet-1/custom-width",
+  "name": "snippet-1",
+  "slug": "snippet-1",
+  "author": "shugar",
+  "source_path": "components/shugar/snippet-1/custom-width.tsx",
+  "url": "https://21st.dev/@shugar/components/snippet-1/custom-width",
+  "preview_url": "https://cdn.21st.dev/shugar/snippet-1/default/preview.1752151862320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 81,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T12:51:18.861907",
+  "original_prompt": "Display a snippet of copyable code for the command line.",
+  "what_it_does": "Same Snippet component as the base entry; the variant preview demonstrates the `width` prop, which sets an explicit pixel or percentage width on the snippet container via inline style. Default is 100% so the snippet fills its parent; passing e.g. \"300px\" yields a compact snippet that doesn't stretch.",
+  "design_language": "Identical Geist/Vercel docs code block — the only visual difference is the outer width. Monospaced 13px text, hairline border, copy icon on the right remain unchanged.",
+  "aesthetic": "Compact terminal snippet constrained to a specific width.",
+  "components_breakdown": [
+    "Snippet — root container; applies width via inline style on the outer div",
+    "Copy + Check SVGs — same icon swap behavior as base"
+  ],
+  "key_features": [
+    "width prop accepts any CSS width value (px, %, rem, etc.)",
+    "Default is 100% so the snippet fills its parent",
+    "All base Snippet features (multi-line, prompt toggle, variants, onCopy) preserved",
+    "Copy icon stays absolutely positioned to the right of the constrained container"
+  ],
+  "interactions": [
+    "Click copy writes to clipboard",
+    "Icon swaps copy → check for ~2s",
+    "Long lines wrap or truncate based on the surrounding layout, not the snippet itself"
+  ],
+  "when_to_use": [
+    "Inline snippets in tables or grids where 100% width would overflow",
+    "Toolbars and sidebars that need a fixed-width command chip",
+    "Previewing a short token alongside a longer description"
+  ],
+  "when_not_to_use": [
+    "When the snippet should match surrounding text width — leave width at the default",
+    "For very short tokens that would look cramped at a fixed width"
+  ],
+  "accessibility_notes": "Same as base — copy icon lacks keyboard/label affordances; add a button wrapper for production use.",
+  "customization_guide": "Pass any CSS width string (e.g. \"240px\" or \"50%\") to the width prop. The container uses inline style so it overrides any className-based width utilities.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": ["snippet", "code-block", "copy-to-clipboard", "custom-width", "cli", "geist", "vercel-style", "tailwind", "terminal", "layout"],
+  "similar_components": ["shugar/snippet-1", "shugar/note", "shugar/textarea"]
+}

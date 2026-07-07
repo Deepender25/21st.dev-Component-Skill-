@@ -1,0 +1,60 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-item-one/pricing-tiers-items",
+  "name": "the-item-one",
+  "slug": "the-item-one",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-item-one/pricing-tiers-items.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-item-one/pricing-tiers-items",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-item-one/default/preview.1780008708681.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "Here is The Item  components",
+  "what_it_does": "Intended as the 'pricing-tiers-items' variant of the the-item-one registry family — list items showing pricing tier rows (tier name, price, features, CTA). However, the actual source code is identical to the base the-item-one.tsx: the canonical shadcn Button primitive built on @radix-ui/react-slot and class-variance-authority. It exports Button and buttonVariants with six variants and four sizes; no pricing tier items are composed.",
+  "design_language": "Standard shadcn/ui Button aesthetic: rounded-md, font-medium, ring-offset-background, focus-visible ring, disabled pointer-events-none. Variant tokens cover primary, destructive, outline, secondary, ghost, and link; sizes span sm through lg and icon.",
+  "aesthetic": "Shadcn design-system button — flat, monochrome, token-driven, with cva variants.",
+  "components_breakdown": [
+    "buttonVariants — cva helper returning className for variant + size combinations",
+    "Button — forwardRef'd button (or Slot when asChild) merging buttonVariants className",
+    "ButtonProps — extends ButtonHTMLAttributes plus VariantProps"
+  ],
+  "key_features": [
+    "Six cva variants and four sizes",
+    "asChild prop for Slot composition",
+    "forwardRef'd and disabled-state-aware",
+    "Variant filename implies a pricing-tiers-items demo, but source is the base Button primitive file"
+  ],
+  "interactions": [
+    "Click — native button click (or anchor via asChild)",
+    "Hover — variant-specific background shift",
+    "Focus — focus-visible:ring-2",
+    "Disabled — pointer-events-none and 50% opacity"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a pricing-tiers demo",
+    "When you need the underlying Button primitive to compose your own pricing rows or CTA buttons"
+  ],
+  "when_not_to_use": [
+    "When you actually need pricing tiers — compose them yourself with stacked rows of tier name + price + feature list + a CTA Button (the CTA Button is what this primitive provides)",
+    "When you need a billing form"
+  ],
+  "accessibility_notes": "Pricing tiers should clearly indicate the current/selected tier with aria-current='true' and ensure the CTA Button has a descriptive label like 'Choose Pro plan'.",
+  "customization_guide": "Compose a pricing-tiers-items demo by rendering rows of tier name + monthly price + feature list + a trailing Button (variant='default' for the recommended tier, variant='outline' for others) acting as the CTA.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 57,
+  "tags": ["button", "shadcn", "pricing", "tier", "list-item", "primitive", "cva", "placeholder", "ui", "design-system"],
+  "similar_components": ["felipemenezes098/the-item-one"]
+}

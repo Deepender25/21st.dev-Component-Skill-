@@ -1,0 +1,63 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/code-snippets-3/display-options",
+  "name": "code-snippets-3",
+  "slug": "code-snippets-3",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/code-snippets-3/display-options.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/code-snippets-3/display-options",
+  "preview_url": "https://cdn.21st.dev/larsen66/code-snippets-3/default/preview.1756870824458.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Code Snippets component",
+  "what_it_does": "Display-options variant of the code-snippets-3 component. The source file is a byte-identical copy of the base code-snippets-3.tsx — the same prism-react-renderer-based component. Consumers toggle display options via props: showLineNumbers (default true), border (default true), title (optional header), and disablePadding (on the parent modal, not this component).",
+  "design_language": "Same rounded-2xl container and copy button as the base variant. With showLineNumbers, each line gets a mr-4 text-right text-[10px] line number (#999 light, #757575 dark). With border, the container has border border-border; without, it's a bare rounded-2xl.",
+  "aesthetic": "Developer-docs code block demonstrating display options (line numbers, border, title).",
+  "components_breakdown": [
+    "CodeSnippet — main component with showLineNumbers, border, and title display options",
+    "CopyButton (inline) — clipboard-write button",
+    "defaultTheme / lightTheme (inline) — built-in themes"
+  ],
+  "key_features": [
+    "showLineNumbers prop toggles line number gutter (default true)",
+    "border prop toggles the container border (default true)",
+    "title prop renders an optional h3 header",
+    "Copy-to-clipboard with execCommand fallback",
+    "Adaptive light/dark theme via MutationObserver",
+    "Max-height with overflow scroll"
+  ],
+  "interactions": [
+    "Click copy button to copy the current code",
+    "Hover a line to highlight it",
+    "Theme switches automatically when dark mode changes"
+  ],
+  "when_to_use": [
+    "Documentation where you want to toggle line numbers per snippet",
+    "Pages where some snippets need borders and others don't",
+    "Anywhere display flexibility matters"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Projects without prism-react-renderer installed",
+    "When you always want the default display (use the base variant)"
+  ],
+  "accessibility_notes": "Copy button has aria-label and title attributes. Line numbers are decorative (select-none) and shouldn't be read by screen readers as part of the code.",
+  "customization_guide": "Pass code, language, showLineNumbers, border, title, theme (optional), tabs (optional), and className. Toggle each display option independently.",
+  "dependencies": {
+    "runtime": ["prism-react-renderer"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 320,
+  "tags": ["code-snippet", "prism", "display-options", "line-numbers", "syntax-highlighting", "copy-to-clipboard", "shadcn", "documentation", "developer-tools"],
+  "similar_components": ["deltacomponents/code-snippets-3", "deltacomponents/code-snippets-3/tabbed-code-snippets"]
+}

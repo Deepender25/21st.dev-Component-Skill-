@@ -1,0 +1,60 @@
+{
+  "uid": "sean0205/components/sean0205/pagination/icon",
+  "name": "pagination",
+  "slug": "pagination",
+  "author": "sean0205",
+  "source_path": "components/sean0205/pagination/icon.tsx",
+  "url": "https://21st.dev/@reui/components/pagination/icon",
+  "preview_url": "https://cdn.21st.dev/sean0205/pagination/default/preview.1751537476937.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 43,
+  "likes": 0,
+  "bookmarks": 11,
+  "created_at": "2025-07-03T10:11:24.799665",
+  "original_prompt": "A responsive pagination component for navigating multiple pages of content.",
+  "what_it_does": "Variant page for the icon flavor of the sean0205 pagination component. The source file mirrors the canonical pagination.tsx, exporting Pagination, PaginationContent, PaginationItem, and PaginationEllipsis. This variant is intended to demo icon-only pagination controls (prev/next chevrons, first/last double-chevrons) wired into the composable structure.",
+  "design_language": "Same minimal shadcn pagination chrome as the parent — centered nav, flex-row gap-1 list, h-9 w-9 ellipsis slot. Icon buttons are typically rendered as size-9 square buttons with lucide chevron icons.",
+  "aesthetic": "Icon-only pagination (prev/next chevrons) demo for shadcn-style apps.",
+  "components_breakdown": [
+    "Pagination — <nav> with role=navigation aria-label=pagination",
+    "PaginationContent — <ul> flex flex-row items-center gap-1",
+    "PaginationItem — <li> wrapper for each page link or icon button",
+    "PaginationEllipsis — MoreHorizontal icon with sr-only 'More pages'"
+  ],
+  "key_features": [
+    "Same semantic <nav>/<ul>/<li> structure as the parent",
+    "aria-label=pagination on the nav",
+    "Ellipsis with sr-only 'More pages' text",
+    "Composable — drop in icon buttons for prev/next/first/last"
+  ],
+  "interactions": [
+    "Click prev/next/first/last icon buttons to navigate (rendered by the consumer)",
+    "Ellipsis collapses large page ranges"
+  ],
+  "when_to_use": [
+    "Compact toolbars with prev/next chevron-only pagination",
+    "Mobile-first paginated lists where space is tight",
+    "Image carousels or step wizards with prev/next controls"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical pagination.tsx)",
+    "Numeric page lists where users need to jump to a specific page"
+  ],
+  "accessibility_notes": "Icon buttons must have aria-label (e.g. 'Previous page', 'Next page') since they have no visible text. Nav already has aria-label=pagination.",
+  "customization_guide": "Wrap icon buttons inside PaginationItem elements inside PaginationContent. Use lucide ChevronLeft/ChevronRight/ChevronsLeft/ChevronsRight for prev/next/first/last. Always add aria-label on icon-only buttons.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 38,
+  "tags": ["pagination", "icon", "navigation", "shadcn", "tailwind", "ui-primitive", "accessibility", "variant", "demo"],
+  "similar_components": ["sean0205/pagination", "sean0205/table", "sean0205/breadcramb"]
+}

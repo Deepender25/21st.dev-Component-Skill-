@@ -1,0 +1,64 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-color-swatch/sizes",
+  "name": "ColorSwatch",
+  "slug": "heroui-color-swatch",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-color-swatch/sizes.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-color-swatch/sizes",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-color-swatch/default/preview.1780278032535.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-color-swatch/default/video.1780278032535.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "A visual preview of a color value with accessibility support.",
+  "what_it_does": "Renders a small inline-block color swatch that displays a hex color value with a checkerboard pattern underneath for transparency visualization. Accepts a `color` string plus optional `colorName`, `shape` (circle/square), `size` (xs/sm/md/lg/xl), and a `render` prop for full custom element replacement. The component is the canonical sizes showcase variant for the hero_ui ColorSwatch.",
+  "design_language": "Minimalist utility primitive styled via injected `<style>` block with BEM-like class names (`.color-swatch--{size}` and `.color-swatch--{shape}`). The transparent checkerboard pattern is layered behind the color using `linear-gradient` over a `repeating-conic-gradient`, with an inset hairline shadow. Focus ring uses a CSS variable `--ring` so it slots into any design system.",
+  "aesthetic": "Clean design-system primitive, SaaS-friendly, accessibility-conscious.",
+  "components_breakdown": [
+    "ColorSwatch — main swatch renderer that consumes props and produces an accessible img role element",
+    "ColorSwatchStyles — internal component that injects the global CSS for all size/shape variants",
+    "colorObject / hexToRgba — helpers that convert hex strings (3/4/6/8 digit) into rgba CSS values and expose a `toString` render-prop API",
+    "getAccessibleName — derives an aria-label from colorName, ariaLabel, or the raw color value"
+  ],
+  "key_features": [
+    "Five size presets (xs 16px through xl 40px) and two shape presets (circle/square)",
+    "Alpha-channel support via 4- and 8-digit hex codes with proper rgba conversion",
+    "Checkerboard transparency backdrop rendered behind the color fill",
+    "Accessible: role=\"img\", computed aria-label, focus-visible outline using `--ring` token",
+    "Render-prop escape hatch (`render` prop) and function-style `style` prop that receives color render state",
+    "`forcedColorAdjust: none` so swatches survive Windows High Contrast mode"
+  ],
+  "interactions": [
+    "Focus (via keyboard Tab) reveals a 2px outline offset ring in the `--ring` color",
+    "Mouse hover has no built-in behavior (consumers can wire it through the render prop)",
+    "No click handler by default; consumers compose one via the `render` or `onClick` passthrough"
+  ],
+  "when_to_use": [
+    "Color picker palettes showing the currently-selected swatch",
+    "Design tokens documentation pages visualizing the brand palette",
+    "Theme switcher buttons where each option is a color chip",
+    "Image editor layers panel showing fill/stroke colors with alpha"
+  ],
+  "when_not_to_use": [
+    "Anywhere a full native color input (`<input type=\"color\">`) is required for value selection",
+    "Static marketing pages where a plain colored div would do without the accessibility machinery"
+  ],
+  "accessibility_notes": "Uses `role=\"img\"` with a computed `aria-label` derived from `colorName`/`aria-label`/raw color, ensuring screen readers announce the swatch. Focus-visible styling uses the `--ring` token so high-contrast themes can override it.",
+  "customization_guide": "Colors and sizes are controlled entirely via props; add new sizes by extending the `ColorSwatchSize` union and the matching `.color-swatch--{size}` CSS rules in `ColorSwatchStyles`. To rebrand the focus ring, set `--ring` on any ancestor. For full DOM control, pass the `render` prop to swap the inner element entirely while keeping ARIA wiring.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 145,
+  "tags": ["color-swatch", "primitive", "accessibility", "hex-to-rgba", "alpha-channel", "design-system", "design-tokens", "size-variants", "shape-variants", "heroui"],
+  "similar_components": ["hero_ui/heroui-color-swatch__transparency"]
+}

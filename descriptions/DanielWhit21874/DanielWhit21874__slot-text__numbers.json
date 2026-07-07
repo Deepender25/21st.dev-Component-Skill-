@@ -1,0 +1,71 @@
+{
+  "uid": "DanielWhit21874/components/DanielWhit21874/slot-text/numbers",
+  "name": "slot-text",
+  "slug": "slot-text",
+  "author": "DanielWhit21874",
+  "source_path": "components/DanielWhit21874/slot-text/numbers.tsx",
+  "url": "https://21st.dev/@DanielWhit21874/components/slot-text/numbers",
+  "preview_url": "https://cdn.21st.dev/larsen66/slot-text/default/preview.1782168587561.png",
+  "video_url": "https://cdn.21st.dev/larsen66/slot-text/default/video.1782168587561.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 40,
+  "created_at": "2026-06-22T22:45:18.490372",
+  "original_prompt": "Dependency-free text-roll animation for tiny, tactile UI labels. Each character sits in its own clipped cell and slides to its new glyph with a springy overshoot — the new glyph enters from one side while the old slides out the other, chasing it by a stagger step. Pure CSS transforms, GPU-composited. Thin React wrapper over the slot-text package (npm i slot-text); supports direction, stagger, bounce and a chromatic color sweep.",
+  "what_it_does": "Identical thin re-export wrapper around the `slot-text` package, used here specifically for animated numeric displays. Each digit sits in its own clipped cell and slides to its new value with a springy overshoot, while the old digit exits the opposite side. Numerals update fluidly without layout shift, mimicking a split-flap or odometer.",
+  "design_language": "Same kinetic, tactile primitive as the base slot-text — no visual chrome, just per-glyph slide animation. Particularly well suited to monospace numeric readouts where digit width is consistent.",
+  "aesthetic": "Odometer / split-flap numeric ticker, motion-design system primitive.",
+  "components_breakdown": [
+    "SlotText (default export) — re-exported from slot-text/react for use with numeric values"
+  ],
+  "key_features": [
+    "Per-digit clipped-cell slide animation with springy overshoot",
+    "GPU-composited CSS transforms for smooth number rolls",
+    "Direction, stagger, bounce, and chromatic sweep props supported",
+    "Re-exports SlotTextProps type for strong typing of numeric props"
+  ],
+  "interactions": [
+    "Animates whenever the numeric `text` prop value changes",
+    "Direction prop controls whether digits roll up/down or left/right",
+    "Stagger prop spaces out digit transitions for a chasing effect"
+  ],
+  "when_to_use": [
+    "Live counters, scores, and balance displays",
+    "Stopwatch / timer readouts with frequent updates",
+    "Stock tickers or crypto price displays",
+    "Any dashboard KPI tile where numbers update reactively"
+  ],
+  "when_not_to_use": [
+    "Static numbers that never update",
+    "High-precision decimal fields where digit animation could mislead",
+    "Apps without the `slot-text` npm dependency installed"
+  ],
+  "accessibility_notes": "The rendered text is real DOM content, so screen readers announce the current value. Animation is purely cosmetic and does not interfere with the underlying string.",
+  "customization_guide": "All motion behavior is configurable via props on SlotText. Pair with a tabular-nums or monospace font to keep digit columns aligned during animation. To customize the easing curve or chromatic sweep, you must edit the underlying `slot-text` package.",
+  "dependencies": {
+    "runtime": ["slot-text"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 14,
+  "tags": [
+    "number-animation",
+    "counter",
+    "odometer",
+    "ticker",
+    "split-flap",
+    "micro-interaction",
+    "tactile",
+    "spring",
+    "label",
+    "css-transforms"
+  ],
+  "similar_components": ["DanielWhit21874/slot-text"]
+}

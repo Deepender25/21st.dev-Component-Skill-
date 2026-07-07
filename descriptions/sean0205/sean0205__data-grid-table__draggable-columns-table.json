@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/draggable-columns-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/draggable-columns-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/draggable-columns-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on draggable-column reordering. Setting tableLayout.columnsDraggable = true wraps the header in a SortableContext with horizontalListSortingStrategy and renders a GripVertical drag handle on each header cell so users can drag columns to reorder them. Column order state is synced through TanStack's columnOrder.",
+  "design_language": "Enterprise SaaS data grid with dnd-kit-driven column drag-and-drop — GripVertical handle on each header cell, cursor-grab/grabbing, restrictToParentElement modifier to keep the dragged column inside the table.",
+  "aesthetic": "Linear/Notion-style admin grid — draggable columns.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableDnd: DnD-enabled table variant wrapping the table in DndContext",
+    "DataGridTableHeadRowCell: header cell with embedded GripVertical drag handle when columnsDraggable=true",
+    "DataGridTableBody / Row / Cell: chrome slots",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Column reordering via @dnd-kit horizontal sortable strategy",
+    "GripVertical drag handle on each header cell",
+    "TanStack columnOrder state synced with dnd-kit",
+    "Mouse/Touch/Keyboard sensors for cross-device drag",
+    "restrictToParentElement modifier keeps drag inside the table"
+  ],
+  "interactions": [
+    "Drag GripVertical handle to reorder columns",
+    "Drop column to finalize order",
+    "Click header (non-handle area) to sort",
+    "Keyboard: Space to grab, arrows to move, Enter to drop"
+  ],
+  "when_to_use": [
+    "Customizable report tables where users persist their own column order",
+    "Wide admin tables where users want key columns first",
+    "Pipeline/CRM tables where stage columns are reordered per workflow"
+  ],
+  "when_not_to_use": [
+    "Fixed-schema tables where column order should not change",
+    "Mobile tables (horizontal drag conflicts with scroll)"
+  ],
+  "accessibility_notes": "Keyboard sensor enables Space-to-grab and arrow-key navigation for column reordering. The GripVertical handle needs an aria-label like 'Drag column' for screen readers. Draggable columns announce their new position when dropped.",
+  "customization_guide": "Toggle via tableLayout.columnsDraggable. Use TanStack's columnOrder state and setColumnOrder to persist order. Combine with columnsMovable for header-click drag, or with columnsResizable for combined resize+reorder behavior.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "drag-columns", "dnd-kit", "sortable", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "drag-and-drop", "keyboard-accessible"],
+  "similar_components": ["sean0205/data-grid-table/movable-columns-table", "sean0205/data-grid-table/draggable-rows-table", "sean0205/data-grid-table"]
+}

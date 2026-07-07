@@ -1,0 +1,55 @@
+{
+  "uid": "shugar/components/shugar/tooltip-1/custom-content",
+  "name": "tooltip-1",
+  "slug": "tooltip-1",
+  "author": "shugar",
+  "source_path": "components/shugar/tooltip-1/custom-content.tsx",
+  "url": "https://21st.dev/@shugar/components/tooltip-1/custom-content",
+  "preview_url": "https://cdn.21st.dev/shugar/tooltip-1/default/preview.1751892199167.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 72,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-07T12:43:33.957713",
+  "original_prompt": "A set of headings, vertically stacked, that each reveal an related section of content. Commonly referred to as an accordion.",
+  "what_it_does": "Same Tooltip component as the base entry; the variant preview demonstrates passing rich React content (not just a plain string) as the `text` prop. The tooltip renders whatever JSX you pass — icons, formatted text, key-value pairs — within its max-w-52 rounded-lg container.",
+  "design_language": "Identical Geist/Vercel tooltip container — the content type is just richer. Same 13px font-sans base, but the inner content can include custom typography, spacing, or icons.",
+  "aesthetic": "Rich-content tooltip variant.",
+  "components_breakdown": [
+    "Tooltip — root wrapper; `text` prop accepts ReactNode (not just string)",
+    "types map — same five color tokens"
+  ],
+  "key_features": [
+    "text prop accepts any ReactNode — strings, JSX, icons, formatted content",
+    "Useful for keyboard shortcut hints, multi-line descriptions, or branded content",
+    "All base Tooltip features (position, boxAlign, delay, type, tip, center) preserved"
+  ],
+  "interactions": [
+    "Hover for delay (default 500ms) shows the custom content",
+    "Mouseleave hides the tooltip",
+    "Inner content can include its own interactive elements (per react-tooltip)"
+  ],
+  "when_to_use": [
+    "Icon-button tooltips with a keyboard shortcut hint",
+    "Truncated-text tooltips that show the full rich content",
+    "Tooltips that include a small inline icon next to the description"
+  ],
+  "when_not_to_use": [
+    "Heavy interactive content — tooltips dismiss on mouseleave, so use a Popover instead",
+    "Critical info that must remain visible"
+  ],
+  "accessibility_notes": "Custom content should still be concise; long JSX inside a tooltip can overwhelm screen readers. Consider aria-label on the anchor for the short version.",
+  "customization_guide": "Pass any ReactNode to the text prop. Be mindful that the container caps width at 13rem (max-w-52) — wider content will wrap.",
+  "dependencies": { "runtime": ["react-tooltip", "clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": ["tooltip", "popover", "hover", "custom-content", "react-tooltip", "geist", "vercel-style", "tailwind", "progressive-disclosure", "rich-content"],
+  "similar_components": ["shugar/tooltip-1", "shugar/tooltip", "shugar/context-card"]
+}

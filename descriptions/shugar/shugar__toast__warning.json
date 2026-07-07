@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/toast/warning",
+  "name": "toast",
+  "slug": "toast",
+  "author": "shugar",
+  "source_path": "components/shugar/toast/warning.tsx",
+  "url": "https://21st.dev/@shugar/components/toast/warning",
+  "preview_url": "https://cdn.21st.dev/shugar/toast/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Show transient toast notifications.",
+  "what_it_does": "Same Toast component as the default, demonstrated via the `warning(text)` method which pushes an amber-800 toast into the singleton stack. The warning variant uses gray-1000 text in light mode and gray-100 in dark mode for legibility on the saturated amber background.",
+  "design_language": "Vercel/Geist warning toast — amber-800 fill with adaptive gray-1000/gray-100 text (light/dark), shadow-menu elevation, rounded-xl corners, and the same 3D stacked layout as other toast types.",
+  "aesthetic": "SaaS warning notification, Vercel Geist style.",
+  "components_breakdown": [
+    "useToasts — exported hook (warning method demo)",
+    "ToastContainer — internal portal-mounted stack component"
+  ],
+  "key_features": [
+    "Amber-800 background with light/dark-adaptive text",
+    "Auto-dismisses after 3000ms",
+    "Hover pauses the timer",
+    "Close button still available"
+  ],
+  "interactions": [
+    "Auto-dismiss after 3000ms",
+    "Click X to dismiss immediately",
+    "Mouse enter pauses all visible toasts"
+  ],
+  "when_to_use": [
+    "Approaching quota limits",
+    "Deprecated feature warnings",
+    "Non-critical validation issues"
+  ],
+  "when_not_to_use": [
+    "Success or error states — use the appropriate variant",
+    "Critical alerts that should persist — use preserve"
+  ],
+  "accessibility_notes": "Same as default — no role=\"alert\" or aria-live region. The amber-on-gray contrast is sufficient but color alone shouldn't convey severity.",
+  "customization_guide": "Trigger via `const { warning } = useToasts(); warning('Quota at 80%')`. The amber-800 color is hard-coded; swap to a different token if your palette differs.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 321,
+  "tags": [
+    "toast",
+    "notification",
+    "warning",
+    "snackbar",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "semantic-variants",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/toast",
+    "shugar/toast/error",
+    "shugar/toast/success"
+  ]
+}

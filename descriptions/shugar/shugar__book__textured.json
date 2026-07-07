@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/book/textured",
+  "name": "book",
+  "slug": "book",
+  "author": "shugar",
+  "source_path": "components/shugar/book/textured.tsx",
+  "url": "https://21st.dev/@shugar/components/book/textured",
+  "preview_url": "https://cdn.21st.dev/shugar/book/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 67,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A 3D book cover component for showcasing titles with cover art.",
+  "what_it_does": "Same Book component as the default, demonstrated with the `textured` prop enabled. When textured is true, an additional absolutely-positioned overlay div renders a paper-grain texture (loaded from a Vercel-hosted AVIF asset) with mix-blend-hard-light, opacity-50, and brightness-110, giving the cover a physical printed-paper feel.",
+  "design_language": "Vercel/Geist 3D book with paper-grain texture overlay — same flat cover + 3D spine, plus a mix-blend-hard-light texture layer that adds tactile noise without changing the underlying color.",
+  "aesthetic": "Editorial / marketing 3D book cover with physical paper texture.",
+  "components_breakdown": [
+    "Book — exported 3D book cover component, textured variant demo"
+  ],
+  "key_features": [
+    "textured prop toggles a paper-grain overlay",
+    "Overlay uses mix-blend-hard-light for natural blending",
+    "opacity-50 + brightness-110 keep the texture subtle",
+    "Texture is loaded from an external Vercel-hosted AVIF asset",
+    "Overlay is pointer-events-none so it doesn't intercept clicks"
+  ],
+  "interactions": [
+    "Same hover behavior as the default (book-rotate CSS class)"
+  ],
+  "when_to_use": [
+    "Editorial book covers where a printed-paper feel adds realism",
+    "Marketing pages with a 'physical product' aesthetic",
+    "Portfolio pieces showcasing book design"
+  ],
+  "when_not_to_use": [
+    "Apps that cannot load external Vercel assets — fork to host your own texture",
+    "Performance-critical contexts where an extra image layer is wasteful",
+    "Apps targeting reduced-motion users (texture is decorative)"
+  ],
+  "accessibility_notes": "The texture overlay is purely decorative and pointer-events-none, so it does not affect accessibility. Same default caveats apply (no role/alt on the book wrapper).",
+  "customization_guide": "Pass `textured` to enable. The texture URL is hard-coded to a Vercel asset (`https://assets.vercel.com/.../book-texture.avif`) — fork to host your own if needed.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": [
+    "book",
+    "3d",
+    "cover",
+    "textured",
+    "paper-grain",
+    "marketing",
+    "vercel-geist",
+    "tailwind",
+    "perspective",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/book",
+    "shugar/book/custom-color",
+    "shugar/book/variants"
+  ]
+}

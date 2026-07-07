@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/field-1/textarea",
+  "name": "field-1",
+  "slug": "field-1",
+  "author": "shadcn",
+  "source_path": "components/shadcn/field-1/textarea.tsx",
+  "url": "https://21st.dev/@shadcn/components/field-1/textarea",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-1/default/preview.1760071813040.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 64,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T04:50:48.909417",
+  "original_prompt": "Here is Field component",
+  "what_it_does": "Variant of the shadcn Field-1 primitive intended for textarea compositions (Field + FieldLabel + Textarea + FieldDescription or FieldError). The shipped source is identical to the base field-1 module and exports FieldSet, FieldLegend, FieldGroup, Field, FieldContent, FieldLabel, FieldTitle, FieldDescription, FieldSeparator, and FieldError. FieldContent provides flex-1 flex-col layout so a Textarea can fill the available width with a label above and a description or error below.",
+  "design_language": "shadcn/ui minimal flat. Field defaults to vertical orientation for textarea layouts — label above, textarea below, description under that. CVA variant prop also supports horizontal and responsive orientations. FieldError uses role=alert and text-destructive; FieldDescription uses muted-foreground.",
+  "aesthetic": "Editorial SaaS textarea control, dark-mode ready.",
+  "components_breakdown": [
+    "FieldSet — semantic fieldset for grouping",
+    "FieldLegend — legend with variant=legend or label",
+    "FieldGroup — flex-col @container with responsive breakpoint",
+    "Field — flex container with orientation variants (vertical default for textareas)",
+    "FieldContent — flex-1 inner wrapper for label + textarea + description",
+    "FieldLabel — Label primitive for textarea association",
+    "FieldTitle — non-form-label title",
+    "FieldDescription — muted helper text or character count",
+    "FieldSeparator — hairline divider",
+    "FieldError — role=alert error renderer"
+  ],
+  "key_features": [
+    "Vertical Field layout works well for tall textareas",
+    "FieldError accepts errors array and renders single message or list",
+    "FieldDescription supports text-balance for clean helper text",
+    "Three Field orientations via CVA (vertical, horizontal, responsive)",
+    "Disabled state propagated via group-data-[disabled=true]/field:opacity-50",
+    "Invalid state via data-[invalid=true]:text-destructive"
+  ],
+  "interactions": [
+    "Focus on Textarea triggers standard focus ring",
+    "Field orientation switches based on @container width",
+    "Disabled field dims children to opacity-50"
+  ],
+  "when_to_use": [
+    "Comment or message fields with label and helper text",
+    "Bio or about-me textareas with character-count descriptions",
+    "Feedback forms with multi-error validation",
+    "Note-taking fields in admin panels"
+  ],
+  "when_not_to_use": [
+    "Single-line inputs (use the input variant instead)",
+    "Rich text editors (use a dedicated RTE component)",
+    "Code editors (use a code editor component with syntax highlighting)"
+  ],
+  "accessibility_notes": "FieldLabel associates with the Textarea via htmlFor. FieldError uses role=alert for live announcement. Always wire aria-describedby from the Textarea to the FieldDescription id and aria-invalid when there are errors.",
+  "customization_guide": "Field defaults to vertical orientation for textareas — set orientation=\"horizontal\" for label-left / textarea-right layouts. FieldError rendering can be replaced by passing children instead of the errors prop. To show a character count, render it inside FieldDescription and update it via state.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 244,
+  "tags": [
+    "field",
+    "textarea",
+    "form",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "responsive",
+    "accessibility",
+    "error-message"
+  ],
+  "similar_components": [
+    "shadcn/field-1/input",
+    "shadcn/textarea",
+    "shadcn/field-1"
+  ]
+}

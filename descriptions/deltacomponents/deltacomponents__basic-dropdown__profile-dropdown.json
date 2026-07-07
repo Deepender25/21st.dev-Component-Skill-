@@ -1,0 +1,64 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/basic-dropdown/profile-dropdown",
+  "name": "basic-dropdown",
+  "slug": "basic-dropdown",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/basic-dropdown/profile-dropdown.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/basic-dropdown/profile-dropdown",
+  "preview_url": "https://cdn.21st.dev/larsen66/basic-dropdown/default/preview.1756839411952.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 83,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Basic Dropdown component",
+  "what_it_does": "Profile-dropdown variant of the basic-dropdown component. The source file is a byte-identical copy of the base basic-dropdown.tsx, so the actual profile layout (avatar, name, email, action items) lives at the consumer level — the component itself is a composable dropdown built on React Context with auto-flip placement, spring animations, escape/outside-click close, and ARIA menu roles.",
+  "design_language": "Same shadcn-style tokens (border-border, bg-card, text-card-foreground) with rounded-md, border, and a soft shadow. Spring physics (stiffness 700, damping 35) drive the enter/exit animations.",
+  "aesthetic": "shadcn-style profile dropdown for SaaS apps (avatar + name + email + action items).",
+  "components_breakdown": [
+    "Dropdown — context provider holding open state and refs",
+    "DropdownTrigger — clickable trigger with ARIA attributes",
+    "DropdownContent — animated menu container with auto-placement and click-away/escape handling",
+    "DropdownItem — menu item button with disabled/destructive variants",
+    "DropdownSeparator — visual separator",
+    "useClickAway, useKeyPress — utility hooks"
+  ],
+  "key_features": [
+    "Auto-flip placement based on available space",
+    "Configurable align, side, placement, sideOffset",
+    "Spring-driven enter/exit animations",
+    "Escape and outside-click close",
+    "Disabled and destructive item variants",
+    "ARIA menu roles"
+  ],
+  "interactions": [
+    "Click trigger to toggle, click outside or press Escape to close, click item to fire onClick and close"
+  ],
+  "when_to_use": [
+    "Profile dropdowns in app headers",
+    "Account menus with avatar + name + email + actions",
+    "User settings or sign-out menus"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Projects without Tailwind + shadcn tokens",
+    "Simple selects where a native <select> would suffice"
+  ],
+  "accessibility_notes": "Sets role='menu', aria-orientation, aria-expanded, aria-haspopup on the trigger, role='menuitem' on items. Keyboard arrow navigation between items is not implemented — add a roving tabindex for full WAI-ARIA menu keyboard support.",
+  "customization_guide": "Compose Dropdown > DropdownTrigger (your avatar button) + DropdownContent > DropdownItem (profile actions) / DropdownSeparator. The profile layout is the consumer's responsibility.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 352,
+  "tags": ["dropdown", "menu", "profile-dropdown", "shadcn", "motion", "spring-physics", "accessibility", "context-api", "auto-flip", "saas"],
+  "similar_components": ["deltacomponents/basic-dropdown", "deepaksslibra/fluid-menu"]
+}

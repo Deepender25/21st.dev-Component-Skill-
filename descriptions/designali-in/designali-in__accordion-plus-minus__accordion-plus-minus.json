@@ -1,0 +1,62 @@
+{
+  "uid": "designali-in/components/designali-in/accordion-plus-minus/accordion-plus-minus",
+  "name": "Accordion",
+  "slug": "accordion-plus-minus",
+  "author": "designali-in",
+  "source_path": "components/designali-in/accordion-plus-minus/accordion-plus-minus.tsx",
+  "url": "https://21st.dev/@aliimam/components/accordion-plus-minus",
+  "preview_url": "https://cdn.21st.dev/user_2rO0IUQINTfBex4xN8Ghho5dpr4/accordion-plus-minus/accordion-plus-minus/preview.png?v=1",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 6,
+  "likes": 0,
+  "bookmarks": 7,
+  "created_at": "2025-02-18T13:04:43.810604",
+  "original_prompt": "Accordion - Plus - Minus",
+  "what_it_does": "Exports a styled Accordion primitive set built on @radix-ui/react-accordion with dotted borders, rounded-2xl root, and a ChevronDown icon from dicons that rotates 180 degrees when the item opens. Content uses Radix's accordion-up / accordion-down CSS animations for smooth height transitions. Forwarded refs and cn-based className merging keep the API shadcn-compatible.",
+  "design_language": "Minimalist dotted-border accordion with rounded corners and a single muted ChevronDown indicator. Restrained, shadcn-style primitive set intended to be composed into larger surfaces.",
+  "aesthetic": "Minimalist shadcn-style accordion primitive.",
+  "components_breakdown": [
+    "Accordion: forwardRef wrapper around Radix Root with rounded-2xl dotted border and px-6 padding",
+    "AccordionItem: forwardRef wrapper with bottom dotted border (last-child borderless)",
+    "AccordionTrigger: forwardRef trigger with hover-underline and a rotating ChevronDown from dicons",
+    "AccordionContent: forwardRef content with accordion-up/down animations and pb-6 spacing"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-accordion primitives",
+    "Dotted-border aesthetic with rounded-2xl root container",
+    "ChevronDown rotates 180deg on open (200ms transition)",
+    "CSS-driven open/close height animations",
+    "Forwarded refs and cn-based className merging for shadcn compatibility"
+  ],
+  "interactions": [
+    "Click trigger to expand/collapse the content with a height animation",
+    "ChevronDown icon rotates 180 degrees on open",
+    "Hover the trigger to show an underline"
+  ],
+  "when_to_use": [
+    "FAQ or settings sections needing a clean accordion primitive",
+    "Design systems built on shadcn that want a dotted-border variant",
+    "Documentation pages with collapsible sections"
+  ],
+  "when_not_to_use": [
+    "Apps that need a card-based or filled-background accordion look",
+    "Projects without @radix-ui/react-accordion and dicons installed"
+  ],
+  "accessibility_notes": "Inherits Radix Accordion's full keyboard and ARIA semantics: arrow-key navigation, Enter/Space to toggle, and proper aria-expanded/controls. The ChevronDown is decorative and uses muted-foreground color.",
+  "customization_guide": "Pass additional className to any subcomponent to override border, padding, or typography. The dotted border style is set on Accordion and AccordionItem — override with Tailwind border utilities to switch to solid. The icon comes from dicons — swap to lucide-react by editing the import.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-accordion", "dicons"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 70,
+  "tags": ["accordion", "primitive", "shadcn", "radix", "tailwind", "minimalist", "expand-collapse", "dotted-border", "ui", "interactive"],
+  "similar_components": []
+}

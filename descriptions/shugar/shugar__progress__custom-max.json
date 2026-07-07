@@ -1,0 +1,61 @@
+{
+  "uid": "shugar/components/shugar/progress/custom-max",
+  "name": "progress",
+  "slug": "progress",
+  "author": "shugar",
+  "source_path": "components/shugar/progress/custom-max.tsx",
+  "url": "https://21st.dev/@shugar/components/progress/custom-max",
+  "preview_url": "https://cdn.21st.dev/shugar/progress/default/preview.1751618999928.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 36,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-04T08:50:10.46915",
+  "original_prompt": "Display progress relative to a limit or related to a task.",
+  "what_it_does": "Source file for the Progress component used in the 'custom max' example, demonstrating a native HTML progress bar with a non-default max value (e.g. 200). Behaviorally identical to the base Progress: a flat horizontal bar that fills based on value/max, with fill color picked from semantic types (default/success/warning/error/secondary) or from a custom threshold-keyed colors map.",
+  "design_language": "Geist-style flat Swiss minimalism — 2.5px-tall bars, monochrome gray track, solid colored fill, no shadows. The 'custom-max' variant showcases that the bar correctly fills relative to whatever ceiling you pass, not just 100.",
+  "aesthetic": "developer-tool progress indicator, monochrome SaaS dashboard",
+  "components_breakdown": [
+    "Progress — main export, takes value/max/colors/type and renders a styled native <progress>",
+    "getColor — helper returning either threshold-based custom color or semantic type color"
+  ],
+  "key_features": [
+    "Native <progress> element with screen-reader-friendly value/max semantics",
+    "Custom max value support so progress can represent non-100 ceilings",
+    "Semantic color presets and threshold-keyed custom color maps",
+    "Cross-browser rounded styling for WebKit and Firefox pseudo-elements",
+    "Smooth CSS transitions on the fill"
+  ],
+  "interactions": [
+    "Value changes animate the filled portion via CSS transitions",
+    "Purely presentational — no user interaction"
+  ],
+  "when_to_use": [
+    "Progress against non-100 ceilings (e.g. 200/500 MB storage used)",
+    "Quota meters where the limit is dynamic",
+    "Build pipelines with non-percentage completion values",
+    "Resource consumption visualizations"
+  ],
+  "when_not_to_use": [
+    "Indeterminate loading (no animation for unknown progress)",
+    "Circular or radial gauges",
+    "Discrete milestone-style steppers"
+  ],
+  "accessibility_notes": "Native <progress> element provides value/max to assistive tech automatically; color is decorative and not the only signal.",
+  "customization_guide": "Pass the max prop to set a non-default ceiling, plus colors or type for fill theming. Adjust Tailwind utility classes on the className to change bar height or corner radius.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 46,
+  "tags": ["progress", "progress-bar", "indicators", "minimalist", "tailwind", "design-system", "feedback", "saas", "vercel", "ui", "custom-max", "quota-meter"],
+  "similar_components": ["shugar/progress/dynamic-colors", "shugar/progress/themed", "shugar/gauge-1"]
+}

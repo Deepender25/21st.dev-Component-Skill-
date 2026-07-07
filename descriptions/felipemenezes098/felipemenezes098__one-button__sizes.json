@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/sizes",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/sizes.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/sizes",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as a gallery of the shadcn Button sizes (default, sm, lg, icon), but the actual source code renders only a single default-sized shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. No size prop is passed, so only the default h-10 size is shown.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling and default size. The intended sizes showcase would render multiple buttons each using a different cva size token, but the source does not include them.",
+  "aesthetic": "Placeholder example file for a button sizes showcase.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (only the default size shown)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies multiple sizes showcase, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Full sizes gallery requires manually rendering one Button per size value"
+  ],
+  "interactions": [
+    "Click — native button click (no other sizes shown)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a full sizes gallery",
+    "When you want the basic Button01 example under a 'sizes' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need to show every Button size — render multiple <Button size='...'> instances manually",
+    "When you need a single non-default size — pass the size prop explicitly"
+  ],
+  "accessibility_notes": "The source does not currently demonstrate any size beyond default. Touch target compliance (44px) is not guaranteed for the sm size if you add it later.",
+  "customization_guide": "Render an array of buttons iterating over ['default','sm','lg','icon'] to build a real sizes showcase. Add a flex gap-2 container to lay them out horizontally.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "sizes", "showcase", "demo", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

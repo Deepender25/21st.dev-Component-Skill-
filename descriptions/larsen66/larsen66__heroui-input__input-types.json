@@ -1,0 +1,77 @@
+{
+  "uid": "larsen66/larsen66/heroui-input/input-types",
+  "name": "heroui-input",
+  "slug": "heroui-input",
+  "author": "larsen66",
+  "source_path": "components/larsen66/heroui-input/input-types.tsx",
+  "url": "https://21st.dev/@reapollo/components/heroui-input/input-types",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-input/default/preview.1782168714635.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-input/default/video.1782168714635.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T22:52:00.808002",
+  "original_prompt": "Primitive single-line text input that accepts standard HTML attributes.",
+  "what_it_does": "Thin client-component wrapper that re-exports the Input, Label, and Surface primitives from @heroui/react. Showcase entry point for the available HTML input type variants (text, email, password, number, etc.). The file contains no JSX or styling of its own — consumers must compose the Label + Input pair (and optional Surface container) at the call site. Pulls in @heroui/styles/css so the bundled HeroUI design system ships with the component.",
+  "design_language": "Defers entirely to HeroUI v3's design system — input borders, focus rings, label typography, and surface tokens come from @heroui/react. The wrapper adds no className, palette, or spacing of its own.",
+  "aesthetic": "HeroUI design-system showcase fragment — no independent visual identity.",
+  "components_breakdown": [
+    "Input: named re-export of HeroUI v3's Input primitive",
+    "Label: named re-export of HeroUI v3's Label primitive",
+    "Surface: named re-export of HeroUI v3's Surface container primitive"
+  ],
+  "key_features": [
+    "Re-exports HeroUI Input, Label, and Surface as named exports (Input is also the default)",
+    "Marks the module as a client component via 'use client'",
+    "Imports the bundled HeroUI stylesheet (@heroui/styles/css)",
+    "Variant configuration (full-width, controlled, types, on-surface) lives at the call site"
+  ],
+  "interactions": [
+    "No interactions defined in this file — behavior is delegated to the HeroUI Input primitive"
+  ],
+  "when_to_use": [
+    "For HeroUI v3 form fields that pair a Label with an Input",
+    "As a stable import path for the Input showcase",
+    "When wiring input demos (full-width, controlled, type variants, on-surface) without bundling the demo JSX"
+  ],
+  "when_not_to_use": [
+    "If you need a non-HeroUI input — this file adds nothing of its own",
+    "When you want the variant's demo JSX inline — this is a re-export only"
+  ],
+  "accessibility_notes": "No a11y behavior is defined in this file; label-input association, focus, and keyboard handling come from the HeroUI Input and Label primitives.",
+  "customization_guide": "This file is a pure pass-through — to change input type, width, or surface embedding, configure props on Input/Label/Surface at the call site. Adding demo JSX here would require restructuring the file into a real component.",
+  "dependencies": {
+    "runtime": [
+      "@heroui/react",
+      "@heroui/styles"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": [
+    "input",
+    "form",
+    "heroui",
+    "ui-primitive",
+    "re-export",
+    "client-component",
+    "label",
+    "showcase-variant",
+    "input-types"
+  ],
+  "similar_components": [
+    "larsen66/heroui-input-group",
+    "larsen66/heroui-input-otp"
+  ]
+}

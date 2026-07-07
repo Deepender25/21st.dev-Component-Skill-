@@ -1,0 +1,81 @@
+{
+  "uid": "originui/components/originui/checkbox/with-a-label-and-a-description-1",
+  "name": "Checkbox",
+  "slug": "checkbox",
+  "author": "originui",
+  "source_path": "components/originui/checkbox/with-a-label-and-a-description-1.tsx",
+  "url": "https://21st.dev/@originui/components/checkbox/with-a-label-and-a-description-1",
+  "preview_url": "https://cdn.21st.dev/user_originui/checkbox/default/preview.png?v=2",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 220,
+  "likes": 5,
+  "bookmarks": 1,
+  "created_at": "2025-01-20T07:45:08.718975",
+  "original_prompt": "Enhanced checkbox",
+  "what_it_does": "Wraps Radix UI's Checkbox primitive as a forwardRef component that renders a 16px rounded square with a hairline border, switching to the primary color when checked or in an indeterminate state. The indicator renders an inline SVG checkmark for the checked state and a minus bar for the indeterminate state, both inheriting the foreground color. This variant is intended to be composed with a sibling Label and description text, using the peer class for sibling-state styling.",
+  "design_language": "Shadcn-style flat form control with hairline border, soft shadow, and data-state-driven color tokens (primary/foreground). Tailwind utility classes drive every visual state, including focus-visible outlines and disabled opacity, fitting into a design-token-driven system.",
+  "aesthetic": "Minimalist form-control primitive; quiet, neutral, ready to compose into any SaaS or admin UI.",
+  "components_breakdown": [
+    "Checkbox (forwardRef) - styled wrapper around @radix-ui/react-checkbox Root + Indicator, with inline SVG check and indeterminate icons"
+  ],
+  "key_features": [
+    "Tristate support (unchecked, checked, indeterminate)",
+    "Forwarded ref for integration with form libraries",
+    "Disabled state with reduced opacity and not-allowed cursor",
+    "Focus-visible ring using outline + ring tokens",
+    "peer class enables sibling label styling"
+  ],
+  "interactions": [
+    "Click toggles checked state via Radix",
+    "Keyboard Space/Enter toggles via native button semantics",
+    "Focus shows outline-ring/70 at 2px offset"
+  ],
+  "when_to_use": [
+    "Inside a Label + description row in forms",
+    "Multi-select lists where indeterminate state matters",
+    "Terms-of-service or consent checkboxes",
+    "Right-aligned label/checkbox pairs",
+    "Vertical or grouped filter lists"
+  ],
+  "when_not_to_use": [
+    "When you need a custom non-square indicator",
+    "Single-select radio-style choices (use Radio instead)",
+    "Rich descriptions per option without external labels"
+  ],
+  "accessibility_notes": "Built on Radix Checkbox so it inherits role=checkbox, aria-checked, keyboard support, and focus management for free; ensure a sibling <Label htmlFor> is wired up since this primitive does not render its own label.",
+  "customization_guide": "Pass any className to override size, border-radius, or color tokens; the indicator SVGs are inlined and can be swapped by forking the component. Indeterminate requires passing checked=\"indeterminate\" from the parent.",
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-checkbox"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 55,
+  "tags": [
+    "checkbox",
+    "form-control",
+    "radix-ui",
+    "shadcn",
+    "tristate",
+    "indeterminate",
+    "tailwind",
+    "primitive",
+    "accessible",
+    "originui"
+  ],
+  "similar_components": [
+    "originui/checkbox",
+    "shadcn/checkbox"
+  ]
+}

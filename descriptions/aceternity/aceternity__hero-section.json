@@ -1,0 +1,54 @@
+{
+  "uid": "aceternity/components/aceternity/hero-section",
+  "name": "hero-section",
+  "slug": "hero-section",
+  "author": "aceternity",
+  "source_path": "components/aceternity/hero-section.tsx",
+  "url": "https://21st.dev/@aceternity/components/hero-section",
+  "preview_url": "https://cdn.21st.dev/larsen66/hero-section/default/preview.1750553470360.png",
+  "video_url": "",
+  "license": "",
+  "registry": "ui",
+  "downloads": 66,
+  "likes": 0,
+  "bookmarks": 39,
+  "created_at": "2025-06-22T00:51:14.482438",
+  "original_prompt": "Here is Hero Section ",
+  "what_it_does": "Despite the filename and slug, the actual source is a generic counter demo: a centered column with an h1 'Component Example', an h2 showing a number, and two buttons (+ and -) that increment or decrement the count via useState. There is no hero layout, no imagery, and no marketing copy — the filename promises a hero section but the code is a placeholder scaffold.",
+  "design_language": "Bare Tailwind scaffold: flex flex-col items-center gap-4 p-4 rounded-lg container with text-2xl font-bold heading, text-xl font-semibold count, and two unstyled buttons. No theme, no branding, no visual hierarchy beyond font size.",
+  "aesthetic": "placeholder counter demo (filename implies hero section but code is a stub)",
+  "components_breakdown": [
+    "Component — single export; renders an h1, an h2 count, and two +/- buttons",
+    "useState count — the only state; +/- buttons update via setCount((prev) => prev ± 1)"
+  ],
+  "key_features": [
+    "useCounter pattern via useState (count, setCount)",
+    "cn helper from @/lib/utils applied to the container",
+    "No animations, no client directive, no external deps beyond @/lib/utils",
+    "Trivially small — 17 LOC"
+  ],
+  "interactions": [
+    "Click + button: count increments",
+    "Click - button: count decrements"
+  ],
+  "when_to_use": [
+    "As a starter scaffold for a real hero section",
+    "Teaching/demo contexts only — not production-ready"
+  ],
+  "when_not_to_use": [
+    "Any production hero section — this is a placeholder, not a hero",
+    "Marketing pages where users expect a real hero layout"
+  ],
+  "accessibility_notes": "The +/- buttons have no aria-label, so screen readers announce only '+/-' as the label. The h1/h2 are present and semantically correct.",
+  "customization_guide": "Treat this as a starter: replace the h1/h2 with real hero copy, add an image or CTA, and wrap with a layout. The existing useState counter is unrelated to a hero and can be removed entirely.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["hero", "placeholder", "counter", "usestate", "scaffold", "stub", "minimal", "tailwind", "demo", "starter"],
+  "similar_components": ["aceternity/badge", "aceternity/squiggly-underline"]
+}

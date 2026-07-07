@@ -1,0 +1,54 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-badge/outline",
+  "name": "Badge",
+  "slug": "Badge",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-badge/outline.tsx",
+  "url": "https://21st.dev/@jshguo/components/Badge",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-badge.tsx: the shadcn Badge primitive using class-variance-authority, exporting Badge and badgeVariants with default, secondary, destructive, and outline variants. The 'outline' filename suggests the bordered text-foreground variant, but the code itself ships the full primitive — consumers must pass variant=\"outline\" at usage time.",
+  "design_language": "Standard shadcn pill badge — rounded-full, px-3 py-0.5, sm font-medium. No variant-specific styling in the file.",
+  "aesthetic": "Plain shadcn Badge primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Badge — span or Slot child with variant prop",
+    "badgeVariants — exported cva function"
+  ],
+  "key_features": [
+    "cva-driven variants with outline baked in (text-foreground, [a&]:hover:bg-accent)",
+    "asChild via @radix-ui/react-slot",
+    "Focus-visible and aria-invalid rings",
+    "data-slot=badge hook"
+  ],
+  "interactions": [
+    "Hover (when a link) tints to accent",
+    "Focus-visible shows ring"
+  ],
+  "when_to_use": [
+    "Outline-style status badges where you'll pass variant=\"outline\"",
+    "Anywhere you need the shadcn Badge primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked outline-only demo — this is the full primitive",
+    "Buttons — use Button"
+  ],
+  "accessibility_notes": "Renders a span by default; child semantics apply when asChild is used.",
+  "customization_guide": "Pass variant=\"outline\" at the call site. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["@radix-ui/react-slot", "class-variance-authority"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 46,
+  "tags": ["badge", "pill", "shadcn", "primitive", "cva", "tailwind", "ui-primitive", "outline", "variant"],
+  "similar_components": ["jshguo/interfaces-badge"]
+}

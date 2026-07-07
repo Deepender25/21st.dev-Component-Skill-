@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/toggle-1/with-label",
+  "name": "toggle-1",
+  "slug": "toggle-1",
+  "author": "shugar",
+  "source_path": "components/shugar/toggle-1/with-label.tsx",
+  "url": "https://21st.dev/@shugar/components/toggle-1/with-label",
+  "preview_url": "https://cdn.21st.dev/shugar/toggle-1/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Displays a boolean value.",
+  "what_it_does": "Source file for the Toggle component shown in the 'with label' example — demonstrates passing children as a text label that renders next to the toggle, with direction='label-first' (default) placing the label before the switch and direction='switch-first' reversing the order. Same underlying implementation as the base toggle-1.",
+  "design_language": "Geist labeled toggle — 12px text-secondary label in a gap-2 inline-flex row with the switch. The label is wrapped in a <span> so it acts as part of the clickable label target. Direction prop flips to flex-row-reverse for switch-first layouts.",
+  "aesthetic": "labeled boolean switch, SaaS preferences row",
+  "components_breakdown": [
+    "Toggle — main export taking children (label) plus standard toggle props",
+    "getClasses — helper returning track and thumb classes",
+    "colors map — eight color presets"
+  ],
+  "key_features": [
+    "Optional text label via children prop",
+    "direction='label-first' (default) places label before switch",
+    "direction='switch-first' reverses the order (flex-row-reverse)",
+    "Click on label or switch toggles the state",
+    "Eight color presets still available",
+    "Small and large size presets"
+  ],
+  "interactions": [
+    "Click on the label or the switch → toggles state and fires onChange",
+    "150ms transitions on thumb slide and track color"
+  ],
+  "when_to_use": [
+    "Settings rows with a clear label (e.g. 'Enable notifications')",
+    "Form preferences with descriptive labels",
+    "Anywhere the toggle's purpose needs textual context",
+    "Tables or lists where label-first vs switch-first matters for alignment"
+  ],
+  "when_not_to_use": [
+    "Icon-only or unlabeled toggles (omit children)",
+    "Long labels that would wrap awkwardly next to the switch",
+    "Where the label belongs to a different element (use a separate <label htmlFor>)"
+  ],
+  "accessibility_notes": "The wrapping <label> element correctly associates the children text with the hidden checkbox input, so screen readers announce the label when focusing the toggle. This is the accessible pattern for labeled switches.",
+  "customization_guide": "Pass children (typically a string) as the label. Set direction='switch-first' to flip the order. All other props (size, color, icon, disabled) work as in the base toggle-1.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 126,
+  "tags": ["toggle", "switch", "labeled", "boolean-input", "form", "tailwind", "vercel", "design-system", "ui", "controlled", "settings", "accessible"],
+  "similar_components": ["shugar/toggle-1", "shugar/toggle-1/sizes", "shugar/toggle"]
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "intentui/components/intentui/file-trigger-13/disabled-file-trigger",
+  "name": "file-trigger-13",
+  "slug": "file-trigger-13",
+  "author": "intentui",
+  "source_path": "components/intentui/file-trigger-13/disabled-file-trigger.tsx",
+  "url": "https://21st.dev/@intentui/components/file-trigger-13/disabled-file-trigger",
+  "preview_url": "https://cdn.21st.dev/larsen66/file-trigger-13/default/preview.1756779282114.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 20,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:15:06.282524",
+  "original_prompt": "Here is File Trigger component",
+  "what_it_does": "Ships the IntentUI FileTrigger component intended to be demonstrated in its disabled state. The source wraps react-aria-components FileTriggerPrimitive in an inlined IntentUI Button that respects isDisabled, rendering at opacity-50 with inset-ring-0 and forced-colors GrayText. The disabled variant is triggered by passing isDisabled to the composed component, which both disables the underlying input and the visible button affordance.",
+  "design_language": "IntentUI design-system file trigger that composes the FileTriggerPrimitive with an inlined Button. The disabled variant mirrors the IntentUI Button's isDisabled treatment (50% opacity, ringless, forced-colors GrayText) so the file trigger reads as inert in both standard and Windows high-contrast themes.",
+  "aesthetic": "Design-system file trigger / react-aria accessible file input button (disabled variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: inlined tailwind-variants tv() definition matching the IntentUI Button",
+    "Button: inlined internal Button component wrapping ButtonPrimitive (not exported)",
+    "FileTriggerProps: extends FileTriggerPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "FileTrigger: wraps FileTriggerPrimitive, picks intent/size/isCircle, and renders icon+label or Loader+label"
+  ],
+  "key_features": [
+    "Built on react-aria FileTriggerPrimitive so it inherits accessible file-input semantics",
+    "isDisabled disables both the underlying input and the visible Button affordance",
+    "isDisabled visual state: opacity-50, inset-ring-0, forced-colors GrayText",
+    "Auto-switches leading icon: camera for defaultCamera, folder for acceptDirectory, paperclip otherwise",
+    "Adaptive default label based on allowsMultiple / acceptDirectory",
+    "Inherits the full IntentUI Button variant system"
+  ],
+  "interactions": [
+    "Disabled triggers are non-interactive and render at 50% opacity",
+    "Forced-colors mode remaps disabled text to GrayText",
+    "Hover/pressed states are inert when isDisabled is true"
+  ],
+  "when_to_use": [
+    "Form file triggers that should be inert until other form fields are valid",
+    "Showcasing the disabled appearance of the IntentUI FileTrigger",
+    "Quota-exceeded or permission-restricted upload states"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Active upload flows (use the default or pending file-trigger-13 variants)",
+    "Cases needing a fully bespoke disabled visual that fights the IntentUI token system"
+  ],
+  "accessibility_notes": "Built on react-aria FileTriggerPrimitive so disabled is conveyed to assistive tech via aria-disabled and the input is removed from interaction. The Button child also reflects the disabled state, so screen-reader users hear 'dimmed' status through the standard disabled semantics.",
+  "customization_guide": "Pass isDisabled to render this variant; combine with any intent/size/isCircle combination. The disabled visual is automatic; pair with explanatory copy elsewhere so users understand why the trigger is inert.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants", "@intentui/icons"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 183,
+  "tags": [
+    "file-trigger",
+    "disabled-state",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "button",
+    "icon-swap",
+    "forced-colors",
+    "form-input",
+    "inert"
+  ],
+  "similar_components": []
+}

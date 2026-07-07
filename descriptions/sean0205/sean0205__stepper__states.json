@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/states",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/states.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/states",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper demonstrating all four step states side-by-side: active (current step, bg-primary fill), completed (step < activeStep or completed prop, bg-primary fill), inactive (step > activeStep, bg-accent fill), and loading (active step with loading prop, data-loading attribute). This entry previews the visual differences between states so consumers can verify their styling.",
+  "design_language": "Semantic state system — active and completed share bg-primary text-primary-foreground (visually identical), inactive uses bg-accent text-accent-foreground, and loading adds data-loading='true' on the StepperItem for targeted styling. The StepperSeparator inherits state via data-state attribute so completed separators can fill with primary color.",
+  "aesthetic": "SaaS state showcase — same stepper, four visual states, one design system.",
+  "components_breakdown": [
+    "Stepper — root",
+    "StepperItem — computes state from activeStep comparison + completed/loading props",
+    "StepperIndicator — state-driven fills (bg-primary for active/completed, bg-accent for inactive)",
+    "StepperSeparator — inherits state via data-state",
+    "StepperTrigger / StepperTitle / StepperDescription — unchanged"
+  ],
+  "key_features": [
+    "Active state: bg-primary text-primary-foreground (current step)",
+    "Completed state: bg-primary text-primary-foreground (step < activeStep or completed prop)",
+    "Inactive state: bg-accent text-accent-foreground (step > activeStep)",
+    "Loading state: data-loading='true' on StepperItem (pairs with custom indicators)",
+    "State propagation via data-state attribute for targeted CSS"
+  ],
+  "interactions": [
+    "Click trigger — advances active step, prior step becomes completed",
+    "Arrow keys — focus navigation",
+    "Enter/Space — selects step",
+    "Loading state — typically pairs with a spinner indicator"
+  ],
+  "when_to_use": [
+    "Design-system documentation pages demonstrating state variations",
+    "Async wizards with loading states (server validation, processing)",
+    "Audit / compliance flows where completed steps must be visually distinct",
+    "Anywhere the visual progression needs to be unambiguous"
+  ],
+  "when_not_to_use": [
+    "Simple linear forms — a single active state is sufficient",
+    "Anywhere the loading state isn't relevant (no async operations)",
+    "Static progress displays where the active step never changes"
+  ],
+  "accessibility_notes": "Each state is conveyed via data-state and data-loading attributes, which screen readers don't announce by default. Consider aria-current='step' on the active StepperItem for explicit screen-reader support.",
+  "customization_guide": "Override state colors via the data-[state=...] classes on StepperIndicator and StepperSeparator. The loading state can be styled via [data-loading=true] selectors.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "states",
+    "active",
+    "completed",
+    "inactive",
+    "loading",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas"
+  ],
+  "similar_components": [
+    "sean0205/stepper",
+    "sean0205/stepper/indicators",
+    "sean0205/stepper/controlled",
+    "sean0205/stepper/title"
+  ]
+}

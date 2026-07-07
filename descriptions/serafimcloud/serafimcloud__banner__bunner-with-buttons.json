@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/bunner-with-buttons",
+  "name": "Banner",
+  "slug": "banner",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/bunner-with-buttons.tsx",
+  "url": "https://21st.dev/@serafim/components/banner/bunner-with-buttons",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/banner/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 269,
+  "likes": 7,
+  "bookmarks": 21,
+  "created_at": "2025-01-21T10:13:10.377863",
+  "original_prompt": "Banner alert inspired by shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Banner primitive configured for a multi-button composition (note the original 'bunner' typo in the slug). The forwardRef div carries cva variants (default, muted dark, border-bottom), three sizes (sm/default/lg), a rounded toggle, an isClosable flag with onClose, and a layout prop ('row' | 'center' | 'complex'). The action slot is a flex gap-3 container — pass a Fragment with multiple shadcn Buttons to render a primary + secondary CTA cluster; the close (X) button is appended when isClosable is set.",
+  "design_language": "Shadcn flat design with relative w-full surface. The action cluster uses gap-3 spacing to keep multiple buttons visually balanced; the close button sits as the last item. The complex layout stacks icon + body vertically on mobile and goes row on md+ to fit the multi-button cluster cleanly.",
+  "aesthetic": "Multi-button banner, design-system grade, balanced.",
+  "components_breakdown": [
+    "Banner — forwardRef container with cva variants and layout prop",
+    "Action cluster — flex gap-3 container hosting multiple Buttons",
+    "Close button — shadcn Button (ghost) with lucide X icon",
+    "bannerVariants — exported cva function"
+  ],
+  "key_features": [
+    "Action slot accommodates multiple buttons via a Fragment",
+    "Three CVA variants (default, muted dark, border-bottom)",
+    "Three sizes, rounded toggle, optional isClosable close",
+    "Row/center/complex layouts for various content shapes"
+  ],
+  "interactions": [
+    "Click any of the action buttons (passed as a Fragment)",
+    "Close (X) button fires onClose when isClosable is set"
+  ],
+  "when_to_use": [
+    "Confirmation banners with 'Save' + 'Cancel' + 'Dismiss' CTAs",
+    "Onboarding banners with 'Take tour' + 'Skip for now'",
+    "Plan-comparison banners with 'Upgrade' + 'Compare plans'"
+  ],
+  "when_not_to_use": [
+    "Single-CTA banners (use banner-with-link instead)",
+    "More than 3 CTAs (gets crowded — switch to a modal)"
+  ],
+  "accessibility_notes": "Ensure focus order matches the visual order of buttons. The close button has aria-label='Close banner'; the banner itself has no role, so consider adding role='region' with an aria-label.",
+  "customization_guide": "Pass a Fragment of multiple Buttons into the action prop; the close button is appended automatically when isClosable is set. Use the complex layout when button labels are long.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": ["banner", "buttons", "multi-cta", "shadcn", "cva", "design-system", "announcement", "strip", "closable", "primitive"],
+  "similar_components": ["serafimcloud/banner", "serafimcloud/banner-wit-link-secondary-button", "serafimcloud/centered-banner-with-button"]
+}

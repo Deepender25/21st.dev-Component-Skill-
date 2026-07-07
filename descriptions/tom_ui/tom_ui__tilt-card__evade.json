@@ -1,0 +1,59 @@
+{
+  "uid": "tom_ui/components/tom_ui/tilt-card/evade",
+  "name": "TiltCard",
+  "slug": "tilt-card",
+  "author": "tom_ui",
+  "source_path": "components/tom_ui/tilt-card/evade.tsx",
+  "url": "https://21st.dev/@tom_ui/components/tilt-card",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-09T23:00:00",
+  "original_prompt": null,
+  "what_it_does": "Variant of the TiltCard component illustrating the 'evade' tilt mode (the source default) where the card leans away from the cursor on pointer move. The card uses CSS 3D transforms with perspective, rotates within a configurable tilt limit, scales slightly on hover, and shows an optional radial spotlight that follows the cursor. Smooth return-to-neutral on pointer leave is handled by a 0.2s ease-out transition.",
+  "design_language": "Modern 3D tilt card with `transform-style: preserve-3d`, perspective depth, and a soft radial-gradient spotlight overlay tracking the cursor. The evade direction (default) inverts the tilt sign so the card appears to shy away from the pointer, giving a subtle 'physical object' feel.",
+  "aesthetic": "3d tilt card variant, evade effect, spotlight",
+  "components_breakdown": [
+    "TiltCard — main component with pointer handlers, transform state, and optional spotlight overlay (this file ships the evade example)"
+  ],
+  "key_features": [
+    "Configurable effect: evade (default, away from cursor) or gravitate (toward)",
+    "Tunable tilt limit, scale factor, and perspective distance",
+    "Optional radial spotlight following the cursor",
+    "Smooth return-to-neutral on pointer leave",
+    "Pointer events for mouse and touch support",
+    "Dark-mode aware spotlight opacity"
+  ],
+  "interactions": [
+    "Pointer move: card rotates away from cursor (evade) with proportional X/Y tilt",
+    "Pointer enter: spotlight fades in",
+    "Pointer leave: card returns to neutral, spotlight fades out"
+  ],
+  "when_to_use": [
+    "Product cards with a subtle 'shying away' effect",
+    "Premium showcase cards on marketing pages",
+    "Feature highlight tiles",
+    "App store-style preview cards"
+  ],
+  "when_not_to_use": [
+    "Touch-first mobile interfaces where tilt feels jumpy",
+    "Accessibility-critical content where 3D rotation hinders reading",
+    "Dense grids running many tilt cards simultaneously"
+  ],
+  "accessibility_notes": "The tilt is purely decorative; underlying content remains accessible. No keyboard interaction is provided for the tilt effect. Consider disabling for `prefers-reduced-motion` users.",
+  "customization_guide": "Source defaults to evade; pass `effect=\"gravitate\"` to flip direction. Tune `tiltLimit`, `scale`, `perspective`, and `spotlight` props. The 0.2s ease-out return transition is hardcoded in the inline style.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 108,
+  "tags": ["tilt-card", "3d", "perspective", "spotlight", "hover-animation", "pointer-events", "tailwind", "showcase", "evade", "interactive", "css-3d", "variant"],
+  "similar_components": ["tom_ui/tilt-card", "tom_ui/tilt-card/gravitate", "tom_ui/perspective-book"]
+}

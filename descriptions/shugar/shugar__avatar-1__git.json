@@ -1,0 +1,66 @@
+{
+  "uid": "shugar/components/shugar/avatar-1/git",
+  "name": "avatar-1",
+  "slug": "avatar-1",
+  "author": "shugar",
+  "source_path": "components/shugar/avatar-1/git.tsx",
+  "url": "https://21st.dev/@shugar/components/avatar-1/git",
+  "preview_url": "https://cdn.21st.dev/shugar/avatar-1/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 31,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display an avatar image, optionally with a Git provider badge.",
+  "what_it_does": "Source file for the avatar-1 family showing the Git-provider variants: GitHubAvatar, GitLabAvatar, and BitbucketAvatar. Each renders a circular avatar image with a small badge in the bottom-left corner showing the provider's logo (GitHub mark, GitLab tanuki, Bitbucket gradient) on a brand-colored background. Same underlying implementation as the base avatar-1 module.",
+  "design_language": "Geist-style avatars with brand-color provider badges — white background for GitHub, purple (#6b4fbb) for GitLab, blue (#0052cc) for Bitbucket. Badges are absolutely positioned at -3px/-5px bottom-left, scaled to fit. The brand badges add provenance at a glance.",
+  "aesthetic": "Git-provider avatars, commit-author UI, developer tools",
+  "components_breakdown": [
+    "Avatar — basic circular avatar (also exported from this file)",
+    "GitHubAvatar — avatar with white-badge GitHub mark in bottom-left",
+    "GitLabAvatar — avatar with purple-badge GitLab tanuki in bottom-left",
+    "BitbucketAvatar — avatar with blue-badge Bitbucket logo in bottom-left",
+    "AvatarGroup — stacked overlapping avatars (also exported)",
+    "GitHubIcon / GitLabIcon / BitbucketIcon — inline SVG brand marks"
+  ],
+  "key_features": [
+    "Three Git-provider avatar variants with branded badges",
+    "Provider badge background colors match brand (white, purple, blue)",
+    "Badge absolutely positioned at -3px/-5px bottom-left",
+    "Configurable size prop (default 24px)",
+    "Alt text 'Avatar for {username}' for screen readers",
+    "Also exports basic Avatar and AvatarGroup from the same module"
+  ],
+  "interactions": [
+    "Hover on avatar → 200ms border transition",
+    "Purely presentational otherwise"
+  ],
+  "when_to_use": [
+    "Commit author displays in Git integration UIs",
+    "User cards showing which Git provider they authenticated with",
+    "Cross-provider activity feeds (commits from GitHub, GitLab, Bitbucket)",
+    "Anywhere Git provider provenance adds meaning"
+  ],
+  "when_not_to_use": [
+    "Non-Git avatar contexts (use basic Avatar)",
+    "Where the brand badge is irrelevant",
+    "Mobile UIs at very small sizes (badges can clip)"
+  ],
+  "accessibility_notes": "Avatar images have descriptive alt text. The provider badge icons are decorative; GitHub's SVG uses clipPath with id 'clip0_872_3147' which could collide if rendered multiple times — consider making the id unique.",
+  "customization_guide": "Pass username (for alt text), size, and src. The badge background colors are hardcoded (#6b4fbb GitLab, #0052cc Bitbucket) — edit the className strings to retheme. To add a new provider, copy a GitAvatar variant and swap the icon + background color.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/skeleton-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 239,
+  "tags": ["avatar", "github", "gitlab", "bitbucket", "git-provider", "tailwind", "vercel", "design-system", "ui", "shadcn", "developer-tools", "brand-badge"],
+  "similar_components": ["shugar/avatar-1", "shugar/avatar-1/placeholder", "shugar/status-dot"]
+}

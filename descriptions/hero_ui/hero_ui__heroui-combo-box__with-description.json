@@ -1,0 +1,87 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-combo-box/with-description",
+  "name": "ComboBox",
+  "slug": "heroui-combo-box",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-combo-box/with-description.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-combo-box/with-description",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-combo-box/default/preview.1780281654285.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-combo-box/default/video.1780281654285.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 8,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-06-01T02:42:24.923867",
+  "original_prompt": "A filterable select field that lets people search, choose, and enter values from a popover list.",
+  "what_it_does": "The with-description variant uses the same ComboBox implementation; nest ComboBox.Description inside ComboBox.Item to add helper text. A self-contained Tailwind + CSS-variable ComboBox implementation with a context-driven compound API. It manages open/close, highlight, input value, custom-value acceptance, disabled keys, sections, descriptions, fullWidth, required and invalid states \u2014 and ships its own injected stylesheet defining the look in both light and dark modes.",
+  "design_language": "Flat SaaS combo-box aesthetic defined via CSS custom properties (--combo-background, --combo-border, --combo-overlay, etc.) injected as a <style> tag. The popover uses absolute positioning with rounded borders, hover highlights and a primary/secondary variant switch; the field is a bordered input with a chevron trigger.",
+  "aesthetic": "HeroUI-flavored SaaS form control, restrained and editable via CSS vars.",
+  "components_breakdown": [
+    "ComboBox \u2014 root provider that wires context, state and the injected stylesheet",
+    "ComboBoxContext \u2014 internal context exposing inputValue, selectedKey, isOpen, highlightedKey, etc.",
+    "useComboBoxContext \u2014 guard hook that throws if a part is used outside ComboBox",
+    "ComboBox.Label / Input / Trigger / Button / Icon / ClearButton \u2014 field parts",
+    "ComboBox.Popover / List / Section / Item / Indicator / Description \u2014 list parts",
+    "Internal `cn()` \u2014 class name joiner for conditional Tailwind utilities"
+  ],
+  "key_features": [
+    "Context-driven compound API mirroring HeroUI's ComboBox",
+    "CSS-variable theming block injected at runtime",
+    "Supports allowsCustomValue, disabledKeys, fullWidth, isRequired, isInvalid, menuTrigger",
+    "Sectioned list with descriptions and a custom selected indicator",
+    "Highlight tracking for keyboard navigation",
+    "Light + dark mode via :root and prefers-color-scheme overrides"
+  ],
+  "interactions": [
+    "Focus or type in the input to open the popover (configurable via menuTrigger)",
+    "Arrow keys move the highlighted key, Enter selects",
+    "Click an item to select and close",
+    "Clear button resets the input/selection when present"
+  ],
+  "when_to_use": [
+    "Searchable single-select fields (country, category, assignee)",
+    "Forms where HeroUI look-and-feel is desired without taking the library dependency",
+    "Cases needing sections, descriptions, or disabled options in a combobox"
+  ],
+  "when_not_to_use": [
+    "Multi-select use cases \u2014 this component tracks a single selectedKey",
+    "Apps that already use HeroUI's own ComboBox \u2014 duplicate API would be confusing",
+    "Heavy virtualization needs \u2014 items are rendered naively"
+  ],
+  "accessibility_notes": "Combobox semantics (combobox role, aria-expanded, aria-activedescendant) are not visible in the inspected header; verify the list parts set the appropriate roles/aria before shipping for screen-reader use.",
+  "customization_guide": "Tweak the injected `styles` template literal to retheme via CSS variables. Variant (primary/secondary), size and color overrides flow through className on each part using the `cn()` helper.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 738,
+  "tags": [
+    "combobox",
+    "form-input",
+    "select",
+    "tailwind",
+    "react",
+    "client-component",
+    "dark-mode",
+    "heroui",
+    "ui-primitive",
+    "accessibility",
+    "css-variables",
+    "searchable"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-combo-box",
+    "shadcn/combobox",
+    "hero_ui/heroui-autocomplete"
+  ]
+}

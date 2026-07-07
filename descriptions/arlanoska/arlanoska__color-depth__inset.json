@@ -1,0 +1,57 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth/inset",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth/inset.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth/inset",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/inset/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/inset/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup.",
+  "what_it_does": "Renders DepthButton with the 'inset' variant — the only recessed material in the set. The fill is nearly the page colour so the button reads as a hole carved into the surface, with a hard dark shadow along the top inner edge and a faint light along the bottom, opposite of every other variant which sits ON the page. The file also ships the other nine materials.",
+  "design_language": "Recessed inset material UI — a near-page-colour fill plus inverted inset shadows gives a carved-into-the-surface look. Hard dark shadow at the top inner edge; faint light at the bottom; muted palette so the recess reads cleanly.",
+  "aesthetic": "carved-inset pill, recessed tactile button, soft UI neumorphism",
+  "components_breakdown": [
+    "DepthButton — the pill (inset variant previewed here)",
+    "DepthIconButton — square silhouette with the same material",
+    "DepthToggle — material track with a sliding knob",
+    "GlassFilter — SVG displacement filter for the glass variant",
+    "useDepthStyles — mounts the shared stylesheet"
+  ],
+  "key_features": [
+    "Recessed inset look via inverted inset shadows",
+    "Near-page-colour fill so it reads as a hole",
+    "Ten materials in one file, shared base stylesheet",
+    "No cursor-reactive layers (static material)"
+  ],
+  "interactions": [
+    "Hover and press inherit the material's treatment",
+    "No cursor tracking"
+  ],
+  "when_to_use": [
+    "Designs wanting a recessed, carved-inset tactile button",
+    "Soft UI / neumorphic interfaces that emphasise surface recession"
+  ],
+  "when_not_to_use": [
+    "Flat designs where a recessed button reads as broken",
+    "Apps needing strong colour contrast for the label"
+  ],
+  "accessibility_notes": "Real <button> element so keyboard-accessible. The near-page fill can hurt contrast; validate the label colour against the inset palette.",
+  "customization_guide": "Pass `variant=\"inset\"` to DepthButton/DepthIconButton/DepthToggle. Edit the .depth-inset CSS rule to retune the fill, the inset shadow direction, and the rim.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "material", "inset", "recessed", "neumorphism", "soft-ui", "tactile", "pill", "carved", "shadow"],
+  "similar_components": ["arlanoska/color-depth", "arlanoska/color-depth__satin", "arlanoska/color-depth__glass"]
+}

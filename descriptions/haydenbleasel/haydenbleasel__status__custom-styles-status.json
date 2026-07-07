@@ -1,0 +1,57 @@
+{
+  "uid": "haydenbleasel/components/haydenbleasel/status/custom-styles-status",
+  "name": "status",
+  "slug": "status",
+  "author": "haydenbleasel",
+  "source_path": "components/haydenbleasel/status/custom-styles-status.tsx",
+  "url": "https://21st.dev/@haydenbleasel/components/status",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Custom-styles variant of the status component — identical source to status.tsx. A composable status badge with four variants (online/offline/maintenance/degraded) using Tailwind group-variant selectors, a pinging indicator dot, and auto-displayed label text. Intended as a starting point for custom-styled status displays.",
+  "design_language": "Shadcn status pill — secondary Badge with gap-2, 2px status dot (emerald/red/blue/amber) with animate-ping halo, muted-foreground label that conditionally appears based on the parent's status class.",
+  "aesthetic": "SaaS status badge (custom-styles variant copy)",
+  "components_breakdown": [
+    "Status: shadcn Badge with the status string applied as a class",
+    "StatusIndicator: 2px dot with ping halo, color driven by group-variant classes",
+    "StatusLabel: Auto-displayed label text via group-[.status]:block"
+  ],
+  "key_features": [
+    "Four status variants via Tailwind group-variant selectors",
+    "Animated ping halo on the indicator dot",
+    "Auto-displayed label text",
+    "Identical source to status.tsx"
+  ],
+  "interactions": [
+    "Purely visual — no user interaction",
+    "Ping animation runs continuously"
+  ],
+  "when_to_use": [
+    "Custom-styled system status indicators",
+    "User presence badges"
+  ],
+  "when_not_to_use": [
+    "Apps without Tailwind group-variant support"
+  ],
+  "accessibility_notes": "Status is a shadcn Badge <span>. Color is the primary indicator — not colorblind-safe. Source identical to status.tsx.",
+  "customization_guide": "Compose <Status status='online'><StatusIndicator/><StatusLabel/></Status>. Override StatusLabel children for custom text. Source is identical to status.tsx — apply custom styles via className.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 63,
+  "tags": ["status", "badge", "shadcn", "indicator", "ping", "system-health", "compound-component", "custom-styles"],
+  "similar_components": ["haydenbleasel/status"]
+}

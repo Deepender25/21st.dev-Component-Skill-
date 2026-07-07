@@ -1,0 +1,75 @@
+{
+  "uid": "shugar/components/shugar/button-1/types",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "shugar",
+  "source_path": "components/shugar/button-1/types.tsx",
+  "url": "https://21st.dev/@shugar/components/button-1/types",
+  "preview_url": "https://cdn.21st.dev/shugar/button-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 355,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Trigger an action or event, such as submitting a form or displaying a dialog.",
+  "what_it_does": "Same Button component as the default, demonstrated across all five semantic types — primary (gray-1000 fill), secondary (white with gray-alpha border), tertiary (transparent with hover background), error (red-800), and warning (amber-800). Each type swaps the background, text, and fill colors via the types lookup.",
+  "design_language": "Vercel/Geist monochrome for primary/secondary/tertiary, with red-800 and amber-800 used as semantic accents for error and warning. Hover states use a slightly shifted shade (gray-1000-h, gray-alpha-200, red-900, amber-850).",
+  "aesthetic": "SaaS dashboard button set with semantic variants, Vercel Geist style.",
+  "components_breakdown": [
+    "Button — polymorphic button demonstrated across all type variants",
+    "types — map of five semantic color/fill variants"
+  ],
+  "key_features": [
+    "Five semantic types: primary, secondary, tertiary, error, warning",
+    "Hover shade per type (slightly darker / lighter)",
+    "fill-* classes propagate button color to inline SVG icons",
+    "All types compatible with every size and shape"
+  ],
+  "interactions": [
+    "Hover swaps to a slightly darker or lighter shade",
+    "Focus shows the focus-ring shadow regardless of type"
+  ],
+  "when_to_use": [
+    "primary for the main form action",
+    "secondary for cancel / alternative actions",
+    "tertiary for low-emphasis actions in dense UI",
+    "error for destructive confirms, warning for cautionary actions"
+  ],
+  "when_not_to_use": [
+    "Brand-heavy marketing pages where semantic colors clash with brand palette",
+    "Apps without the gray-alpha / gray-1000 / red-800 / amber-800 token system"
+  ],
+  "accessibility_notes": "Color is used as a primary semantic signal (red=error, amber=warning). For users with color blindness, pair with an icon or text label — the component does not enforce this.",
+  "customization_guide": "Color tokens live in the `types` lookup at the top of the file. Swap the Tailwind class strings to remap to a different palette. Adding a sixth type requires updating the ButtonProps type union.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": [
+    "button",
+    "semantic-variants",
+    "ui-primitive",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "error",
+    "warning",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/button-1",
+    "shadcn/button",
+    "shugar/error"
+  ]
+}

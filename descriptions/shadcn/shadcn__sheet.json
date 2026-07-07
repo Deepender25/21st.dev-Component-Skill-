@@ -1,0 +1,67 @@
+{
+  "uid": "shadcn/components/shadcn/sheet",
+  "name": "Sheet",
+  "slug": "sheet",
+  "author": "shadcn",
+  "source_path": "components/shadcn/sheet.tsx",
+  "url": "https://21st.dev/@shadcn/components/sheet",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "A 10-piece slide-in sheet primitive wrapping Radix DialogPrimitive. Content slides from top/bottom/left/right (default right) with a cva-driven variant system, an X close button, and a black/80 overlay. Header, Footer, Title, and Description slots mirror the Dialog API.",
+  "design_language": "Flat shadcn sheet — full-height panel that slides from one edge with shadow-lg and bg-background. Animations use 300ms on close and 500ms on open via data-state-driven slide-in/slide-out classes. The overlay matches Dialog's black/80 fade.",
+  "aesthetic": "SaaS app drawer, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Sheet — Radix Root re-export (controlled via open/onOpenChange)",
+    "SheetTrigger / SheetClose / SheetPortal — Radix re-exports",
+    "SheetOverlay — fixed bg-black/80 fade overlay",
+    "SheetContent — slide-in panel with side variant and X close button",
+    "SheetHeader — flex-col space-y-2 layout slot",
+    "SheetFooter — flex-col-reverse on mobile, flex-row justify-end on sm+",
+    "SheetTitle / SheetDescription — accessible Radix primitives"
+  ],
+  "key_features": [
+    "Built on Radix DialogPrimitive for focus trap and ARIA dialog semantics",
+    "Four side variants via cva: top, bottom, left, right (default)",
+    "Different open (500ms) and close (300ms) durations for snappy UX",
+    "Auto-included X close button with sr-only \"Close\" label",
+    "Default right panel is 75% width on mobile, capped at sm:max-w-sm"
+  ],
+  "interactions": [
+    "Click trigger opens the sheet",
+    "Click X, overlay, or Esc closes",
+    "Panel slides in/out from the configured side",
+    "Focus trap keeps keyboard inside the sheet"
+  ],
+  "when_to_use": [
+    "Mobile navigation drawers",
+    "Side-panel forms (filters, settings)",
+    "Quick-edit panels for table rows",
+    "Login forms that slide in from the side"
+  ],
+  "when_not_to_use": [
+    "Centered modals — use Dialog instead",
+    "Always-visible sidebars — use Sidebar instead"
+  ],
+  "accessibility_notes": "Radix DialogPrimitive provides role=\"dialog\", aria-modal, focus trap, and Esc-to-close. SheetTitle and SheetDescription are required for screen reader announcement. The X button has an sr-only label.",
+  "customization_guide": "Set side via the side prop on SheetContent (top/bottom/left/right). Override width via className (default w-3/4 with sm:max-w-sm). Replace the X icon by swapping the lucide-react X. Header/Footer slots accept arbitrary children.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 141,
+  "tags": ["sheet", "shadcn", "primitive", "radix", "drawer", "tailwind", "ui-primitive", "minimalist", "accessibility", "overlay"],
+  "similar_components": ["shadcn/components/shadcn/dialog", "shadcn/components/shadcn/sheet/login", "shadcn/components/shadcn/sheet/with-form"]
+}

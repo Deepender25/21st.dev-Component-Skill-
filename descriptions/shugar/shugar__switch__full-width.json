@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/switch/full-width",
+  "name": "switch",
+  "slug": "switch",
+  "author": "shugar",
+  "source_path": "components/shugar/switch/full-width.tsx",
+  "url": "https://21st.dev/@shugar/components/switch/full-width",
+  "preview_url": "https://cdn.21st.dev/shugar/switch/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 132,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A segmented switch / radio group component for selecting one option from a small set.",
+  "what_it_does": "Same Switch component as the default, demonstrated with full-width behavior. Each Switch.Control uses `flex-1` so the controls expand to fill the parent container's width equally. The Switch parent has no fixed width — it inherits from its container — making the segmented control responsive to layout.",
+  "design_language": "Vercel/Geist segmented control stretched to full width — each segment flex-1, so the control reads as a single horizontal bar split into equal parts. Selected segment still uses gray-100 + gray-1000 text.",
+  "aesthetic": "SaaS full-width segmented switch, Vercel Geist style.",
+  "components_breakdown": [
+    "Switch — exported parent component, full-width variant demo",
+    "Switch.Control — child controls with flex-1 stretching"
+  ],
+  "key_features": [
+    "Each Control uses flex-1 to fill equal horizontal space",
+    "Switch parent inherits container width (no fixed width)",
+    "All other features (sizes, icons, disabled, defaultChecked) still apply",
+    "Pairs naturally with toolbar / header layouts"
+  ],
+  "interactions": [
+    "Same click/hover/selected behavior as the default",
+    "Layout responds to container resize"
+  ],
+  "when_to_use": [
+    "Toolbar view-switchers (List / Grid) that should span the full toolbar width",
+    "Pricing-period toggles that fill a card width",
+    "Mobile-responsive layouts where the control should stretch"
+  ],
+  "when_not_to_use": [
+    "Compact inline switches where a fixed width reads better",
+    "Apps where segments have very unequal label lengths (flex-1 may look uneven)"
+  ],
+  "accessibility_notes": "Same as default — real hidden radio inputs, keyboard-accessible via tab + arrows. No additional a11y considerations from full-width.",
+  "customization_guide": "The full-width behavior is automatic via flex-1 on each Control. To make only some controls flexible, override their className with a fixed width.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 99,
+  "tags": [
+    "switch",
+    "segmented-control",
+    "full-width",
+    "responsive",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/switch",
+    "shugar/switch/sizes",
+    "shadcn/tabs"
+  ]
+}

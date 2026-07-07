@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/select/disabled",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select/disabled.tsx",
+  "url": "https://21st.dev/@reui/components/select/disabled",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix select primitive set as select.tsx, packaged as a demo focused on the disabled state. The SelectTrigger accepts the standard disabled prop, which applies disabled:cursor-not-allowed and disabled:opacity-50 styling. The whole select becomes non-interactive — clicks, focus, and keyboard are blocked. Radix handles the aria-disabled semantics automatically.",
+  "design_language": "shadcn/Radix select with disabled-state styling — opacity-50 and cursor-not-allowed on the trigger, no other visual changes.",
+  "aesthetic": "Enterprise SaaS select primitive — disabled state demo.",
+  "components_breakdown": [
+    "Select: Root context provider",
+    "SelectTrigger: trigger with disabled prop applying opacity-50 and cursor-not-allowed",
+    "SelectValue / SelectContent / SelectItem: standard slots",
+    "SelectGroup / SelectLabel / SelectSeparator: supporting primitives"
+  ],
+  "key_features": [
+    "disabled prop on SelectTrigger applies opacity-50 and cursor-not-allowed",
+    "Clicks and focus are blocked when disabled",
+    "aria-disabled semantics handled automatically by Radix",
+    "All other Radix Select features intact"
+  ],
+  "interactions": [
+    "Disabled trigger does not respond to click or keyboard",
+    "Disabled trigger still renders the value and ChevronDown",
+    "Hover/focus on disabled trigger does nothing"
+  ],
+  "when_to_use": [
+    "Forms where the select is conditionally read-only until a prerequisite is met",
+    "Disabled state in admin tools (e.g. role-based field locking)",
+    "Multi-step forms where later steps are disabled until earlier ones are valid"
+  ],
+  "when_not_to_use": [
+    "Selects that should always be interactive (omit the disabled prop)",
+    "Read-only display of a value (use a plain text field)"
+  ],
+  "accessibility_notes": "Radix UI Select sets aria-disabled automatically when the disabled prop is passed. Keyboard users cannot focus a disabled trigger. Pair with a tooltip or helper text explaining why the field is disabled.",
+  "customization_guide": "Pass the disabled prop to SelectTrigger. Override the disabled styling via the cn() class string in selectTriggerVariants (e.g. disabled:opacity-40 for a stronger fade). To make a select visually disabled but still focusable, use aria-disabled + readOnly instead.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "disabled", "radix-ui", "shadcn", "cva", "form", "design-system", "tailwind", "accessibility", "read-only", "state"],
+  "similar_components": ["sean0205/select", "sean0205/select/disabled-option", "sean0205/select/status"]
+}

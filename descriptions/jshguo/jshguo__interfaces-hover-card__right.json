@@ -1,0 +1,52 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-hover-card/right",
+  "name": "HoverCard",
+  "slug": "HoverCard",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-hover-card/right.tsx",
+  "url": "https://21st.dev/@jshguo/components/HoverCard",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-hover-card.tsx: the shadcn HoverCard primitive over @radix-ui/react-hover-card, exporting HoverCard, HoverCardTrigger (cursor-pointer), and HoverCardContent (forwardRef, 256px wide, rounded-md, shadowed, default align=center and sideOffset=4). The 'right' filename suggests a right-side placement demo, but the code itself ships only the primitive with center as the default alignment — consumers must pass side=\"right\" at usage time.",
+  "design_language": "Standard shadcn popover — bg-popover, border, shadow-md, p-4, fade/zoom/slide open/close animations, CSS-variable transform origin. No variant-specific styling.",
+  "aesthetic": "Plain shadcn hover-card primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "HoverCard, HoverCardTrigger, HoverCardContent — primitive trio identical to the base file"
+  ],
+  "key_features": [
+    "Radix hover-card primitive under the hood",
+    "Default center alignment with sideOffset=4",
+    "Tailwind fade/zoom/slide animations keyed off data-state",
+    "data-slot hooks for styling"
+  ],
+  "interactions": [
+    "Hover trigger to open, move away to close"
+  ],
+  "when_to_use": [
+    "Anywhere you need the shadcn hover-card primitive with intent to pass side=\"right\" at the call site",
+    "Profile or link preview popovers"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked right-aligned demo — this is just the primitive",
+    "Click-to-open or persistent popovers"
+  ],
+  "accessibility_notes": "Inherits Radix hover-card a11y semantics. Trigger is cursor-pointer span; ensure focusable triggers for keyboard users.",
+  "customization_guide": "Pass side=\"right\" on HoverCardContent at the call site to get the namesake placement. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["@radix-ui/react-hover-card"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 48,
+  "tags": ["hover-card", "popover", "shadcn", "radix", "primitive", "tailwind", "ui-primitive", "placement-variant"],
+  "similar_components": ["jshguo/interfaces-hover-card"]
+}

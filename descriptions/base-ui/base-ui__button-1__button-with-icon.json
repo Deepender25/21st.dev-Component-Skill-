@@ -1,0 +1,74 @@
+{
+  "uid": "base-ui/components/base-ui/button-1/button-with-icon",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "base-ui",
+  "source_path": "components/base-ui/button-1/button-with-icon.tsx",
+  "url": "https://21st.dev/@base-ui/components/button-1/button-with-icon",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": null,
+  "what_it_does": "A minimal interactive counter component (heading, live count, +/- buttons) intended as an icon-button demo scaffold. Uses useState and the shadcn cn() utility. Source is identical to the parent button-1 starter.",
+  "design_language": "Minimal flat flex column with centered alignment, rounded-lg panel, and unstyled +/- buttons in a row.",
+  "aesthetic": "Generic starter demo, bare-bones and utilitarian.",
+  "components_breakdown": [
+    "Component (named export) — counter with useState",
+    "h1 heading",
+    "h2 count display",
+    "Two <button> elements for decrement/increment"
+  ],
+  "key_features": [
+    "useState-driven counter state",
+    "cn() class merging from shadcn",
+    "Minimal starter scaffold"
+  ],
+  "interactions": [
+    "Click '-' to decrement",
+    "Click '+' to increment"
+  ],
+  "when_to_use": [
+    "Icon-button demo scaffolding",
+    "Testing render pipelines",
+    "Teaching useState basics"
+  ],
+  "when_not_to_use": [
+    "Production interfaces (buttons unstyled)",
+    "Real icon button with leading/trailing icon"
+  ],
+  "accessibility_notes": "Plain buttons with '-'/'+ text but no aria-labels; add labels for production screen reader support.",
+  "customization_guide": "Add lucide-react icons before/after button text; replace plain buttons with shadcn Button. The cn() helper supports conditional classes.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "button",
+    "icon",
+    "counter",
+    "demo",
+    "minimal",
+    "tailwind",
+    "shadcn",
+    "starter"
+  ],
+  "similar_components": [
+    "base-ui/button-1",
+    "base-ui/button-1__button-group",
+    "base-ui/button-1__button-loading",
+    "base-ui/button-1__button-shape",
+    "base-ui/button-1__button-variants"
+  ]
+}

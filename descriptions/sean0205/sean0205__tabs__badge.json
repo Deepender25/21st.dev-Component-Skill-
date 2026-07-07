@@ -1,0 +1,82 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/badge",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/badge.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/badge",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs demonstrating a Badge inside a TabsTrigger. The underlying CVA primitive supports arbitrary children — consumers compose a Badge (e.g., sean0205/badge-2) alongside the tab label inside TabsTrigger. The size-aware gap utilities (gap-1 to gap-2.5) keep the badge optically aligned with the label.",
+  "design_language": "Standard SaaS tab-with-badge pattern — small count or status badge sits next to the tab label, indicating unread counts, new items, or status. The badge typically uses a light appearance so it doesn't compete with the active tab's visual weight.",
+  "aesthetic": "SaaS tab with status badge — count or new indicator next to the label.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — list container (any variant)",
+    "TabsTrigger — individual tab containing a Badge alongside the label",
+    "TabsContent — panel content"
+  ],
+  "key_features": [
+    "Composable badge pattern (no dedicated API needed)",
+    "Size-aware gap utilities keep badge aligned with label",
+    "[&_svg]:shrink-0 prevents badge icons from squishing",
+    "Badge inherits text color shifts on hover and active states",
+    "Pairs naturally with sean0205/badge-2 (light appearance recommended)"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab (badge stays visible)",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Tab — move between tablist and active panel"
+  ],
+  "when_to_use": [
+    "Inbox tabs with unread counts (Primary, Social, Promotions)",
+    "Notification panel tabs (All, Unread, Mentions) with counts",
+    "Issue tracker tabs (Open, Closed) with status counts",
+    "Search results tabs (All, Images, News) with result counts"
+  ],
+  "when_not_to_use": [
+    "Tabs where the badge would clutter the label — use icon-only badges",
+    "Static tabs without meaningful counts — badges add noise without value",
+    "Mobile — small tab bars get crowded quickly with badges"
+  ],
+  "accessibility_notes": "Badges should have aria-label if they convey numeric meaning (e.g., aria-label='3 unread'). The tab's accessible name comes from its text content; badges are typically decorative.",
+  "customization_guide": "Use sean0205/badge-2 with appearance='light' for soft count badges. Adjust the gap between label and badge via gap-* utilities on TabsTrigger.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "badge",
+    "count",
+    "unread",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wai-aria",
+    "keyboard-nav"
+  ],
+  "similar_components": [
+    "sean0205/tabs",
+    "sean0205/tabs/icon",
+    "sean0205/tabs/button",
+    "sean0205/badge-2"
+  ]
+}

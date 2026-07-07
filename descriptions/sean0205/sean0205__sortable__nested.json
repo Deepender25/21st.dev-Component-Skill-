@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/sortable/nested",
+  "name": "sortable",
+  "slug": "sortable",
+  "author": "sean0205",
+  "source_path": "components/sean0205/sortable/nested.tsx",
+  "url": "https://21st.dev/@reui/components/sortable/nested",
+  "preview_url": "https://cdn.21st.dev/sean0205/sortable/default/preview.1757489871341.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 55,
+  "likes": 0,
+  "bookmarks": 11,
+  "created_at": "2025-09-10T07:38:02.252397",
+  "original_prompt": "A drag-and-drop sortable component designed for seamless item organization across customizable columns.",
+  "what_it_does": "Variant page for the nested flavor of the sean0205 sortable component. The source file mirrors the canonical sortable.tsx, exposing the same Kanban (multi-column with cross-column item moves) and Sortable (single-list with horizontal/vertical/grid strategies) APIs on top of @dnd-kit. Designed to demo nested or column-based drag-and-drop layouts.",
+  "design_language": "Same headless dnd-kit primitives as the parent: opacity-50 while dragging, group-hover-revealed column handles, DragOverlay with shadow-lg clone, and CSS.Translate transforms. Tailwind tokens drive all styling.",
+  "aesthetic": "Nested/columnar dnd-kit Kanban and sortable list demo.",
+  "components_breakdown": [
+    "Kanban — multi-column root with cross-column item moves",
+    "KanbanBoard — grid SortableContext for columns",
+    "KanbanColumn / KanbanColumnHandle — sortable column + handle",
+    "KanbanItem / KanbanItemHandle — sortable item + handle",
+    "KanbanColumnContent — vertical-list SortableContext per column",
+    "KanbanOverlay — DragOverlay with measured dimensions",
+    "Sortable — single-list multipurpose sortable root",
+    "SortableItem / SortableItemHandle — single-list item + handle"
+  ],
+  "key_features": [
+    "Same Kanban + Sortable APIs as the parent file",
+    "Cross-column moves, column reordering, single-list reordering",
+    "Keyboard sorting via sortableKeyboardCoordinates",
+    "Optional onMove callback for controlled move semantics"
+  ],
+  "interactions": [
+    "Drag column handle to reorder columns",
+    "Drag item handle to move within or across columns",
+    "Keyboard arrow keys to sort focused items"
+  ],
+  "when_to_use": [
+    "Demoing nested/columnar drag-and-drop layouts",
+    "Kanban boards with multiple lists",
+    "Reference import matching the canonical sortable.tsx API"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical sortable.tsx)",
+    "Pure single-list reordering (use the simpler Sortable API directly)"
+  ],
+  "accessibility_notes": "Inherits dnd-kit keyboard support; wrap drag handles in focusable, labeled elements.",
+  "customization_guide": "Configure via value/onValueChange/getItemValue on Kanban or Sortable. Same props and strategies as the parent.",
+  "dependencies": {
+    "runtime": ["@dnd-kit/core", "@dnd-kit/sortable", "@dnd-kit/utilities", "@radix-ui/react-slot"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 720,
+  "tags": ["sortable", "kanban", "drag-and-drop", "dnd-kit", "nested", "shadcn", "tailwind", "ui-primitive", "variant", "demo"],
+  "similar_components": ["sean0205/sortable", "sean0205/sortable/grid"]
+}

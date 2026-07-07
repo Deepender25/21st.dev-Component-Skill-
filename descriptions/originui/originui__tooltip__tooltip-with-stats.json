@@ -1,0 +1,61 @@
+{
+  "uid": "originui/components/originui/tooltip/tooltip-with-stats",
+  "name": "Tooltip",
+  "slug": "tooltip",
+  "author": "originui",
+  "source_path": "components/originui/tooltip/tooltip-with-stats.tsx",
+  "url": "https://21st.dev/@originui/components/tooltip/tooltip-with-stats",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Tooltip",
+  "what_it_does": "Ships the originui Tooltip primitive intended to host a stats block (e.g. a numeric breakdown) inside the tooltip body — a styled Radix Tooltip with `showArrow` opt-in, max-w-[280px], rounded-lg bordered popover, fade+zoom+directional-slide animations. The shipped source is the generic Tooltip; the listing preview composes it with a label-and-value stats layout inside the TooltipContent.",
+  "design_language": "Swiss-minimal shadcn-derived design with a tight bordered popover (rounded-lg, border-border, bg-popover) and small text. Direction-aware animation: slide-in-from-top/bottom/left/right based on the side the tooltip appears.",
+  "aesthetic": "Quiet, professional SaaS tooltip augmented with a numeric stats breakdown.",
+  "components_breakdown": [
+    "TooltipProvider: Radix tooltip provider — wraps the app to enable tooltips",
+    "Tooltip: Radix tooltip root — controlled/uncontrolled open state container",
+    "TooltipTrigger: the element that triggers the tooltip on hover/focus",
+    "TooltipContent: portaled, styled tooltip body with optional arrow, max-w-[280px], sideOffset=4 default"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tooltip — accessible hover/focus trigger, keyboard dismiss, collision aware",
+    "Optional `showArrow` prop renders a Radix Tooltip.Arrow with popover fill and border drop-shadow",
+    "Max-width 280px — sensible for compact stats breakdowns",
+    "Direction-aware animation: slide-in-from-top/bottom/left/right based on the side the tooltip appears",
+    "Side offset defaults to 4px to keep the tooltip visually separated from the trigger"
+  ],
+  "interactions": [
+    "Hover the trigger to reveal the stats tooltip after Radix's default delay",
+    "Focus the trigger via keyboard to reveal the tooltip",
+    "Press Escape or move focus away to dismiss",
+    "Tooltip repositions to avoid viewport edges (Radix collision detection)"
+  ],
+  "when_to_use": [
+    "Dashboard metric tiles where hovering reveals a numeric breakdown",
+    "Data tables where hovering a row summary reveals per-column stats",
+    "Chart annotations where hovering a point shows related metrics"
+  ],
+  "when_not_to_use": [
+    "Simple text labels where a plain tooltip suffices",
+    "Persistent stat displays that should render inline",
+    "Mobile-only contexts where hover is unavailable"
+  ],
+  "accessibility_notes": "Built on Radix Tooltip which provides keyboard focus and hover triggers, escape-to-dismiss. Ensure numeric values inside the tooltip are announced clearly (use semantic markup so screen readers convey label/value pairs).",
+  "customization_guide": "Drop a label/value stats layout inside TooltipContent (e.g. a small flex column with `text-muted-foreground` labels and `text-foreground` values). Pass `showArrow` to render the directional arrow. Override max-width via className if the stats need more room.",
+  "dependencies": { "runtime": ["@radix-ui/react-tooltip"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 40,
+  "tags": ["tooltip", "stats", "metrics", "shadcn", "radix", "tailwind", "overlay", "hover", "saas", "dashboard"],
+  "similar_components": ["originui/tooltip", "originui/tooltip/tooltip-with-chart", "originui/tooltip/tooltip-with-title", "shadcn/tooltip"]
+}

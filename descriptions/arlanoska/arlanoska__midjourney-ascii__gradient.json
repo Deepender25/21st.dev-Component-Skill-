@@ -1,0 +1,59 @@
+{
+  "uid": "arlanoska/components/arlanoska/midjourney-ascii/gradient",
+  "name": "midjourney-ascii",
+  "slug": "midjourney-ascii",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/midjourney-ascii/gradient.tsx",
+  "url": "https://21st.dev/@arlanoska/components/midjourney-ascii/gradient",
+  "preview_url": "https://cdn.21st.dev/larsen66/midjourney-ascii/gradient/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/midjourney-ascii/gradient/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "An interactive rebuild of Midjourney Medical's ASCII intro: a vortex field of monospace cells that spins and condenses into a word, finished with a CRT post pass (scanlines, chromatic aberration, barrel curvature).",
+  "what_it_does": "Renders the SwirlPlayground with the GradientInk variant preset selected — an ASCII vortex field whose glyphs are tinted by a multi-stop gradient ink rather than a solid colour, so the swirling cells cycle through hue bands as they condense into the logo word. The control panel still allows live retuning of all parameters and variant switching.",
+  "design_language": "Terminal-cyberpunk — monospace ASCII glyphs in a gradient ink tumbling through a vortex into a figlet-style logo, finished with CRT scanlines and chromatic aberration. Hairline borders and segmented controls keep the panel Swiss-engineering clean.",
+  "aesthetic": "CRT terminal intro, gradient-ink ASCII vortex, WebGL2 cyberpunk",
+  "components_breakdown": [
+    "SwirlPlayground — interactive canvas plus control panel (default export)",
+    "GradientInk — gradient-stopped ink variant (previewed by this file)",
+    "LogoGenerator, SoundSwirl, CursorTrail, ClickShock — sibling variants re-exported",
+    "ExperimentStage, useSwirlStage hook — for custom stages"
+  ],
+  "key_features": [
+    "WebGL2 instanced text renderer with gradient ink stops",
+    "CRT post pass: scanlines, chromatic aberration, barrel curvature",
+    "Variant preset switcher across the experiments",
+    "Live controls for colours, zoom, scanlines, aberration, curvature",
+    "Graceful fallback when WebGL2 is unavailable"
+  ],
+  "interactions": [
+    "Pick a variant from the segmented control to swap presets and replay",
+    "Adjust colour pickers and sliders to retune the effect live",
+    "Click Replay to restart the swirl"
+  ],
+  "when_to_use": [
+    "Hero sections needing a multi-colour ASCII vortex intro",
+    "Brand moments where a hue-cycling swirl reinforces palette",
+    "Demo playgrounds for WebGL text effects"
+  ],
+  "when_not_to_use": [
+    "Mobile-first pages where WebGL2 may not be supported",
+    "Sections that cannot afford the GPU cost"
+  ],
+  "accessibility_notes": "The canvas has no semantic role beyond the WebGL2 fallback message. Controls are labelled but the swirl itself is decorative.",
+  "customization_guide": "Pick the GradientInk preset via the segmented control or call the re-exported GradientInk component directly. Tune ink stops inside midjourney-ascii-utils/resolver to retune the gradient bands.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 149,
+  "tags": ["ascii", "vortex", "webgl2", "crt", "gradient-ink", "scanlines", "interactive", "background-effect", "hero", "cyberpunk", "terminal"],
+  "similar_components": ["arlanoska/midjourney-ascii", "arlanoska/midjourney-ascii__logo-generator", "arlanoska/midjourney-ascii__sound", "arlanoska/midjourney-ascii__trail", "arlanoska/midjourney-ascii__waves"]
+}

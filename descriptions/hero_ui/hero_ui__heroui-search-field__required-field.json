@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-search-field/required-field",
+  "name": "heroui-search-field",
+  "slug": "heroui-search-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-search-field/required-field.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-search-field/required-field",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 SearchField — search input with built-in search icon, custom icons, controlled state, validation, variants, full-width, and disabled state.",
+  "what_it_does": "Re-exports HeroUI v3's SearchField primitive in the required-field variant, which marks the field as required so the Label shows a required indicator and form submission blocks until a value is entered. This is a thin client wrapper that imports HeroUI styles and re-exports SearchField.",
+  "design_language": "HeroUI v3 token-driven form-field styling with a leading search icon, bordered/filled variants, and consistent focus rings. The required indicator is rendered next to the Label via the theme's required-asterisk styling.",
+  "aesthetic": "minimalist required search input",
+  "components_breakdown": [
+    "SearchField — HeroUI accessible search input primitive, required-flagged"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 SearchField with required-field behaviour",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Pairs with Label to show a required indicator"
+  ],
+  "interactions": [
+    "Empty value triggers a required validation error on submit",
+    "Required indicator displayed next to the field label"
+  ],
+  "when_to_use": [
+    "Forms with mandatory search terms (e.g., look-up by name)",
+    "Cases where an empty search should block submission",
+    "HeroUI v3 apps needing required-field semantics on search"
+  ],
+  "when_not_to_use": [
+    "Optional search bars (the common case)",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI SearchField primitive. The required state is exposed via aria-required on the field so screen readers announce it.",
+  "customization_guide": "The isRequired flag is set via prop at the call site; theme tokens control the required-indicator styling. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["search-field", "search-input", "required", "validation", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-search-field", "hero_ui/heroui-number-field__required-field"]
+}

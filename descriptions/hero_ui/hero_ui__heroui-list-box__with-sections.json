@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-list-box/with-sections",
+  "name": "heroui-list-box",
+  "slug": "heroui-list-box",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-list-box/with-sections.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-list-box/with-sections",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ListBox — accessible selectable list with controlled/uncontrolled state, multi-select, sections, virtualization, custom icons and render functions.",
+  "what_it_does": "Re-exports HeroUI v3's ListBox and supporting primitives in the with-sections variant, where list items are grouped under Header/Separator section markers. This is a thin client wrapper that imports HeroUI styles and re-exports ListBox, Label, Description, Header, Separator, Surface, Avatar, Kbd, Virtualizer, and ListLayout.",
+  "design_language": "HeroUI v3 token-driven list styling with section headers and dividers providing visual grouping. Theming is inherited from the HeroUI design tokens for typography, padding, and color.",
+  "aesthetic": "modern saas grouped selectable list",
+  "components_breakdown": [
+    "ListBox — HeroUI accessible selectable list primitive",
+    "Label — field label element",
+    "Description — secondary description text for list items",
+    "Header — section header element used to title each section",
+    "Separator — visual divider between sections",
+    "Surface — HeroUI container primitive",
+    "Avatar — HeroUI avatar element for list items",
+    "Kbd — keyboard shortcut indicator element",
+    "Virtualizer — virtualization helper for long lists",
+    "ListLayout — layout helper for list content"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ListBox with section grouping",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Includes Header and Separator primitives for section structure"
+  ],
+  "interactions": [
+    "Keyboard navigation flows through items, skipping section headers",
+    "Selection persists across sections"
+  ],
+  "when_to_use": [
+    "Lists with logical groupings (e.g., Recent vs. Archived)",
+    "Settings panels where related options are clustered",
+    "HeroUI v3 apps needing structured list grouping"
+  ],
+  "when_not_to_use": [
+    "Flat lists where grouping adds no value",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI ListBox primitive. Section headers are exposed as group labels so screen readers can announce context when entering a section.",
+  "customization_guide": "Section structure is defined via the items prop at the call site (using a Collection with child arrays); theme tokens control header typography and separator styling. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 29,
+  "tags": ["list-box", "selectable-list", "sections", "grouped", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-list-box", "hero_ui/heroui-select"]
+}

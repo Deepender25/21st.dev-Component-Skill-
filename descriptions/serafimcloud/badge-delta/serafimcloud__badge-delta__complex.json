@@ -1,0 +1,59 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/badge-delta/complex",
+  "name": "complex",
+  "slug": "complex",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/badge-delta/complex.tsx",
+  "url": "https://21st.dev/@serafimcloud/components/badge-delta/complex",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Currently identical to the parent badge-delta.tsx — exports the BadgeDelta component with all four CVA variants (outline, solid, solidOutline, complex), three deltaTypes (increase/decrease/neutral), two iconStyles (filled/line), and a DeltaIcon picker. Intended as a starter scaffold specialized for the complex variant; pass variant='complex' to render the value separated from a small line-style arrow chip.",
+  "design_language": "Tremor design system — the complex variant uses bg-tremor-background, rounded-tremor-default, ring-1 ring-inset ring-gray-200 (dark: ring-gray-800), with a small bg-colored chip containing a line-style arrow icon.",
+  "aesthetic": "Tremor complex delta badge, dashboard KPI, semantic.",
+  "components_breakdown": [
+    "BadgeDelta — exported badge with all variants including complex",
+    "DeltaIcon — internal icon picker for filled/line arrow icons",
+    "badgeDeltaVariants — CVA function for all variants and deltaTypes"
+  ],
+  "key_features": [
+    "Same four variants as parent (outline/solid/solidOutline/complex)",
+    "Complex variant: value separated from a small bg-colored arrow chip",
+    "Three deltaTypes with semantic colors (emerald/red/gray)",
+    "Line-style arrow used inside the complex chip",
+    "Full dark-mode support"
+  ],
+  "interactions": [
+    "Pure display badge — no inherent interactions"
+  ],
+  "when_to_use": [
+    "Dashboard KPI cards where the value and direction need visual separation",
+    "Reports emphasizing the delta arrow in its own chip",
+    "Apps already using the parent BadgeDelta primitive"
+  ],
+  "when_not_to_use": [
+    "Apps without Tremor tokens — use the outline variant or retheme",
+    "Inline deltas where the chip adds visual noise"
+  ],
+  "accessibility_notes": "Arrow icon is aria-hidden; the numeric value is the semantic content. Add an sr-only directional label for screen-reader clarity.",
+  "customization_guide": "Pass variant='complex', deltaType, and value. The complex chip uses line-style icons regardless of the iconStyle prop. Extend badgeDeltaVariants to add new colors.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "@remixicon/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 176,
+  "tags": ["badge", "delta", "complex", "tremor", "dashboard", "kpi", "cva", "remix-icon", "semantic-colors", "design-system"],
+  "similar_components": ["serafimcloud/badge-delta"]
+}

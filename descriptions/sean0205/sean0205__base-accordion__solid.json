@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/base-accordion/solid",
+  "name": "base-accordion",
+  "slug": "base-accordion",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-accordion/solid.tsx",
+  "url": "https://21st.dev/@reui/components/base-accordion/solid",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the solid variant of the base-accordion registry entry. The actual code is the full Base UI accordion system. When the variant prop is set to 'solid', AccordionItem renders with bg-accent/70 + rounded-lg + px-4 horizontal padding, and AccordionRoot adds space-y-2 between items for visual detachment. The result is a set of pill-style accordion rows with subtle accent fills.",
+  "design_language": "Tailwind-driven design system with hairline borders and smooth height transitions. The solid variant uses bg-accent/70 to give each item a soft tinted background, creating visually distinct pill-like rows.",
+  "aesthetic": "Minimal SaaS accordion with soft accent-filled rows.",
+  "components_breakdown": [
+    "Accordion (AccordionRoot) — root context provider; solid variant adds space-y-2",
+    "AccordionItem — solid variant applies bg-accent/70 + rounded-lg + px-4",
+    "AccordionHeader — flex container",
+    "AccordionTrigger — clickable header with arrow/plus/none indicator",
+    "AccordionPanel — collapsible content area with height transition"
+  ],
+  "key_features": [
+    "Solid variant: bg-accent/70 background, rounded-lg, px-4 padding",
+    "Space-y-2 between items in solid variant for visual detachment",
+    "Three indicator types: arrow, plus, none",
+    "Animated panel height via --accordion-panel-height",
+    "Context-driven variant propagation"
+  ],
+  "interactions": [
+    "Click trigger to toggle panel expansion",
+    "Indicator animates (chevron rotates, plus fades)",
+    "Panel height animates from 0 to --accordion-panel-height"
+  ],
+  "when_to_use": [
+    "Dashboards where each accordion row is a discrete card",
+    "Mobile UIs needing clear visual separation between items",
+    "Marketing sections with soft tinted backgrounds"
+  ],
+  "when_not_to_use": [
+    "Continuous list-style accordions (use the default variant)",
+    "Light-on-light themes where bg-accent/70 lacks contrast"
+  ],
+  "accessibility_notes": "Uses Base UI's Accordion primitive for full WAI-ARIA accordion semantics.",
+  "customization_guide": "Set the variant prop to 'solid' on the Accordion root. Background opacity, border radius, and padding are configured through the CVA definitions.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 184,
+  "tags": ["accordion", "collapsible", "solid-variant", "accent-background", "design-system", "tailwind", "base-ui", "cva", "variants", "lucide", "saas", "minimal"],
+  "similar_components": ["shadcn/accordion", "reui/accordion"]
+}

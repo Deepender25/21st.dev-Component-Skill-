@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/button-1/ghost",
+  "name": "button-1",
+  "slug": "button-1/ghost",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/button-1/ghost.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/button-1/ghost",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Variant registry entry for the jollyshopland button primitive library. The ghost variant highlights the variant=\"ghost\" axis of buttonVariants: transparent background that swaps to bg-accent text-accent-foreground on hover. The file is byte-identical to button-1.tsx and ships the same Button + buttonVariants exports.",
+  "design_language": "shadcn-style ghost button — no background or border by default, only an accent background swap on hover. Used for low-emphasis secondary actions.",
+  "aesthetic": "Low-emphasis secondary button.",
+  "components_breakdown": [
+    "buttonVariants: cva config with ghost variant",
+    "Button: aria button wrapper accepting variant=\"ghost\""
+  ],
+  "key_features": [
+    "Transparent background by default",
+    "Hover swaps to bg-accent text-accent-foreground",
+    "Built on react-aria-components Button for full semantics",
+    "All four sizes compatible"
+  ],
+  "interactions": [
+    "Hover reveals accent background",
+    "Focus-visible ring offset for keyboard users",
+    "Disabled dims to opacity-50"
+  ],
+  "when_to_use": [
+    "Secondary actions in card headers",
+    "Toolbar buttons with low emphasis",
+    "Cancel or dismiss actions in modals"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs (use default variant)",
+    "Destructive actions (use the destructive variant)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Button with proper button semantics and focus-visible ring.",
+  "customization_guide": "Pass variant=\"ghost\" to render the ghost style. Adjust the accent token via Tailwind CSS variables.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 73,
+  "tags": [
+    "button",
+    "ghost",
+    "cta",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "secondary",
+    "minimalist",
+    "tailwind",
+    "toolbar",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/button-1",
+    "shadcn/button"
+  ]
+}

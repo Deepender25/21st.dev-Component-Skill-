@@ -1,0 +1,88 @@
+{
+  "uid": "sean0205/sean0205/base-avatar-1/group",
+  "name": "base-avatar-1",
+  "slug": "base-avatar-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-avatar-1/group.tsx",
+  "url": "https://21st.dev/@reui/components/base-avatar-1/group",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 15,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": "An easily stylable avatar component built with Base UI components.",
+  "what_it_does": "Note: the source file at this path actually contains the sean0205 base-badge library code (Badge, BadgeButton, BadgeDot, badgeVariants), not an avatar component \u2014 a labeling mismatch in the source catalog. As written, it renders a polymorphic badge with 7 semantic variants \u00d7 4 appearances \u00d7 4 sizes \u00d7 2 shapes, full CSS-variable theming, and a dismiss-button helper.",
+  "design_language": "Token-driven badge: rounded-md default (or rounded-full circle), border-transparent base, font-medium. Colors come from CSS variables (var(--color-primary-soft), var(--color-success-accent)) with light/outline/ghost compound appearances per variant. Identical visual language to sean0205/base-badge.",
+  "aesthetic": "Modern SaaS status pill \u2014 same as base-badge.",
+  "components_breakdown": [
+    "Badge \u2014 polymorphic pill label (render/asChild via useRender)",
+    "BadgeButton \u2014 small role='button' dismiss action",
+    "BadgeDot \u2014 1.5px currentColor status dot",
+    "badgeVariants \u2014 cva config with variant \u00d7 appearance \u00d7 size \u00d7 shape matrix"
+  ],
+  "key_features": [
+    "7 variants (primary, secondary, success, warning, info, outline, destructive)",
+    "4 appearances (default, light, outline, ghost) with compound color mappings",
+    "4 sizes (lg, md, sm, xs) and 2 shapes (default, circle)",
+    "Polymorphic rendering via asChild + render prop",
+    "CSS variable theming with dark-mode color tokens",
+    "Disabled state with opacity-50 + pointer-events-none"
+  ],
+  "interactions": [
+    "Hover BadgeButton \u2014 opacity 60 to 100",
+    "Focus Badge \u2014 focus ring + ring-offset",
+    "Click BadgeButton \u2014 fires onClick"
+  ],
+  "when_to_use": [
+    "Status pills in tables (active, pending, failed) \u2014 same as base-badge",
+    "Tag chips with dismiss buttons",
+    "Notification counts and category labels"
+  ],
+  "when_not_to_use": [
+    "Actual avatar UI (the source code does not implement avatars \u2014 use sean0205/avatar.tsx instead)",
+    "Pure static text labels (overkill)",
+    "Apps without CSS variable theming"
+  ],
+  "accessibility_notes": "BadgeButton has role='button'. Badge is a polymorphic span by default \u2014 semantics inherit from the rendered element when asChild is used. focus ring provided for keyboard users.",
+  "customization_guide": "Same as base-badge: extend badgeVariants, swap CSS variables in your theme, use asChild to render as <a> or <button>.",
+  "dependencies": {
+    "runtime": [
+      "@base-ui-components/react",
+      "class-variance-authority"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 256,
+  "tags": [
+    "badge",
+    "status-pill",
+    "tag",
+    "design-system",
+    "cva",
+    "tailwind",
+    "shadcn",
+    "polymorphic",
+    "css-variables",
+    "dark-mode",
+    "variant",
+    "base-ui",
+    "source-mismatch"
+  ],
+  "similar_components": [
+    "sean0205/base-badge",
+    "sean0205/badge-2",
+    "sean0205/avatar"
+  ]
+}

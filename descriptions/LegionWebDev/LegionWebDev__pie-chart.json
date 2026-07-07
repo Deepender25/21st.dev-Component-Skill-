@@ -1,0 +1,76 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/pie-chart",
+  "name": "pie-chart",
+  "slug": "pie-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/pie-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/pie-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors) to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants — the visual differentiation comes from the consumer's chart composition (e.g. a `<PieChart>` from recharts wrapped in `<ChartContainer>`), not from this harness file itself.",
+  "design_language": "Calm shadcn / Tailwind design-token styling. Per-theme CSS variables for slice colors, muted-foreground axis ticks, softened polar grid lines, sector strokes set to transparent, and tooltips rendered in a `bg-background` rounded-lg border card with tabular-nums values.",
+  "aesthetic": "shadcn chart-container harness for building pie / donut charts with consistent theming.",
+  "components_breakdown": [
+    "ChartContainer — wraps Recharts ResponsiveContainer, generates a unique chart id, provides ChartContext",
+    "ChartStyle — injects per-chart CSS variables for slice colors (light + dark)",
+    "ChartTooltip — re-export of Recharts' Tooltip primitive",
+    "ChartTooltipContent — shadcn-styled tooltip body with dot/line/dashed indicators",
+    "ChartLegend — re-export of Recharts' Legend primitive",
+    "ChartLegendContent — shadcn-styled legend row with icon or color swatch",
+    "getPayloadConfigFromPayload — helper resolving a payload back to its ChartConfig entry"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id via React.useId()",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with three indicator styles: dot, line, dashed",
+    "Restyles Recharts polar grid, sector strokes (set to transparent), and tooltip cursors",
+    "Container has aspect-video default layout with text-xs base font"
+  ],
+  "interactions": [
+    "Hover a pie slice to trigger Recharts' tooltip (ChartTooltipContent renders the active payload)",
+    "Legend updates automatically based on the chart's payload"
+  ],
+  "when_to_use": [
+    "Pie / donut chart dashboards needing shadcn theming",
+    "Composition / market-share visualizations",
+    "Apps that want consistent tooltip and legend styling across multiple chart types",
+    "As the base harness for all LegionWebDev pie-chart variants (radial, sized)"
+  ],
+  "when_not_to_use": [
+    "Apps that don't use Recharts",
+    "Use cases needing highly custom tooltips that don't fit the dot/line/dashed indicator model"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label` describing the chart data. Pie charts are particularly problematic for screen-reader users; pair with a data table that shows slice values and percentages.",
+  "customization_guide": "Pass a `config` prop mapping each slice key to `{ label, color }` or `{ label, theme: { light, dark } }`. Override className to change aspect ratio or sizing. Pass `formatter`, `labelFormatter`, `indicator`, `nameKey`, or `labelKey` to ChartTooltipContent.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "pie-chart",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "responsive",
+    "tooltip",
+    "legend",
+    "composition"
+  ],
+  "similar_components": ["LegionWebDev/line-chart", "LegionWebDev/bar-chart", "LegionWebDev/radar-chart"]
+}

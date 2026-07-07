@@ -1,0 +1,73 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/bar-chart/value-line-bar-chart",
+  "name": "bar-chart",
+  "slug": "bar-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/bar-chart/value-line-bar-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/bar-chart/value-line-bar-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual `<BarChart>` overlaid with a `<LineChart>` (or a `<ReferenceLine>`) showing a target / average / threshold value line on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; the value line is supplied by the consumer via Recharts' `<LineChart>` composition or `<ReferenceLine>`. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — bar chart with overlaid value line (combo chart).",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors)",
+    "Designed to be composed with a Recharts ComposedChart (`<BarChart>` + `<Line>`) or `<BarChart>` + `<ReferenceLine>`"
+  ],
+  "interactions": [
+    "Hover bars/line to trigger the shadcn-styled tooltip",
+    "Value line conveys target / average / threshold against bar values"
+  ],
+  "when_to_use": [
+    "Comparing actual bar values against a target or average line",
+    "KPI dashboards showing performance vs. goal",
+    "Quality control charts with a threshold line"
+  ],
+  "when_not_to_use": [
+    "Use cases where the value line adds no informational value",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. The value line conveys meaning visually; pair with a textual summary (e.g. 'Target: 75') for screen-reader users.",
+  "customization_guide": "Pass a `config` prop mapping each series key (bars and line) to its label and color. Compose with a Recharts `<ComposedChart>` containing a `<Bar dataKey=\"...\">` and a `<Line dataKey=\"...\">` (or `<ReferenceLine y={...} />`). Override className to change sizing.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "bar-chart",
+    "value-line",
+    "combo-chart",
+    "target",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/bar-chart", "LegionWebDev/line-chart"]
+}

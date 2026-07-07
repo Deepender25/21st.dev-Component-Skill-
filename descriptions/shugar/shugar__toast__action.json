@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/toast/action",
+  "name": "toast",
+  "slug": "toast",
+  "author": "shugar",
+  "source_path": "components/shugar/toast/action.tsx",
+  "url": "https://21st.dev/@shugar/components/toast/action",
+  "preview_url": "https://cdn.21st.dev/shugar/toast/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Show transient toast notifications.",
+  "what_it_does": "Same Toast component as the default, demonstrated via the `message({text, action, onAction})` API. When `action` is provided the toast renders two buttons in a footer row — a tertiary 'Dismiss' button and a primary button labeled with the action text — instead of the default X close icon. Clicking the action button fires onAction then dismisses the toast.",
+  "design_language": "Vercel/Geist action toast — same fixed 420px card, but the right-side close icons are replaced with a full-width footer row containing Dismiss + primary action buttons, separated from the message by gap-4.",
+  "aesthetic": "SaaS action notification with primary CTA, Vercel Geist style.",
+  "components_breakdown": [
+    "useToasts — exported hook (message with action demo)",
+    "ToastContainer — internal portal-mounted stack component"
+  ],
+  "key_features": [
+    "Action button label is fully customizable",
+    "onAction callback fires before the toast is removed",
+    "Dismiss button always present alongside the action",
+    "Close X icons are hidden when action is set"
+  ],
+  "interactions": [
+    "Click Dismiss to remove the toast without firing onAction",
+    "Click the action button to fire onAction then remove",
+    "Auto-dismiss timer still applies (3000ms)"
+  ],
+  "when_to_use": [
+    "'Retry' prompts after a failed network request",
+    "'View' links that navigate the user to a detail page",
+    "'Subscribe' / 'Upgrade' CTAs that need a transient surface"
+  ],
+  "when_not_to_use": [
+    "Simple success messages without a follow-up action",
+    "Critical errors requiring modal-level attention"
+  ],
+  "accessibility_notes": "Both buttons are real <button> elements so they are keyboard-focusable, but the toast lacks role=\"alertdialog\". The action callback is not announced if the user dismisses via the timer.",
+  "customization_guide": "Call `message({text: 'Save failed', action: 'Retry', onAction: () => retry()})`. To stop the auto-dismiss so the user must click, also pass `preserve: true`.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 321,
+  "tags": [
+    "toast",
+    "notification",
+    "action-button",
+    "cta",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "snackbar",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/toast",
+    "shugar/toast/undo",
+    "shadcn/sonner"
+  ]
+}

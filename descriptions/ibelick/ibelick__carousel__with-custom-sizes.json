@@ -1,0 +1,63 @@
+{
+  "uid": "ibelick/components/ibelick/carousel/with-custom-sizes",
+  "name": "Carousel",
+  "slug": "carousel",
+  "author": "ibelick",
+  "source_path": "components/ibelick/carousel/with-custom-sizes.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/carousel/with-custom-sizes",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the Carousel compound component, identical source to the base. Intended to demo custom per-item widths on CarouselItem while keeping the drag, navigation, and IntersectionObserver-driven visible-items-count behavior. Consumer controls item width via className.",
+  "design_language": "Same headless shadcn-style compound component. Items can be sized via basis or w-* utilities on CarouselItem.",
+  "aesthetic": "Minimal editorial carousel, custom-width demo.",
+  "components_breakdown": [
+    "Carousel: container/provider",
+    "CarouselContent: draggable motion.div with IntersectionObserver",
+    "CarouselItem: per-slide wrapper (width customizable via className)",
+    "CarouselNavigation: prev/next pills",
+    "CarouselIndicator: dot indicators",
+    "useCarousel: context hook"
+  ],
+  "key_features": [
+    "Custom per-item widths via className",
+    "IntersectionObserver auto-detects visible count",
+    "Drag-to-navigate, controlled or uncontrolled index",
+    "Spring transition by default, overridable"
+  ],
+  "interactions": [
+    "Drag horizontally to navigate",
+    "Click prev/next buttons",
+    "Click dot indicators"
+  ],
+  "when_to_use": [
+    "Mixed-size item carousels (e.g. featured + standard items)",
+    "Hero + thumbnail layouts",
+    "Asymmetric product showcases"
+  ],
+  "when_not_to_use": [
+    "Uniform single-item heroes — use the base Carousel",
+    "Static layouts where motion adds no value"
+  ],
+  "accessibility_notes": "Buttons have aria-labels; no ARIA slider roles or arrow-key support.",
+  "customization_guide": "Set custom widths on CarouselItem via className. Tune transition via CarouselContent's transition prop.",
+  "dependencies": {
+    "runtime": ["motion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 351,
+  "tags": ["carousel", "slider", "custom-sizes", "motion-primitive", "framer-motion", "drag-and-drop", "tailwind", "gallery", "compound-component", "responsive"],
+  "similar_components": ["ibelick/carousel", "shadcn/carousel"]
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "sean0205/components/sean0205/checkbox-1/checked",
+  "name": "checkbox-1",
+  "slug": "checkbox-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/checkbox-1/checked.tsx",
+  "url": "https://21st.dev/@reui/components/checkbox-1/checked",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the checked variant of the checkbox-1 registry entry. The actual code is the full Radix Checkbox wrapper with three sizes. In the checked state, the checkbox applies data-[state=checked]:bg-primary, data-[state=checked]:border-primary, and data-[state=checked]:text-primary-foreground styling, and the Radix Indicator renders the Check icon from lucide-react.",
+  "design_language": "Tailwind-driven shadcn-style checkbox with primary fill on checked state. The Check icon scales per size variant via [&_svg]:size-* utilities.",
+  "aesthetic": "Clean SaaS checkbox in checked state.",
+  "components_breakdown": [
+    "Checkbox — Radix Checkbox.Root with data-[state=checked] styling",
+    "Indicator — Radix Checkbox.Indicator rendering Check icon in checked state"
+  ],
+  "key_features": [
+    "Checked state: bg-primary, border-primary, text-primary-foreground",
+    "Check icon (Lucide) shown via Radix Indicator",
+    "Icon scales per size variant (3, 3.5, 4 px)",
+    "Three sizes: sm, md, lg"
+  ],
+  "interactions": [
+    "Click to toggle off",
+    "Keyboard space to toggle"
+  ],
+  "when_to_use": [
+    "Pre-checked form defaults",
+    "Confirmation dialogs with an opt-in checkbox",
+    "List items with selection state"
+  ],
+  "when_not_to_use": [
+    "Indeterminate states (use checked='indeterminate' which shows Minus)",
+    "Disabled checkboxes"
+  ],
+  "accessibility_notes": "Radix Checkbox exposes aria-checked=true in the checked state for screen readers.",
+  "customization_guide": "Set the checked prop (or defaultChecked) to true. The primary fill color can be overridden via the data-[state=checked] selectors in checkboxVariants.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 47,
+  "tags": ["checkbox", "form", "checked-state", "radix", "design-system", "tailwind", "cva", "variants", "indeterminate", "lucide", "saas", "minimal"],
+  "similar_components": ["shadcn/checkbox", "reui/checkbox"]
+}

@@ -1,0 +1,57 @@
+{
+  "uid": "ibelick/components/ibelick/in-view/multiple",
+  "name": "InView",
+  "slug": "in-view",
+  "author": "ibelick",
+  "source_path": "components/ibelick/in-view/multiple.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/in-view/multiple",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the InView primitive, identical source to the base. Intended to demo stacking multiple InView wrappers — each with its own variants and viewOptions — to choreograph a staggered section reveal as different elements scroll into view.",
+  "design_language": "Same headless motion primitive — useInView-driven variant switching with custom Variants, Transition, and UseInViewOptions. No styling of its own.",
+  "aesthetic": "Staggered scroll reveal, content-agnostic.",
+  "components_breakdown": [
+    "InView: wrapper that triggers variant animation based on useInView (composed multiple times in this variant)"
+  ],
+  "key_features": [
+    "useInView-driven variant switching",
+    "Custom Variants, Transition, UseInViewOptions per instance",
+    "Default opacity-fade variant",
+    "Reverses when out of view (unless once: true)"
+  ],
+  "interactions": [
+    "Scroll into view: animates to visible variant",
+    "Scroll out of view (when not once): reverses"
+  ],
+  "when_to_use": [
+    "Section reveals with multiple elements entering at different thresholds",
+    "Long-form storytelling pages with progressive disclosure",
+    "Feature grids where items reveal in sequence"
+  ],
+  "when_not_to_use": [
+    "Single-element reveals — use the base InView",
+    "Above-the-fold content that should appear instantly"
+  ],
+  "accessibility_notes": "Animation is purely visual; pair with prefers-reduced-motion handling externally.",
+  "customization_guide": "Render multiple InView instances with different viewOptions (e.g. amount, margin) and variants to choreograph the stagger.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 46,
+  "tags": ["in-view", "scroll-animation", "reveal", "stagger", "framer-motion", "motion-primitive", "intersection-observer", "entrance", "marketing", "section"],
+  "similar_components": ["ibelick/in-view", "ibelick/animated-group", "ibelick/text-effect"]
+}

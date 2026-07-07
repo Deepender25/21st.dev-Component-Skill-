@@ -1,0 +1,71 @@
+{
+  "uid": "shugar/components/shugar/switch/tooltip",
+  "name": "switch",
+  "slug": "switch",
+  "author": "shugar",
+  "source_path": "components/shugar/switch/tooltip.tsx",
+  "url": "https://21st.dev/@shugar/components/switch/tooltip",
+  "preview_url": "https://cdn.21st.dev/shugar/switch/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 132,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A segmented switch / radio group component for selecting one option from a small set.",
+  "what_it_does": "Same Switch component as the default, demonstrated in combination with a tooltip (tooltip implementation is not in the source — the demo wraps the Switch or its Controls with a tooltip at the call site). The Switch itself does not render a tooltip; the consumer is expected to wrap Controls with their own tooltip component.",
+  "design_language": "Vercel/Geist segmented control paired with a tooltip overlay (call-site responsibility). The Switch styling is unchanged; the tooltip adds context on hover.",
+  "aesthetic": "SaaS segmented switch with tooltip hover hint.",
+  "components_breakdown": [
+    "Switch — exported parent component, tooltip-companion variant demo"
+  ],
+  "key_features": [
+    "Switch component is tooltip-agnostic — wraps cleanly inside any tooltip wrapper",
+    "All Switch features (sizes, icons, disabled, full-width) still apply",
+    "Tooltip behavior is the consumer's responsibility"
+  ],
+  "interactions": [
+    "Hover on a Control triggers the wrapping tooltip (call-site behavior)",
+    "Click selects the segment as usual"
+  ],
+  "when_to_use": [
+    "Icon-only Switch Controls that need a hover label for clarity",
+    "Segments whose meaning may not be obvious from the label alone",
+    "Onboarding contexts where extra context helps new users"
+  ],
+  "when_not_to_use": [
+    "When labels are clear enough — tooltips add interaction overhead",
+    "Mobile-only apps — tooltips don't translate well to touch"
+  ],
+  "accessibility_notes": "The Switch itself is keyboard-accessible via the hidden radios. If the tooltip provides essential information, ensure it is also keyboard-triggerable (focusable) and not hover-only.",
+  "customization_guide": "Wrap each Switch.Control (or the whole Switch) with your tooltip of choice. The Switch accepts className overrides via twMerge so tooltip wrapper styles won't conflict.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 99,
+  "tags": [
+    "switch",
+    "segmented-control",
+    "tooltip",
+    "hover-hint",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/switch",
+    "shugar/switch/icon",
+    "shadcn/tooltip"
+  ]
+}

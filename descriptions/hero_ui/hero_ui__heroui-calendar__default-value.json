@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/default-value",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/default-value.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/default-value",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The default-value variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase passes `defaultValue` so the calendar starts with a pre-selected date while remaining uncontrolled — the parent doesn't manage state, and the user can change the selection freely. All interaction and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system. The default-value cell receives the same selection highlight as a user-picked cell; the only difference is the starting state.",
+  "aesthetic": "HeroUI v3 design-system calendar with pre-seeded selection.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts defaultValue"
+  ],
+  "key_features": [
+    "Uncontrolled mode with `defaultValue` for pre-seeded selection",
+    "Year picker, controlled state, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "Click a date cell to change the selection (the parent is not notified unless `onChange` is provided)",
+    "Navigation arrows move the visible month"
+  ],
+  "when_to_use": [
+    "Forms where a sensible default date is known but the user can change it",
+    "Settings panels that pre-fill with the current value",
+    "Edit flows where the existing date should be highlighted initially"
+  ],
+  "when_not_to_use": [
+    "Forms where the parent must own the selection state — use controlled mode instead",
+    "Read-only date display where the user can't change the value"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the default-value cell receives the same `aria-selected` as any user-picked date.",
+  "customization_guide": "Pass `defaultValue` on `Calendar`; the wrapper itself adds nothing. Use `value`+`onChange` if you need controlled mode.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "default-value", "uncontrolled", "heroui", "design-system", "scheduling", "form-input", "wrapper"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__controlled"]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/note/action",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/action.tsx",
+  "url": "https://21st.dev/@shugar/components/note/action",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 15,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates the `action` prop. Pass any ReactNode (typically a Button or link) and it renders on the right side of the note, separated from the text by the note's justify-between layout. The action is fully user-controlled — the Note itself adds no click handling.",
+  "design_language": "Identical Geist/Vercel Note — the only structural addition is the action slot on the right. The note's flex justify-between layout pushes the action to the right edge.",
+  "aesthetic": "Callout with a trailing CTA.",
+  "components_breakdown": [
+    "Note — root; action prop is rendered after the icon+label+children block",
+    "Action slot — any ReactNode, typically a Button or anchor"
+  ],
+  "key_features": [
+    "action prop accepts any ReactNode",
+    "Rendered on the right via flex justify-between",
+    "All base Note features (types, sizes, label, disabled, fill) preserved",
+    "Action interactivity is fully owned by the caller"
+  ],
+  "interactions": [
+    "Action element behaves per its own implementation (Button click, link navigation, etc.)",
+    "Note itself adds no extra handlers"
+  ],
+  "when_to_use": [
+    "Upgrade or trial banners with a \"Learn more\" button",
+    "Error notes with a \"Retry\" action",
+    "Warning notes with a \"Dismiss\" or \"Fix now\" button",
+    "Any callout that benefits from a clear next step"
+  ],
+  "when_not_to_use": [
+    "When the note is purely informational — an empty action prop is fine",
+    "When the action requires complex state — consider lifting the note into a richer component"
+  ],
+  "accessibility_notes": "Action element should carry its own accessible label and role (Button, link). The Note's flex layout keeps tab order: icon → text → action — usually the desired order.",
+  "customization_guide": "Pass any ReactNode as `action` — typically a shugar Button or a plain anchor. The slot sits at flex-end via justify-between; to change alignment, override the note's flex class.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "action", "cta", "geist", "vercel-style", "tailwind", "feedback", "interactive"],
+  "similar_components": ["shugar/note", "shugar/button", "shugar/modal"]
+}

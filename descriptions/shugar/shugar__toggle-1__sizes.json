@@ -1,0 +1,61 @@
+{
+  "uid": "shugar/components/shugar/toggle-1/sizes",
+  "name": "toggle-1",
+  "slug": "toggle-1",
+  "author": "shugar",
+  "source_path": "components/shugar/toggle-1/sizes.tsx",
+  "url": "https://21st.dev/@shugar/components/toggle-1/sizes",
+  "preview_url": "https://cdn.21st.dev/shugar/toggle-1/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Displays a boolean value.",
+  "what_it_does": "Source file for the Toggle component shown in the 'sizes' example — demonstrates the small (28×14px track, 12×12px thumb) and large (40×24px track, 22×22px thumb) size presets side by side. Same underlying implementation as the base toggle-1.",
+  "design_language": "Geist toggle in two sizes — small (h-3.5 w-7) for dense UIs and inline use, large (h-6 w-10) for prominent settings rows. Thumb proportions scale with the track. Both retain the 150ms transitions and pill-shaped rounded corners.",
+  "aesthetic": "sized boolean switches, SaaS settings UI",
+  "components_breakdown": [
+    "Toggle — main export taking checked/onChange/disabled/size/color/icon/direction/children",
+    "getClasses — helper returning per-size track and thumb className strings",
+    "colors map — eight color presets (size-agnostic)"
+  ],
+  "key_features": [
+    "Two size presets: small (28×14) and large (40×24)",
+    "Thumb sizes scale: 12×12 small, 22×22 large",
+    "Checked thumb position adapts: left-3.5 small, left-4 large",
+    "Eight color presets available for both sizes",
+    "150ms transitions on both sizes"
+  ],
+  "interactions": [
+    "Click → toggles state and fires onChange",
+    "150ms transitions on thumb slide and track color"
+  ],
+  "when_to_use": [
+    "Small toggles in dense settings rows or tables",
+    "Large toggles for prominent feature flags or hero settings",
+    "Anywhere the toggle's visual weight needs to match its context"
+  ],
+  "when_not_to_use": [
+    "Custom sizes outside small/large (would need new branches in getClasses)",
+    "Mobile UIs at very small sizes (thumb becomes hard to tap)",
+    "Where a labeled checkbox would be clearer than a switch"
+  ],
+  "accessibility_notes": "Hidden native checkbox input handles screen-reader announcement regardless of size. Larger touch targets are better for motor-impaired users — prefer large when space allows.",
+  "customization_guide": "Pass size='small' or size='large' (default is small). The size prop cascades through getClasses to scale track, thumb, and thumb position. To add a new size, extend getClasses with new branches.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 126,
+  "tags": ["toggle", "switch", "sizes", "small", "large", "boolean-input", "form", "tailwind", "vercel", "design-system", "ui", "settings"],
+  "similar_components": ["shugar/toggle-1", "shugar/toggle-1/disabled", "shugar/toggle-1/with-label"]
+}

@@ -1,0 +1,85 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/title",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/title.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/title",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper demonstrating the title-only layout. The StepperTrigger renders StepperIndicator + StepperTitle (h3 text-sm font-medium leading-none) without a description — the simplest content layout. Used for compact horizontal steppers where step labels are short and self-explanatory.",
+  "design_language": "Minimal SaaS horizontal stepper — indicator + short title only. The trigger's inline-flex gap-3 layout keeps the title tight against the indicator. The StepperSeparator fills remaining horizontal space between steps.",
+  "aesthetic": "Minimal SaaS stepper — indicator + label, no description.",
+  "components_breakdown": [
+    "Stepper — root (horizontal orientation)",
+    "StepperItem — wraps indicator + title",
+    "StepperTrigger — inline-flex gap-3 container",
+    "StepperIndicator — circular indicator (size-6)",
+    "StepperTitle — h3 text-sm font-medium leading-none",
+    "StepperSeparator — flex-1 line between steps"
+  ],
+  "key_features": [
+    "Title-only layout: indicator + StepperTitle (no description)",
+    "StepperTitle: h3 text-sm font-medium leading-none",
+    "StepperTrigger inline-flex gap-3 keeps content tight",
+    "StepperSeparator flex-1 fills remaining horizontal space",
+    "All keyboard nav and ARIA semantics preserved"
+  ],
+  "interactions": [
+    "Click trigger — advances active step",
+    "Arrow keys — focus navigation",
+    "Enter/Space — selects step",
+    "Tab — moves to active panel"
+  ],
+  "when_to_use": [
+    "Short-label wizards (e.g., 'Account', 'Plan', 'Billing', 'Confirm')",
+    "Compact horizontal steppers in modals and side panels",
+    "Onboarding flows where step names are self-explanatory",
+    "Anywhere a description would be redundant"
+  ],
+  "when_not_to_use": [
+    "Complex steps needing explanation — use the title-description variant",
+    "Compliance flows where each step needs an explicit description for audit",
+    "Anywhere the step name alone is ambiguous"
+  ],
+  "accessibility_notes": "Title-only layout preserves the WAI-ARIA tablist pattern. The h3 heading gives screen readers a clear label for each step.",
+  "customization_guide": "Adjust the title size via className on StepperTitle. The gap-3 spacing on StepperTrigger can be tightened or loosened as needed.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "title-only",
+    "minimal",
+    "horizontal",
+    "compact",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard"
+  ],
+  "similar_components": [
+    "sean0205/stepper",
+    "sean0205/stepper/title-description",
+    "sean0205/stepper/inline-title",
+    "sean0205/stepper/vertical-title"
+  ]
+}

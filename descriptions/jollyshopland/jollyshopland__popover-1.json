@@ -1,0 +1,78 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/popover-1",
+  "name": "popover-1",
+  "slug": "popover-1",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/popover-1.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/popover-1",
+  "preview_url": "https://cdn.21st.dev/larsen66/popover-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Popover component",
+  "what_it_does": "A primitives library that wraps react-aria-components' Popover, Dialog and DialogTrigger into shadcn-styled popovers. Popover renders a z-50 rounded-md bordered panel with shadow-md, default offset of 4px from the trigger, and placement-aware slide-in animations (top/bottom/left/right). PopoverDialog provides a padded inner dialog wrapper. PopoverTrigger re-exports AriaDialogTrigger for trigger composition.",
+  "design_language": "shadcn-style popover — z-50 rounded-md border bg-popover text-popover-foreground shadow-md outline-none, with fade-in/out + zoom-in/out-95 entering/exiting animations and placement-aware slide-in-from-{direction}.",
+  "aesthetic": "Enterprise SaaS popover / inline dropdown panel.",
+  "components_breakdown": [
+    "Popover: aria popover wrapper with z-50 border shadow-md and placement-aware slide-in",
+    "PopoverTrigger: re-export of AriaDialogTrigger",
+    "PopoverDialog: aria dialog wrapper with p-4 padding and outline reset"
+  ],
+  "key_features": [
+    "Built on react-aria-components Popover for full positioning and keyboard semantics",
+    "Default offset of 4px from the trigger (configurable via offset prop)",
+    "Placement-aware slide-in animations (top/bottom/left/right)",
+    "Fade-in/out + zoom-in/out-95 entering/exiting animations",
+    "Composable with any trigger via PopoverTrigger"
+  ],
+  "interactions": [
+    "Click trigger opens the popover",
+    "Popover slides in from its placement direction",
+    "Click outside or Escape closes the popover (react-aria)",
+    "Keyboard focus moves into the popover content"
+  ],
+  "when_to_use": [
+    "Inline dropdowns, color pickers, and quick-action panels",
+    "Tooltips with interactive content",
+    "Anywhere a non-modal floating panel is preferred over a dialog"
+  ],
+  "when_not_to_use": [
+    "Modal dialogs (use the dialog-2 component)",
+    "Simple hover tooltips (use a tooltip primitive)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Popover, so it provides proper aria-haspopup, focus management, and Escape-to-close semantics.",
+  "customization_guide": "Adjust the offset via the offset prop on Popover. Override className for custom panel styling. Use PopoverDialog inside for padded dialog content.",
+  "dependencies": {
+    "runtime": ["react-aria-components"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 42,
+  "tags": [
+    "popover",
+    "dropdown",
+    "floating-panel",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas",
+    "inline"
+  ],
+  "similar_components": [
+    "shadcn/popover",
+    "jollyshopland/dialog-2"
+  ]
+}

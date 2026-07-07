@@ -1,0 +1,78 @@
+{
+  "uid": "hero_ui/hero_ui/heroui-alert-dialog/statuses",
+  "name": "heroui-alert-dialog",
+  "slug": "heroui-alert-dialog",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-alert-dialog/statuses.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-alert-dialog/statuses",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-alert-dialog/default/preview.1780180682494.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-alert-dialog/default/video.1780180682494.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 7,
+  "likes": 0,
+  "bookmarks": 7,
+  "created_at": "2026-05-30T22:32:48.088826",
+  "original_prompt": "HeroUI AlertDialog for critical confirmations, with status icons, placements, backdrop variants, sizes, custom icons, dismiss behavior, controlled state and custom trigger examples. Uses the real @heroui/react component with bundled @heroui/styles CSS.",
+  "what_it_does": "Thin client-side wrapper that re-exports the AlertDialog primitive from @heroui/react and bundles the matching BEM stylesheet from @heroui/styles. The component renders a centered modal dialog with backdrop, status icon, title, description, and action buttons for critical confirmation flows. Variant filenames (sizes, statuses, etc.) in this catalog point at the same re-export \u2014 the consuming demo app passes different props to drive each variant.",
+  "design_language": "HeroUI v3 design system: rounded surfaces, soft elevation shadows, neutral palette with a blue accent, BEM class names shipped via @heroui/styles. Backdrop uses blur + dim overlay; the dialog panel sits centered with comfortable padding and clear focus rings.",
+  "aesthetic": "Polished SaaS design-system modal, calm and neutral by default.",
+  "components_breakdown": [
+    "AlertDialog (re-exported from @heroui/react) \u2014 root modal component with backdrop, placement, size, dismiss and status-icon props"
+  ],
+  "key_features": [
+    "Re-exports real @heroui/react AlertDialog (not a reimplementation)",
+    "Bundles @heroui/styles CSS so the dialog and backdrop render fully styled",
+    "Supports sizes, placements, backdrop variants, statuses, custom icon, dismiss behavior",
+    "Controlled and uncontrolled modes, custom trigger element"
+  ],
+  "interactions": [
+    "Trigger click opens the dialog; backdrop click or Escape closes (unless dismiss is disabled)",
+    "Action buttons call handlers and auto-close unless intercepting",
+    "Keyboard focus is trapped inside the dialog while open"
+  ],
+  "when_to_use": [
+    "Destructive confirmations (delete, revoke, discard changes)",
+    "Blocking prompts that require explicit user acknowledgment",
+    "Critical status messages where a toast would be too easy to dismiss"
+  ],
+  "when_not_to_use": [
+    "Non-blocking notifications \u2014 prefer Alert or Toast",
+    "Forms or multi-step wizards \u2014 use a regular Modal/Sheet"
+  ],
+  "accessibility_notes": "Delegates focus-trap, Escape handling, ARIA dialog role and backdrop click semantics to @heroui/react's AlertDialog implementation, which is built on accessible primitives.",
+  "customization_guide": "All visual variants (sizes, statuses, placements) come from runtime props on AlertDialog \u2014 no source edits needed. To change the accent color, override the CSS custom properties that @heroui/styles exposes (e.g. --primary). Restructuring would require replacing the re-export with a custom implementation.",
+  "dependencies": {
+    "runtime": [
+      "@heroui/react",
+      "@heroui/styles"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 11,
+  "tags": [
+    "modal",
+    "alert-dialog",
+    "confirmation",
+    "dialog",
+    "heroui",
+    "design-system",
+    "accessible",
+    "backdrop",
+    "form-control",
+    "saas"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-alert",
+    "shadcn/alert-dialog"
+  ]
+}

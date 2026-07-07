@@ -1,0 +1,66 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/flexnative-tooltip/sides",
+  "name": "flexnative-tooltip",
+  "slug": "flexnative-tooltip",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/flexnative-tooltip/sides.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/flexnative-tooltip/sides",
+  "preview_url": "https://cdn.21st.dev/larsen66/flexnative-tooltip/default/preview.1780072893772.png",
+  "video_url": "https://cdn.21st.dev/larsen66/flexnative-tooltip/default/video.1780072893772.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-05-29T16:38:02.149379",
+  "original_prompt": "A Tooltip from the Flexnative UI registry with 10 variants: basic hover, four-side positioning, keyboard shortcut hint, icon-button trigger, custom open delay, rich multi-line content, light-on-dark theming, colored variants, arrow-less, and adjustable side offset. Built on Radix Tooltip.",
+  "what_it_does": "Wraps the Radix UI Tooltip primitive into a set of shadcn-style named exports (TooltipProvider, Tooltip, TooltipTrigger, TooltipContent) marked as a client component. TooltipContent renders a small dark pill of foreground-over-background text with a rotated arrow, configurable sideOffset, and direction-aware slide-in entrance animations. The Provider sets delayDuration to 0 by default so hover tooltips appear instantly while still allowing keyboard focus to trigger them.",
+  "design_language": "Flexnative-flavored shadcn: tight rounded-md foreground pill with bg-foreground / text-background contrast, a 2.5-sized rotated square arrow, and Tailwind data-state animations (fade-in-0, zoom-in-95, slide-in-from-{side}) for both open and closed states. The content uses origin-(--radix-tooltip-content-transform-origin) so the zoom animation pivots from the tooltip's positioned corner.",
+  "aesthetic": "Polished shadcn tooltip — dark pill, soft zoom-in entrance, instant open delay.",
+  "components_breakdown": [
+    "TooltipProvider — wraps the radix Provider with a default delayDuration of 0",
+    "Tooltip — thin pass-through wrapper around Radix Tooltip.Root",
+    "TooltipTrigger — pass-through wrapper around Radix Tooltip.Trigger",
+    "TooltipContent — portal-rendered dark pill with sideOffset, arrow, and direction-aware slide/zoom animations"
+  ],
+  "key_features": [
+    "Client component ('use client' directive)",
+    "Built on the unified radix-ui tooltip primitive",
+    "Default delayDuration of 0 for instant hover response",
+    "Configurable sideOffset (defaults to 0)",
+    "Direction-aware slide-in-from animations keyed off data-[side]",
+    "Auto-included arrow rotated 45deg and offset above the tooltip",
+    "Tailwind tokens for has-data-[slot=kbd] shortcut styling"
+  ],
+  "interactions": [
+    "Hover — opens tooltip after delayDuration with fade + zoom + slide-in",
+    "Keyboard focus — opens tooltip via Radix focus trigger",
+    "Move away / blur — closes with fade-out + zoom-out animation"
+  ],
+  "when_to_use": [
+    "When you need an instant-open tooltip with arrow and dark pill styling in a shadcn app",
+    "When pairing tooltip content with kbd keyboard shortcut hints",
+    "When building icon-only buttons that need text labels on hover",
+    "When you want direction-aware entrance animations tuned to tooltip placement"
+  ],
+  "when_not_to_use": [
+    "When you need a controlled tooltip with custom open state logic — wrap Tooltip.Root manually",
+    "When you need arrow-less tooltips — you must override the always-on Arrow render",
+    "When you need very long rich content with structured layouts — max-w-xs caps the width"
+  ],
+  "accessibility_notes": "Built on Radix Tooltip which provides proper ARIA roles (role=tooltip), aria-describedby linking from trigger to content, and keyboard focus/blur handling. The default delayDuration of 0 means tooltips appear immediately on hover which can be aggressive; raise it for content that needs more deliberation.",
+  "customization_guide": "Tweak sideOffset, content max-width (max-w-xs), and the pill colors by overriding className on TooltipContent. The arrow is hard-coded inside TooltipContent; remove the TooltipPrimitive.Arrow line to go arrow-less. To set the open side, pass side='top|right|bottom|left' to TooltipContent.",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 60,
+  "tags": ["tooltip", "radix-ui", "shadcn", "hover", "keyboard", "popover", "ui-primitive", "client-component", "animation", "accessibility"],
+  "similar_components": ["shadcn/ui/tooltip", "radix-ui/react-tooltip"]
+}

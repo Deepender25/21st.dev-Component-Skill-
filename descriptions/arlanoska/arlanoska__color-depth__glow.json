@@ -1,0 +1,57 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth/glow",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth/glow.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth/glow",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/glow/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/glow/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup.",
+  "what_it_does": "Renders DepthButton with the 'glow' variant — a solid dark-to-bright purple body lit from inside by inset color glows, with a brighter gradient layer that fades in on hover so the button appears to power on. No specular; the depth is entirely the internal glow. The file also ships the other nine materials.",
+  "design_language": "Glowing neon-purple material UI — depth via internal glow rather than shadow. A dark-to-bright gradient body with inset magenta glows; a ::before layer swaps to a brighter gradient with crisp light along the lower inner edge on hover, like a light turning on.",
+  "aesthetic": "powered-glow pill, neon-purple internal light, ambient button",
+  "components_breakdown": [
+    "DepthButton — the pill (glow variant previewed here)",
+    "DepthIconButton — square silhouette with the same material",
+    "DepthToggle — material track with a sliding knob",
+    "GlassFilter — SVG displacement filter for the glass variant",
+    "useDepthStyles — mounts the shared stylesheet"
+  ],
+  "key_features": [
+    "Internal inset color glow as the depth cue",
+    "Hover ::before layer fades in a brighter 'powered on' gradient",
+    "Crisp light along the lower inner edge on hover",
+    "Ten materials in one file, shared base stylesheet"
+  ],
+  "interactions": [
+    "Hover powers on the brighter glow layer",
+    "Press inherits the material's active treatment"
+  ],
+  "when_to_use": [
+    "Dark-mode CTAs that should read as lit-from-within",
+    "Hero sections wanting an ambient, powered-on button feel"
+  ],
+  "when_not_to_use": [
+    "Bright light-mode designs where the purple glow is too loud",
+    "Apps needing flat, low-saturation buttons"
+  ],
+  "accessibility_notes": "Real <button> element so keyboard-accessible. The dark-purple fill with bright-pink label maintains reasonable contrast; validate per palette.",
+  "customization_guide": "Pass `variant=\"glow\"` to DepthButton/DepthIconButton/DepthToggle. Edit the .depth-glow CSS rule to retune the body gradient, inset glow colors, and the brighter hover layer.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "material", "glow", "neon", "internal-light", "powered-on", "tactile", "pill", "purple", "ambient"],
+  "similar_components": ["arlanoska/color-depth", "arlanoska/color-depth__neon", "arlanoska/color-depth__duotone"]
+}

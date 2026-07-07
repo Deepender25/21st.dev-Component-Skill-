@@ -1,0 +1,81 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-tooltip/with-arrow",
+  "name": "heroui-tooltip",
+  "slug": "heroui-tooltip",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-tooltip/with-arrow.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-tooltip/with-arrow",
+  "preview_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/preview.1782315701961.png",
+  "video_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/video.1782315701961.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-04T22:59:33.102116",
+  "original_prompt": "Accessible tooltip built on React Aria, from HeroUI v3. Shows informative text when users hover over or focus an element. Supports an optional arrow indicator, four placements (top/bottom/left/right), custom open/close delays, controlled offset, a disabled state, custom non-button triggers (avatars, chips, icons), custom-styled content, and a render-prop escape hatch. Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow, with delay, closeDelay, trigger, isDisabled, showArrow, offset and placement props.",
+  "what_it_does": "Same style-bundling re-export as the base Tooltip wrapper — the with-arrow variant enables the `showArrow` prop (and uses the Tooltip.Arrow compound part) on the underlying Tooltip at the call site. The file pulls `@heroui/styles/css` plus a co-located `index.css`, then re-exports Tooltip, Button, Avatar, and Chip from `@heroui/react`. The arrow indicator visually points from the tooltip body to its trigger and tracks placement automatically.",
+  "design_language": "Pure HeroUI v3 BEM-CSS tooltip look with the bundled `index.css` carrying the accent override. The arrow is styled to match the tooltip surface and rotates to follow the chosen placement. The wrapper adds no styling of its own.",
+  "aesthetic": "HeroUI-native tooltip with a pointer arrow, light/dark aware.",
+  "components_breakdown": [
+    "Tooltip — re-exported HeroUI primitive, invoked with showArrow",
+    "Tooltip.Arrow — compound part that renders the pointer indicator",
+    "Button / Avatar / Chip — re-exported, available as trigger building blocks",
+    "Bundled @heroui/styles/css + heroui-tooltip-utils/index.css — supplies BEM classes and accent"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper around @heroui/react Tooltip",
+    "Demonstrates the optional arrow indicator (showArrow + Tooltip.Arrow)",
+    "Arrow rotates to follow the chosen placement",
+    "Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow",
+    "Light and dark mode out of the box"
+  ],
+  "interactions": [
+    "Hover or focus on the trigger reveals the tooltip with a pointing arrow",
+    "Arrow repositions automatically when placement changes",
+    "Blur or mouse-away hides both body and arrow"
+  ],
+  "when_to_use": [
+    "Callout-style hints where the trigger relationship should be visually obvious",
+    "Onboarding tours and feature annotations",
+    "Any context where the tooltip floats in a busy layout and could be mistaken for a separate element"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI — the wrapper adds nothing without the library",
+    "Minimal flat designs where arrows feel ornamental",
+    "Critical info that must always be visible (tooltips hide by default)"
+  ],
+  "accessibility_notes": "Accessibility is delegated to HeroUI/React Aria — the arrow is purely decorative and does not affect focus, ARIA roles, or screen-reader behavior.",
+  "customization_guide": "Tune the accent color in the bundled `heroui-tooltip-utils/index.css`. The arrow is enabled at the call site via `showArrow` on Tooltip (plus the Tooltip.Arrow compound part); its color tracks the tooltip surface so styling the surface is sufficient.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 14,
+  "tags": [
+    "tooltip",
+    "heroui",
+    "react-aria",
+    "wrapper",
+    "ui-primitive",
+    "arrow-indicator",
+    "callout",
+    "compound-api",
+    "client-component",
+    "react",
+    "bem-css",
+    "accessibility"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-tooltip",
+    "hero_ui/heroui-tooltip/placement",
+    "hero_ui/heroui-tooltip/custom-styled",
+    "shadcn/tooltip"
+  ]
+}

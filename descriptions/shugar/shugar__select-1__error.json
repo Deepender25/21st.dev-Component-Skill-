@@ -1,0 +1,58 @@
+{
+  "uid": "shugar/components/shugar/select-1/error",
+  "name": "select-1",
+  "slug": "select-1",
+  "author": "shugar",
+  "source_path": "components/shugar/select-1/error.tsx",
+  "url": "https://21st.dev/@shugar/components/select-1/error",
+  "preview_url": "https://cdn.21st.dev/shugar/select-1/default/preview.1751589081998.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 104,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-04T00:31:43.888722",
+  "original_prompt": "Display a dropdown list of items.",
+  "what_it_does": "Same Select component as the base entry but the variant preview showcases the error state. Passing a non-empty `error` string triggers a red border, a 3px red-alpha ring, and renders an <Error> subcomponent below the control with the message. Error styling is sized in sync with the select's size prop.",
+  "design_language": "Geist-style flat control with a destructive twist: the normally neutral gray-alpha border switches to a red error tone and the ring uses red-900-alpha-160. The Error subcomponent inherits the size and font of the parent for visual rhythm.",
+  "aesthetic": "Form validation error state, SaaS-grade.",
+  "components_breakdown": [
+    "Select — root wrapper; renders Error block when error prop is non-empty",
+    "Error — imported from @/components/ui/error, used to render the validation message",
+    "ArrowBottom — default chevron suffix SVG"
+  ],
+  "key_features": [
+    "Error prop triggers red border + 3px red-alpha ring",
+    "Renders an Error subcomponent sized to match the parent (small vs large)",
+    "Coexists with disabled state — disabled wins for cursor and base styling",
+    "Error prop also works in ghost variant"
+  ],
+  "interactions": [
+    "Focus still applies a 3px ring (overridden to red when error)",
+    "Hover still darkens the chevron",
+    "Click opens the native dropdown",
+    "No auto-clear of error on change — caller controls lifecycle"
+  ],
+  "when_to_use": [
+    "Form submission with required-field validation that should highlight a missing selection",
+    "Server-side validation responses surfaced inline",
+    "Wizard steps that block progression until a valid option is picked"
+  ],
+  "when_not_to_use": [
+    "For non-blocking hints or tips — use a tooltip or Note component instead",
+    "When the error needs to auto-dismiss on input — wire that through onChange yourself"
+  ],
+  "accessibility_notes": "The visual error is strong but no aria-invalid or aria-describedby is set on the <select>; pair it with an aria-live region if you need screen readers to announce the message automatically.",
+  "customization_guide": "Error styling lives in the clsx conditionals; swap `border-error` and `ring-red-900-alpha-160` tokens to retheme. The Error subcomponent size is derived from the parent size prop, so passing a large select yields a large error.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 140,
+  "tags": ["select", "dropdown", "form-control", "error-state", "validation", "geist", "vercel-style", "tailwind", "shadcn-pattern", "input"],
+  "similar_components": ["shugar/select-1", "shugar/textarea", "shugar/note"]
+}

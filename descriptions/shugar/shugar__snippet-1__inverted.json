@@ -1,0 +1,57 @@
+{
+  "uid": "shugar/components/shugar/snippet-1/inverted",
+  "name": "snippet-1",
+  "slug": "snippet-1",
+  "author": "shugar",
+  "source_path": "components/shugar/snippet-1/inverted.tsx",
+  "url": "https://21st.dev/@shugar/components/snippet-1/inverted",
+  "preview_url": "https://cdn.21st.dev/shugar/snippet-1/default/preview.1752151862320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 81,
+  "likes": 0,
+  "bookmarks": 9,
+  "created_at": "2025-07-10T12:51:18.861907",
+  "original_prompt": "Display a snippet of copyable code for the command line.",
+  "what_it_does": "Same Snippet component as the base entry; the variant preview demonstrates the `dark` (inverted) prop, which flips the snippet to a dark gray-1000 background with light gray-100 text and fill. Useful for placing a snippet against a light page section where a terminal-style dark block reads better.",
+  "design_language": "Inverted Geist/Vercel snippet — bg-gray-1000 (near-black), text-gray-100 (near-white), matching icon fill. The dark block reads as a terminal window embedded in a light docs page; all other styling (border, padding, rounded-md) is identical to the default variant.",
+  "aesthetic": "Dark-mode terminal chip on a light page.",
+  "components_breakdown": [
+    "Snippet — root container; `dark` prop triggers the inverted variant from the variant map",
+    "variant.inverted — bg-gray-1000 / text-gray-100 / fill-gray-100 token triplet",
+    "Copy + Check SVGs — icons recolored via the inherited fill"
+  ],
+  "key_features": [
+    "dark prop flips background to gray-1000 and text/fill to gray-100",
+    "Overrides any `type` prop — inverted takes priority in getVariant()",
+    "All base Snippet features (multi-line, prompt toggle, onCopy, width) preserved",
+    "Useful for high-contrast callouts on light backgrounds"
+  ],
+  "interactions": [
+    "Click copy writes to clipboard",
+    "Icon swap copy → check for ~2s",
+    "Hover does not change inverted colors"
+  ],
+  "when_to_use": [
+    "Docs pages with light backgrounds where a terminal-style block should pop",
+    "Hero sections pairing an inverted snippet with marketing copy",
+    "Anywhere a dark callout is desired without affecting the page theme"
+  ],
+  "when_not_to_use": [
+    "On already-dark backgrounds — the inverted block disappears; use the default variant instead",
+    "When you want a semantic success/warning/error color — those types are overridden by `dark`"
+  ],
+  "accessibility_notes": "Dark gray-1000 background with gray-100 text provides strong contrast (well above WCAG AA). Same keyboard/label accessibility caveat applies to the copy icon.",
+  "customization_guide": "Just pass `dark` to flip colors; the variant map in the source is the single source of truth for inverted tokens. Note that `dark` wins over `type`, so combine them with care.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": ["snippet", "code-block", "copy-to-clipboard", "inverted", "dark-variant", "geist", "vercel-style", "tailwind", "terminal", "callout"],
+  "similar_components": ["shugar/snippet-1", "shugar/note", "shugar/theme-switcher"]
+}

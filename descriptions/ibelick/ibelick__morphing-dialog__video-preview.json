@@ -1,0 +1,70 @@
+{
+  "uid": "ibelick/components/ibelick/morphing-dialog/video-preview",
+  "name": "MorphingDialog",
+  "slug": "morphing-dialog",
+  "author": "ibelick",
+  "source_path": "components/ibelick/morphing-dialog/video-preview.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/morphing-dialog/video-preview",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the MorphingDialog compound component, identical source to the base. Intended to demo a video-preview use case where a thumbnail (MorphingDialogImage) morphs into a larger dialog (MorphingDialogContent) playing the video, with backdrop, focus trap, Escape to close, click-outside to close, and a default close button.",
+  "design_language": "Same headless compound component as the base — createPortal to document.body, AnimatePresence sync mode, shared layoutId between trigger and content, backdrop with bg-white/40 backdrop-blur-sm (dark:bg-black/40), focus trap with first/last focusable elements, body overflow-hidden while open.",
+  "aesthetic": "Morphing video-preview dialog, premium lightbox.",
+  "components_breakdown": [
+    "MorphingDialog: provider wrapper with MotionConfig",
+    "MorphingDialogTrigger: shares layoutId with content; role=button, aria-haspopup=dialog",
+    "MorphingDialogContainer: portal + backdrop + centered content slot",
+    "MorphingDialogContent: dialog panel with focus trap and click-outside",
+    "MorphingDialogTitle/Subtitle/Description: layout-animated text slots",
+    "MorphingDialogImage: motion.img with shared layoutId (the morphing thumbnail in this variant)",
+    "MorphingDialogClose: motion.button with X icon (lucide-react)"
+  ],
+  "key_features": [
+    "Shared layoutId between trigger image and dialog content for morph",
+    "createPortal to body with AnimatePresence sync mode",
+    "Focus trap (first/last focusable elements) with Tab + Shift+Tab cycling",
+    "Escape closes; click-outside closes",
+    "Body overflow-hidden while open; focus returns to trigger on close",
+    "aria-modal, aria-labelledby, aria-describedby, aria-expanded, aria-controls",
+    "Configurable transition via MotionConfig"
+  ],
+  "interactions": [
+    "Click trigger: opens dialog, morphs image into content",
+    "Click backdrop / outside: closes",
+    "Escape: closes",
+    "Tab/Shift+Tab: cycles within dialog",
+    "Click close (X icon): closes"
+  ],
+  "when_to_use": [
+    "Video lightboxes that morph from a thumbnail",
+    "Image galleries with morphing previews",
+    "Product detail dialogs that expand from a card",
+    "Anywhere a thumbnail → fullscreen morph feels right"
+  ],
+  "when_not_to_use": [
+    "Simple modals — overkill vs a basic Dialog",
+    "Apps without framer-motion or lucide-react"
+  ],
+  "accessibility_notes": "Solid a11y: role=dialog, aria-modal, labelledby/describedby, focus trap with Tab cycling, Escape to close, focus restoration to trigger on close, body scroll lock while open.",
+  "customization_guide": "Compose MorphingDialog > MorphingDialogTrigger (with MorphingDialogImage inside) + MorphingDialogContainer > MorphingDialogContent (with MorphingDialogTitle/Subtitle/Description + video element) + MorphingDialogClose. Pass a custom `transition` to MorphingDialog for timing.",
+  "dependencies": {
+    "runtime": ["framer-motion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 417,
+  "tags": ["dialog", "modal", "morphing", "video", "lightbox", "framer-motion", "compound-component", "tailwind", "accessibility", "portal"],
+  "similar_components": ["ibelick/morphing-dialog", "ibelick/morphing-popover", "shadcn/dialog"]
+}

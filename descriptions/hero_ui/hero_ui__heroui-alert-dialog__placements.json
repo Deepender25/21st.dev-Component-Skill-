@@ -1,0 +1,77 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-alert-dialog/placements",
+  "name": "heroui-alert-dialog",
+  "slug": "heroui-alert-dialog",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-alert-dialog/placements.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-alert-dialog/placements",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-alert-dialog/default/preview.1780180682494.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-alert-dialog/default/video.1780180682494.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 7,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-05-30T22:32:48.088826",
+  "original_prompt": "HeroUI AlertDialog for critical confirmations, with status icons, placements, backdrop variants, sizes, custom icons, dismiss behavior, controlled state and custom trigger examples. Uses the real @heroui/react component with bundled @heroui/styles CSS.",
+  "what_it_does": "The placements variant is the same style-bundling re-export as the base AlertDialog wrapper. A style-bundling re-export of the HeroUI v3 AlertDialog primitive. It pulls in `@heroui/styles/css` so the dialog and backdrop BEM styles ship, then re-exports AlertDialog from `@heroui/react` for use elsewhere in the app.",
+  "design_language": "Pure HeroUI v3 BEM-CSS alert dialog look with light/dark theming. The wrapper itself adds no styling \u2014 visuals come entirely from the library and the bundled stylesheet.",
+  "aesthetic": "HeroUI-native modal alert, calm and minimal.",
+  "components_breakdown": [
+    "AlertDialog \u2014 re-exported HeroUI primitive",
+    "Bundled @heroui/styles/css \u2014 supplies dialog/backdrop BEM classes"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper",
+    "Light + dark mode via HeroUI styles",
+    "Named and default export",
+    "Client component directive for Next.js"
+  ],
+  "interactions": [
+    "Open/close, focus trap, backdrop click and Esc behavior delegated to the underlying AlertDialog"
+  ],
+  "when_to_use": [
+    "Confirmation prompts (delete, discard changes, sign out) in HeroUI apps",
+    "Anywhere you want a one-line import that guarantees dialog styles are bundled",
+    "Apps that want the library's accessibility defaults for alert dialogs"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI \u2014 the wrapper adds nothing without the library",
+    "Custom-designed modals \u2014 overriding BEM is harder than building fresh"
+  ],
+  "accessibility_notes": "Accessibility (role=alertdialog, focus trap, Esc to dismiss) is delegated to the HeroUI AlertDialog primitive.",
+  "customization_guide": "Override the accent color in the project's index.css. Backdrop, trigger and placement variations come from props on the underlying AlertDialog at the call site.",
+  "dependencies": {
+    "runtime": [
+      "@heroui/react",
+      "@heroui/styles"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 10,
+  "tags": [
+    "alert-dialog",
+    "modal",
+    "confirmation",
+    "heroui",
+    "react",
+    "client-component",
+    "wrapper",
+    "ui-primitive",
+    "accessibility"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-alert-dialog",
+    "shadcn/alert-dialog",
+    "hero_ui/heroui-modal"
+  ]
+}

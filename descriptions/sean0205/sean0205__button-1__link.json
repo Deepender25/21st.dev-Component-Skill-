@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/link",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/link.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/link",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 highlighting `mode='link'`. The underlying CVA primitive switches to a transparent, padding-less, auto-height button that looks like an inline text link. Compound rules layer primary/foreground/inverse text colors with optional solid or dashed underlines (via the `underline` / `underlined` props) and underline-offset-4.",
+  "design_language": "Inline link rendered as a button — strips away all surface chrome (background, padding, border, radius) so the component reads as plain text until hovered. The underline variants support both solid and dashed decoration-1 weights, giving editors a quiet way to mark secondary inline actions.",
+  "aesthetic": "Inline SaaS text-link button — same affordance as a hyperlink, same API as a button.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with mode='link' and underline/underlined props",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Transparent background, no padding, no border, no radius",
+    "Four text-color variants via compound rules: primary, foreground, inverse, inherit",
+    "underline prop: hover-only solid or dashed underline",
+    "underlined prop: always-on solid or dashed underline",
+    "Icon dimming via [&_svg:not(...)]:opacity-60 in compound variants",
+    "data-state='open' keeps background transparent (so it works inside dropdown triggers)"
+  ],
+  "interactions": [
+    "Hover — text color shifts to /90 alpha and (if underline prop set) underline appears",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Open/selected — background stays transparent"
+  ],
+  "when_to_use": [
+    "Inline 'Cancel' / 'Forgot password?' actions in forms",
+    "Table cell action links (Edit, View, Delete)",
+    "Footer or sidebar navigation items that need button semantics",
+    "Trigger text inside dropdown menus where a button-like affordance is preferred over <a>"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs — links have too little visual weight",
+    "Marketing navigation — use real <a> tags for SEO and middle-click support",
+    "Anywhere a visible button affordance is needed — use default mode instead"
+  ],
+  "accessibility_notes": "Renders as a <button> by default, so screen readers announce it as a button; pair with asChild to render as an <a> when semantically navigating. The underline prop is hover-only, so always-on underlines (underlined prop) are needed for colour-blind users to recognise the link affordance.",
+  "customization_guide": "Choose between hover-only (underline prop) or always-on (underlined prop) underlines, and pick solid or dashed decoration. Override text color via variant (primary/foreground/inverse) or pass a custom className.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "link",
+    "inline",
+    "underline",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "text-link",
+    "secondary-action"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/ghost",
+    "sean0205/button-1/with-icon",
+    "sean0205/button-1/icon-only"
+  ]
+}

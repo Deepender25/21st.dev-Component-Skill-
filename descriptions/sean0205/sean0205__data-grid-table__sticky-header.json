@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/sticky-header",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/sticky-header.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/sticky-header",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on the sticky header. Setting tableLayout.headerSticky = true pins the table header row to the top of the scroll container so column titles remain visible while users scroll vertically through long row lists. The header gets a subtle background and shadow to separate it from the scrolling body.",
+  "design_language": "Enterprise SaaS data grid with a sticky header — header row pinned to top of scroll container, subtle bg-background fill and shadow to lift it above the scrolling body. Body rows scroll beneath.",
+  "aesthetic": "Linear/Notion-style admin grid — sticky header.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBase: <table> with sticky-mode classes",
+    "DataGridTableHead: header with sticky positioning",
+    "DataGridTableHeadRowCell: header cells with bg-background and shadow",
+    "DataGridTableBody / Row / Cell: chrome slots"
+  ],
+  "key_features": [
+    "Header pinned to top of scroll container via sticky positioning",
+    "Subtle background and shadow on header for visual separation",
+    "tableLayout.headerSticky boolean toggles the behavior",
+    "All TanStack features remain available",
+    "Combines with sortable/filterable headers"
+  ],
+  "interactions": [
+    "Scroll body rows beneath the pinned header",
+    "Header remains visible and interactive during scroll",
+    "Click header to sort",
+    "Open filter popover to filter values"
+  ],
+  "when_to_use": [
+    "Long admin tables where users need column context while scrolling",
+    "Audit log tables with hundreds of rows",
+    "Any grid where the column count or names might be ambiguous without context",
+    "Reports with frozen top header for export-ready views"
+  ],
+  "when_not_to_use": [
+    "Short tables that fit in the viewport without scrolling",
+    "Tables inside already-scrollable parent containers (nesting sticky can be unpredictable)"
+  ],
+  "accessibility_notes": "Sticky header is purely visual; screen-reader behavior is unchanged. Verify that the sticky header doesn't overlap interactive body content when the user tabs through. The header background should provide sufficient contrast against body rows.",
+  "customization_guide": "Toggle via tableLayout.headerSticky. Override the header background via tableClassNames.headerSticky. Combine with headerBorder or headerBackground for different visual treatments of the sticky header.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "sticky-header", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting", "scroll"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/dense-table", "sean0205/data-grid-table/pinnable-columns-table"]
+}

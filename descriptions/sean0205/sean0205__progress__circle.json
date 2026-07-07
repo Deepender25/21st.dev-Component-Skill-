@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/progress/circle",
+  "name": "progress",
+  "slug": "progress",
+  "author": "sean0205",
+  "source_path": "components/sean0205/progress/circle.tsx",
+  "url": "https://21st.dev/@reui/components/progress/circle",
+  "preview_url": "https://cdn.21st.dev/sean0205/progress/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same progress trio source as progress.tsx (Progress, ProgressCircle, ProgressRadial), packaged as a demo focused on the ProgressCircle variant. ProgressCircle renders an SVG with two concentric <circle> elements — a text-secondary track and a text-primary indicator that uses strokeDasharray/strokeDashoffset to fill from 0% to value%. The SVG is rotated -90deg so the fill starts at the top. The component accepts size (default 48), strokeWidth (default 4), value, and an optional children slot rendered in the center for percentage labels or icons.",
+  "design_language": "Radix + Tailwind progress circle — rounded line-cap strokes, transition-all duration-300 ease-in-out on the indicator offset, currentColor-driven track/indicator so text-* classes recolor the whole ring. The container is inline-flex centered with the SVG absolutely positioned behind any children.",
+  "aesthetic": "Enterprise SaaS circular progress — KPI ring.",
+  "components_breakdown": [
+    "Progress: linear bar variant (also exported)",
+    "ProgressCircle: full-circle SVG with two <circle> elements and a content slot in the center",
+    "ProgressRadial: semicircular SVG arc variant (also exported)"
+  ],
+  "key_features": [
+    "Full-circle SVG progress with strokeDasharray/strokeDashoffset animation",
+    "Rotated -90deg so fill starts at the top",
+    "Configurable size and strokeWidth",
+    "Optional center content slot (children) for percentage label or icon",
+    "currentColor-driven track and indicator for easy theming",
+    "transition-all duration-300 ease-in-out on value changes"
+  ],
+  "interactions": [
+    "Value prop change animates the indicator offset smoothly over 300ms",
+    "Children render in the center"
+  ],
+  "when_to_use": [
+    "Compact dashboard KPI rings with a percentage label in the center",
+    "Battery/storage capacity indicators on mobile",
+    "Onboarding completion rings",
+    "Goal/OKR progress visualizations"
+  ],
+  "when_not_to_use": [
+    "Linear progress for full-width upload bars (use Progress instead)",
+    "Indeterminate loading (use Spinner)",
+    "Multi-segment progress (use stacked radial bars)"
+  ],
+  "accessibility_notes": "The SVG-based Circle variant is decorative by default — add role='progressbar' and aria-valuenow/min/max manually for screen-reader support. Ensure the inner content (percentage label) has sufficient color contrast against the track.",
+  "customization_guide": "Drive the indicator with the value prop (0–100). Override track color via trackClassName and indicator color via indicatorClassName (both use currentColor, so set text-primary / text-success etc. to recolor). Adjust size and strokeWidth numerically. Pass any ReactNode as children to render in the center.",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 224,
+  "tags": ["progress", "circular-progress", "ring", "radix-ui", "shadcn", "svg", "design-system", "tailwind", "indicator", "feedback", "animation", "kpi"],
+  "similar_components": ["sean0205/progress", "sean0205/progress/radial", "sean0205/progress-1/circle", "sean0205/progress/spinner"]
+}

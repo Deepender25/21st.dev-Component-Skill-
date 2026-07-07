@@ -1,0 +1,59 @@
+{
+  "uid": "sean0205/components/sean0205/input/disable",
+  "name": "input",
+  "slug": "input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/input/disable.tsx",
+  "url": "https://21st.dev/@reui/components/input/disable",
+  "preview_url": "https://cdn.21st.dev/sean0205/input/default/preview.1751535692156.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-03T09:41:59.067106",
+  "original_prompt": "Displays a form input field, input groups, number input spinners, date input, date time input, time inputs, etc.",
+  "what_it_does": "Variant page for the disable flavor of the sean0205 input system. The source file mirrors the canonical input.tsx, exporting Input, InputAddon, InputGroup, and InputWrapper with the same size variants. This variant showcases the disabled state styling baked into inputVariants: disabled:cursor-not-allowed disabled:opacity-60.",
+  "design_language": "Same shadcn token system as the parent. Disabled inputs fade to opacity-60 with cursor-not-allowed, while readonly inputs get bg-muted/80 with cursor-not-allowed.",
+  "aesthetic": "Disabled input state demo for shadcn-style forms.",
+  "components_breakdown": [
+    "Input — styled <input> with disabled:opacity-60 and disabled:cursor-not-allowed",
+    "InputAddon / InputGroup / InputWrapper — supporting primitives",
+    "inputVariants / inputAddonVariants / inputGroupVariants / inputWrapperVariants — cva exports"
+  ],
+  "key_features": [
+    "Disabled state fades input to opacity-60 with not-allowed cursor",
+    "Readonly state uses bg-muted/80 with not-allowed cursor",
+    "Three coordinated sizes (sm/md/lg)",
+    "Same group-join rules as the parent"
+  ],
+  "interactions": [
+    "Disabled inputs are non-interactive and dimmed",
+    "Focus ring suppressed on disabled inputs (browser-native)"
+  ],
+  "when_to_use": [
+    "Forms with conditionally-disabled fields (e.g. until a checkbox is checked)",
+    "Read-only views of editable data",
+    "Demoing the disabled/readonly visual states"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical input.tsx)",
+    "Always-enabled inputs (no need for this variant's framing)"
+  ],
+  "accessibility_notes": "Native disabled attribute on <input> is respected; screen readers announce the field as unavailable. Readonly is also native.",
+  "customization_guide": "Pass disabled or readOnly on <Input> to trigger the corresponding styles. Same props and sizes as the parent.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 155,
+  "tags": ["input", "disabled", "form", "shadcn", "tailwind", "ui-primitive", "cva", "state", "variant", "demo"],
+  "similar_components": ["sean0205/input", "sean0205/input/readonly", "sean0205/input/size"]
+}

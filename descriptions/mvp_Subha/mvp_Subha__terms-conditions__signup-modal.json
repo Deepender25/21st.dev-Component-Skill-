@@ -1,0 +1,56 @@
+{
+  "uid": "mvp_Subha/components/mvp_Subha/terms-conditions/signup-modal",
+  "name": "terms-conditions",
+  "slug": "terms-conditions",
+  "author": "mvp_Subha",
+  "source_path": "components/mvp_Subha/terms-conditions/signup-modal.tsx",
+  "url": "https://21st.dev/@mvp_Subha/components/terms-conditions",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the same TocDialog component as terms-conditions.tsx (shadcn Dialog with 'Terms & Conditions' trigger, 8 T&C sections, scroll-progress gate at 99% to enable 'I agree'). The 'signup-modal' variant name suggests intended customization for signup flows; the base code is the T&C dialog and is well-suited as the T&C acceptance step of a signup flow.",
+  "design_language": "Clean shadcn Dialog — identical to terms-conditions.tsx. The 'signup-modal' name fits naturally as the T&C acceptance step in a signup flow.",
+  "aesthetic": "Compliance dialog for signup flows.",
+  "components_breakdown": [
+    "TocDialog — default export (same as terms-conditions.tsx)",
+    "DialogTrigger, DialogContent, DialogHeader, DialogFooter — shadcn primitives",
+    "handleScroll — 99% scroll gate",
+    "8 T&C sections with strong headings"
+  ],
+  "key_features": [
+    "Same T&C dialog as terms-conditions.tsx",
+    "shadcn Dialog primitives",
+    "Scroll-progress gate at 99% (perfect for signup T&C acceptance)",
+    "DialogClose for Cancel and I agree"
+  ],
+  "interactions": [
+    "Click trigger: opens dialog",
+    "Scroll to 99%: enables 'I agree'",
+    "Click Cancel/I agree: closes dialog"
+  ],
+  "when_to_use": [
+    "Signup flows requiring T&C acceptance",
+    "Same use cases as the base terms-conditions dialog"
+  ],
+  "when_not_to_use": [
+    "Apps already using the base terms-conditions (this is identical code)"
+  ],
+  "accessibility_notes": "Same as terms-conditions.tsx — shadcn Dialog provides focus trapping and ARIA wiring.",
+  "customization_guide": "Wire the 'I agree' DialogClose to set a parent state (e.g. setHasAcceptedTos(true)) to gate the signup form's submit button.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": ["dialog", "modal", "shadcn", "terms", "signup", "auth", "compliance"],
+  "similar_components": ["mvp_Subha/terms-conditions", "mvp_Subha/terms-conditions/delete-project-dialog", "mvp_Subha/terms-conditions/signin-modal"]
+}

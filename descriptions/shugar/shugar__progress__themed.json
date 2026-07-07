@@ -1,0 +1,61 @@
+{
+  "uid": "shugar/components/shugar/progress/themed",
+  "name": "progress",
+  "slug": "progress",
+  "author": "shugar",
+  "source_path": "components/shugar/progress/themed.tsx",
+  "url": "https://21st.dev/@shugar/components/progress/themed",
+  "preview_url": "https://cdn.21st.dev/shugar/progress/default/preview.1751618999928.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 36,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-04T08:50:10.46915",
+  "original_prompt": "Display progress relative to a limit or related to a task.",
+  "what_it_does": "Source file for the Progress component shown in the 'themed' example, where the type prop is used to pick a semantic color preset (default/success/warning/error/secondary). Same native <progress> implementation as the base Progress — flat bar, rounded fill, value/max driven — but the example focuses on showing the same value rendered with different semantic colors.",
+  "design_language": "Geist Swiss minimalism — flat 2.5px bars, monochrome gray track, solid fill colored by semantic type. The themed variant highlights how the same bar swaps between default black, success blue, warning amber, error red, and secondary gray via a single prop.",
+  "aesthetic": "developer-tool progress indicator, semantic-color SaaS UI",
+  "components_breakdown": [
+    "Progress — main export taking value/max/colors/type and rendering a styled native <progress>",
+    "getColor — helper that returns either a threshold-based custom color or a semantic preset color"
+  ],
+  "key_features": [
+    "Five semantic type presets: default, success, warning, error, secondary",
+    "Native <progress> element for accessibility",
+    "Cross-browser rounded styling via WebKit and Firefox pseudo-elements",
+    "Smooth CSS transitions on the fill",
+    "Supports both type-driven theming and custom threshold colors"
+  ],
+  "interactions": [
+    "Value changes animate the filled portion via CSS transitions",
+    "Purely presentational"
+  ],
+  "when_to_use": [
+    "Status-aware progress (e.g. success green when 100%, warning amber mid-way)",
+    "Task completion meters with semantic feedback",
+    "Build pipelines that need to communicate success/error states visually",
+    "Branded color theming across a product surface"
+  ],
+  "when_not_to_use": [
+    "Indeterminate loading states",
+    "Circular or radial progress",
+    "Situations where color is the only signal (color-blindness concerns) — pair with text labels"
+  ],
+  "accessibility_notes": "Native <progress> exposes value/max to screen readers; semantic color is decorative and not the only signal.",
+  "customization_guide": "Switch the type prop between default/success/warning/error/secondary to retheme, or pass a custom colors threshold map for fine-grained recoloring. Adjust Tailwind classes on the className to change bar geometry.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 46,
+  "tags": ["progress", "progress-bar", "indicators", "minimalist", "tailwind", "design-system", "semantic-colors", "feedback", "saas", "vercel", "ui", "themed"],
+  "similar_components": ["shugar/progress/dynamic-colors", "shugar/progress/custom-max", "shugar/gauge-1"]
+}

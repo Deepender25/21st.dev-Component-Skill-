@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/choicebox-1/custom-content",
+  "name": "choicebox-1",
+  "slug": "choicebox-1",
+  "author": "shugar",
+  "source_path": "components/shugar/choicebox-1/custom-content.tsx",
+  "url": "https://21st.dev/@shugar/components/choicebox-1/custom-content",
+  "preview_url": "https://cdn.21st.dev/shugar/choicebox-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 78,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A choicebox component for selecting one or more options from a list of titled, described cards.",
+  "what_it_does": "Same Choicebox component as the default, demonstrated with the `children` prop on an Item. When an Item with custom children is selected, the children render in a separate panel below the item body, separated by a top border (border-blue-600 when selected, border-gray-400 otherwise). Useful for revealing a follow-up form or detail panel per selected option.",
+  "design_language": "Vercel/Geist choice card with expandable content — same flat card aesthetic, but the selected item grows vertically to reveal the nested children panel. The separator border color matches the selected-state blue-600.",
+  "aesthetic": "SaaS choice card with conditional nested content, Vercel Geist style.",
+  "components_breakdown": [
+    "ChoiceboxGroup — exported parent component, custom-content variant demo",
+    "ChoiceboxGroup.Item — child item with `children` rendered when selected"
+  ],
+  "key_features": [
+    "Item `children` prop renders only when the item is selected",
+    "Nested content separated by a top border (blue-600 when selected)",
+    "Useful for inline follow-up forms (text input, sub-options) per selected choice",
+    "All other features (radio/checkbox, disabled, direction) still apply"
+  ],
+  "interactions": [
+    "Click an item to select and reveal nested children",
+    "Click again (in multi-select mode) to deselect and hide children",
+    "Nested children are interactive (forms, inputs, etc.)"
+  ],
+  "when_to_use": [
+    "Plan selectors where choosing 'Custom' reveals a slider or input",
+    "Onboarding flows where one option needs additional configuration",
+    "Settings forms with conditional sub-options per main choice"
+  ],
+  "when_not_to_use": [
+    "When the nested content is large — use a separate page or modal instead",
+    "Apps that want children always visible (the component only renders them when selected)"
+  ],
+  "accessibility_notes": "The nested children appear/disappear based on selection; ensure focus is managed appropriately (e.g., move focus into the revealed content for keyboard users). The component does not do this automatically.",
+  "customization_guide": "Pass any JSX as `children` on a ChoiceboxGroup.Item. The content will render below the title/description row with a top border separator.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 170,
+  "tags": [
+    "choicebox",
+    "radio-card",
+    "custom-content",
+    "nested-children",
+    "conditional-content",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/choicebox-1",
+    "shugar/choicebox-1/multi-select",
+    "shadcn/radio-group"
+  ]
+}

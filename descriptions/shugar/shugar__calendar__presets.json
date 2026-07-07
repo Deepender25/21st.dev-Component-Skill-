@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/calendar/presets",
+  "name": "calendar",
+  "slug": "calendar",
+  "author": "shugar",
+  "source_path": "components/shugar/calendar/presets.tsx",
+  "url": "https://21st.dev/@shugar/components/calendar/presets",
+  "preview_url": "https://cdn.21st.dev/shugar/calendar/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 217,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A calendar component for selecting date ranges.",
+  "what_it_does": "Same Calendar component as the default, demonstrated with the `presets` prop populated. The presets map contains named date ranges (each with text, start, end) that render as a panel of clickable chips alongside the calendar, letting users jump to common ranges like 'Last 7 days', 'This month', or 'Year to date'.",
+  "design_language": "Vercel/Geist calendar with a presets side panel — chips use a monospace font-mono text-[13px] on an accents-2 background, distinguishing them from the sans-serif calendar UI. The presets panel sits beside (horizontal) or below (stacked) the calendar depending on layout props.",
+  "aesthetic": "SaaS analytics date-range picker with quick-pick presets, Vercel Geist style.",
+  "components_breakdown": [
+    "Calendar — exported range-picker component, presets variant demo",
+    "Preset panel — chips rendered from the `presets` prop map"
+  ],
+  "key_features": [
+    "Accepts a `presets` map of named date ranges",
+    "Renders two chip groups: relative times (e.g., '2 days') and fixed times (e.g., 'Jan – Feb')",
+    "Clicking a chip calls onClick with the preset's {text, start, end}",
+    "presetIndex lets you control which preset is highlighted as active"
+  ],
+  "interactions": [
+    "Click a preset chip to apply the named range",
+    "Calendar grid still supports manual range selection alongside presets"
+  ],
+  "when_to_use": [
+    "Analytics dashboards where users frequently pick 'Last 7 days', 'This month', etc.",
+    "Reports that should expose common time windows as one-click shortcuts",
+    "Booking flows with predefined seasons or quarters"
+  ],
+  "when_not_to_use": [
+    "Apps that only need free-form date selection — presets add visual noise",
+    "Mobile UIs where horizontal space is tight (use compact instead)"
+  ],
+  "accessibility_notes": "Preset chips are <button> elements so they are keyboard-accessible, but they lack an aria-pressed state to indicate which is active.",
+  "customization_guide": "Pass a `presets` object whose keys are arbitrary and values are {text, start, end}. The two-group split (relative vs fixed) is internal — fork the render if you want a single list.",
+  "dependencies": {
+    "runtime": ["date-fns", "date-fns-tz", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 881,
+  "tags": [
+    "calendar",
+    "date-range-picker",
+    "presets",
+    "quick-pick",
+    "popover",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "dashboard",
+    "analytics",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/calendar",
+    "shugar/calendar/presets-with-default-value",
+    "shugar/calendar/stacked"
+  ]
+}

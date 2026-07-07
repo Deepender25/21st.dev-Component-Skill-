@@ -1,0 +1,69 @@
+{
+  "uid": "sean0205/components/sean0205/alert-1/outline",
+  "name": "alert-1",
+  "slug": "alert-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/alert-1/outline.tsx",
+  "url": "https://21st.dev/@reui/components/alert-1/outline",
+  "preview_url": "https://cdn.21st.dev/sean0205/alert-1/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 215,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": "Displays a callout for user attention, such as a success message, warning, or error.",
+  "what_it_does": "The alert-1 cva callout packaged to demonstrate the outline appearance: a background-less alert with a hairline border-border and semantic foreground color (text-primary, text-destructive, text-success, etc.). Icon and text both adopt the semantic color while the container stays transparent. Includes AlertTitle, AlertIcon, AlertDescription, AlertContent, AlertToolbar subcomponents and an optional dismiss X button.",
+  "design_language": "Hairline Swiss-style outline alert — border-only chrome on a transparent background, with the entire semantic meaning carried by the foreground color. Built on shadcn primitives and class-variance-authority, themed via CSS custom properties.",
+  "aesthetic": "Minimal editorial SaaS — quiet, border-only, color-coded.",
+  "components_breakdown": [
+    "Alert: root role='alert' container with optional dismiss button",
+    "AlertTitle: tracking-tight grow slot",
+    "AlertIcon: shrink-0 icon wrapper",
+    "AlertDescription: text-sm paragraph slot",
+    "AlertContent: stacked layout wrapper",
+    "AlertToolbar: actions slot",
+    "alertVariants: cva config with outline appearance entries for every variant"
+  ],
+  "key_features": [
+    "Outline appearance with hairline border and semantic foreground color",
+    "Transparent background works on any surface without contrast issues",
+    "Seven semantic variants across solid/outline/light/stroke",
+    "Three sizes with proportional icon and close-button sizing",
+    "Optional dismiss button with hover opacity transition",
+    "Full dark-mode support"
+  ],
+  "interactions": [
+    "Click dismiss button triggers onClose callback",
+    "Hover on close button fades opacity 60% → 100%",
+    "Icon color responds to variant+appearance compound rules"
+  ],
+  "when_to_use": [
+    "Subtle inline alerts inside content-heavy layouts",
+    "Documentation callouts where solid fills would be too loud",
+    "Status indicators on busy dashboards",
+    "Print-friendly alerts that need hairline-only chrome",
+    "Settings pages where multiple alerts stack"
+  ],
+  "when_not_to_use": [
+    "Critical alerts that need to grab attention (use solid destructive)",
+    "Dark surfaces with low contrast against the border color",
+    "Marketing hero sections where you want richer visual weight"
+  ],
+  "accessibility_notes": "Root sets role='alert' for screen-reader announcement; dismiss button has aria-label='Dismiss'. Outline appearance relies on foreground color contrast against the parent background, so always verify the variant color meets WCAG AA on the intended surface.",
+  "customization_guide": "The outline appearance is defined as a compound variant entry per semantic variant in the cva config — swap the foreground color tokens there. Override per instance via className through cn(). For a stroke-only text effect, the stroke appearance variant uses text-foreground only.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 264,
+  "tags": ["alert", "callout", "banner", "outline", "shadcn", "cva", "notification", "feedback", "design-system", "minimal", "hairline", "dark-mode"],
+  "similar_components": ["sean0205/alert-1/light", "sean0205/alert-1/mono", "sean0205/sonner"]
+}

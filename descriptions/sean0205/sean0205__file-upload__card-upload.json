@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/file-upload/card-upload",
+  "name": "file-upload",
+  "slug": "file-upload",
+  "author": "sean0205",
+  "source_path": "components/sean0205/file-upload/card-upload.tsx",
+  "url": "https://21st.dev/@reui/components/file-upload/card-upload",
+  "preview_url": "https://cdn.21st.dev/sean0205/file-upload/default/preview.1753469683048.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant page for the card-upload flavor of the sean0205 file-upload hook. The source file is identical to the canonical useFileUpload hook, exposing drag-and-drop, validation, preview, and lifecycle APIs. Intended to back a card-shaped dropzone with title, description, and file list inside a bordered container.",
+  "design_language": "Headless logic; the consuming card UI typically uses rounded-lg borders, soft shadow, an icon, and a stacked file list. The hook provides state.isDragging to drive hover styling.",
+  "aesthetic": "Bordered card dropzone UX built on the file-upload hook.",
+  "components_breakdown": [
+    "useFileUpload — main hook returning [state, actions]",
+    "FileMetadata / FileWithPreview — file type wrappers",
+    "FileUploadOptions / FileUploadState / FileUploadActions — types",
+    "formatBytes — byte-to-human-readable helper"
+  ],
+  "key_features": [
+    "Same drag-and-drop and validation logic as parent hook",
+    "Suitable for large card-style dropzones",
+    "Multiple file mode with maxFiles cap",
+    "Memory-safe object URL revocation"
+  ],
+  "interactions": [
+    "Drag files over the card to highlight it via isDragging",
+    "Click the card to open the native file picker",
+    "Each file row can be removed via removeFile(id)"
+  ],
+  "when_to_use": [
+    "Document upload forms with a prominent dropzone",
+    "Onboarding flows needing a large file attachment area",
+    "Admin panels accepting batch uploads"
+  ],
+  "when_not_to_use": [
+    "Inline compact pickers (use compact-upload)",
+    "Avatar uploads (use avatar-upload)"
+  ],
+  "accessibility_notes": "Headless; a11y depends on the wrapper. The card should be a button or have a labelled button inside it.",
+  "customization_guide": "Configure multiple: true and maxFiles for batch uploads. Use state.isDragging to toggle a highlight class on the card container.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 387,
+  "tags": ["file-upload", "card", "drag-and-drop", "hook", "headless", "form", "react", "ui-primitive", "input"],
+  "similar_components": ["sean0205/file-upload", "sean0205/file-upload/compact-upload", "sean0205/file-upload/gallery-upload"]
+}

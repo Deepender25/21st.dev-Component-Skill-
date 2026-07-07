@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/disabled-dates",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/disabled-dates.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/disabled-dates",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended for scenarios with disabled dates — a styled wrapper around react-day-picker's DayPicker. The default classNames explicitly handle the `data-disabled` state with line-through text, reduced opacity, and `pointer-events-none` so unavailable days are visually and interactively blocked. The shipped source is the generic Calendar; the listing preview shows it configured with a `disabled` matcher.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. Disabled days are rendered with line-through and 30% opacity foreground, clearly communicating unavailability while remaining legible.",
+  "aesthetic": "Quiet, professional SaaS date picker with explicit unavailable-state styling.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — disabled dates are visually struck-through and non-interactive",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Outside days shown by default, week number column supported",
+    "Today indicator dot adapts color for selected/disabled states"
+  ],
+  "interactions": [
+    "Disabled day cells show line-through and ignore pointer events",
+    "Hover a day cell to lift background to accent colour (only for non-disabled cells)",
+    "Click previous/next chevron buttons to navigate months",
+    "Keyboard navigation skips disabled cells (delegated to DayPicker)"
+  ],
+  "when_to_use": [
+    "Booking systems that need to grey out unavailable dates",
+    "Scheduling forms where past dates should be unselectable",
+    "Filter panels that need to disable weekends or holidays"
+  ],
+  "when_not_to_use": [
+    "Free-form date entry where any date is valid",
+    "Inline date input where a text field is faster",
+    "Mobile-only contexts where a native date picker is more ergonomic"
+  ],
+  "accessibility_notes": "Built on react-day-picker which marks disabled days with appropriate ARIA and skips them during keyboard navigation; chevron icons are marked aria-hidden.",
+  "customization_guide": "Pass `classNames` to override individual slots — they are merged via cn(). Use DayPicker's `disabled` prop (matcher, date array, or function) to mark dates unavailable. Override the line-through style by replacing the `day_button` classNames entry.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-picker", "react-day-picker", "shadcn", "radix", "tailwind", "form-input", "disabled-state", "saas", "minimal"],
+  "similar_components": ["originui/calendar", "originui/calendar/date-picker", "originui/calendar/range-calendar", "shadcn/calendar"]
+}

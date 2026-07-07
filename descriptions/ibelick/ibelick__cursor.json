@@ -1,0 +1,62 @@
+{
+  "uid": "ibelick/components/ibelick/cursor",
+  "name": "Cursor",
+  "slug": "cursor",
+  "author": "ibelick",
+  "source_path": "components/ibelick/cursor.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/cursor",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Custom cursor component that hides the native cursor (or just attaches to a parent element) and renders a fixed-position motion.div that follows the mouse via spring-smoothed x/y motion values. Visibility is toggled on mouseenter/leave when attachToParent is set; otherwise the cursor is always visible. Children render inside the cursor with their own initial/animate/exit variants.",
+  "design_language": "Headless motion primitive — pointer-events-none fixed z-50 motion.div positioned at the cursor with translateX/Y -50% centering. Default spring is { duration: 0 } (instant); pass springConfig for trailing/smoothing. The cursor visual itself is entirely consumer-supplied via children.",
+  "aesthetic": "Custom cursor utility, content-agnostic.",
+  "components_breakdown": [
+    "Cursor: fixed-position motion.div that follows the mouse and renders children with AnimatePresence-driven visibility"
+  ],
+  "key_features": [
+    "Tracks document mousemove via spring-smoothed motion values",
+    "Hides native cursor (or just parent cursor when attachToParent)",
+    "attachToParent mode: only visible on parent hover",
+    "Configurable springConfig (default instant)",
+    "Custom initial/animate/exit Variants and Transition for children",
+    "onPositionChange callback for x/y tracking",
+    "AnimatePresence for smooth visibility transitions"
+  ],
+  "interactions": [
+    "Mouse move: cursor follows",
+    "Mouse enter/leave parent (when attachToParent): cursor shows/hides"
+  ],
+  "when_to_use": [
+    "Branded cursors on portfolio or agency sites",
+    "Custom cursor experiences for interactive showcases",
+    "Hover-state cursor changes (e.g. magnetic buttons)",
+    "Anywhere the native cursor feels too generic"
+  ],
+  "when_not_to_use": [
+    "Touch-only interfaces — needs mousemove",
+    "Accessibility-strict contexts — custom cursors can harm usability",
+    "Apps where users expect the native cursor for text inputs and links"
+  ],
+  "accessibility_notes": "Custom cursors can harm accessibility — text inputs, links, and form fields may become hard to use. Always test with keyboard navigation, ensure interactive elements have visible focus styles, and provide a way to disable for users who prefer the native cursor.",
+  "customization_guide": "Pass any children as the cursor visual. Use springConfig for trailing motion. Set attachToParent to scope the custom cursor to a specific element. Provide variants/transition for entrance/exit motion.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 131,
+  "tags": ["cursor", "custom-cursor", "mouse-tracking", "framer-motion", "motion-primitive", "spring", "tailwind", "interactive", "portfolio", "hover-animation"],
+  "similar_components": ["ibelick/magnetic", "ibelick/spotlight", "ibelick/dock"]
+}

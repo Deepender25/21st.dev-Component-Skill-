@@ -1,0 +1,68 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/with-icons",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/with-icons.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/with-icons",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The with-icons variant of the hero_ui DateField, demonstrating the `Prefix` and `Suffix` adornment slots. The bundled `CalendarIcon`, `ChevronDownIcon`, and `CircleQuestionIcon` SVGs are designed to be slotted into Prefix/Suffix; the input-group CSS automatically adjusts inner padding to accommodate them. The date input itself is the standard per-segment spinbutton with arrow-key and digit-buffer entry.",
+  "design_language": "Dark-mode-first design system using injected CSS with `data-slot` selectors. Prefix/Suffix are non-interactive (`pointer-events: none`) flex items colored in `--field-placeholder`, with the input-group automatically trimming the inner input's padding via `:has([data-slot=\"date-input-group-prefix\"])` selectors. Icons are 16x16 stroke-based inline SVGs.",
+  "aesthetic": "Modern SaaS dark UI with calendar and help affordances inside the input.",
+  "components_breakdown": [
+    "DateField.Prefix — left adornment slot, non-interactive",
+    "DateField.Suffix — right adornment slot, non-interactive",
+    "CalendarIcon — bundled 16x16 calendar stroke SVG",
+    "ChevronDownIcon — bundled 16x16 chevron stroke SVG",
+    "CircleQuestionIcon — bundled 16x16 question-mark-in-circle SVG",
+    "DateField.Group / Input / Segment — input shell and per-segment spinbuttons",
+    "Tooltip — bundled primitive that pairs naturally with the question icon as a help affordance",
+    "Label / Description / FieldError — text slots"
+  ],
+  "key_features": [
+    "Prefix/Suffix adornment slots with automatic inner-padding adjustment via `:has` selectors",
+    "Three bundled inline SVG icons (calendar, chevron, question)",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Bundled Tooltip primitive for help affordances",
+    "Controlled and uncontrolled modes",
+    "Light and dark theme tokens"
+  ],
+  "interactions": [
+    "Type digits into the focused segment; auto-advances when buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right move between segments",
+    "Backspace/Delete clear the value",
+    "Prefix/Suffix are `pointer-events: none`, so clicks pass through to the input"
+  ],
+  "when_to_use": [
+    "Forms where a calendar affordance hints the field can also open a date picker",
+    "Settings pages where a help icon next to the date input explains format or constraints",
+    "Booking flows where the chevron icon suggests an attached dropdown"
+  ],
+  "when_not_to_use": [
+    "Tables or dense rows where the extra horizontal space taken by adornments hurts density",
+    "Fields where icons would be purely decorative — they add visual noise without function"
+  ],
+  "accessibility_notes": "Icons are `aria-hidden=\"true\"` since they're decorative; if an icon conveys meaning (e.g., a help button), wrap it in the bundled `Tooltip.Trigger` button so it's keyboard-accessible. Prefix/Suffix are non-interactive and rely on the input group's own focus state.",
+  "customization_guide": "Swap the bundled icons for your own by passing any SVG/element as Prefix/Suffix children. To retheme, override the `--field-placeholder` color token. The `:has` selectors that adjust inner padding require modern browsers; older browsers will need explicit padding overrides.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "with-icons", "prefix-suffix", "adornments", "design-system", "heroui", "dark-mode", "form-input", "spinbutton"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__variants"]
+}

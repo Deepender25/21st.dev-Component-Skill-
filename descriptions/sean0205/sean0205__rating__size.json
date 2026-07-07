@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/rating/size",
+  "name": "rating",
+  "slug": "rating",
+  "author": "sean0205",
+  "source_path": "components/sean0205/rating/size.tsx",
+  "url": "https://21st.dev/@reui/components/rating/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/rating/default/preview.1757402950989.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-09-09T07:29:31.104624",
+  "original_prompt": "A customizable star rating component that supports read-only display and interactive input modes.",
+  "what_it_does": "Variant page for the size flavor of the sean0205 Rating component. The source file mirrors the canonical rating.tsx, exporting the same Rating component whose size prop ('sm' | 'md' | 'lg') drives three cva configurations — gap between stars (gap-2/2.5/3), star icon dimensions (w-4/5/6 h-4/5/6), and value text size (xs/sm/base).",
+  "design_language": "Same layered Lucide Star technique as the parent. Size variants are coordinated across container gap, star icon, and value text so all three scale together cleanly.",
+  "aesthetic": "Star rating demo showcasing sm/md/lg size variants.",
+  "components_breakdown": [
+    "Rating — main component with rating, maxRating, size, showValue, editable, onRatingChange",
+    "ratingVariants — cva controlling container gap per size",
+    "starVariants — cva controlling star icon size",
+    "valueVariants — cva controlling value text size"
+  ],
+  "key_features": [
+    "Three coordinated size variants (sm, md, lg)",
+    "Container gap, star icon, and value text all scale together",
+    "Partial star fill via overflow-hidden width percentage",
+    "Editable mode with hover preview"
+  ],
+  "interactions": [
+    "Hover a star in editable mode to preview",
+    "Click a star to commit via onRatingChange",
+    "Mouse leave resets the hover preview"
+  ],
+  "when_to_use": [
+    "Demonstrating the sm/md/lg size options",
+    "Compact UIs needing smaller stars",
+    "Hero sections needing larger stars"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical rating.tsx)",
+    "Custom sizes outside sm/md/lg (would require extending the cva)"
+  ],
+  "accessibility_notes": "Editable stars use <div> with onClick; not keyboard accessible. Wrap in buttons for a11y.",
+  "customization_guide": "Pass size='sm' | 'md' | 'lg' to scale the rating. Add new sizes by extending all three cva configs (ratingVariants, starVariants, valueVariants).",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 157,
+  "tags": ["rating", "stars", "size", "variants", "feedback", "shadcn", "tailwind", "ui-primitive", "lucide", "cva", "demo"],
+  "similar_components": ["sean0205/rating", "sean0205/rating/editable", "sean0205/rating/show-value"]
+}

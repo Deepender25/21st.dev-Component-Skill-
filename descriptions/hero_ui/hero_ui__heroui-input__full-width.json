@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-input/full-width",
+  "name": "heroui-input",
+  "slug": "heroui-input",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-input/full-width.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-input/full-width",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-input/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-input/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 Input — text field with label, description, variants, controlled/uncontrolled modes, and full-width support.",
+  "what_it_does": "Re-exports HeroUI v3's Input, Label, and Surface primitives in the full-width variant, where the input fills the width of its container. This is a thin client wrapper that imports HeroUI styles and re-exports the primitives for use in full-width input layouts.",
+  "design_language": "HeroUI v3 token-driven form-field styling with bordered/filled variants and consistent focus rings. The full-width behaviour is achieved via the isFullWidth prop or container CSS; visual treatment is otherwise identical to other Input variants.",
+  "aesthetic": "minimalist full-width form input",
+  "components_breakdown": [
+    "Input — HeroUI accessible text field primitive",
+    "Label — accessible field label element",
+    "Surface — HeroUI container primitive for tinted surfaces"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 Input, Label, and Surface primitives",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Full-width input behaviour via the framework's width prop"
+  ],
+  "interactions": [
+    "Input expands to fill its parent container",
+    "Standard text entry with focus ring and keyboard input"
+  ],
+  "when_to_use": [
+    "Search bars that span a hero or toolbar",
+    "Mobile-first forms where inputs should span the viewport",
+    "HeroUI v3 apps needing responsive full-width inputs"
+  ],
+  "when_not_to_use": [
+    "Forms where a fixed or column-constrained width is preferred",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI Input primitive. Ensure the label remains associated with the input regardless of width.",
+  "customization_guide": "The full-width flag and field props are set at the call site; theme tokens control visual treatment. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["input", "text-field", "full-width", "form", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-input", "hero_ui/heroui-search-field"]
+}

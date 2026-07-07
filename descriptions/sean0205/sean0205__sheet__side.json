@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/sheet/side",
+  "name": "sheet",
+  "slug": "sheet",
+  "author": "sean0205",
+  "source_path": "components/sean0205/sheet/side.tsx",
+  "url": "https://21st.dev/@reui/components/sheet/side",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the side variant of the sheet registry entry. The actual code is the full Radix Dialog-based Sheet component with four side variants (top/bottom/left/right). The side variant demonstrates positioning: top uses inset-x-0 top-0 with border-b and slide-in-from-top, bottom uses inset-x-0 bottom-0 with border-t and slide-in-from-bottom, left uses inset-y-0 start-0 h-full w-3/4 with border-e and slide-in-from-left, right uses inset-y-0 end-0 h-full w-3/4 with border-s and slide-in-from-right.",
+  "design_language": "Tailwind-driven shadcn-style sheet with directional slide animations and RTL-aware slide-out variants. Side sheets have max-w-sm on left/right at sm breakpoint.",
+  "aesthetic": "SaaS side-sheet with four placement options.",
+  "components_breakdown": [
+    "Sheet — Radix Dialog.Root wrapper",
+    "SheetContent — main panel with side variants (top/bottom/left/right)",
+    "SheetOverlay — bg-black/30 backdrop with 4px backdrop blur",
+    "SheetHeader / SheetBody / SheetFooter / SheetTitle / SheetDescription"
+  ],
+  "key_features": [
+    "Four side variants: top, bottom, left, right",
+    "Directional slide-in/slide-out animations per side",
+    "RTL-aware slide direction (rtl: variants invert left/right)",
+    "max-w-sm on left/right at sm breakpoint",
+    "Border side matches panel side (border-b for top, border-e for left, etc.)"
+  ],
+  "interactions": [
+    "Click trigger to open sheet on the configured side",
+    "Directional slide-in animation based on side variant",
+    "Esc or overlay click to dismiss"
+  ],
+  "when_to_use": [
+    "Right-side navigation drawers (default)",
+    "Top/bottom sheets for mobile alerts",
+    "Left-side filter panels",
+    "Inspect/edit panels on either side"
+  ],
+  "when_not_to_use": [
+    "Centered modals (use Dialog instead)",
+    "Mobile bottom-sheets with drag handle (use Drawer instead)"
+  ],
+  "accessibility_notes": "Uses Radix Dialog for full WAI-ARIA modal semantics regardless of side.",
+  "customization_guide": "Set the side prop on SheetContent (top/bottom/left/right). Width on left/right is w-3/4 with sm:max-w-sm; height on top/bottom is content-driven.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 148,
+  "tags": ["sheet", "drawer", "side-variant", "overlay", "radix", "slide-animation", "tailwind", "cva", "lucide", "rtl", "saas", "minimal"],
+  "similar_components": ["shadcn/sheet", "reui/sheet"]
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "shugar/components/shugar/modal/inset",
+  "name": "modal",
+  "slug": "modal",
+  "author": "shugar",
+  "source_path": "components/shugar/modal/inset.tsx",
+  "url": "https://21st.dev/@shugar/components/modal/inset",
+  "preview_url": "https://cdn.21st.dev/shugar/modal/default/preview.1752056473033.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 82,
+  "likes": 0,
+  "bookmarks": 11,
+  "created_at": "2025-07-09T10:21:27.72596",
+  "original_prompt": "Display popup content that requires attention or provides additional information.",
+  "what_it_does": "Same Modal component as the base entry; the variant preview showcases the Modal.Inset subcomponent — a full-bleed block inside Body with top and bottom hairline borders and an accents-1 background. It is used to highlight a callout, code block, or summary that should visually break out of the body padding.",
+  "design_language": "Geist/Vercel modal with a Vercel-docs-style inset callout: the Inset escapes the body's p-6 padding with negative margins, sits on accents-1 background, and is framed by border-t/border-b in accents-2 for a quiet but distinct section break.",
+  "aesthetic": "Documentation-style modal with a highlighted callout strip.",
+  "components_breakdown": [
+    "Modal.Inset — full-bleed inset region with -mx-6, p-6, border-t/border-b in accents-2 and bg-accents-1",
+    "Modal.Body — parent scrollable region that hosts the Inset",
+    "Modal.Modal — root container with all base behavior unchanged"
+  ],
+  "key_features": [
+    "Inset breaks out of body padding using negative horizontal margins",
+    "Top and bottom hairline borders in accents-2 for visual separation",
+    "accents-1 background to distinguish the inset from regular body content",
+    "All base Modal features (responsive Drawer, Escape, click-outside, sticky regions) still apply"
+  ],
+  "interactions": [
+    "Inset is purely visual — no built-in interactivity",
+    "Escape dismisses the modal",
+    "Backdrop click calls onClickOutside",
+    "Body still scrolls past the inset on overflow"
+  ],
+  "when_to_use": [
+    "Modals that need to highlight a code snippet, command, or quote inside the body",
+    "Confirmation dialogs that quote a destructive action's target (e.g. project name)",
+    "Detail modals where a key/value summary should stand apart from descriptive text"
+  ],
+  "when_not_to_use": [
+    "For primary modal content — Inset is a separator, not a hero block",
+    "When you need clickable actions inside the inset — it has no built-in action slot"
+  ],
+  "accessibility_notes": "Inset is a styled <div> with no semantic role; if you place a quote or code inside, add appropriate <blockquote> or <code> semantics for screen readers.",
+  "customization_guide": "Inset styling is a single className string — swap bg-accents-1/border-accents-2 tokens to retheme. The -mx-6 negative margin assumes the parent Body uses p-6; if you change Body padding you must update Inset to match.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["modal", "dialog", "overlay", "inset", "callout", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/modal", "shugar/note", "shugar/snippet-1"]
+}

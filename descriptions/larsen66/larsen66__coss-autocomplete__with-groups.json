@@ -1,0 +1,74 @@
+{
+  "uid": "larsen66/components/larsen66/coss-autocomplete/with-groups",
+  "name": "coss-autocomplete",
+  "slug": "coss-autocomplete",
+  "author": "larsen66",
+  "source_path": "components/larsen66/coss-autocomplete/with-groups.tsx",
+  "url": "https://21st.dev/@reapollo/components/coss-autocomplete/with-groups",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "The 'with-groups' variant file contains the same source as the base coss-autocomplete: a comprehensive Autocomplete primitive set built on `@base-ui/react/autocomplete`, `@base-ui/react/input` and `@base-ui/react/scroll-area`. Includes Autocomplete, AutocompleteInput (with start addon, trigger and clear), AutocompletePopup, AutocompleteItem, AutocompleteSeparator, AutocompleteGroup, AutocompleteGroupLabel, AutocompleteEmpty, AutocompleteRow, AutocompleteValue, AutocompleteList, AutocompleteClear, AutocompleteStatus, AutocompleteCollection, AutocompleteTrigger, plus local Input and ScrollArea. The 'with-groups' filename indicates the variant intended for usage with grouped list items.",
+  "design_language": "shadcn-inspired primitive set tuned for Base UI: rounded-lg borders, focus-visible ring, destructive-on-aria-invalid, shadow-xs/5, popover with rounded-lg border and shadow-lg/5. Heavy use of @container-aware classes and CSS variables.",
+  "aesthetic": "Base UI Autocomplete primitive set intended for grouped-item usage.",
+  "components_breakdown": [
+    "Autocomplete — re-export of Base UI's Autocomplete.Root",
+    "AutocompleteInput — Input with optional start addon, trigger and clear buttons",
+    "AutocompletePopup — positioned popover",
+    "AutocompleteItem — list item with highlighted/disabled states",
+    "AutocompleteSeparator — divider between groups",
+    "AutocompleteGroup — group container with mt-1.5 spacing when following another group",
+    "AutocompleteGroupLabel — px-2 py-1.5 muted-foreground group label",
+    "AutocompleteEmpty / AutocompleteRow / AutocompleteValue / AutocompleteList / AutocompleteClear / AutocompleteStatus / AutocompleteCollection / AutocompleteTrigger",
+    "Input — local Input primitive with size variants and nativeInput fallback",
+    "ScrollArea / ScrollBar — local scroll-area wrappers"
+  ],
+  "key_features": [
+    "Built on Base UI primitives (not Radix)",
+    "Optional start addon positioned absolutely",
+    "Optional trigger (ChevronsUpDown) and clear (X) buttons",
+    "Portal-based popup with side/align/sideOffset/alignOffset positioning",
+    "AutocompleteGroup + AutocompleteGroupLabel for grouped items with muted-foreground label",
+    "AutocompleteSeparator to divide groups",
+    "ScrollArea with mask-based fade and scrollbar gutter",
+    "Size variants (sm/default/lg) on Input",
+    "Dark mode aware"
+  ],
+  "interactions": [
+    "Type in the input to filter the list",
+    "Click the trigger to open the popup",
+    "Click the clear button to clear the input",
+    "Arrow-key navigation through items (Base UI)",
+    "Hover and click items to select"
+  ],
+  "when_to_use": [
+    "Combobox-style autocompletes that need grouped items (e.g. 'Recent' / 'All')",
+    "shadcn/Base UI projects wanting a polished autocomplete primitive",
+    "Forms needing searchable selects with categorized options"
+  ],
+  "when_not_to_use": [
+    "Apps using Radix UI instead of Base UI",
+    "Apps that don't want the heavy CSS-variable-based styling"
+  ],
+  "accessibility_notes": "Base UI Autocomplete provides full keyboard navigation, ARIA combobox semantics, and focus management. AutocompleteGroupLabel is rendered as a non-interactive label that screen readers announce when entering a group.",
+  "customization_guide": "Use AutocompleteGroup + AutocompleteGroupLabel + AutocompleteItem inside AutocompleteList to render grouped items. Use AutocompleteSeparator to add dividers between groups.",
+  "dependencies": {
+    "runtime": ["@base-ui/react", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 441,
+  "tags": ["autocomplete", "combobox", "base-ui", "shadcn", "grouped", "form", "primitive", "accessible", "popover", "input"],
+  "similar_components": ["larsen66/coss-autocomplete", "larsen66/coss-autocomplete/with-search-icon", "larsen66/coss-autocomplete/with-trigger-and-clear"]
+}

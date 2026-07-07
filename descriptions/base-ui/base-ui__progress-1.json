@@ -1,0 +1,74 @@
+{
+  "uid": "base-ui/components/base-ui/progress-1",
+  "name": "progress-1",
+  "slug": "progress-1",
+  "author": "base-ui",
+  "source_path": "components/base-ui/progress-1.tsx",
+  "url": "https://21st.dev/@base-ui/components/progress-1",
+  "preview_url": "https://cdn.21st.dev/larsen66/progress-1/default/preview.1753378497320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 21,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": "Here is Progress component",
+  "what_it_does": "Renders a labeled progress bar that simulates an ongoing export task, auto-incrementing its value every second until it reaches 100%. Uses Base UI's Progress primitives (Root, Label, Value, Track, Indicator) with a 500ms transition on the indicator so each tick animates smoothly. The label and current value sit on a grid above a thin gray track.",
+  "design_language": "Swiss-minimal flat with hairline 1px inset shadow on the track and a quiet monochrome palette (gray-200 track, gray-500 indicator). Typography uses small medium-weight gray-900 text. The whole thing is 192px wide and breathes with subtle 500ms eased transitions rather than bouncy motion.",
+  "aesthetic": "Editorial design-system demo, restrained and utility-first.",
+  "components_breakdown": [
+    "ExampleProgress (default export) — wraps Progress.Root with simulated interval state",
+    "Progress.Label — 'Export data' caption",
+    "Progress.Value — live numeric percentage display",
+    "Progress.Track + Progress.Indicator — the bar itself"
+  ],
+  "key_features": [
+    "Self-advancing demo with setInterval capped at 100",
+    "CSS transition on indicator width for smooth ticks",
+    "Composable Base UI subcomponents",
+    "Responsive grid layout for label/value alignment"
+  ],
+  "interactions": [
+    "Automatic value increment every 1000ms",
+    "Indicator width animates over 500ms on each change"
+  ],
+  "when_to_use": [
+    "Demonstrating a file export or upload progress in a design-system storybook",
+    "As a copy-paste starter for a controlled progress bar",
+    "Anywhere you need a slim, accessible progress affordance"
+  ],
+  "when_not_to_use": [
+    "Indeterminate loading (use a spinner instead)",
+    "Multi-step or multi-segment progress (needs composition)"
+  ],
+  "accessibility_notes": "Base UI's Progress primitive exposes proper ARIA progressbar roles; the Label is associated automatically. Value text is rendered for screen readers via Progress.Value.",
+  "customization_guide": "Swap the setInterval logic for a real progress prop, recolor via the indicator's bg-gray-500 class, and adjust width by changing the w-48 utility on the root. The transition duration is a single class string on the indicator.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 26,
+  "tags": [
+    "progress",
+    "bar",
+    "base-ui",
+    "minimal",
+    "demo",
+    "tailwind",
+    "monochrome",
+    "feedback",
+    "indeterminate-loading"
+  ],
+  "similar_components": [
+    "base-ui/progress-1__meter",
+    "21stdev/progress",
+    "shadcn/progress"
+  ]
+}

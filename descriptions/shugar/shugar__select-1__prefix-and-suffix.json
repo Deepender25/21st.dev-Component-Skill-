@@ -1,0 +1,59 @@
+{
+  "uid": "shugar/components/shugar/select-1/prefix-and-suffix",
+  "name": "select-1",
+  "slug": "select-1",
+  "author": "shugar",
+  "source_path": "components/shugar/select-1/prefix-and-suffix.tsx",
+  "url": "https://21st.dev/@shugar/components/select-1/prefix-and-suffix",
+  "preview_url": "https://cdn.21st.dev/shugar/select-1/default/preview.1751589081998.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 104,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-04T00:31:43.888722",
+  "original_prompt": "Display a dropdown list of items.",
+  "what_it_does": "Same Select component as the base entry, but the variant preview demonstrates the prefix and suffix icon slots. Pass any React node as prefix (rendered absolutely on the left) and suffix (right), which replaces the default chevron when provided. With a prefix, the component switches to symmetric horizontal padding so the icon doesn't overlap the text.",
+  "design_language": "Vercel/Geist flat minimalism with hairline gray-alpha borders and a 3px focus ring; icon slots sit absolutely and inherit fill colors that animate from gray-600 to gray-1000 on hover. Same Swiss-editorial restraint as the base Select.",
+  "aesthetic": "SaaS dashboard form control with adornments.",
+  "components_breakdown": [
+    "Select — root wrapper rendering label, select element, prefix/suffix slots and optional Error",
+    "ArrowBottom — inline chevron SVG used when no suffix is supplied",
+    "Option interface — {value, label} pair consumed by options prop"
+  ],
+  "key_features": [
+    "Prefix slot renders absolutely on the left and swaps the padding profile to symmetric",
+    "Suffix slot overrides the default chevron icon",
+    "Icon containers get scoped CSS so xsmall uses 12px icons, other sizes 16px",
+    "Four sizes and two variants (default/ghost) inherited from the base Select",
+    "Disabled and error states still apply on top of the adornments"
+  ],
+  "interactions": [
+    "Hover darkens icon fills",
+    "Focus triggers a 3px gray-alpha ring",
+    "Click opens the native dropdown",
+    "Disabled state mutes colors and shows not-allowed cursor"
+  ],
+  "when_to_use": [
+    "Language pickers (globe prefix) or currency pickers (symbol prefix)",
+    "Filters that benefit from a contextual trailing icon such as a settings gear",
+    "Any select where the default chevron should be replaced with a more meaningful action icon"
+  ],
+  "when_not_to_use": [
+    "When the suffix would be confused with a clickable button — these slots are pointer-events-none",
+    "When prefix/suffix content needs to participate in tab order — they are decorative only"
+  ],
+  "accessibility_notes": "Prefix and suffix slots are pointer-events-none decorations; the underlying <select> keeps its native keyboard behavior. Decorative icons should carry aria-hidden if swapped for non-pure-svg content.",
+  "customization_guide": "Pass any React node into prefix/suffix; size-aware icon scaling is handled by a scoped <style> block keyed off the size prop. To use a custom suffix on click, you would need to lift it out of the pointer-events-none wrapper since the slots are non-interactive.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 140,
+  "tags": ["select", "dropdown", "form-control", "prefix-suffix", "adornments", "geist", "vercel-style", "tailwind", "shadcn-pattern", "input"],
+  "similar_components": ["shugar/select-1", "shugar/combobox", "shugar/textarea"]
+}

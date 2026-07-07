@@ -1,0 +1,87 @@
+{
+  "uid": "originui/components/originui/accordion/w-sub-header-and-chevron",
+  "name": "Accordion",
+  "slug": "accordion",
+  "author": "originui",
+  "source_path": "components/originui/accordion/w-sub-header-and-chevron.tsx",
+  "url": "https://21st.dev/@originui/components/accordion/w-sub-header-and-chevron",
+  "preview_url": "https://cdn.21st.dev/user_originui/accordion/default/preview.1737991123511.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 893,
+  "likes": 10,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T19:23:18.079978",
+  "original_prompt": "Enchanced shadcn/ui accordion",
+  "what_it_does": "Exports Accordion, AccordionItem, AccordionTrigger, and AccordionContent as React.forwardRef wrappers around @radix-ui/react-accordion \u2014 intended for an accordion item with a header plus a secondary sub-header and a chevron indicator. Each item renders with a bottom border, the trigger shows a chevron that rotates 180\u00b0 when expanded, and content animates open/closed via data-state CSS keyframes. The primitive supports Radix's standard controlled/uncontrolled open-state props (type=\"single\" or \"multiple\").",
+  "design_language": "shadcn/ui styling built on Tailwind tokens: semibold trigger text with hover underline, hairline border-border separators, a 16px ChevronDownIcon at 60% opacity that rotates on open, and accordion-up/accordion-down keyframe animations on the content panel.",
+  "aesthetic": "Minimal SaaS settings / FAQ accordion \u2014 quiet, content-first, enterprise form tone.",
+  "components_breakdown": [
+    "Accordion \u2014 Radix Root, accepts type=\"single\"|\"multiple\" and collapsible props",
+    "AccordionItem \u2014 bordered vertical section (border-b border-border)",
+    "AccordionTrigger \u2014 flex header with hover underline and rotating chevron",
+    "AccordionContent \u2014 overflow-hidden panel animated via data-[state] keyframes"
+  ],
+  "key_features": [
+    "Open/close CSS keyframe animations driven by Radix data-state",
+    "Chevron rotation indicator (180\u00b0 on open)",
+    "Ref-forwarding components with proper displayName",
+    "Composable with shadcn/ui design tokens (--border, --background)",
+    "Inherits Radix keyboard, ARIA, and focus management"
+  ],
+  "interactions": [
+    "Click trigger toggles open/closed state",
+    "Hover applies underline on the trigger text",
+    "Chevron rotates 180\u00b0 when the item opens",
+    "Keyboard: Enter/Space toggles, Arrow keys navigate between items (via Radix)"
+  ],
+  "when_to_use": [
+    "FAQ and help-center sections",
+    "Settings panels with collapsible option groups",
+    "Filter sidebars that progressively disclose criteria",
+    "Long-form content that benefits from progressive disclosure"
+  ],
+  "when_not_to_use": [
+    "When all content must be permanently visible (use static sections)",
+    "Tab-like navigation where only one panel exists at a time (use Tabs)"
+  ],
+  "accessibility_notes": "Built on Radix primitives so keyboard support, ARIA roles (button, region, heading), and focus management are inherited. The chevron icon is marked aria-hidden so it is not double-announced.",
+  "customization_guide": "Pass a className to any subcomponent \u2014 cn() merges it with defaults. Swap ChevronDownIcon for PlusIcon / MinusIcon to switch the indicator (the variant filenames suggest demos that do this). The accordion-up/accordion-down keyframes must be defined in your Tailwind config for the slide animation to play.",
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-accordion",
+      "@radix-ui/react-icons"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 64,
+  "tags": [
+    "accordion",
+    "collapsible",
+    "radix-ui",
+    "shadcn",
+    "disclosure",
+    "chevron",
+    "tailwind",
+    "react",
+    "form",
+    "settings",
+    "progressive-disclosure",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "originui/accordion__w-chevron",
+    "originui/accordion__w-plus-minus",
+    "originui/accordion__w-left-chevron"
+  ]
+}

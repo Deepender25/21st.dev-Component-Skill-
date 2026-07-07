@@ -1,0 +1,71 @@
+{
+  "uid": "shugar/components/shugar/input/label",
+  "name": "input",
+  "slug": "input",
+  "author": "shugar",
+  "source_path": "components/shugar/input/label.tsx",
+  "url": "https://21st.dev/@shugar/components/input/label",
+  "preview_url": "https://cdn.21st.dev/shugar/input/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 156,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A text input component with prefix/suffix slots, label, error state, and disabled state.",
+  "what_it_does": "Same Input component as the default, demonstrated with the `label` prop populated. The label renders as a capitalize text-[13px] gray-900 div above the input field, providing a visible caption for the field.",
+  "design_language": "Vercel/Geist input with label — same flat background-100 fill and hairline border, plus a small uppercase-leaning caption rendered above. The label uses capitalize so 'first name' renders as 'First Name'.",
+  "aesthetic": "SaaS labeled form input, Vercel Geist style.",
+  "components_breakdown": [
+    "Input — exported labeled input component, label variant demo"
+  ],
+  "key_features": [
+    "Label rendered as a div above the input",
+    "Capitalize transform + text-[13px] sizing",
+    "Click wrapper to focus input still works",
+    "All other props (size, prefix/suffix, error, disabled) still apply"
+  ],
+  "interactions": [
+    "Same hover/focus/disabled behavior as the default",
+    "Clicking the label area focuses the input"
+  ],
+  "when_to_use": [
+    "Standard form fields needing a visible caption",
+    "Settings pages with labeled inputs",
+    "Onboarding forms where each field needs clear naming"
+  ],
+  "when_not_to_use": [
+    "Inputs inside a table cell where vertical space is tight — drop the label and use a placeholder",
+    "Apps that need a true <label> element for a11y — refactor to use <label htmlFor>"
+  ],
+  "accessibility_notes": "The label is a div, not a <label htmlFor>. Mouse users benefit from click-to-focus, but screen reader users may not have the label associated with the input. Add aria-label or aria-labelledby at the call site for production a11y.",
+  "customization_guide": "Pass `label=\"First Name\"` to render the caption. The capitalize transform is hard-coded; remove the `capitalize` class for case-sensitive labels.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 120,
+  "tags": [
+    "input",
+    "form",
+    "label",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/input",
+    "shugar/input/error",
+    "shugar/select-1"
+  ]
+}

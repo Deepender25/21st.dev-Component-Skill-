@@ -1,0 +1,79 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-search-field/with-description",
+  "name": "heroui-search-field",
+  "slug": "heroui-search-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-search-field/with-description.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-search-field/with-description",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/preview.1782491179798.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/video.1782491179798.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-26T16:14:20.219695",
+  "original_prompt": "HeroUI v3 SearchField — search input with clear button: descriptions, required, validation, disabled, controlled, custom icons, full width, variants and form usage.",
+  "what_it_does": "Thin re-export wrapper around HeroUI v3's Search Field primitive (a search input with a clear button). The source file imports the primitive from `@heroui/react` along with the bundled `@heroui/styles/css` stylesheet, then re-exports it as the default. This specific variant demonstrates the SearchField paired with a Description element beneath the input, providing helper copy to the user. HeroUI v3 SearchField renders a text input purpose-built for search queries, paired with a built-in clear button that resets the field. It supports descriptions, required/validation flags, disabled and controlled states, custom leading/trailing icons, full-width layout and visual variants.",
+  "design_language": "Pure HeroUI v3 design system — BEM-structured CSS classes supplied by `@heroui/styles`, with light and dark theme tokens and an accent color sourced from project CSS. The wrapper itself adds no styling; all visual treatment lives in the underlying HeroUI primitive.",
+  "aesthetic": "HeroUI-native search field control, light/dark aware, designed to drop into any HeroUI v3 app.",
+  "components_breakdown": [
+    "SearchField — re-exported HeroUI primitive (input + clear button)",
+    "Bundled @heroui/styles/css — supplies BEM classes for light/dark themes"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper around a HeroUI v3 primitive",
+    "Light and dark mode out of the box via @heroui/styles",
+    "Default export of the Search Field primitive for clean imports",
+    "Helper Description element rendered under the input"
+  ],
+  "interactions": [
+    "All interaction is delegated to the underlying HeroUI Search Field primitive (keyboard, focus, click, drag — depending on the control type)"
+  ],
+  "when_to_use": [
+    "HeroUI v3 apps that need a search input with a clear button with the library look-and-feel",
+    "Forms or settings panels where light/dark theme support is required",
+    "Anywhere you want a one-line import that guarantees styles are bundled"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI v3 — the wrapper adds nothing without the library",
+    "Heavily custom search field designs — overriding HeroUI BEM classes is harder than rolling your own",
+    "Bundle-size-critical contexts where you don't already ship @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is fully delegated to the underlying HeroUI Search Field primitive, which provides semantic roles, ARIA state, keyboard navigation and focus management per the library's standards.",
+  "customization_guide": "Tune the accent color in the project's CSS file referenced by @heroui/styles. Structural variations (controlled state, variants, sizes, disabled, etc.) come from props on the underlying primitive at the call site. Adding truly custom styling means overriding HeroUI's BEM classes via a local stylesheet.",
+  "dependencies": {
+    "runtime": [
+      "@heroui/react",
+      "@heroui/styles"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": [
+    "search-field",
+    "search-input",
+    "form-input",
+    "heroui",
+    "react",
+    "client-component",
+    "wrapper",
+    "ui-primitive",
+    "with-description",
+    "helper-text"
+  ],
+  "similar_components": [
+    "shadcn/input",
+    "magicui/input",
+    "shadcn/command"
+  ]
+}

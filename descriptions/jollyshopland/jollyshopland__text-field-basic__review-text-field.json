@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/text-field-basic/review-text-field",
+  "name": "text-field-basic",
+  "slug": "text-field-basic/review-text-field",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/text-field-basic/review-text-field.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/text-field-basic/review-text-field",
+  "preview_url": "https://cdn.21st.dev/larsen66/text-field-basic/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TextField component",
+  "what_it_does": "Variant registry entry for the jollyshopland text-field primitive library. The review-text-field variant is intended for review-style forms (e.g., product reviews) where the JollyTextField is composed with a label and multi-line textArea. The file is byte-identical to text-field-basic.tsx and ships the same Label, FormDescription, FieldError, FieldGroup, TextField, Input, TextArea, JollyTextField exports; consumers enable the textArea toggle for the multi-line review body.",
+  "design_language": "shadcn-style multi-line text field — TextArea with min-h-80px, focus ring, muted placeholder, suitable for longer review-style input.",
+  "aesthetic": "Review/compose-form text area.",
+  "components_breakdown": [
+    "Label: aria label with disabled/invalid styling",
+    "TextArea: aria textarea with min-h-80px and focus ring",
+    "JollyTextField: composed with textArea={true} to render TextArea instead of Input"
+  ],
+  "key_features": [
+    "Multi-line textArea via JollyTextField textArea prop",
+    "min-h-80px minimum height for comfortable long-form input",
+    "Built on react-aria-components TextArea for full semantics",
+    "Compatible with label, description, and error slots"
+  ],
+  "interactions": [
+    "Focus textarea shows ring-2 ring-ring ring-offset-2",
+    "Disabled textarea dims opacity and shows not-allowed cursor",
+    "Keyboard and screen reader navigation via react-aria"
+  ],
+  "when_to_use": [
+    "Product or content review forms",
+    "Comment and feedback boxes",
+    "Anywhere multi-line free-text input is needed"
+  ],
+  "when_not_to_use": [
+    "Single-line inputs (omit the textArea prop)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "TextArea inherits react-aria's textarea semantics; label wires aria-labelledby.",
+  "customization_guide": "Pass textArea={true} to JollyTextField to render the multi-line variant. Adjust min-h-80px via the TextArea className override.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 194,
+  "tags": [
+    "text-field",
+    "textarea",
+    "review-form",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "multi-line"
+  ],
+  "similar_components": [
+    "jollyshopland/text-field-basic",
+    "shadcn/textarea"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "arunjdass/components/arunjdass/ai-planning",
+  "name": "ai-planning",
+  "slug": "ai-planning",
+  "author": "arunjdass",
+  "source_path": "components/arunjdass/ai-planning.tsx",
+  "url": "https://21st.dev/@arunjdass/components/ai-planning",
+  "preview_url": "https://cdn.21st.dev/arunjdass/ai-planning/default/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/arunjdass/ai-planning/default/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": null,
+  "what_it_does": "Renders a placeholder counter component (named Component) that displays a heading 'Component Example', the current count, and two buttons (+/-) that increment and decrement the count. The component name and content do not match the file name 'ai-planning' — this is a stub scaffold, not an actual AI planning UI.",
+  "design_language": "Minimal placeholder — flex flex-col items-center gap-4 p-4 rounded-lg, bold 2xl heading, xl count, two unstyled buttons.",
+  "aesthetic": "stub scaffold, placeholder counter, demo template",
+  "components_breakdown": [
+    "Component — placeholder counter with useState(0) and +/- buttons"
+  ],
+  "key_features": [
+    "useState(0) counter",
+    "+ and - buttons increment/decrement",
+    "Uses @/lib/utils cn() helper",
+    "No AI planning logic"
+  ],
+  "interactions": [
+    "Click + to increment",
+    "Click - to decrement"
+  ],
+  "when_to_use": [
+    "Not recommended — this is a stub scaffold, not a real AI planning component"
+  ],
+  "when_not_to_use": [
+    "Any production context expecting actual AI planning functionality"
+  ],
+  "accessibility_notes": "The buttons have no aria-label or visible text beyond + and -. The component lacks semantic structure (no <main>, no <section> labels).",
+  "customization_guide": "Replace the entire Component body with actual AI planning UI. The stub only demonstrates useState and cn() usage.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["placeholder", "stub", "counter", "template", "ai-planning", "scaffold"],
+  "similar_components": ["ashishrajwaniai01/animated-pattern-cloud", "ashishrajwaniai01/asmr-background"]
+}

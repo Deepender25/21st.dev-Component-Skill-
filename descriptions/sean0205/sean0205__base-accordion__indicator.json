@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/base-accordion/indicator",
+  "name": "base-accordion",
+  "slug": "base-accordion",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-accordion/indicator.tsx",
+  "url": "https://21st.dev/@reui/components/base-accordion/indicator",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the indicator variant of the base-accordion registry entry. The actual code is the full Base UI accordion system with three variants (default, outline, solid) and three indicator types (arrow, plus, none). The indicator prop on Accordion controls which icon appears at the end of the trigger: arrow shows a ChevronDown that rotates 180 degrees on open, plus shows a Plus icon whose vertical stroke rotates 90 degrees and fades out, none removes the indicator entirely.",
+  "design_language": "Tailwind-driven design system with smooth icon transitions. The arrow indicator uses [&[data-panel-open]>svg]:rotate-180, while the plus indicator animates its last path with origin-center, 200ms duration, rotate-90, and opacity-0.",
+  "aesthetic": "Minimal SaaS accordion with three animated indicator options.",
+  "components_breakdown": [
+    "Accordion (AccordionRoot) — root context provider with indicator prop",
+    "AccordionItem — variant-specific styling",
+    "AccordionHeader — flex container",
+    "AccordionTrigger — clickable header with conditional ChevronDown or Plus icon",
+    "AccordionPanel — collapsible content area"
+  ],
+  "key_features": [
+    "Three indicator types: arrow (ChevronDown rotating 180), plus (Plus with rotating + fading vertical stroke), none",
+    "Compound CVA variants compose indicator behavior with the variant",
+    "200ms icon transition duration",
+    "Context-driven indicator propagation to all triggers"
+  ],
+  "interactions": [
+    "Click trigger to toggle expansion; indicator animates accordingly",
+    "Arrow rotates 180 degrees on open",
+    "Plus icon's vertical stroke rotates 90 degrees and fades to opacity-0"
+  ],
+  "when_to_use": [
+    "FAQ accordions (arrow indicator)",
+    "Form sections with plus/minus toggle semantics",
+    "Minimalist designs where no indicator is desired"
+  ],
+  "when_not_to_use": [
+    "Custom indicator icons (would require editing AccordionTrigger)",
+    "Indicator animations longer than 200ms"
+  ],
+  "accessibility_notes": "The indicator icon is decorative; aria-expanded on the trigger conveys state to screen readers.",
+  "customization_guide": "Set the indicator prop on the Accordion root. Custom indicators require extending AccordionTrigger with a new conditional branch.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 184,
+  "tags": ["accordion", "collapsible", "indicator", "chevron", "plus-minus", "design-system", "tailwind", "base-ui", "cva", "lucide", "saas", "minimal"],
+  "similar_components": ["shadcn/accordion", "reui/accordion"]
+}

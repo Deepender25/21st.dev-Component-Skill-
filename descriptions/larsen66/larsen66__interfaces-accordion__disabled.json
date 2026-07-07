@@ -1,0 +1,63 @@
+{
+  "uid": "larsen66/components/larsen66/interfaces-accordion/disabled",
+  "name": "interfaces-accordion",
+  "slug": "interfaces-accordion",
+  "author": "larsen66",
+  "source_path": "components/larsen66/interfaces-accordion/disabled.tsx",
+  "url": "https://21st.dev/@reapollo/components/interfaces-accordion/disabled",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "The 'disabled' variant file contains the same shadcn-style Accordion primitive as the base: Accordion, AccordionItem, AccordionTrigger, AccordionContent built on `@radix-ui/react-accordion`. The Trigger has `disabled:pointer-events-none disabled:opacity-50` styles so individual items can be disabled. The root is a bordered rounded-xl card with rotating ChevronDown triggers.",
+  "design_language": "Default shadcn/ui Accordion: bordered rounded-xl container, divided items, chevron-rotating trigger with hover bg-accent. Identical to the base shadcn Accordion primitive but supports disabled items.",
+  "aesthetic": "Default shadcn/ui Accordion primitive with disabled state support.",
+  "components_breakdown": [
+    "Accordion — Radix Root wrapper with bordered card styling",
+    "AccordionItem — Radix Item with bottom border (last removed)",
+    "AccordionTrigger — Radix Trigger with rotating ChevronDown and disabled styles",
+    "AccordionContent — Radix Content with accordion-down/up animations"
+  ],
+  "key_features": [
+    "Built on Radix UI Accordion primitive",
+    "data-slot attributes for theming hooks",
+    "Rotating ChevronDown via `[&[data-state=open]>svg]:rotate-180`",
+    "Built-in `animate-accordion-down`/`animate-accordion-up` keyframes",
+    "Disabled state with pointer-events-none and opacity-50",
+    "Max-w-xl default width for readability"
+  ],
+  "interactions": [
+    "Click a trigger to expand/collapse its content",
+    "Arrow-key navigation between triggers (Radix)",
+    "Disabled triggers cannot be focused or clicked"
+  ],
+  "when_to_use": [
+    "FAQ sections built on shadcn/ui",
+    "Settings panels where some groups are conditionally disabled",
+    "Anywhere you'd use the shadcn Accordion primitive with disabled items"
+  ],
+  "when_not_to_use": [
+    "Apps not using Radix UI or shadcn",
+    "Cases needing custom non-chevron indicators"
+  ],
+  "accessibility_notes": "Radix Accordion provides role='region', aria-expanded, aria-controls, and arrow-key navigation. Disabled items drop out of the tab order correctly.",
+  "customization_guide": "Pass `disabled` on individual AccordionTrigger elements. Pass `type='single'` or `type='multiple'` plus `defaultValue` via props on the Accordion.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-accordion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 74,
+  "tags": ["accordion", "shadcn", "radix-ui", "primitive", "disabled", "faq", "form", "accessible", "minimal"],
+  "similar_components": ["larsen66/interfaces-accordion", "larsen66/interfaces-accordion/collapsible", "larsen66/interfaces-accordion/multiple"]
+}

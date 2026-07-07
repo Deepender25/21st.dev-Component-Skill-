@@ -1,0 +1,83 @@
+{
+  "uid": "shadcn/components/shadcn/input-group/textarea",
+  "name": "input-group",
+  "slug": "input-group",
+  "author": "shadcn",
+  "source_path": "components/shadcn/input-group/textarea.tsx",
+  "url": "https://21st.dev/@shadcn/components/input-group/textarea",
+  "preview_url": "https://cdn.21st.dev/larsen66/input-group/default/preview.1760074177742.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 79,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T05:30:02.730893",
+  "original_prompt": "Here is Input Group component ",
+  "what_it_does": "Variant of the shadcn InputGroup primitive intended for textarea compositions. The shipped source exports the full InputGroup, InputGroupAddon, InputGroupButton, InputGroupText, InputGroupInput, and InputGroupTextarea primitives identical to the base input-group module. The textarea variant is meant to be composed with block-start/block-end addons above and below a multi-line InputGroupTextarea.",
+  "design_language": "shadcn/ui minimal flat with hairline borders and shadow-xs; the container auto-grows from h-9 to fit a textarea and switches to flex-col when a block-aligned addon is present. CVA variants drive alignment without inline conditionals; muted-foreground tokens keep addons quiet.",
+  "aesthetic": "Swiss-minimal SaaS form control, dark-mode ready.",
+  "components_breakdown": [
+    "InputGroup — container with focus/error state propagation via has-[...] selectors",
+    "InputGroupAddon — alignment-aware addon (inline-start/end, block-start/end)",
+    "InputGroupButton — ghost button with xs/sm/icon-xs/icon-sm sizes",
+    "InputGroupText — muted text/icon span",
+    "InputGroupInput — borderless Input with data-slot=input-group-control",
+    "InputGroupTextarea — borderless resize-none Textarea variant"
+  ],
+  "key_features": [
+    "Block-start/block-end addons switch container to flex-col and auto-grow height",
+    "Textarea gets py-3 vertical rhythm and resize-none",
+    "Focus ring and error ring driven from parent container, not child",
+    "Disabled state propagated via group-data-[disabled=true]/input-group:opacity-50",
+    "Dark mode classes baked in",
+    "Slot-based architecture for parent-child styling hooks"
+  ],
+  "interactions": [
+    "Click on addon (non-button) focuses the contained input",
+    "Focus-visible on the control applies ring-[3px] to the group",
+    "aria-invalid on any child triggers destructive border/ring on the group"
+  ],
+  "when_to_use": [
+    "Comment or message fields with a label above and submit button below",
+    "Long-form text with helper text or character counter addons",
+    "Notes fields with a leading icon and trailing action button"
+  ],
+  "when_not_to_use": [
+    "Single-line inputs without addons (just use Input directly)",
+    "Rich text editors that need their own chrome",
+    "Cases where the textarea needs native resize handles"
+  ],
+  "accessibility_notes": "Container uses role=\"group\". Label association and aria-describedby must be wired by the consumer via the Field primitive; the input group itself only manages focus and error styling.",
+  "customization_guide": "Override container padding, height, or radius via className. Addon alignment is set via the align prop on InputGroupAddon. To remove the auto-grow behavior for textareas, override has-[>textarea]:h-auto on InputGroup.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 171,
+  "tags": [
+    "textarea",
+    "input-group",
+    "form",
+    "addon",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "message-field",
+    "comment-box"
+  ],
+  "similar_components": [
+    "shadcn/input-group",
+    "shadcn/field-1",
+    "shadcn/spinner/input-group"
+  ]
+}

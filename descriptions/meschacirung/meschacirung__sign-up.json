@@ -1,0 +1,67 @@
+{
+  "uid": "meschacirung/components/meschacirung/sign-up",
+  "name": "sign-up",
+  "slug": "sign-up",
+  "author": "meschacirung",
+  "source_path": "components/meschacirung/sign-up.tsx",
+  "url": "https://21st.dev/@tailark/components/sign-up",
+  "preview_url": "https://cdn.21st.dev/larsen66/sign-up/default/preview.1751848930922.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 157,
+  "likes": 0,
+  "bookmarks": 62,
+  "created_at": "2025-07-07T00:42:21.42608",
+  "original_prompt": "Here is Sign Up form",
+  "what_it_does": "Renders a minimal centered counter component with a heading ('Component Example'), a large count display, and two buttons (- and +) that decrement and increment the count via useState. Despite the filename 'sign-up', this is a basic counter demo, not a signup form.",
+  "design_language": "Minimalist centered demo with rounded-lg container, bold heading and inline +/- buttons. No decoration beyond basic spacing and typography.",
+  "aesthetic": "Minimal centered counter demo.",
+  "components_breakdown": [
+    "Component — default export with a useState counter and +/- buttons"
+  ],
+  "key_features": [
+    "useState counter with - and + buttons",
+    "Centered flex-column layout",
+    "Rounded-lg container with padding",
+    "Bold heading and tabular count display"
+  ],
+  "interactions": [
+    "Click: - and + buttons decrement/increment the count"
+  ],
+  "when_to_use": [
+    "Quick interactive demo for testing useState behavior",
+    "Starter template for a custom counter UI"
+  ],
+  "when_not_to_use": [
+    "Production signup forms (the filename is misleading — there is no form here)",
+    "Any context needing actual authentication or signup logic"
+  ],
+  "accessibility_notes": "Buttons have no aria-label — add descriptive labels (e.g. 'Decrement', 'Increment') for screen-reader clarity. The count display uses a semantic h2.",
+  "customization_guide": "Swap the heading text. The +/- buttons can be replaced with icon buttons. The useState logic is trivial to extend with min/max bounds or step sizes.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "counter",
+    "demo",
+    "usestate",
+    "minimal",
+    "interactive",
+    "starter",
+    "tailwind",
+    "responsive"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,85 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/banner-with-countdown",
+  "name": "banner-with-countdown",
+  "slug": "banner-with-countdown",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/banner-with-countdown.tsx",
+  "url": "https://21st.dev/@serafimcloud/components/banner-with-countdown",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Currently identical to the base Banner primitive \u2014 exports a forwardRef Banner with CVA variants (default/muted/border), three sizes (sm/default/lg), optional rounded corners, icon/action/onClose/isClosable props, and three layouts (row/center/complex). The closable mode renders a ghost Button with an X icon and aria-label 'Close banner'. Intended as a starter scaffold for a banner featuring a live countdown timer alongside messaging and a CTA; customize by composing icon, children and action.",
+  "design_language": "Shadcn-style banner built on CVA with default (border + background), muted (dark bg-muted) and border (bottom border only) variants. Row layout stretches content between icon and actions; center layout centers everything; complex layout stacks icon + children vertically on mobile and goes row on md+.",
+  "aesthetic": "Shadcn banner primitive scaffold, semantic, design-system friendly.",
+  "components_breakdown": [
+    "Banner \u2014 forwardRef div with CVA variants, icon/action/onClose/isClosable props, row/center/complex layouts",
+    "bannerVariants \u2014 exported CVA function for reuse",
+    "BannerProps \u2014 exported TypeScript type"
+  ],
+  "key_features": [
+    "Three CVA variants: default, muted (dark), border (bottom border only)",
+    "Three sizes: sm, default, lg",
+    "Optional rounded corner (none/default)",
+    "Three layouts: row, center, complex (responsive stack-to-row)",
+    "isClosable + onClose renders ghost Button with X icon and aria-label",
+    "Built on shadcn Button and lucide-react X icon",
+    "Forwarded ref and displayName"
+  ],
+  "interactions": [
+    "Click the close button (when isClosable) to fire onClose",
+    "Hover close button fades X icon from 60% to 100% opacity",
+    "Action slot renders inline at the end (clickable if buttons/links are passed)"
+  ],
+  "when_to_use": [
+    "Limited-time sale banners",
+    "Webinar or event countdowns",
+    "Trial-expiry reminders"
+  ],
+  "when_not_to_use": [
+    "Inline form validation (use an Alert component instead)",
+    "Floating toasts (the banner is full-width by default)",
+    "Modal-style blocking prompts"
+  ],
+  "accessibility_notes": "The close button uses an aria-label ('Close banner') and the X icon is aria-hidden. The banner itself is a plain div without role='banner' \u2014 add it if the banner is the primary landmark on the page.",
+  "customization_guide": "Pick a variant (default/muted/border), size, rounded mode and layout, then compose icon, children (typically a title plus optional description) and action to express a banner featuring a live countdown timer alongside messaging and a CTA. Use isClosable + onClose for dismissible banners. Extend bannerVariants to add new color schemes.",
+  "dependencies": {
+    "runtime": [
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": [
+    "banner",
+    "shadcn",
+    "cva",
+    "design-system",
+    "announcement",
+    "closable",
+    "lucide-react",
+    "forwardref",
+    "primitive",
+    "countdown",
+    "timer",
+    "urgency"
+  ],
+  "similar_components": [
+    "serafimcloud/banner"
+  ]
+}

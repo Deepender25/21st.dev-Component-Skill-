@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/calendar/stacked",
+  "name": "calendar",
+  "slug": "calendar",
+  "author": "shugar",
+  "source_path": "components/shugar/calendar/stacked.tsx",
+  "url": "https://21st.dev/@shugar/components/calendar/stacked",
+  "preview_url": "https://cdn.21st.dev/shugar/calendar/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 217,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A calendar component for selecting date ranges.",
+  "what_it_does": "Same Calendar component as the default, demonstrated with the `stacked` prop enabled alongside `presets`. The presets panel is rendered below the calendar grid (with a top border separator) rather than beside it, and the popover positions itself 88px below the trigger to make room for the stacked presets.",
+  "design_language": "Vercel/Geist calendar in a vertical stacked layout — calendar grid on top, presets panel below, separated by a hairline gray-alpha-100 border. The popover stays 280px wide but extends vertically.",
+  "aesthetic": "SaaS analytics date-range picker, vertically stacked presets variant.",
+  "components_breakdown": [
+    "Calendar — exported range-picker component, stacked variant demo"
+  ],
+  "key_features": [
+    "Presets panel rendered below the calendar (vs beside in horizontalLayout)",
+    "Top border separator (border-gray-alpha-100) between grid and presets",
+    "Popover repositioned to top-[88px] to accommodate the stack",
+    "Pairs with `presets` — stacking without presets has no visible effect"
+  ],
+  "interactions": [
+    "Same range selection, typing, and preset interactions as the default"
+  ],
+  "when_to_use": [
+    "Narrow viewports where a horizontal layout would overflow",
+    "Apps that prefer vertical stacking for visual rhythm",
+    "Filters with a long presets list that should scroll independently"
+  ],
+  "when_not_to_use": [
+    "Wide desktop dashboards — horizontalLayout reads more efficiently",
+    "Apps without presets — stacking is a no-op visually"
+  ],
+  "accessibility_notes": "Same as default — keyboard grid navigation not implemented.",
+  "customization_guide": "Pass `stacked` together with `presets`. The 88px top offset is hard-coded; adjust if you change the trigger height.",
+  "dependencies": {
+    "runtime": ["date-fns", "date-fns-tz", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 881,
+  "tags": [
+    "calendar",
+    "date-range-picker",
+    "stacked-layout",
+    "vertical",
+    "presets",
+    "popover",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "dashboard",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/calendar",
+    "shugar/calendar/horizontal-layout",
+    "shugar/calendar/presets"
+  ]
+}

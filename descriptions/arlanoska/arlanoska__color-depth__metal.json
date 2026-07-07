@@ -1,0 +1,59 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth/metal",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth/metal.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth/metal",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/metal/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/metal/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup.",
+  "what_it_does": "Renders DepthButton with the 'metal' variant — a brushed-surface pill with a bright top bevel, dark bottom bevel, faint vertical brushing, and a diagonal specular streak (::after) whose position follows the cursor via the --pointer-x variable. The glint slides to wherever the light 'hits' as you move. The file also ships the other nine materials.",
+  "design_language": "Brushed-metal material UI — a cool vertical gradient with repeating-linear-gradient brushing, inset bevels (top white, bottom dark), and a cursor-tracked radial specular streak. The CSS variable --pointer-x (driven by useDepthPointer) controls the glint position; smoothing lives in CSS transitions.",
+  "aesthetic": "brushed-metal pill, cursor-tracking glint, premium tactile button",
+  "components_breakdown": [
+    "DepthButton — the pill (metal variant previewed here)",
+    "DepthIconButton — square silhouette with the same material",
+    "DepthToggle — material track with a sliding knob",
+    "GlassFilter — SVG displacement filter for the glass variant",
+    "useDepthPointer — writes --pointer-x/y for the cursor-reactive glint"
+  ],
+  "key_features": [
+    "Brushed surface via repeating-linear-gradient",
+    "Bright top bevel + dark bottom bevel via inset shadows",
+    "Cursor-tracked radial specular streak",
+    "Honours prefers-reduced-motion (disables pointer tracking)",
+    "Ten materials in one file, shared base stylesheet"
+  ],
+  "interactions": [
+    "Cursor move slides the specular streak across the surface",
+    "Hover intensifies the glint",
+    "Press inherits the material's active treatment"
+  ],
+  "when_to_use": [
+    "Premium CTAs wanting a brushed-metal tactile feel",
+    "Hardware or industrial product pages where metal reinforces the brand"
+  ],
+  "when_not_to_use": [
+    "Dense UIs where cursor-tracking JS is wasteful",
+    "Light-mode designs where a cool metal gradient is too cold"
+  ],
+  "accessibility_notes": "Real <button> element so keyboard-accessible. Reduced-motion disables pointer tracking. Label contrast on brushed metal is generally good; validate per palette.",
+  "customization_guide": "Pass `variant=\"metal\"` to DepthButton/DepthIconButton/DepthToggle. Edit the .depth-metal CSS rule to retune the gradient, bevel shadows, brushing opacity, and the radial specular streak.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "material", "metal", "brushed", "cursor-reactive", "specular", "tactile", "pill", "premium", "glint"],
+  "similar_components": ["arlanoska/color-depth", "arlanoska/color-depth__foil", "arlanoska/color-depth__glass"]
+}

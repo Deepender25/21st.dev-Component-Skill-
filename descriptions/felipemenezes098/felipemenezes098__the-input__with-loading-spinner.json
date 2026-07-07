@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/with-loading-spinner",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/with-loading-spinner.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/with-loading-spinner",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'with-loading-spinner' variant of the the-input registry family — an Input with a trailing animated spinner indicating async activity (e.g. debounced validation). However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No spinner, no Loader2 icon, no animate-spin class is composed; consumers would need to add a trailing Loader2 icon with animate-spin themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended with-loading-spinner treatment typically renders a lucide-react Loader2 icon with the animate-spin class absolutely positioned at the right edge while loading is true, but the source does not include it.",
+  "aesthetic": "Placeholder example file for an input with a trailing loading spinner.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no spinner rendered)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies loading spinner, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Loading spinner requires manually adding a Loader2 icon with animate-spin and right padding"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no spinner rendered)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a loading-spinner input demo",
+    "When you want the basic Input01 example under a 'with-loading-spinner' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a loading spinner — add a trailing lucide-react Loader2 icon with className='animate-spin' and a right-pad className='pr-9' on the Input",
+    "When you need synchronous non-async inputs"
+  ],
+  "accessibility_notes": "The spinner should be marked aria-hidden if purely decorative, or accompanied by an aria-live region announcing 'Validating…' so screen-reader users know async activity is happening.",
+  "customization_guide": "Compose a with-loading-spinner demo by wrapping the Input in a relative div, conditionally rendering <Loader2 className='absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 animate-spin text-muted-foreground' aria-hidden /> when loading is true, and adding className='pr-9' to the Input.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "loading", "spinner", "async", "demo", "variant", "placeholder", "ui", "example"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

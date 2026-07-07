@@ -1,0 +1,70 @@
+{
+  "uid": "sean0205/components/sean0205/chart",
+  "name": "chart",
+  "slug": "chart",
+  "author": "sean0205",
+  "source_path": "components/sean0205/chart.tsx",
+  "url": "https://21st.dev/@reui/components/chart",
+  "preview_url": "https://cdn.21st.dev/sean0205/chart/default/preview.1753376258679.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 39,
+  "likes": 0,
+  "bookmarks": 37,
+  "created_at": "2025-07-24T16:57:43.956914",
+  "original_prompt": "A chart component for displaying data visualizations built using Recharts.",
+  "what_it_does": "A shadcn-style chart wrapper around Recharts that provides ChartContainer (a context provider hosting a ResponsiveContainer and injecting a generated CSS style for theme-aware colors), ChartTooltip and ChartTooltipContent (a customizable tooltip with dot/line/dashed indicators, label formatters, and icon support), ChartLegend and ChartLegendContent (a horizontal legend with icon or color swatch), and a ChartStyle helper that emits a <style> tag mapping --color-{key} CSS variables per theme (light/dark).",
+  "design_language": "Token-driven theming via CSS variables. ChartContainer injects a <style> that defines --color-{key} per series under both light and .dark selectors, so series colors respond to the app's theme. Tooltip and legend use border-border/50 bg-background rounded-lg shadow-xl chrome with text-xs and tabular-nums for values.",
+  "aesthetic": "Polished shadcn chart system for Recharts with theme-aware series colors.",
+  "components_breakdown": [
+    "ChartContainer — context provider with ResponsiveContainer, unique chart ID, and injected ChartStyle",
+    "ChartStyle — emits a <style> tag with --color-{key} variables per theme (light/dark)",
+    "ChartTooltip — re-exports Recharts Tooltip",
+    "ChartTooltipContent — custom tooltip with dot/line/dashed indicators, label/nameKey/labelKey formatters, and per-item icons",
+    "ChartLegend — re-exports Recharts Legend",
+    "ChartLegendContent — horizontal legend with icon or color swatch per series",
+    "useChart — hook to read the ChartContext config",
+    "getPayloadConfigFromPayload — helper to resolve item config from a Recharts payload",
+    "ChartConfig type — per-series {label, icon, color|theme} config"
+  ],
+  "key_features": [
+    "Theme-aware series colors via injected CSS variables (--color-{key})",
+    "ChartConfig supports both flat color and per-theme color maps (light/dark)",
+    "Tooltip with three indicator styles: dot, line, dashed",
+    "Tooltip supports labelFormatter, formatter, nameKey, labelKey, hideLabel, hideIndicator",
+    "Legend with icon or color swatch and optional hideIcon",
+    "Unique chart IDs via React.useId for SSR-safe CSS scoping",
+    "Aspect-video container with recharts class overrides (grid, axis, cursor, dot, sector styling)"
+  ],
+  "interactions": [
+    "Hover the chart to reveal the custom tooltip",
+    "Tooltip indicator (dot/line/dashed) reflects each series color",
+    "Legend renders below or above the chart based on verticalAlign"
+  ],
+  "when_to_use": [
+    "Dashboards needing Recharts charts with shadcn-style theming",
+    "Multi-series charts where each series needs a named color and label",
+    "Anywhere you want consistent tooltip and legend UX across chart types"
+  ],
+  "when_not_to_use": [
+    "If you're not using Recharts (this wrapper is Recharts-specific)",
+    "Highly custom chart types outside Recharts' primitives",
+    "Real-time streaming charts (Recharts re-renders can be expensive)"
+  ],
+  "accessibility_notes": "Charts are decorative by default; provide a textual summary or table fallback for screen readers. The tooltip and legend use semantic <div> elements but are not keyboard-focusable — Recharts' built-in keyboard support is limited.",
+  "customization_guide": "Build a ChartConfig object mapping each series key to {label, icon, color} or {label, icon, theme: {light, dark}}. Pass it to ChartContainer via the config prop. Use Recharts components (LineChart, BarChart, etc.) as children with stroke='var(--color-{key})' referencing the injected variables. Customize tooltip via indicator, labelFormatter, formatter, nameKey, labelKey, hideLabel, hideIndicator props.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 290,
+  "tags": ["chart", "recharts", "data-visualization", "shadcn", "tailwind", "ui-primitive", "context", "tooltip", "legend", "dashboard"],
+  "similar_components": ["sean0205/line-charts-8", "sean0205/statistics-card-13"]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "shadcn/components/shadcn/button/button-group",
+  "name": "Button",
+  "slug": "button",
+  "author": "shadcn",
+  "source_path": "components/shadcn/button/button-group.tsx",
+  "url": "https://21st.dev/@shadcn/components/button/button-group",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/button.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 42342,
+  "likes": 1,
+  "bookmarks": 5,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": "Displays a button or a component that looks like a button.",
+  "what_it_does": "Despite the button-group file name, this source is the standard shadcn Button primitive: a forwardRef button with class-variance-authority variants (default, destructive, outline, secondary, ghost, link) and sizes (default, sm, lg, icon). It supports an asChild prop to render as a Slot child instead of a native button.",
+  "design_language": "Flat shadcn/ui minimalism with solid fills, hairline outline borders, and 90% opacity hover transitions. Rounded-md corners and consistent h-10 default height match the rest of the shadcn design system.",
+  "aesthetic": "SaaS dashboard primitive, neutral-palette, minimalist.",
+  "components_breakdown": [
+    "Button — forwardRef button with variant/size/asChild props",
+    "buttonVariants — cva export for reusing the styles on other elements",
+    "ButtonProps — native button attributes plus variant, size, asChild"
+  ],
+  "key_features": [
+    "Six variants and four sizes via cva",
+    "asChild prop uses Radix Slot for polymorphic rendering",
+    "Tailwind focus-visible ring and disabled pointer-events baked in",
+    "Forwarded ref for DOM access"
+  ],
+  "interactions": [
+    "Hover darkens/lightens fill per variant",
+    "Focus-visible shows 2px ring with 2px offset",
+    "Disabled disables pointer events and drops opacity to 50%"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Button (despite the file path's button-group label)",
+    "As a building block for a custom button-group you assemble yourself",
+    "In forms, toolbars, and dialog footers"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-styled button-group with joined borders — this file does not provide that"
+  ],
+  "accessibility_notes": "Renders a native <button> so keyboard and focus semantics are inherited. Icon-only buttons need a manual aria-label since the component does not enforce one.",
+  "customization_guide": "Add new variants or sizes by extending the buttonVariants cva definition. Theme colors are CSS variables, so swap them in globals.css. Use asChild to render as a link or anchor without restyling.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 57,
+  "tags": ["button", "shadcn", "primitive", "radix", "cva", "variants", "tailwind", "forms", "ui-primitive", "call-to-action"],
+  "similar_components": ["shadcn/components/shadcn/button", "shadcn/components/shadcn/button/split-button", "shadcn/components/shadcn/button/supabase-button"]
+}

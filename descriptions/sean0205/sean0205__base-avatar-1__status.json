@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/base-avatar-1/status",
+  "name": "base-avatar-1",
+  "slug": "base-avatar-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-avatar-1/status.tsx",
+  "url": "https://21st.dev/@reui/components/base-avatar-1/status",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 15,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": "An easily stylable avatar component built with Base UI components.",
+  "what_it_does": "Renders a polymorphic Badge component (despite the avatar naming) built on Base UI's useRender and mergeProps primitives, exposing Badge, BadgeButton, and BadgeDot subcomponents. The Badge supports variant, appearance, size, shape, and disabled axes through class-variance-authority, while BadgeButton acts as an inline action affordance and BadgeDot renders a tiny status indicator. Despite the file name suggesting an avatar, the actual code is a comprehensive badge system with primary, secondary, success, warning, info, outline, and destructive variants.",
+  "design_language": "Tailwind-driven design-system primitives with token-based color variables (--color-success-accent, --color-warning-soft, etc.) providing semantic states. Light, outline, and ghost appearance modifiers stack on top of variant colors with compound CVA rules, all using hairline borders, rounded-sm/md shapes, and consistent vertical sizing across xs/sm/md/lg scales.",
+  "aesthetic": "Minimal SaaS design system with semantic color tokens and dark-mode-aware compound variants.",
+  "components_breakdown": [
+    "Badge — main label rendered via useRender with asChild polymorphism",
+    "BadgeButton — small inline action button styled as a 3.5px square with hover opacity transition",
+    "BadgeDot — decorative 1.5px circular status dot using currentColor"
+  ],
+  "key_features": [
+    "Seven semantic variants (primary, secondary, success, warning, info, outline, destructive)",
+    "Four appearance modes (default, light, outline, ghost) with compound variant rules",
+    "Four sizes (xs, sm, md, lg) with proportional icon scaling",
+    "Circle shape option for pill badges",
+    "asChild render-prop pattern via Base UI useRender",
+    "Dark-mode-aware color tokens via CSS variables with fallbacks",
+    "Disabled state with pointer-events-none and opacity reduction"
+  ],
+  "interactions": [
+    "Hover on BadgeButton raises opacity from 60% to 100%",
+    "Focus triggers outline-hidden ring with offset",
+    "Disabled badges suppress pointer events entirely"
+  ],
+  "when_to_use": [
+    "Status pills on rows in a data table or list",
+    "Tag chips with semantic meaning (success, warning, info)",
+    "Inline removable filter tags with BadgeButton close affordance",
+    "Notification or presence indicators using BadgeDot"
+  ],
+  "when_not_to_use": [
+    "Actual user avatars — despite the file name, the code renders badges, not avatars",
+    "Long-form labels — sizes top out at h-7, making this unsuitable for paragraph content"
+  ],
+  "accessibility_notes": "BadgeButton explicitly sets role=\"button\" and supports focus rings, but the Badge itself renders as a span with no semantic role, so authors must add aria-label for status meaning.",
+  "customization_guide": "All visual variants are configurable via the variant/appearance/size/shape props, with CSS-variable theming allowing palette overrides without code changes. Adding a new variant requires extending both badgeVariants and the corresponding compoundVariants array.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 258,
+  "tags": ["badge", "status-pill", "tag", "design-system", "tailwind", "base-ui", "cva", "variants", "dark-mode", "polymorphic", "minimal", "saas"],
+  "similar_components": ["shadcn/badge", "magicui/badge"]
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/area-chart/dark-chart",
+  "name": "Dark Chart",
+  "slug": "area-chart",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/area-chart/dark-chart.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/area-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Dark-themed variant of the Subframe area-chart. Identical source to the base area-chart.tsx — wraps `@subframe/core`'s AreaChart with the same teal palette, demo Psychology/Business/Biology dataset, and `dark` mode forced on. The filename emphasizes the dark presentation.",
+  "design_language": "Subframe dashboard chart on a dark backdrop — teal palette against dark surface for high-contrast analytics.",
+  "aesthetic": "Dark teal area chart for night-mode dashboards.",
+  "components_breakdown": [
+    "AreaChartRoot (default + named export, forwardRef): SubframeCore.AreaChart wrapper with dark + teal palette"
+  ],
+  "key_features": [
+    "Dark mode forced on",
+    "Teal four-shade palette",
+    "Demo dataset included (5 years × 3 categories)",
+    "Configurable data/categories/index/stacked"
+  ],
+  "interactions": [
+    "Hover: native tooltip from SubframeCore.AreaChart"
+  ],
+  "when_to_use": [
+    "Dark-mode dashboard panels",
+    "Analytics screens in a dark-themed product",
+    "Catalog variant explicitly labeled as dark"
+  ],
+  "when_not_to_use": [
+    "Light-theme surfaces",
+    "Projects not using @subframe/core"
+  ],
+  "accessibility_notes": "Delegates to SubframeCore.AreaChart's SVG and ARIA semantics; consumer should add an aria-label or table fallback for screen readers.",
+  "customization_guide": "Pass `data`, `categories`, `index`, `stacked`, `className` to override defaults. Fork to change the palette or remove the forced dark flag.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 77,
+  "tags": ["chart", "area-chart", "data-visualization", "dashboard", "subframe", "teal", "dark-mode", "analytics", "ui", "saas", "variant"],
+  "similar_components": ["SubframeApp/area-chart", "SubframeApp/area-chart__area-chart-one", "SubframeApp/area-chart__area-chart-two"]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "lovesickfromthe6ix/components/lovesickfromthe6ix/iphone-mockup/notch",
+  "name": "iphone-mockup",
+  "slug": "iphone-mockup",
+  "author": "lovesickfromthe6ix",
+  "source_path": "components/lovesickfromthe6ix/iphone-mockup/notch.tsx",
+  "url": "https://21st.dev/@Scottclayton3d/components/iphone-mockup",
+  "preview_url": "https://cdn.21st.dev/lovesickfromthe6ix/iphone-mockup/default/preview.1756345469638.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 105,
+  "likes": 0,
+  "bookmarks": 521,
+  "created_at": "2025-08-27T17:31:09.637906",
+  "original_prompt": null,
+  "what_it_does": "Subpath copy of the IPhoneMockup component, exposing the same pixel-accurate iPhone rendering with per-model notch/Dynamic Island cutouts, frame gradients, safe-area insets, wallpaper support, and a children slot. Identical API to the parent file; bundled as a separate module entry for the iphone-mockup showcase.",
+  "design_language": "Apple industrial-design mockup: per-model corner radii and bezels, 135° frame gradient derived from the chosen color hex, inset shadows, and accurate notch or Dynamic Island geometry.",
+  "aesthetic": "Photorealistic iOS device frame for app-screen showcases.",
+  "components_breakdown": [
+    "IPhoneMockup: main exported component resolving device spec, frame/screen styles, and cutouts",
+    "DEVICE_SPECS: per-model lookup of dimensions/radii/bezels/safe areas and cutout sizes",
+    "PRESET_COLORS: named color presets including titanium and natural-titanium",
+    "shade(): hex shading helper for the diagonal frame gradient"
+  ],
+  "key_features": [
+    "Six device models with accurate cutout specs",
+    "Per-model notch or Dynamic Island rendering with overrides",
+    "Preset colors plus arbitrary hex",
+    "Wallpaper image with cover/contain/fill fit",
+    "Safe-area-aware content slot",
+    "Portrait/landscape orientation and scale"
+  ],
+  "interactions": [
+    "Presentational only; consumers drive interactions through children"
+  ],
+  "when_to_use": [
+    "App landing pages and marketing mockups",
+    "Design-system docs illustrating mobile components",
+    "Portfolio pieces displaying iOS UI work"
+  ],
+  "when_not_to_use": [
+    "Android-only contexts",
+    "Production app shells (this is a marketing frame)",
+    "Lists rendering many heavy mockups"
+  ],
+  "accessibility_notes": "Frame wrapper exposes aria-label='iPhone mockup ({model})' and decorative cutouts are aria-hidden; children stay in tab order.",
+  "customization_guide": "Pick model/color, override bezel/radius/shadow, pass screen content as children. safeAreaOverrides and showDynamicIsland/showNotch allow fine-grained control.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 356,
+  "tags": ["mockup", "iphone", "device", "ios", "showcase", "marketing", "presentation", "apple", "frame", "design-system", "ui-kit", "notch"],
+  "similar_components": ["lovesickfromthe6ix/iphone-mockup"]
+}

@@ -1,0 +1,90 @@
+{
+  "uid": "sean0205/components/sean0205/breadcramb/separator",
+  "name": "breadcramb",
+  "slug": "breadcramb",
+  "author": "sean0205",
+  "source_path": "components/sean0205/breadcramb/separator.tsx",
+  "url": "https://21st.dev/@reui/components/breadcramb/separator",
+  "preview_url": "https://cdn.21st.dev/sean0205/breadcramb/default/preview.1751443356891.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 38,
+  "likes": 0,
+  "bookmarks": 34,
+  "created_at": "2025-07-02T08:02:50.624268",
+  "original_prompt": "Displays a hierarchy of links to the current page or resource in an application.",
+  "what_it_does": "Variant page for the separator flavor of the sean0205 breadcrumb component. The source file mirrors the canonical breadcramb.tsx, exporting the same Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator, and BreadcrumbEllipsis. This variant showcases the BreadcrumbSeparator subcomponent (a ChevronRight that flips in RTL via rtl:rotate-180) and the Breadcrumb's optional separator prop which lets consumers provide a custom separator node.",
+  "design_language": "Same minimal shadcn breadcrumb chrome as the parent \u2014 flex-wrap gap-1.5 muted-foreground text-sm list, ChevronRight separators that flip in RTL (rtl:rotate-180), and a h-9 w-9 ellipsis slot. Page (current) item uses font-normal text-foreground.",
+  "aesthetic": "Breadcrumb demo highlighting the separator flavor for shadcn-style apps.",
+  "components_breakdown": [
+    "Breadcrumb \u2014 <nav> with aria-label=breadcrumb",
+    "BreadcrumbList \u2014 <ol> flex flex-wrap items-center gap-1.5 text-sm muted-foreground",
+    "BreadcrumbItem \u2014 <li> inline-flex items-center gap-1.5",
+    "BreadcrumbLink \u2014 <a> or Slot (asChild) with hover:text-foreground transition",
+    "BreadcrumbPage \u2014 <span> role=link aria-disabled=true aria-current=page",
+    "BreadcrumbSeparator \u2014 <li> role=presentation aria-hidden with ChevronRight (rtl:rotate-180)",
+    "BreadcrumbEllipsis \u2014 <span> role=presentation aria-hidden with MoreHorizontal + sr-only 'More'"
+  ],
+  "key_features": [
+    "Same semantic <nav>/<ol>/<li> structure as the parent",
+    "aria-label=breadcrumb on the nav, aria-current=page on current item",
+    "RTL-aware ChevronRight separator (rtl:rotate-180)",
+    "Custom separator support via the separator prop on Breadcrumb",
+    "asChild support on BreadcrumbLink via Radix Slot"
+  ],
+  "interactions": [
+    "Click a breadcrumb link to navigate",
+    "Current page (BreadcrumbPage) is non-interactive (aria-disabled)",
+    "Ellipsis collapses long breadcrumb trails"
+  ],
+  "when_to_use": [
+    "Demoing or importing the separator breadcrumb flavor",
+    "Reference implementation matching the canonical breadcramb.tsx API",
+    "Page hierarchies needing the specific affordance shown here"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical breadcramb.tsx)",
+    "Primary navigation (use sean0205/navigation-menu)"
+  ],
+  "accessibility_notes": "Nav has aria-label=breadcrumb. Current page uses aria-current=page and role=link aria-disabled=true. Separator and ellipsis are aria-hidden with sr-only fallback text.",
+  "customization_guide": "Wrap <Breadcrumb separator={<Slash/>}>...items...</Breadcrumb> to use a custom separator. Or place <BreadcrumbSeparator/> between items explicitly. The default ChevronRight auto-flips in RTL.",
+  "dependencies": {
+    "runtime": [
+      "lucide-react",
+      "radix-ui"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": [
+    "breadcrumb",
+    "navigation",
+    "shadcn",
+    "tailwind",
+    "ui-primitive",
+    "accessibility",
+    "lucide",
+    "radix-ui",
+    "rtl",
+    "variant",
+    "demo",
+    "separator",
+    "chevron",
+    "custom",
+    "rtl"
+  ],
+  "similar_components": [
+    "sean0205/breadcramb",
+    "sean0205/breadcramb/icon"
+  ]
+}

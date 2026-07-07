@@ -1,0 +1,80 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-toolbar/vertical",
+  "name": "heroui-toolbar",
+  "slug": "heroui-toolbar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-toolbar/vertical.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-toolbar/vertical",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-toolbar/default/preview.1782214006203.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-toolbar/default/video.1782214006203.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-23T11:21:49.6986",
+  "original_prompt": "Toolbar from HeroUI v3 — a container for grouping interactive controls (buttons, button groups, toggle buttons) into a single accessible bar with roving arrow-key navigation. Supports horizontal and vertical orientation, an attached variant with a surface background and full rounding, and Separator dividers between groups. Built on React Aria for full keyboard and screen-reader support; ships the real @heroui/react package with @heroui/styles BEM CSS.",
+  "what_it_does": "Same style-bundling re-export as the base Toolbar wrapper — the vertical orientation is set at the call site. The file pulls `@heroui/styles/css` and a local `heroui-accent.css`, then re-exports Toolbar, Button, ButtonGroup, Separator, ToggleButton, and ToggleButtonGroup from `@heroui/react`. The vertical layout is selected by passing an orientation prop to the underlying Toolbar; arrow-key navigation then runs up/down instead of left/right.",
+  "design_language": "Pure HeroUI v3 BEM-CSS look with an accent color overridden through `heroui-accent.css`. The vertical variant stacks controls top-to-bottom with the library's spacing tokens; Separator becomes a horizontal hairline. The wrapper adds no styling of its own.",
+  "aesthetic": "HeroUI-native side rail toolbar, light/dark aware, sidebar/floating-panel feel.",
+  "components_breakdown": [
+    "Toolbar — re-exported HeroUI primitive, invoked with vertical orientation",
+    "Button / ButtonGroup / ToggleButton / ToggleButtonGroup — re-exported controls",
+    "Separator — re-exported horizontal divider in vertical mode",
+    "Bundled @heroui/styles/css + heroui-accent.css — supplies BEM classes and accent"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper around @heroui/react",
+    "Demonstrates vertical orientation — up/down arrow-key navigation",
+    "Separator dividers become horizontal hairlines between groups",
+    "Light and dark mode out of the box"
+  ],
+  "interactions": [
+    "Up/Down arrow keys rove focus between toolbar items",
+    "Tab moves into and out of the toolbar",
+    "Toggle buttons expose press/checked state"
+  ],
+  "when_to_use": [
+    "Side rail toolbars in image or canvas editors",
+    "Floating vertical action bars attached to panels",
+    "Anywhere a narrow column of grouped controls needs accessible keyboard flow"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI — the wrapper adds nothing without the library",
+    "Horizontal top-of-page action bars (use the default horizontal variant)",
+    "Designs needing fully custom vertical styling — overriding BEM is harder than rolling your own"
+  ],
+  "accessibility_notes": "Accessibility is delegated to HeroUI/React Aria — toolbar semantics, roving tabindex, and vertical arrow-key navigation come from the underlying primitives.",
+  "customization_guide": "Tune the accent color in `heroui-accent.css`. The vertical layout is selected by passing an orientation prop to Toolbar at the call site; group composition and separators are also prop-driven.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 15,
+  "tags": [
+    "toolbar",
+    "heroui",
+    "react-aria",
+    "wrapper",
+    "ui-primitive",
+    "vertical-layout",
+    "side-rail",
+    "accessibility",
+    "keyboard-navigation",
+    "client-component",
+    "react",
+    "bem-css"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-toolbar",
+    "hero_ui/heroui-toolbar/attached",
+    "hero_ui/heroui-toolbar/with-button-group",
+    "shadcn/toolbar"
+  ]
+}

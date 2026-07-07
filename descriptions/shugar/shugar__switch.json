@@ -1,0 +1,81 @@
+{
+  "uid": "shugar/components/shugar/switch",
+  "name": "switch",
+  "slug": "switch",
+  "author": "shugar",
+  "source_path": "components/shugar/switch.tsx",
+  "url": "https://21st.dev/@shugar/components/switch",
+  "preview_url": "https://cdn.21st.dev/shugar/switch/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 132,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A segmented switch / radio group component for selecting one option from a small set.",
+  "what_it_does": "Renders a segmented control (radio-style switch) with a Switch parent and Switch.Control children. The parent provides a SwitchContext that tracks the currently-selected value, and clones each child to inject size and name props. Selected controls get a gray-100 background with gray-1000 text; unselected controls get transparent background with hover-darkening text. Supports small/medium/large sizes, optional icons (svgOnly-style), disabled state, and defaultChecked initialization.",
+  "design_language": "Vercel/Geist segmented control — flat background-100 container with hairline gray-alpha-400 border and p-1 padding, selected segment fills with gray-100 + gray-1000 text. Subtle 150ms duration transitions on color/fill changes. The control uses real radio inputs (hidden) for native form compatibility.",
+  "aesthetic": "SaaS segmented switch / radio group, Vercel Geist style.",
+  "components_breakdown": [
+    "Switch — exported parent component (provides SwitchContext)",
+    "SwitchContext — React context holding {value, setValue}",
+    "SwitchControl — internal radio-style control, exposed as Switch.Control"
+  ],
+  "key_features": [
+    "Three sizes: small (h-8), medium (h-10), large (h-12)",
+    "Real hidden <input type=\"radio\"> per control for native form submission",
+    "defaultChecked prop on a Control initializes the selected value",
+    "Optional icon prop renders an icon-only Control (svgOnly-style)",
+    "Disabled state: cursor-not-allowed + pointer-events-none",
+    "twMerge used to allow className overrides on Controls"
+  ],
+  "interactions": [
+    "Click a Control to select it (updates context value)",
+    "Hover on unselected Control darkens text from gray-900 to gray-1000",
+    "Selected Control shows gray-100 background + gray-1000 text",
+    "Disabled Controls cannot be clicked"
+  ],
+  "when_to_use": [
+    "Toggle between two or three views (e.g., List / Grid / Table)",
+    "Period selector (Day / Week / Month)",
+    "Billing cycle toggle (Monthly / Yearly)",
+    "Tab-like UI where only one option can be active"
+  ],
+  "when_not_to_use": [
+    "More than 4-5 options — use a Select or Tabs component instead",
+    "Multi-select scenarios — use Choicebox or Checkbox group",
+    "Apps without the gray-alpha / gray-100 Geist palette"
+  ],
+  "accessibility_notes": "Uses real hidden <input type=\"radio\"> elements with a shared name, so the control is keyboard-accessible via tab + arrow keys and announces correctly to screen readers as a radio group. However, the visible label is a <span> inside a <label>, which works but lacks a role=\"radiogroup\" wrapper for explicit semantics.",
+  "customization_guide": "Pass size on the Switch parent (clones to all children). Pass defaultChecked on the initial Control. Use the `icon` prop for icon-only Controls (large size scales icon by 1.25). The container's border/bg come from the gray-alpha / background-100 tokens — remap in the clsx expression for non-Geist palettes.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 99,
+  "tags": [
+    "switch",
+    "segmented-control",
+    "radio-group",
+    "tabs",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "form",
+    "shugar"
+  ],
+  "similar_components": [
+    "shadcn/tabs",
+    "shugar/choicebox-1",
+    "shadcn/radio-group"
+  ]
+}

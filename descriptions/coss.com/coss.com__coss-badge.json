@@ -1,0 +1,79 @@
+{
+  "uid": "coss.com/components/coss.com/coss-badge",
+  "name": "Badge",
+  "slug": "coss-badge",
+  "author": "coss.com",
+  "source_path": "components/coss.com/coss-badge.tsx",
+  "url": "https://21st.dev/@coss.com/components/coss-badge",
+  "preview_url": "https://cdn.21st.dev/coss.com/coss-badge/default/preview.1774275779058.png",
+  "video_url": "https://cdn.21st.dev/coss.com/coss-badge/default/video.1774275779058.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 6,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-03-19T14:58:35.354702",
+  "original_prompt": "A badge component with 8 semantic variants (default, secondary, outline, destructive, error, info, success, warning), 3 sizes, icon support, and render prop for polymorphism. Built on Base UI's useRender hook.",
+  "what_it_does": "A compact status badge built on Base UI's useRender and class-variance-authority with eight variants, three sizes, and a render-prop escape hatch to swap the underlying tag. Auto-sizes SVG children and expands its hit area on coarse-pointer devices when used as a button or anchor.",
+  "design_language": "shadcn-style badge built on class-variance-authority and Base UI's useRender/merge-props: rounded-sm pill with hairline transparent border, three sizes (sm/default/lg), and a token-driven palette across default/destructive/error/info/outline/secondary/success/warning variants.",
+  "aesthetic": "Modern SaaS status badge, compact and semantic.",
+  "components_breakdown": [
+    "Badge — useRender-powered span (or any tag via render prop) with cva-driven variant and size",
+    "badgeVariants — exported cva function for use on links or custom elements"
+  ],
+  "key_features": [
+    "Eight variants (default, destructive, error, info, outline, secondary, success, warning)",
+    "Three sizes (sm, default, lg) with responsive sm: scaling",
+    "useRender + merge-props composition so any tag/element can be rendered",
+    "Coarse-pointer hit-area expansion via pointer-coarse:after when rendered as button or anchor",
+    "Token-driven colors including dark-mode-specific tints for error/info/success/warning",
+    "Auto-sized SVG children via [&_svg:not([class*='size-'])] rules"
+  ],
+  "interactions": [
+    "Hover darkens/lightens the background per variant when rendered as button or anchor",
+    "Focus-visible shows a 2px ring offset from the badge",
+    "Disabled dims to 64% opacity and blocks pointer events",
+    "Coarse-pointer devices get an expanded 44px hit area"
+  ],
+  "when_to_use": [
+    "Status pills (Active, Pending, Archived) in tables and cards",
+    "Categorical tags with semantic color coding",
+    "Anywhere a small labeled chip is needed"
+  ],
+  "when_not_to_use": [
+    "Large callout banners (use an Alert instead)",
+    "Interactive buttons that need clear affordance (use a Button)"
+  ],
+  "accessibility_notes": "Renders a semantic span (or any tag via the render prop). When used as a link or button, the coarse-pointer hit-area pseudo-element improves tap targets. Consumers must supply accessible text.",
+  "customization_guide": "Variants and sizes are defined in the exported badgeVariants cva — extend or override entries there. Colors map to Tailwind tokens (primary, destructive, info, success, warning, secondary). The render prop lets you swap the underlying tag without losing styles.",
+  "dependencies": {
+    "runtime": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 65,
+  "tags": [
+    "badge",
+    "status",
+    "pill",
+    "cva",
+    "base-ui",
+    "shadcn",
+    "tailwind",
+    "react",
+    "variants",
+    "accessible"
+  ],
+  "similar_components": []
+}

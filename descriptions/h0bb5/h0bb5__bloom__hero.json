@@ -1,0 +1,59 @@
+{
+  "uid": "h0bb5/components/h0bb5/bloom/hero",
+  "name": "bloom",
+  "slug": "bloom",
+  "author": "h0bb5",
+  "source_path": "components/h0bb5/bloom/hero.tsx",
+  "url": "https://21st.dev/@h0bb5/components/bloom",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Hero variant of the bloom component — renders 25 nested concentric squares with progressive 10px padding and a 5-stop purple gradient border, each animating scale 0→2 and rotate 0→180 on a 2s easeInOut reverse loop with staggered 0.1s delays. Identical source to the root bloom.tsx; serves as the centered hero presentation.",
+  "design_language": "Geometric meditative motion art — concentric square rings outlined in a purple linear-gradient on a neutral background, producing a pulsing bloom effect through repeating reverse animations.",
+  "aesthetic": "Generative art hero piece",
+  "components_breakdown": [
+    "NestedSquares: 25 absolutely-positioned motion.div squares with progressive padding and gradient borderImage",
+    "Component: Min-h-screen flex center wrapper around NestedSquares"
+  ],
+  "key_features": [
+    "25 nested squares with linear padding growth",
+    "Per-square staggered delay (index * 0.1s)",
+    "Repeating reverse animation (scale 0→2, rotate 0→180)",
+    "borderImage 5-stop purple gradient stroke",
+    "2s easeInOut per cycle"
+  ],
+  "interactions": [
+    "Purely visual — no user interaction",
+    "Loops indefinitely"
+  ],
+  "when_to_use": [
+    "Hero backgrounds for creative portfolios",
+    "Meditative landing sections",
+    "Visual demos of framer-motion repeat/reverse"
+  ],
+  "when_not_to_use": [
+    "Performance-sensitive pages (25 simultaneous infinite animations)",
+    "Sections needing reduced-motion support"
+  ],
+  "accessibility_notes": "Purely decorative with no text content and no prefers-reduced-motion handling.",
+  "customization_guide": "Tweak square count, padding increment, gradient stops, and transition props. The Component wrapper uses min-h-screen; adjust if embedding in normal flow.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 61,
+  "tags": ["generative-art", "background-effect", "framer-motion", "animation", "gradient", "geometric", "purple", "nested-squares", "hero"],
+  "similar_components": ["h0bb5/bloom"]
+}

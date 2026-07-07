@@ -1,0 +1,69 @@
+{
+  "uid": "tonyzebastian/components/tonyzebastian/image-sphere",
+  "name": "image-sphere",
+  "slug": "image-sphere",
+  "author": "tonyzebastian",
+  "source_path": "components/tonyzebastian/image-sphere.tsx",
+  "url": "https://21st.dev/@tonyzebastian/components/image-sphere",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-09T23:00:00",
+  "original_prompt": null,
+  "what_it_does": "Identical component to tonyzebastian/img-sphere — renders an interactive 3D sphere of images using Fibonacci sphere distribution, supporting drag-to-rotate with momentum physics, optional auto-rotation, click-to-zoom modal, and touch support. Images dynamically scale and fade based on Z-depth with collision detection preventing overlap. This file is the same `SphereImageGrid` component exported as `image-sphere`.",
+  "design_language": "Photo-sphere carousel with circular image nodes (rounded-full, white border, shadow) positioned via 3D rotation matrices. Perspective and z-index layering create depth illusion, with smooth fade zones for back-hemisphere images and pole-image scale forgiveness.",
+  "aesthetic": "3d photo sphere, interactive gallery, premium showcase",
+  "components_breakdown": [
+    "SphereImageGrid — main component with rotation/velocity/dragging/selected state",
+    "SPHERE_MATH — math utilities for spherical-to-cartesian conversion and angle normalization",
+    "generateSpherePositions — Fibonacci sphere distribution with pole bonus",
+    "calculateWorldPositions — 3D rotation, scale/visibility/z-index, collision detection",
+    "updateMomentum — RAF physics loop with momentum decay and auto-rotation",
+    "renderImageNode — per-image circular node with hover scale",
+    "renderSpotlightModal — fullscreen modal with enlarged image and close button"
+  ],
+  "key_features": [
+    "Fibonacci sphere distribution for even coverage",
+    "Drag-to-rotate with momentum physics (decay 0.95)",
+    "Optional auto-rotation with configurable speed",
+    "Z-depth-based fade and scale",
+    "Collision detection to prevent image overlap",
+    "Click-to-zoom modal with title and description",
+    "Touch support for mobile drag",
+    "Loading and empty states"
+  ],
+  "interactions": [
+    "Mouse/touch drag: rotates sphere with momentum",
+    "Mouse release: momentum continues and decays",
+    "Hover image: scales up to 1.2x",
+    "Click image: opens modal with enlarged view",
+    "Click modal backdrop or X: closes modal"
+  ],
+  "when_to_use": [
+    "Interactive photo galleries needing a 3D feel",
+    "Team member showcases",
+    "Portfolio project galleries",
+    "Marketing hero sections with rotating product images"
+  ],
+  "when_not_to_use": [
+    "Accessibility-critical galleries (no keyboard rotation)",
+    "Pages with many concurrent spheres (RAF + state updates per sphere)",
+    "Reduced-motion contexts without manual guards"
+  ],
+  "accessibility_notes": "Drag interaction is mouse/touch only — no keyboard support for rotation. Modal close is accessible. Consider adding arrow-key rotation and `aria-label` on the container.",
+  "customization_guide": "Pass an `images` array (id, src, alt, optional title/description). Tune `containerSize`, `sphereRadius`, `dragSensitivity`, `momentumDecay`, `baseImageScale`, `hoverScale`, `perspective`, `autoRotate`, and `autoRotateSpeed` props.",
+  "dependencies": { "runtime": ["lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 659,
+  "tags": ["image-gallery", "3d", "sphere", "photo-sphere", "drag", "momentum", "physics", "raf", "fibonacci", "interactive", "showcase", "modal", "tailwind", "lucide-react"],
+  "similar_components": ["tonyzebastian/img-sphere"]
+}

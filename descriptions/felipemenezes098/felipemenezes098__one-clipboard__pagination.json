@@ -1,0 +1,61 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-clipboard/pagination",
+  "name": "one-clipboard",
+  "slug": "one-clipboard",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-clipboard/pagination.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-clipboard/pagination",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/preview.1780057333827.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/video.1780057333827.mp4",
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-29T12:23:07.268272",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'pagination' variant of the one-clipboard registry family — likely a dropdown menu exposing pagination actions (Next, Previous, Page 1, Page 2). However, the actual source code is identical to the base one-clipboard.tsx: a complete shadcn DropdownMenu primitive family built on @radix-ui/react-dropdown-menu. No pagination items are composed; consumers must build their own using DropdownMenuItem and DropdownMenuRadioGroup.",
+  "design_language": "Standard shadcn/ui dropdown-menu aesthetic: small rounded-md popover panels with bg-popover tokens, hairline border, shadow-md/lg, and px-2 py-1.5 menu items with focus:bg-accent. The intended pagination treatment would use DropdownMenuRadioGroup with RadioItem entries for each page, but the source does not include it.",
+  "aesthetic": "Shadcn design-system dropdown menu — flat, monochrome, keyboard-friendly popover with slide-in animations.",
+  "components_breakdown": [
+    "DropdownMenu — re-export of Radix Root",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuSubTrigger / SubContent / Content / Item / CheckboxItem / RadioItem / Label / Separator / Shortcut — forwardRef'd styled wrappers"
+  ],
+  "key_features": [
+    "Full shadcn DropdownMenu primitive family (15 exports)",
+    "Built on @radix-ui/react-dropdown-menu for keyboard and focus management",
+    "DropdownMenuRadioGroup + RadioItem available for selectable page entries",
+    "Variant filename implies a pagination demo, but source is the base primitive file",
+    "Direction-aware slide-in animations via data-[side] selectors"
+  ],
+  "interactions": [
+    "Click trigger — opens the dropdown",
+    "Hover / arrow-key — focus:bg-accent item navigation",
+    "Enter/Space — activates item",
+    "Esc / outside click — closes menu"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a pagination demo",
+    "When you need the underlying DropdownMenu primitives to compose your own pagination menu"
+  ],
+  "when_not_to_use": [
+    "When you actually need a clipboard utility — the registry name is misleading; the source is a dropdown menu primitive",
+    "When you need a full pagination component with prev/next buttons — compose it yourself with shadcn Button + this dropdown"
+  ],
+  "accessibility_notes": "Radix provides ARIA roles, keyboard navigation, and focus trap. Use DropdownMenuRadioItem for selectable page entries so screen readers announce the current selection properly.",
+  "customization_guide": "Compose a pagination demo by wrapping DropdownMenuRadioItem entries inside a DropdownMenuRadioGroup with a shared value prop, and add DropdownMenuItem rows for Previous/Next actions.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 199,
+  "tags": ["dropdown-menu", "radix-ui", "shadcn", "pagination", "menu", "popover", "primitive", "keyboard-navigation", "ui", "design-system"],
+  "similar_components": ["felipemenezes098/one-clipboard", "shadcn/ui/dropdown-menu"]
+}

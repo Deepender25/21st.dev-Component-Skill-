@@ -1,0 +1,59 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth/foil",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth/foil.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth/foil",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/foil/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/foil/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup.",
+  "what_it_does": "Renders DepthButton with the 'foil' variant — a holographic silver pill built from five stacked layers (base, film, pearl, shine, glare) that ride around the label. The shine and glare follow the cursor via CSS variables (--glare-x/y, --shine-angle), so the holographic sheen sweeps to wherever the light 'hits'. The file also ships the other nine materials and the GlassFilter.",
+  "design_language": "Holographic foil material UI — five absolutely-positioned layer spans wrapped around the label, each a different gradient/blend, with a cursor-driven shine band. Without pointer movement it remains a handsome static silver; with it, the sheen sweeps.",
+  "aesthetic": "holographic foil pill, iridescent cursor-tracking sheen, premium tactile button",
+  "components_breakdown": [
+    "DepthButton — the pill (foil variant previewed here)",
+    "DepthIconButton — square silhouette with the same material",
+    "DepthToggle — material track with a sliding knob",
+    "GlassFilter — SVG displacement filter for the glass variant",
+    "FoilUnder / FoilOver — internal helpers rendering the five foil layers",
+    "useDepthPointer — writes --pointer-x/y and --shine-angle on hover"
+  ],
+  "key_features": [
+    "Five stacked foil layers (base, film, pearl, shine, glare)",
+    "Cursor-reactive shine band via CSS variables",
+    "Ten materials in one file, shared base stylesheet",
+    "Honours prefers-reduced-motion (disables pointer tracking)"
+  ],
+  "interactions": [
+    "Hover intensifies the foil sheen",
+    "Cursor move sweeps the shine band across the surface",
+    "Press inherits the material's active treatment"
+  ],
+  "when_to_use": [
+    "Premium CTAs needing an iridescent, premium feel",
+    "Brand moments where holographic foil reinforces identity"
+  ],
+  "when_not_to_use": [
+    "Dense UIs where five overlay layers per button is wasteful",
+    "Apps that must avoid cursor-tracking JS"
+  ],
+  "accessibility_notes": "Real <button> element so keyboard-accessible. Reduced-motion disables the cursor tracking. Color contrast depends on the foil palette and should be validated per use.",
+  "customization_guide": "Pass `variant=\"foil\"` to DepthButton/DepthIconButton/DepthToggle. Edit the .depth-foil-* CSS rules to retune the layer colours and blend modes; the FoilUnder/FoilOver helpers emit the layer spans.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "material", "foil", "holographic", "cursor-reactive", "iridescent", "tactile", "premium", "pill", "sheen"],
+  "similar_components": ["arlanoska/color-depth", "arlanoska/color-depth__metal", "arlanoska/color-depth__glass", "arlanoska/amo-hover-button"]
+}

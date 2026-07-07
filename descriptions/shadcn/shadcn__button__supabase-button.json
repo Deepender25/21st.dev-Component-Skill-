@@ -1,0 +1,59 @@
+{
+  "uid": "shadcn/components/shadcn/button/supabase-button",
+  "name": "Button",
+  "slug": "button",
+  "author": "shadcn",
+  "source_path": "components/shadcn/button/supabase-button.tsx",
+  "url": "https://21st.dev/@shadcn/components/button/supabase-button",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/button.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 42342,
+  "likes": 1,
+  "bookmarks": 5,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": "Displays a button or a component that looks like a button.",
+  "what_it_does": "The file path implies a Supabase-styled button, but the actual source is the standard shadcn Button primitive. It is a forwardRef button using class-variance-authority to expose six variants (default, destructive, outline, secondary, ghost, link) and four sizes (default, sm, lg, icon), plus an asChild Slot prop.",
+  "design_language": "Flat shadcn/ui minimalism with solid fills, hairline outline borders, 90% opacity hover states, and rounded-md corners. The default h-10 height and small-medium text match the rest of the shadcn design system; no Supabase green or branded styling is actually present in this file.",
+  "aesthetic": "SaaS dashboard primitive, neutral-palette, minimalist.",
+  "components_breakdown": [
+    "Button — forwardRef button with variant/size/asChild props",
+    "buttonVariants — exported cva helper",
+    "ButtonProps — native button attributes plus variant, size, asChild"
+  ],
+  "key_features": [
+    "Six variants and four sizes via cva",
+    "asChild prop uses Radix Slot for polymorphic rendering",
+    "Tailwind focus-visible ring and disabled state baked in",
+    "Forwarded ref"
+  ],
+  "interactions": [
+    "Hover tweaks fill opacity per variant",
+    "Focus-visible shows 2px ring with offset",
+    "Disabled drops opacity to 50% and disables pointer events"
+  ],
+  "when_to_use": [
+    "Anywhere you need the standard shadcn Button (no Supabase-specific styling is shipped)",
+    "As a base for composing your own auth/login button",
+    "In forms, dialogs, and toolbars"
+  ],
+  "when_not_to_use": [
+    "If you specifically need Supabase-branded button styling — this file does not contain it"
+  ],
+  "accessibility_notes": "Renders a native <button> so keyboard and focus semantics are inherited. Icon-only buttons still need a manual aria-label.",
+  "customization_guide": "Extend buttonVariants to add Supabase-flavored variants (e.g. bg-[#3ECF8E]). Colors resolve from CSS variables by default, so theme via globals.css. Use asChild to wrap a link.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 57,
+  "tags": ["button", "shadcn", "primitive", "radix", "cva", "variants", "tailwind", "forms", "ui-primitive", "auth"],
+  "similar_components": ["shadcn/components/shadcn/button", "shadcn/components/shadcn/button/button-group", "shadcn/components/shadcn/button/split-button"]
+}

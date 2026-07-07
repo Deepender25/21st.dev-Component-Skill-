@@ -1,0 +1,81 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-with-description",
+  "name": "alert-with-description",
+  "slug": "alert-with-description",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-with-description.tsx",
+  "url": "https://21st.dev/@serafimcloud/components/alert-with-description",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Currently identical to the base Alert primitive \u2014 exports Alert, AlertTitle, AlertDescription and AlertContent with five CVA variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification mode (z-[100], max-w-[400px], shadow), and row/complex layouts. Intended as a starter scaffold for an alert using the complex layout with AlertTitle and AlertDescription stacked beneath an icon for richer messaging; customize by selecting a variant and composing icon/title/description/action children.",
+  "design_language": "Shadcn-style alert built on CVA with semantic color borders (amber/red/emerald/blue at 50% opacity), rounded-lg, muted-foreground description text. Row layout keeps content inline; complex layout stacks icon + children vertically.",
+  "aesthetic": "Shadcn alert primitive scaffold, semantic, design-system friendly.",
+  "components_breakdown": [
+    "Alert \u2014 forwardRef div with role='alert', CVA variants, icon/action slots and row/complex layouts",
+    "AlertTitle \u2014 h5 with text-sm font-medium",
+    "AlertDescription \u2014 div with text-sm text-muted-foreground",
+    "AlertContent \u2014 div with space-y-1 wrapper",
+    "alertVariants \u2014 exported CVA function for reuse"
+  ],
+  "key_features": [
+    "Five CVA variants: default, warning, error, success, info",
+    "Two sizes: sm (px-4 py-3) and lg (p-4)",
+    "isNotification mode adds z-[100], max-w-[400px], shadow",
+    "Row layout (inline) and complex layout (stacked icon+content)",
+    "role='alert' for assistive tech",
+    "Forwarded refs and displayName on all subcomponents"
+  ],
+  "interactions": [
+    "Action slot renders inline at the end of the alert (clickable if a button is passed)"
+  ],
+  "when_to_use": [
+    "Multi-line form validation messages",
+    "Onboarding tips that need a heading plus body copy",
+    "Detailed info banners"
+  ],
+  "when_not_to_use": [
+    "Persistent marketing banners (use a Banner component instead)",
+    "Toast notifications that need auto-dismiss (this primitive is static)"
+  ],
+  "accessibility_notes": "Container carries role='alert' which is appropriate for inline alerts but can be aggressive for non-urgent contexts \u2014 consider role='status' for info/success variants. AlertTitle uses h5 which may skip heading levels depending on page outline.",
+  "customization_guide": "Pick a variant (default/warning/error/success/info) and compose icon, AlertTitle, AlertDescription and action children to express an alert using the complex layout with AlertTitle and AlertDescription stacked beneath an icon for richer messaging. Extend alertVariants to add new colors. The sm/lg sizes and isNotification mode cover most placement needs.",
+  "dependencies": {
+    "runtime": [
+      "class-variance-authority"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 121,
+  "tags": [
+    "alert",
+    "shadcn",
+    "cva",
+    "design-system",
+    "form",
+    "notification",
+    "semantic-colors",
+    "forwardref",
+    "primitive",
+    "description",
+    "rich-content"
+  ],
+  "similar_components": [
+    "serafimcloud/alert"
+  ]
+}

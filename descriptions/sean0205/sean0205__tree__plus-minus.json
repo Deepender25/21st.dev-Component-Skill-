@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/tree/plus-minus",
+  "name": "tree",
+  "slug": "tree",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tree/plus-minus.tsx",
+  "url": "https://21st.dev/@reui/components/tree/plus-minus",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Renders a headless-tree-backed Tree view with indented items, drag-and-drop drop lines, and folder/leaf awareness. This plus-minus variant renders SquarePlus/SquareMinus icons from lucide-react when toggleIconType is 'plus-minus'. The TreeItem component reads its level from the headless-tree ItemInstance to compute left padding, and emits data-attributes for focus, selected, drag-target, and search-match states.",
+  "design_language": "Minimal file-explorer aesthetic with hairline rows, accent-colored backgrounds for selected/hovered states, and a 2px blue drag indicator line with a circular knob handled by the headless-tree getDragLineStyle method.",
+  "aesthetic": "IDE-style file tree or content sidebar with plus/minus folder toggles.",
+  "components_breakdown": [
+    "Tree — root container that establishes TreeContext (indent, toggleIconType) and merges headless-tree container props",
+    "TreeItem — button-based row with level-based indent, exposes data-attributes for state",
+    "TreeItemLabel — content span with folder toggle icon (SquarePlus/SquareMinus or ChevronDown) and item name",
+    "TreeDragLine — visual drop indicator rendered above/below an item during drag"
+  ],
+  "key_features": [
+    "Powered by @headless-tree/core ItemInstance API",
+    "Configurable toggleIconType ('chevron' or 'plus-minus') with SquarePlus/SquareMinus icons",
+    "Drag-and-drop support via tree.getDragLineStyle()",
+    "Search-match and selection state exposed as data-attributes",
+    "asChild polymorphism via Radix Slot",
+    "Configurable indent (default 20px) via CSS variable --tree-indent"
+  ],
+  "interactions": [
+    "Click a folder row to expand or collapse, swapping the SquarePlus icon for SquareMinus",
+    "Keyboard focus moves through items; focus state reflected in data-focus",
+    "Drag items to reorder; drag line appears at drop target"
+  ],
+  "when_to_use": [
+    "File explorers and project sidebars that prefer square toggle buttons over chevrons",
+    "Categorization trees with nested folders",
+    "Tag or taxonomy managers with drag-to-reorder"
+  ],
+  "when_not_to_use": [
+    "Flat lists without hierarchy (use a regular list)",
+    "Read-only hierarchies with no interactivity"
+  ],
+  "accessibility_notes": "TreeItem is rendered as a button with aria-expanded reflecting the folder state, but full WAI-ARIA treeview semantics are delegated to the headless-tree layer.",
+  "customization_guide": "Indent and toggleIconType are the two main props; all colors use design tokens so theme overrides propagate automatically. Replacing the toggle icons requires editing TreeItemLabel directly.",
+  "dependencies": {
+    "runtime": ["@headless-tree/core", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 163,
+  "tags": ["tree", "file-explorer", "drag-and-drop", "headless-tree", "collapsible", "sidebar", "radix", "lucide", "plus-minus", "design-system", "tailwind", "saas"],
+  "similar_components": ["shadcn/tree", "ark-ui/tree"]
+}

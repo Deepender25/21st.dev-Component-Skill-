@@ -1,0 +1,56 @@
+{
+  "uid": "shivendra9795kumar/components/shivendra9795kumar/neural-access-login",
+  "name": "neural-access-login",
+  "slug": "neural-access-login",
+  "author": "shivendra9795kumar",
+  "source_path": "components/shivendra9795kumar/neural-access-login.tsx",
+  "url": "https://21st.dev/@shivendra9795kumar/components/neural-access-login",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": "A futuristic cyberpunk authentication interface featuring smooth animations, minimal monochrome styling, and immersive sci-fi aesthetics.",
+  "what_it_does": "Renders a minimal counter demo: a centered card with 'Component Example' heading, the current count, and two unlabeled +/- buttons that increment and decrement the count. Despite being named 'neural-access-login' and the prompt describing a cyberpunk auth interface, the implementation contains no authentication, no animations, no cyberpunk styling and no sci-fi aesthetics — it is a placeholder/starter component using useState for a counter.",
+  "design_language": "Bare-bones Tailwind utility layout — a rounded-lg padded flex-column card with bold 2xl heading, semibold count display and two plain buttons in a row. No design tokens, no shadcn primitives, no theming. Buttons are unstyled beyond browser defaults.",
+  "aesthetic": "minimal starter counter placeholder (does not implement a cyberpunk login)",
+  "components_breakdown": [
+    "Component — default export with a count state and two increment/decrement buttons"
+  ],
+  "key_features": [
+    "useState-driven counter",
+    "Tailwind layout (flex-col items-center gap-4 p-4 rounded-lg)",
+    "Two buttons wired to setCount",
+    "cn helper imported but only used for static className composition"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a starter template to fork into an actual cyberpunk auth interface",
+    "Quick local verification that the dev environment renders React state"
+  ],
+  "when_not_to_use": [
+    "Any actual login use case — this does not implement authentication",
+    "Production UIs where unstyled buttons and placeholder copy would ship"
+  ],
+  "accessibility_notes": "Buttons are unlabeled (only '+' and '-' text) which is poor for screen readers — they should have aria-labels like 'increment'/'decrement'. The heading hierarchy (h1 then h2) is reasonable. No semantic landmark elements are used.",
+  "customization_guide": "Replace the buttons and count display with actual authentication form implementation. The cn helper and Tailwind classes can stay for layout. There is nothing here specific to a login — treat it as a blank canvas.",
+  "dependencies": {
+    "runtime": ["react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 18,
+  "tags": ["auth", "login", "placeholder", "counter", "starter", "tailwind", "minimal", "demo", "use-state"],
+  "similar_components": []
+}

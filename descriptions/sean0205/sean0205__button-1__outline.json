@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/outline",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/outline.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/outline",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 highlighting `variant='outline'`. The CVA primitive renders a bg-background button with a 1px border-input and accent-foreground text, filling with bg-accent on hover. A compound rule dims child icons to 60% opacity in default mode, and shadow-xs black/5 applies in default appearance.",
+  "design_language": "Classic SaaS secondary button — bordered, neutral, lower visual weight than primary but clearer than ghost. The border-input token ensures the outline harmonises with form fields and dividers. Used heavily for 'Cancel', 'Back', and secondary toolbar actions.",
+  "aesthetic": "Calm SaaS secondary button — bordered, neutral, never competing with the primary CTA.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with variant='outline'",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "1px border-input with bg-background and accent-foreground text",
+    "bg-accent fill on hover and data-state='open'",
+    "Compound rule dims icons to 60% opacity in default mode",
+    "Shadow-xs black/5 lift in default appearance",
+    "Pairs with mode='input' for trigger buttons in selects and dropdowns",
+    "Available in all sizes and the icon mode"
+  ],
+  "interactions": [
+    "Hover — fills with bg-accent, icons brighten to full opacity",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Open/selected — same as hover via data-state='open'"
+  ],
+  "when_to_use": [
+    "Secondary CTAs alongside a primary (e.g., 'Cancel' next to 'Save')",
+    "Toolbar filter and sort buttons",
+    "Trigger buttons for selects, dropdowns, and popovers (mode='input')",
+    "Back / Previous navigation in multi-step flows"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs — outline has less visual weight than primary or mono",
+    "Destructive actions — use destructive variant for clearer semantics",
+    "Card footers where multiple secondary actions would create a busy row of borders"
+  ],
+  "accessibility_notes": "Border-input contrast depends on the theme; ensure the --input token meets 3:1 against the background. Inherits the parent's focus-visible ring.",
+  "customization_guide": "Adjust the border color via Tailwind's --input token. Use mode='input' to add form-field-like focus rings (focus-visible:ring-[3px] ring-ring/30) for trigger buttons.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "outline",
+    "bordered",
+    "secondary-action",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "trigger-button",
+    "input-mode"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/dashed",
+    "sean0205/button-1/secondary",
+    "sean0205/button-1/ghost"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "shadcn/components/shadcn/kbd/kbd-tooltip",
+  "name": "kbd",
+  "slug": "kbd",
+  "author": "shadcn",
+  "source_path": "components/shadcn/kbd/kbd-tooltip.tsx",
+  "url": "https://21st.dev/@shadcn/components/kbd/kbd-tooltip",
+  "preview_url": "https://cdn.21st.dev/larsen66/kbd/default/preview.1760078868967.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 26,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-10T06:48:03.046174",
+  "original_prompt": "Here is Kbd  component",
+  "what_it_does": "Variant of the shadcn Kbd primitive intended for embedding inside a Tooltip to indicate a keyboard shortcut. The shipped source is identical to the base kbd module — it exports Kbd and KbdGroup. The kbd-tooltip variant relies on the Kbd's special [[data-slot=tooltip-content]_&]:bg-background/20 and [[data-slot=tooltip-content]_&]:text-background (or dark mode: bg-background/10) rules that auto-invert the kbd colors when nested inside a shadcn Tooltip's content slot, providing inverse contrast on the tooltip's primary background.",
+  "design_language": "shadcn/ui minimal flat. Kbd uses bg-muted text-muted-foreground by default. When nested inside [data-slot=tooltip-content], the styling auto-switches to bg-background/20 text-background (dark mode: bg-background/10) for inverse contrast against the tooltip's primary background. This means the same Kbd component adapts to context without prop changes.",
+  "aesthetic": "Minimal SaaS in-tooltip keyboard shortcut hint, auto-contrast, dark-mode ready.",
+  "components_breakdown": [
+    "Kbd — semantic <kbd> element with default muted styling and tooltip-inverse variant",
+    "KbdGroup — inline-flex gap-1 container for multi-key combinations"
+  ],
+  "key_features": [
+    "Tooltip-nested variant auto-applies via [[data-slot=tooltip-content]_&] selector",
+    "Light mode tooltip: bg-background/20 text-background",
+    "Dark mode tooltip: dark:bg-background/10",
+    "Default (non-tooltip): bg-muted text-muted-foreground rounded-sm h-5 min-w-5 px-1",
+    "pointer-events-none and select-none",
+    "KbdGroup composes multiple Kbd elements with gap-1"
+  ],
+  "interactions": [
+    "Kbd is non-interactive (pointer-events-none)",
+    "Hover on the tooltip trigger shows the tooltip containing the Kbd"
+  ],
+  "when_to_use": [
+    "Action icon buttons with hover tooltips showing their keyboard shortcut",
+    "Toolbar buttons that benefit from discoverable shortcuts on hover",
+    "Documentation tooltips that include keyboard shortcut hints",
+    "Anywhere a tooltip needs to display a shortcut without manual color inversion"
+  ],
+  "when_not_to_use": [
+    "Kbd outside a tooltip (use the base Kbd without the tooltip variant rules applying)",
+    "Tooltip contents without keyboard shortcuts (use plain text)",
+    "Buttons that should show shortcuts inline (use the kbd-button variant)"
+  ],
+  "accessibility_notes": "Uses semantic <kbd> HTML. The auto-inverted colors are visual only — screen readers announce the kbd content regardless of context. Ensure the tooltip itself has an accessible name (via aria-label or visible text) and is dismissible via Escape.",
+  "customization_guide": "Place a Kbd inside a shadcn Tooltip's content (which has data-slot=tooltip-content). The Kbd's auto-inverse styling will apply automatically. To override the tooltip colors, edit the [[data-slot=tooltip-content]_&] rules on Kbd. KbdGroup can be used to wrap multiple Kbd elements for combinations.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 28,
+  "tags": [
+    "kbd",
+    "tooltip",
+    "keyboard-shortcut",
+    "auto-contrast",
+    "shadcn",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "semantic-html",
+    "hover-tooltip"
+  ],
+  "similar_components": [
+    "shadcn/kbd",
+    "shadcn/tooltip",
+    "shadcn/kbd/kbd-button"
+  ]
+}

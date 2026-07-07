@@ -1,0 +1,75 @@
+{
+  "uid": "larsen66/components/larsen66/carousel/carousel-with-spacing",
+  "name": "carousel",
+  "slug": "carousel",
+  "author": "larsen66",
+  "source_path": "components/larsen66/carousel/carousel-with-spacing.tsx",
+  "url": "https://21st.dev/@reapollo/components/carousel",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Identical source to carousel.tsx — exports the shadcn/ui Carousel primitive built on embla-carousel-react, exposing Carousel, CarouselContent, CarouselItem, CarouselPrevious, and CarouselNext. Designed as a spacing variant stub; consumers adjust per-slide gaps by overriding the default -ml-4 / pl-4 negative-margin pattern on CarouselContent and CarouselItem.",
+  "design_language": "Minimal shadcn/ui primitive styling — relative positioning, rounded-full 8-unit icon buttons with outline variant, and standard Tailwind slot-based class names. Slides use basis-full with negative-margin spacing that can be tuned per-variant.",
+  "aesthetic": "Utility-first shadcn carousel primitive, spacing variant.",
+  "components_breakdown": [
+    "Carousel — Context provider that initializes embla with orientation axis and exposes api/scroll state",
+    "useCarousel — Hook returning the carousel context",
+    "CarouselContent — Overflow-hidden viewport wrapper with flex row/column track and -ml-4/-mt-4 offset",
+    "CarouselItem — Single slide with role=group and aria-roledescription=slide and pl-4/pt-4 padding",
+    "CarouselPrevious / CarouselNext — Outline-variant icon buttons"
+  ],
+  "key_features": [
+    "Built on embla-carousel-react with optional opts and plugins passthrough",
+    "Horizontal and vertical orientation support via axis flip",
+    "ArrowLeft / ArrowRight keyboard navigation via onKeyDownCapture",
+    "Previous/Next buttons disable at scroll bounds",
+    "Negative-margin spacing pattern allows per-variant gap tuning"
+  ],
+  "interactions": [
+    "Click Previous/Next to scroll one slide",
+    "ArrowLeft/ArrowRight keyboard arrows scroll prev/next",
+    "reInit and select events re-evaluate can-scroll flags"
+  ],
+  "when_to_use": [
+    "Carousel layouts that need tuned per-item gaps via overridden -ml-/pl- utilities",
+    "shadcn/ui apps reusing the canonical embla carousel primitive",
+    "Image or card sliders in marketing pages"
+  ],
+  "when_not_to_use": [
+    "When you need a different implementation — this file is byte-identical to carousel.tsx",
+    "Marquee-style continuous scrolling",
+    "Apps not using shadcn/ui Button and cn utilities"
+  ],
+  "accessibility_notes": "Carousel root has role=region and aria-roledescription=carousel, items have role=group with aria-roledescription=slide, and Previous/Next buttons include sr-only labels.",
+  "customization_guide": "Override the -ml-4 / pl-4 (or -mt-4 / pt-4 in vertical) classes on CarouselContent and CarouselItem to change spacing. All other props match the main carousel primitive.",
+  "dependencies": {
+    "runtime": ["embla-carousel-react", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 242,
+  "tags": [
+    "carousel",
+    "shadcn",
+    "embla",
+    "slider",
+    "spacing",
+    "horizontal",
+    "vertical",
+    "keyboard",
+    "marketing",
+    "accessibility"
+  ],
+  "similar_components": ["larsen66/carousel"]
+}

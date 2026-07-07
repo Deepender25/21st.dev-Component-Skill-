@@ -1,0 +1,81 @@
+{
+  "uid": "micka_design/components/micka_design/switch",
+  "name": "Switch",
+  "slug": "switch",
+  "author": "micka_design",
+  "source_path": "components/micka_design/switch.tsx",
+  "url": "https://21st.dev/@micka_design/components/switch",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "A toggle switch with a draggable thumb driven by Framer Motion's useMotionValue, supporting both click-to-toggle and pointer-drag-to-toggle interactions with a dead-zone to distinguish them. The thumb widens on hover, compresses on press, and snaps to either end with a spring. Built on Radix UI Switch with a focus-visible ring and a label beside the track.",
+  "design_language": "Pill-shaped minimal switch with a 34x20 track, 16px white thumb, and #6B97FF blue when checked. Hover extends the thumb by 2px (pill morph); press compresses height by 4px and widens by 4px. Track color uses the --accent CSS variable when off, with a 10% foreground mix on hover for subtle feedback.",
+  "aesthetic": "Refined SaaS toggle with tactile drag physics.",
+  "components_breakdown": [
+    "Switch — main forwardRef component with label, checked, onToggle, disabled props",
+    "SwitchPrimitive.Root — Radix switch track with focus-visible ring",
+    "SwitchPrimitive.Thumb — Radix thumb rendered as a motion.span"
+  ],
+  "key_features": [
+    "Click-to-toggle and drag-to-toggle with 2px dead-zone",
+    "useMotionValue-driven thumb position with spring snapping",
+    "Hover pill-morph (thumb widens by 2px)",
+    "Press shrink-morph (thumb compresses height by 4px, widens by 4px)",
+    "Drag direction determines final on/off state via midpoint threshold",
+    "Focus-visible ring with #6B97FF accent",
+    "Disabled state with opacity and pointer-events disabled"
+  ],
+  "interactions": [
+    "Click anywhere on the row toggles the switch",
+    "Pointer down on the track captures pointer and begins potential drag",
+    "Pointer move beyond 2px dead-zone enters drag mode",
+    "Pointer up after drag commits state based on thumb position vs midpoint",
+    "Hover over switch extends the thumb pill",
+    "Keyboard focus shows ring; Radix handles Space toggle"
+  ],
+  "when_to_use": [
+    "Settings panels with binary toggles needing tactile feedback",
+    "Notification preferences where drag feels natural",
+    "Feature flags with prominent on/off states",
+    "Premium SaaS UIs wanting a refined switch beyond native checkbox"
+  ],
+  "when_not_to_use": [
+    "Forms requiring native checkbox semantics for autofill",
+    "Mobile-only contexts where drag can conflict with scroll",
+    "Apps without Framer Motion or Radix UI available"
+  ],
+  "accessibility_notes": "Built on Radix UI Switch which provides role=switch, aria-checked, keyboard Space toggle, and focus management. The custom focus-visible ring is implemented via Tailwind utilities. Label text is provided as a sibling span rather than a <label> element, so an explicit aria-label may be needed for screen readers if the label prop isn't descriptive.",
+  "customization_guide": "Adjust TRACK_WIDTH, TRACK_HEIGHT, THUMB_SIZE, PILL_EXTEND, PRESS_EXTEND, and PRESS_SHRINK constants to change geometry and morph amounts. The `springs.moderate` object controls snap timing. Track colors are hardcoded (#6B97FF, #5C89F2 for hover) but could be themed via CSS variables. The label is rendered as a sibling span — wrap in a <label> for tighter a11y.",
+  "dependencies": {
+    "runtime": ["framer-motion", "@radix-ui/react-switch", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 167,
+  "tags": [
+    "switch",
+    "toggle",
+    "drag-and-drop",
+    "spring-animation",
+    "radix-ui",
+    "framer-motion",
+    "minimalist",
+    "saas",
+    "form-control",
+    "keyboard-nav",
+    "hover-animation",
+    "press-animation"
+  ],
+  "similar_components": []
+}

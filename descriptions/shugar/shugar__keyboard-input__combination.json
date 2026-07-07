@@ -1,0 +1,60 @@
+{
+  "uid": "shugar/components/shugar/keyboard-input/combination",
+  "name": "keyboard-input",
+  "slug": "keyboard-input",
+  "author": "shugar",
+  "source_path": "components/shugar/keyboard-input/combination.tsx",
+  "url": "https://21st.dev/@shugar/components/keyboard-input/combination",
+  "preview_url": "https://cdn.21st.dev/shugar/keyboard-input/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a keyboard input / hotkey indicator (e.g. ⌘+K).",
+  "what_it_does": "Source file for the Kbd component shown in the 'combination' example — demonstrates combining multiple modifier flags (e.g. meta+shift+K) to render a multi-key keyboard shortcut. Same underlying implementation as the base keyboard-input.",
+  "design_language": "Geist-style multi-key combination — modifier glyphs (⌘ ⇧ ⌥ ⌃) appear in fixed order before the main key, separated by space-x-1. The 'combination' example specifically shows two or more modifiers chained with a single key.",
+  "aesthetic": "keyboard shortcut combination display, SaaS UI hotkey hint",
+  "components_breakdown": [
+    "Kbd — main export taking meta/shift/alt/ctrl/small/children"
+  ],
+  "key_features": [
+    "Multiple modifier flags can be combined (e.g. meta+shift+K)",
+    "Modifier glyphs render in fixed order: ⌘, ⇧, ⌥, ⌃, then children",
+    "Same two sizes as base Kbd: default (14px) and small (12px)",
+    "Hairline gray-alpha border with rounded corners",
+    "space-x-1 spacing between glyphs"
+  ],
+  "interactions": [
+    "Purely presentational — no built-in interactions",
+    "Visual indicator only"
+  ],
+  "when_to_use": [
+    "Multi-key shortcuts (e.g. ⌘⇧K for command palette, ⌘⇧P for command bar)",
+    "Power-user documentation showing advanced hotkeys",
+    "Menu items with complex keyboard shortcuts",
+    "Onboarding tooltips for multi-modifier shortcuts"
+  ],
+  "when_not_to_use": [
+    "Single-key shortcuts (use the base Kbd with just children)",
+    "Single-modifier shortcuts (use one modifier flag instead of multiple)",
+    "Anywhere the combination is too long to fit"
+  ],
+  "accessibility_notes": "Semantic <kbd> element. Multiple modifier glyphs in a row may be read awkwardly by screen readers — add an aria-label like 'Command Shift K' for clearer announcement.",
+  "customization_guide": "Pass multiple boolean flags (meta=true, shift=true) to combine modifiers. The order is fixed: meta, shift, alt, ctrl, then children. The small prop still works to use the compact size.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 26,
+  "tags": ["kbd", "keyboard-input", "hotkey", "shortcut", "combination", "modifier-keys", "tailwind", "vercel", "design-system", "ui", "minimalist", "accessible"],
+  "similar_components": ["shugar/keyboard-input", "shugar/keyboard-input/small", "shugar/snippet"]
+}

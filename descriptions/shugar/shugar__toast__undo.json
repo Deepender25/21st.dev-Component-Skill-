@@ -1,0 +1,75 @@
+{
+  "uid": "shugar/components/shugar/toast/undo",
+  "name": "toast",
+  "slug": "toast",
+  "author": "shugar",
+  "source_path": "components/shugar/toast/undo.tsx",
+  "url": "https://21st.dev/@shugar/components/toast/undo",
+  "preview_url": "https://cdn.21st.dev/shugar/toast/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Show transient toast notifications.",
+  "what_it_does": "Same Toast component as the default, demonstrated via the `message({text, onUndoAction})` API. When onUndoAction is provided the toast renders an Undo icon button (a 16x16 curved-arrow SVG) next to the close X. Clicking the undo button fires onUndoAction then dismisses the toast.",
+  "design_language": "Vercel/Geist undo toast — same 420px-wide card with shadow-menu elevation, but the right-side controls include both an Undo icon button and a Close icon button in a gap-1 row.",
+  "aesthetic": "SaaS undo notification, Vercel Geist style.",
+  "components_breakdown": [
+    "useToasts — exported hook (undo variant demo)",
+    "UndoIcon — inline 16x16 curved-arrow SVG",
+    "ToastContainer — internal portal-mounted stack component"
+  ],
+  "key_features": [
+    "Undo icon button appears when onUndoAction is provided",
+    "Fires onUndoAction before dismissing the toast",
+    "Pairs naturally with destructive operations (delete, archive)",
+    "Auto-dismiss still applies (3000ms) — design choice to force the user to undo quickly"
+  ],
+  "interactions": [
+    "Click the Undo icon to fire onUndoAction and dismiss",
+    "Click the X to dismiss without firing onUndoAction",
+    "Auto-dismiss after 3000ms (without firing undo)"
+  ],
+  "when_to_use": [
+    "'Item deleted — Undo' prompts after destructive actions",
+    "Bulk operations where the user may want to reverse",
+    "Settings changes that should be confirmable"
+  ],
+  "when_not_to_use": [
+    "Actions that cannot be undone (use a confirm modal instead)",
+    "Long-running operations — the 3000ms timer is too short; pair with preserve"
+  ],
+  "accessibility_notes": "The undo button has no aria-label — screen readers will announce only 'button'. Add aria-label=\"Undo\" at the call site (or fork the component).",
+  "customization_guide": "Call `message({text: 'Deleted', onUndoAction: () => restore()})`. To extend the undo window, also pass `preserve: true` so the toast stays until clicked.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 321,
+  "tags": [
+    "toast",
+    "notification",
+    "undo",
+    "destructive-action",
+    "snackbar",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/toast",
+    "shugar/toast/action",
+    "shadcn/sonner"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "uid": "untitledui/components/untitledui/featured-icons/featured-icons-dark",
+  "name": "featured-icons",
+  "slug": "featured-icons",
+  "author": "untitledui",
+  "source_path": "components/untitledui/featured-icons/featured-icons-dark.tsx",
+  "url": "https://21st.dev/@untitledui/components/featured-icons/featured-icons-dark",
+  "preview_url": "https://cdn.21st.dev/larsen66/featured-icons/default/preview.1755268599093.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 12,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": "Here is Featured icons component",
+  "what_it_does": "Renders a circular or rounded-square icon container (the dark theme variant) that wraps a leading icon component in a solid color fill with a subtle inner top-edge highlight. The component accepts an `icon` prop (either a React component or element), a `size` (sm/md/lg/xl), a `color` (brand/gray/error/warning/success), and a `theme` that switches between light, gradient, dark, modern, modern-neue, and outline visual treatments. Each theme has its own sizing, border, and shadow recipe.",
+  "design_language": "Untitled UI design system — a polished SaaS-style icon primitive with skeuomorphic depth (xs-skeumorphic shadow, inner white border via masked pseudo-element). The dark theme uses solid brand/error/warning/success fills with a 12% white inset highlight on the top edge. Tokens are referenced through semantic Tailwind theme keys like `bg-brand-solid`, `text-fg-white`, and `border-utility-brand-200/12`.",
+  "aesthetic": "Enterprise SaaS design-system primitive, clean and restrained.",
+  "components_breakdown": [
+    "FeaturedIcon: main container that picks theme, size and color classes and renders the supplied icon centered",
+    "cx / sortCx helpers: tailwind-merge wrapper and class-sorting helper for IntelliSense",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon prop",
+    "styles: nested object holding base, sizes, and color classes per theme (light, gradient, dark, modern, modern-neue, outline)"
+  ],
+  "key_features": [
+    "Six visual themes baked into one component (light, gradient, dark, modern, modern-neue, outline)",
+    "Four sizes (sm 8, md 10, lg 12, xl 14) with proportional icon scaling via `*:data-icon:size-*`",
+    "Five semantic colors (brand, gray, error, warning, success)",
+    "Accepts icon as either a function/forwardRef/class component or any ReactNode",
+    "Uses extended tailwind-merge so consumer className overrides win",
+    "CSS-only depth via masked pseudo-elements (no JS shadowing)"
+  ],
+  "interactions": [
+    "Purely presentational — no hover, focus, or click states of its own; inherits any wrapping interactive element"
+  ],
+  "when_to_use": [
+    "As a status/empty-state icon tile inside cards, list items, or toast notifications",
+    "Anywhere you need a small color-coded icon container in a design system",
+    "Pairing with the broader Untitled UI component library to match its color tokens",
+    "Feature-illustration bullets in marketing sections or onboarding flows"
+  ],
+  "when_not_to_use": [
+    "As a clickable button — it renders a div with no semantics",
+    "Without the Untitled UI Tailwind theme tokens (color classes will not resolve)",
+    "In isolation if you need icons that respond to hover/active state"
+  ],
+  "accessibility_notes": "Renders a plain <div> with `data-featured-icon` — no role, label, or focus handling. Consumers must wrap it in semantic markup and provide an accessible name for screen readers when used alone.",
+  "customization_guide": "Swap the `icon` prop for any icon component or element; pass a `size` and `color` to switch visual treatment. Deeper color or shape changes require editing the `styles` object or aliasing the Untitled UI Tailwind tokens (`bg-brand-solid`, `bg-error-solid`, etc.) to your palette.",
+  "dependencies": {
+    "runtime": ["tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 211,
+  "tags": [
+    "icon", "featured-icon", "badge", "design-system", "untitledui",
+    "tailwind", "skeuomorphic", "semantic-colors", "saas", "primitive",
+    "themable", "accessory"
+  ],
+  "similar_components": [
+    "untitledui/featured-icons",
+    "untitledui/featured-icons__featured-icons-examples",
+    "untitledui/featured-icons__featured-icons-gradient"
+  ]
+}

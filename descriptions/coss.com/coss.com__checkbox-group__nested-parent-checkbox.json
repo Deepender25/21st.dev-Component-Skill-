@@ -1,0 +1,56 @@
+{
+  "uid": "coss.com/components/coss.com/checkbox-group/nested-parent-checkbox",
+  "name": "CheckboxGroup",
+  "slug": "checkbox-group",
+  "author": "coss.com",
+  "source_path": "components/coss.com/checkbox-group/nested-parent-checkbox.tsx",
+  "url": "https://21st.dev/@coss.com/components/checkbox-group",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a nested-parent-checkbox demo (parent + indeterminate children), the source is identical to the base `CheckboxGroup` — a thin wrapper around @base-ui/react CheckboxGroup rendering a vertical flex column with `gap-3`. No parent checkbox, no nested layout, and no indeterminate wiring is included; the consumer must compose those using the underlying primitive's value/onValueChange API.",
+  "design_language": "Same bare vertical stack as the base group — gap-3 between items, no surface or border. Nothing nested-parent-specific is shipped.",
+  "aesthetic": "Minimal structural wrapper; nested-parent composition left to consumer.",
+  "components_breakdown": [
+    "CheckboxGroup: vertical flex column wrapper around @base-ui/react CheckboxGroup",
+    "CheckboxGroupPrimitive: re-exported base primitive"
+  ],
+  "key_features": [
+    "Vertical flex column with gap-3",
+    "Local cn helper for className merging",
+    "Forwards value/defaultValue/onValueChange to base primitive",
+    "No actual parent/nested checkbox layout included"
+  ],
+  "interactions": [
+    "Group-level state and keyboard nav via base-ui primitive",
+    "Nested parent/child sync logic must be implemented by the consumer"
+  ],
+  "when_to_use": [
+    "When you plan to build a nested parent-checkbox pattern yourself using the base primitive's value/onValueChange",
+    "Standard multi-select checkbox lists"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made nested parent/child sync demo — this file ships only the bare group wrapper"
+  ],
+  "accessibility_notes": "The base primitive handles group semantics, but a nested parent checkbox must be labelled and have its indeterminate state set by the consumer via the Checkbox primitive.",
+  "customization_guide": "Build the parent/child sync yourself: render a parent Checkbox above this group, watch the group value, and set the parent to checked/indeterminate/unchecked accordingly. Override gap-3 to indent nested children visually.",
+  "dependencies": {
+    "runtime": ["@base-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 23,
+  "tags": ["checkbox-group", "form-control", "nested-parent", "base-ui", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/checkbox-group", "@coss.com/checkbox"]
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/button-1/destructive",
+  "name": "button-1",
+  "slug": "button-1/destructive",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/button-1/destructive.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/button-1/destructive",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Variant registry entry for the jollyshopland button primitive library. The destructive variant highlights the variant=\"destructive\" axis of buttonVariants: bg-destructive text-destructive-foreground that dims to bg-destructive/90 on hover. The file is byte-identical to button-1.tsx and ships the same Button + buttonVariants exports.",
+  "design_language": "shadcn-style destructive button — solid destructive background, destructive-foreground text, hover dims to 90% opacity, focus-visible ring offset. Used to signal irreversible or dangerous actions.",
+  "aesthetic": "Destructive call-to-action button.",
+  "components_breakdown": [
+    "buttonVariants: cva config with destructive variant",
+    "Button: aria button wrapper accepting variant=\"destructive\""
+  ],
+  "key_features": [
+    "Solid destructive background with foreground text",
+    "Hover dims background to 90% opacity",
+    "Built on react-aria-components Button for full semantics",
+    "All four sizes compatible"
+  ],
+  "interactions": [
+    "Hover dims background to bg-destructive/90",
+    "Focus-visible ring offset for keyboard users",
+    "Disabled dims to opacity-50"
+  ],
+  "when_to_use": [
+    "Delete or remove actions",
+    "Account closure / irreversible confirmations",
+    "Anywhere a high-emphasis dangerous action is needed"
+  ],
+  "when_not_to_use": [
+    "Non-destructive primary actions (use default variant)",
+    "Secondary destructive actions (use outline + destructive text)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Button. Color alone signals destructive intent, so consumers should reinforce with clear text labels (e.g., 'Delete project').",
+  "customization_guide": "Pass variant=\"destructive\" to render the destructive style. Adjust the destructive token via Tailwind CSS variables for theming.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 73,
+  "tags": [
+    "button",
+    "destructive",
+    "cta",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "danger",
+    "form",
+    "minimalist",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/button-1",
+    "shadcn/button"
+  ]
+}

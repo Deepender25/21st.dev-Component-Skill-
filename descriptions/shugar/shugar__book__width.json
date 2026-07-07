@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/book/width",
+  "name": "book",
+  "slug": "book",
+  "author": "shugar",
+  "source_path": "components/shugar/book/width.tsx",
+  "url": "https://21st.dev/@shugar/components/book/width",
+  "preview_url": "https://cdn.21st.dev/shugar/book/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 67,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A 3D book cover component for showcasing titles with cover art.",
+  "what_it_does": "Same Book component as the default, demonstrated with the `width` prop set to a custom number (default is 196). The width drives the cover's pixel width, the spine's translateX calculation, the back face's translateZ, and the fluid title font-size (which uses cqw units relative to the container).",
+  "design_language": "Vercel/Geist 3D book with a single fixed width — same flat cover + 3D spine, but the cover width comes from a numeric prop rather than a responsive object. Title font-size uses cqw units (10.5cqw / 12cqw) so it scales fluidly with the width.",
+  "aesthetic": "SaaS / marketing 3D book cover, custom width variant.",
+  "components_breakdown": [
+    "Book — exported 3D book cover component, width variant demo"
+  ],
+  "key_features": [
+    "width prop accepts a number (default 196)",
+    "Width drives: cover pixel width, spine translateX, back face translateZ",
+    "Title font-size uses cqw units (10.5cqw stripe / 12cqw simple) for fluid scaling",
+    "containerType: inline-size enables the cqw units",
+    "All other props (variant, color, illustration, textured) still apply"
+  ],
+  "interactions": [
+    "Same hover behavior as the default (book-rotate CSS class)"
+  ],
+  "when_to_use": [
+    "Fixed-width contexts (e.g., a book card with a known column width)",
+    "Inline previews where the book should match surrounding element sizes",
+    "Anywhere a single number is simpler than a responsive object"
+  ],
+  "when_not_to_use": [
+    "Responsive layouts where the book should scale across breakpoints — use the responsive object form",
+    "Apps that need the book to fill its container — width is a fixed pixel value"
+  ],
+  "accessibility_notes": "Same as default — no role or alt text on the book wrapper.",
+  "customization_guide": "Pass `width={240}` for a wider book, or `width={120}` for a thumbnail. The cqw-based title font means the title will scale proportionally — verify readability at very small widths.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": [
+    "book",
+    "3d",
+    "cover",
+    "width",
+    "fixed-size",
+    "marketing",
+    "vercel-geist",
+    "tailwind",
+    "perspective",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/book",
+    "shugar/book/responsive",
+    "shugar/book/variants"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/badge-delta/complex",
+  "name": "BadgeDelta",
+  "slug": "badge-delta",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/badge-delta/complex.tsx",
+  "url": "https://21st.dev/@serafim/components/badge-delta/complex",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/badge-delta/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 119,
+  "likes": 10,
+  "bookmarks": 63,
+  "created_at": "2025-01-22T19:50:28.124798",
+  "original_prompt": "Badge component in shadcn/ui format inspired by Tremor",
+  "what_it_does": "A Tremor-inspired BadgeDelta component that shows a numeric or string value alongside an arrow icon to indicate increase, decrease or neutral change. The component supports four cva variants (outline, solid, solidOutline, complex) and three deltaTypes (increase/decrease/neutral); when variant='complex' it switches to a richer two-part layout — a colored value span plus a separately boxed icon chip — and forces the line-style arrow regardless of the iconStyle prop. Uses Remix icons (RiArrowUpLine, RiArrowDownLine, RiArrowRightLine and their filled counterparts).",
+  "design_language": "Tremor-style metric badge using tailwind-tremor tokens (text-tremor-label, rounded-tremor-small, ring-1 ring-inset ring-border). Increase is green (emerald-700/500), decrease is red (red-700/500), neutral is gray (gray-700/400). The complex variant puts the value and the arrow chip in separate rounded containers, reading like a richer stat pill with full dark-mode variants baked in.",
+  "aesthetic": "Analytics dashboard delta badge, Tremor-inspired, restrained.",
+  "components_breakdown": [
+    "BadgeDelta — main span component with cva variant map and complex-variant branch",
+    "DeltaIcon — picks RiArrowUp/Down/Right Line or Fill based on deltaType + iconStyle",
+    "badgeDeltaVariants — exported cva function (variant, deltaType, iconStyle) with compoundVariants for color",
+    "BadgeDeltaProps — value (string|number), variant, deltaType, iconStyle"
+  ],
+  "key_features": [
+    "Four variants: outline (text only), solid (filled bg), solidOutline (filled + ring), complex (two-part pill)",
+    "Three deltaTypes: increase (green), decrease (red), neutral (gray) with full dark-mode",
+    "Two icon styles: filled (RiArrow*SFill) and line (RiArrow*Line); complex always uses line",
+    "Compound CVA variants wire the color logic across variant × deltaType"
+  ],
+  "interactions": [
+    "Static display — interaction is purely visual unless the badge is wrapped in a button"
+  ],
+  "when_to_use": [
+    "Stat-card deltas ('+12.4% vs last week')",
+    "Dashboard KPI tiles showing change direction and magnitude",
+    "Tremor-style metric grids where increase/decrease color coding matters"
+  ],
+  "when_not_to_use": [
+    "Pure status badges with no semantic direction (use a generic Badge)",
+    "Highly custom color systems that don't map onto increase/decrease/neutral"
+  ],
+  "accessibility_notes": "DeltaIcon is aria-hidden which is correct since the deltaType is also conveyed by the value text and color. Ensure the value text alone communicates direction (e.g. include the +/- sign) so color-blind users aren't reliant on color.",
+  "customization_guide": "Pick variant (outline/solid/solidOutline/complex), deltaType (increase/decrease/neutral), iconStyle (filled/line), and pass value. Retheme by editing the compoundVariants color classes; the tremor tokens map to your design system's text/bg scales.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "@remixicon/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": ["badge", "delta", "tremor", "analytics", "cva", "design-system", "metric", "increase-decrease", "remixicon", "primitive", "dashboard"],
+  "similar_components": ["serafimcloud/badge-delta", "serafimcloud/status-badge", "serafimcloud/alert-badge"]
+}

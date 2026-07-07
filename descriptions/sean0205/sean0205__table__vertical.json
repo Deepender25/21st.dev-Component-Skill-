@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/table/vertical",
+  "name": "table",
+  "slug": "table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/table/vertical.tsx",
+  "url": "https://21st.dev/@reui/components/table/vertical",
+  "preview_url": "https://cdn.21st.dev/sean0205/table/default/preview.1752042210618.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 46,
+  "likes": 0,
+  "bookmarks": 19,
+  "created_at": "2025-07-09T06:23:36.8924",
+  "original_prompt": "A responsive table component with support for headers, footers, and custom styling.",
+  "what_it_does": "Variant page for the vertical flavor of the sean0205 table primitives. The source file mirrors the canonical table.tsx, exporting the same Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, and TableCaption components with shadcn-style chrome (hairline borders, hover row highlight, muted headers). Designed to demo vertical layouts using these primitives.",
+  "design_language": "Same shadcn table chrome as the parent — w-full text-foreground text-sm, h-12 px-4 muted-foreground headers, p-4 cells, hover:bg-muted/50 rows, bg-muted/50 footer. Wrapper provides overflow-auto for horizontal scroll.",
+  "aesthetic": "Vertical table layout demo using shadcn table primitives.",
+  "components_breakdown": [
+    "Table — root with relative w-full overflow-auto wrapper",
+    "TableHeader / TableBody / TableFooter — section wrappers with border helpers",
+    "TableRow — <tr> with hover highlight and selected state",
+    "TableHead — <th> h-12 px-4 muted-foreground, RTL aware",
+    "TableCell — <td> p-4 align-middle",
+    "TableCaption — <caption> mt-4 text-sm muted-foreground"
+  ],
+  "key_features": [
+    "Same semantic HTML table primitives as the parent",
+    "Hover row highlight via [&:has(td):hover]:bg-muted/50",
+    "Selected state via data-state=selected",
+    "Checkbox-aware cell padding"
+  ],
+  "interactions": [
+    "Hover a body row to highlight it",
+    "Selected rows stay highlighted",
+    "Wide tables scroll horizontally"
+  ],
+  "when_to_use": [
+    "Demoing vertical table layouts with the shadcn primitives",
+    "Reference import matching the canonical table.tsx API",
+    "Standard list/detail tables with stacked rows"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical table.tsx)",
+    "Card-based mobile layouts"
+  ],
+  "accessibility_notes": "Real semantic HTML table elements; add scope on <th> for explicit associations.",
+  "customization_guide": "Same props and className overrides as the parent table. Pair with @tanstack/react-table for sorting/pagination if needed.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 70,
+  "tags": ["table", "vertical", "data-table", "shadcn", "tailwind", "ui-primitive", "html", "accessibility", "variant", "demo"],
+  "similar_components": ["sean0205/table", "sean0205/statistics-card-13", "sean0205/pagination"]
+}

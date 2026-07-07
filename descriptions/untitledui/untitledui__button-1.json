@@ -1,0 +1,77 @@
+{
+  "uid": "untitledui/components/untitledui/button-1",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI's canonical Button primitive — a polymorphic button/anchor built on react-aria-components. Renders either an `AriaButton` or `AriaLink` based on whether an `href` is supplied, and switches between nine color variants (primary, secondary, tertiary, link-gray, link-color, primary-destructive, secondary-destructive, tertiary-destructive, link-destructive) and four sizes (sm/md/lg/xl). Supports leading/trailing icons, a loading state with an inline spinner, a disabled state, and an icon-only mode when no children are passed.",
+  "design_language": "Untitled UI design system — clean enterprise SaaS with skeuomorphic depth (`shadow-xs-skeumorphic`, masked inner top-edge highlight via `before:` pseudo-element), tight typography, and semantic Tailwind token aliases (`bg-brand-solid`, `text-fg-quaternary`, `bg-error-solid`). Link variants use underline-on-hover with transparent-to-current decoration transitions.",
+  "aesthetic": "Enterprise SaaS design-system primitive — clean, restrained, highly consistent.",
+  "components_breakdown": [
+    "Button: main polymorphic component that switches between AriaButton and AriaLink and assembles color/size/icon/loading classes",
+    "styles: nested object with common.root, sizes (sm/md/lg/xl), and colors (9 variants) recipes",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces describing the polymorphic API"
+  ],
+  "key_features": [
+    "Polymorphic: renders <button> or <a> based on href presence (via react-aria-components)",
+    "Nine color variants including three destructive and three link styles",
+    "Four sizes (sm/md/lg/xl) with proportional padding and font sizing",
+    "isLoading shows an inline SVG spinner (stroke-dasharray animation) and hides other content unless showTextWhileLoading is set",
+    "isDisabled works on both button and anchor (anchor uses data-rac/data-disabled workaround)",
+    "Icon-only mode auto-detected when iconLeading/iconTrailing is set and no children are provided",
+    "InputGroup-aware: special border/padding handling when button is inside a data-input-wrapper"
+  ],
+  "interactions": [
+    "Hover: brand/error backgrounds darken (bg-*_hover) and link variants reveal underline",
+    "Focus-visible: 2px outline with offset in brand color (or error for destructive variants)",
+    "Loading: pointer-events disabled, spinner visible, other content hidden or invisible",
+    "Disabled: cursor-not-allowed, text-fg-disabled, anchor elements get data-disabled attribute",
+    "Click: native button/anchor behavior, with isPending state forwarded to react-aria"
+  ],
+  "when_to_use": [
+    "As the primary action primitive across an Untitled UI-based application",
+    "When you need destructive vs. non-destructive action clarity",
+    "In toolbars, forms, and CTAs where icon-leading buttons are common",
+    "Anywhere href-driven navigation and button actions should share visual language"
+  ],
+  "when_not_to_use": [
+    "Outside an Untitled UI Tailwind theme — color tokens won't resolve",
+    "Where you don't want a react-aria-components dependency",
+    "For toggle or menu triggers (use a dedicated Toggle/Menu component instead)"
+  ],
+  "accessibility_notes": "Built on react-aria-components which provides correct roles, focus, and disabled semantics for both button and anchor. Disabled anchors use data-disabled attributes since native anchors don't support disabled. Focus-visible outline is clearly visible in brand/error color.",
+  "customization_guide": "Pass `size`, `color`, `iconLeading`, `iconTrailing`, `isLoading`, `isDisabled`, and `href` to control behavior. Override appearance with `className` (extended tailwind-merge lets consumer classes win). For deeper restyling, edit the exported `styles` object or remap the Untitled UI Tailwind tokens.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "design-system", "untitledui", "tailwind", "react-aria",
+    "polymorphic", "skeuomorphic", "loading-state", "disabled-state",
+    "icon-button", "destructive", "link-button", "saas", "primitive"
+  ],
+  "similar_components": [
+    "untitledui/button-1__primary-buttons-destructive",
+    "untitledui/button-1__loading-buttons",
+    "untitledui/button-1__secondary-buttons"
+  ]
+}

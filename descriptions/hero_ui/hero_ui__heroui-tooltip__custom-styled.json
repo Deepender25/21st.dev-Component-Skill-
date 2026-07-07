@@ -1,0 +1,79 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-tooltip/custom-styled",
+  "name": "heroui-tooltip",
+  "slug": "heroui-tooltip",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-tooltip/custom-styled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-tooltip/custom-styled",
+  "preview_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/preview.1782315701961.png",
+  "video_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/video.1782315701961.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-04T22:59:33.102116",
+  "original_prompt": "Accessible tooltip built on React Aria, from HeroUI v3. Shows informative text when users hover over or focus an element. Supports an optional arrow indicator, four placements (top/bottom/left/right), custom open/close delays, controlled offset, a disabled state, custom non-button triggers (avatars, chips, icons), custom-styled content, and a render-prop escape hatch. Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow, with delay, closeDelay, trigger, isDisabled, showArrow, offset and placement props.",
+  "what_it_does": "Same style-bundling re-export as the base Tooltip wrapper — the custom-styled variant is composed at the call site by overriding the default Tooltip.Content classes. The file pulls `@heroui/styles/css` plus a co-located `index.css`, then re-exports Tooltip, Button, Avatar, and Chip from `@heroui/react`. Custom styling is layered on via className/style props without breaking positioning or focus behavior.",
+  "design_language": "Pure HeroUI v3 BEM-CSS tooltip look with the bundled `index.css` carrying the accent override. The custom-styled variant pushes beyond the defaults — color, typography, and surface treatment can be re-skinned via className. The wrapper adds no styling of its own.",
+  "aesthetic": "HeroUI-native tooltip with a re-skinned surface, light/dark aware.",
+  "components_breakdown": [
+    "Tooltip — re-exported HeroUI primitive, content restyled at the call site",
+    "Button / Avatar / Chip — re-exported, available as trigger building blocks",
+    "Bundled @heroui/styles/css + heroui-tooltip-utils/index.css — supplies BEM classes and accent"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper around @heroui/react Tooltip",
+    "Demonstrates custom-styled content via className/style overrides",
+    "Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow",
+    "Light and dark mode out of the box"
+  ],
+  "interactions": [
+    "Hover or focus on the trigger reveals the restyled tooltip",
+    "Blur or mouse-away hides it after the close delay",
+    "Keyboard focus opens the tooltip for screen-reader users"
+  ],
+  "when_to_use": [
+    "Branded tooltips that need to match a custom color or theme",
+    "Dark-on-dark or high-contrast tooltip surfaces for specific UI contexts",
+    "HeroUI-based apps that want a one-line import that guarantees styles"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI — the wrapper adds nothing without the library",
+    "Cases where the default look already fits — extra styling is just overhead",
+    "Critical info that must always be visible (tooltips hide by default)"
+  ],
+  "accessibility_notes": "Accessibility is delegated to HeroUI/React Aria — focus/blur open behavior and ARIA roles are preserved even when content is restyled. Ensure custom colors maintain sufficient contrast.",
+  "customization_guide": "Tune the accent color in the bundled `heroui-tooltip-utils/index.css`. Custom styling is applied at the call site via className/style on Tooltip.Content; structural behavior (delays, offset, placement) remains prop-driven.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 14,
+  "tags": [
+    "tooltip",
+    "heroui",
+    "react-aria",
+    "wrapper",
+    "ui-primitive",
+    "custom-styled",
+    "themable",
+    "compound-api",
+    "client-component",
+    "react",
+    "bem-css",
+    "accessibility"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-tooltip",
+    "hero_ui/heroui-tooltip/custom-render",
+    "hero_ui/heroui-tooltip/custom-trigger",
+    "shadcn/tooltip"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/button-1/loading",
+  "name": "button-1",
+  "slug": "button-1/loading",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/button-1/loading.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/button-1/loading",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Variant registry entry for the jollyshopland button primitive library. The loading variant demonstrates how the shared Button handles pending state via react-aria-components' isPending prop (the primitive supports it through AriaButtonProps, which renders aria-busy and prevents duplicate presses). The file is byte-identical to button-1.tsx and ships the same Button + buttonVariants exports; consumers typically pair it with a spinner icon and the disabled visual.",
+  "design_language": "shadcn-style button with the same six variants and four sizes, ready to be combined with a spinner icon and isPending prop for the loading affordance.",
+  "aesthetic": "Enterprise SaaS button in loading state.",
+  "components_breakdown": [
+    "buttonVariants: cva config with all six variants and four sizes",
+    "Button: aria button wrapper supporting react-aria's isPending prop"
+  ],
+  "key_features": [
+    "isPending support via react-aria-components AriaButtonProps",
+    "Disabled styling (opacity-50, pointer-events-none) reused for loading state",
+    "Composable with any spinner icon the consumer chooses",
+    "All variants/sizes still available during loading"
+  ],
+  "interactions": [
+    "Pending button shows aria-busy and blocks duplicate presses",
+    "Hover/focus visuals still apply but press is suppressed",
+    "Consumers typically swap children for a spinner when isPending"
+  ],
+  "when_to_use": [
+    "Async form submission buttons",
+    "Action buttons that fetch data on press",
+    "Anywhere the user should wait for a server response"
+  ],
+  "when_not_to_use": [
+    "Synchronous actions that never enter a pending state",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "react-aria-components sets aria-busy on pending buttons and prevents duplicate press events, so screen readers announce the loading state.",
+  "customization_guide": "Pass isPending to Button and swap children for a Loader2 spinner (or similar). Pair with isDisabled to lock interaction during the request.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 73,
+  "tags": [
+    "button",
+    "loading",
+    "cta",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "async",
+    "form",
+    "minimalist",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/button-1",
+    "shadcn/button"
+  ]
+}

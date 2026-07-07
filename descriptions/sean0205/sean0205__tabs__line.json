@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/line",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/line.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/line",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs highlighting `variant='line'`. The CVA primitive switches from the default inset bg-accent list to a bare list with a border-b border-border bottom border. Each TabsTrigger uses border-b-2 border-transparent by default, shifting to border-primary + text-primary on the active tab. The line variant uses wider gaps (gap-4 to gap-9 depending on size) for an editorial feel.",
+  "design_language": "Editorial SaaS tab bar — bare list with a bottom border, active tab indicated by a 2px primary-colored underline. Used in product detail pages, documentation viewers, and editorial-style navigation where the default inset list feels too containerized. The wider gaps (gap-4 to gap-9) give the tabs a more 'navigation' feel than 'control' feel.",
+  "aesthetic": "Editorial SaaS tab bar — bottom-border underline, wide spacing, navigation feel.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — bare list with border-b border-border (variant='line')",
+    "TabsTrigger — border-b-2 trigger (border-transparent → border-primary on active)",
+    "TabsContent — panel content"
+  ],
+  "key_features": [
+    "variant='line' on TabsList — bare list with bottom border",
+    "Active trigger: border-b-2 border-primary text-primary",
+    "Inactive trigger: border-b-2 border-transparent text-muted-foreground",
+    "Hover: text shifts to text-primary",
+    "Wider gaps: lg=gap-9, md=gap-8, sm/xs=gap-4",
+    "No horizontal padding on triggers (text-only, no surface)"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab, underline appears",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Hover — text shifts to text-primary"
+  ],
+  "when_to_use": [
+    "Product detail pages (Overview, Specs, Reviews)",
+    "Documentation viewers (Guide, API, Examples)",
+    "Editorial layouts where tabs serve as section navigation",
+    "Anywhere the default inset list feels too containerized"
+  ],
+  "when_not_to_use": [
+    "Toolbar-style tab bars — button variant is more appropriate",
+    "Mobile-first UIs — the bottom-border indicator is hard to see on small screens",
+    "Anywhere tabs need a strong visual fill rather than an underline"
+  ],
+  "accessibility_notes": "Line variant preserves Radix Tabs' full WAI-ARIA semantics. The active state is conveyed via both aria-selected and the visual underline — sufficient for color-blind users.",
+  "customization_guide": "Adjust the active underline color by overriding data-[state=active]:border-primary. The border-b-2 thickness can be increased to border-b-4 for a bolder look.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "line",
+    "underline",
+    "border-b",
+    "editorial",
+    "navigation",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wai-aria"
+  ],
+  "similar_components": [
+    "sean0205/tabs",
+    "sean0205/tabs/button",
+    "sean0205/tabs/pill",
+    "sean0205/tabs/size-medium"
+  ]
+}

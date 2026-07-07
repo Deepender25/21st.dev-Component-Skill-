@@ -1,0 +1,62 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/scramble-text/intersection-observer-component",
+  "name": "scramble-text",
+  "slug": "scramble-text",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/scramble-text/intersection-observer-component.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/scramble-text/intersection-observer-component",
+  "preview_url": "https://cdn.21st.dev/larsen66/scramble-text/default/preview.1756874184389.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 12,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Scramble text component",
+  "what_it_does": "Intersection-observer variant of the scramble-text component. The source file is a byte-identical copy of the base scramble-text.tsx — the same forwardRef text component wrapping use-scramble's useScramble hook. Consumers enable scroll-triggered scrambling by passing useIntersectionObserver={true} (plus optional intersectionThreshold and intersectionRootMargin); the scramble plays when the element enters view and (with retriggerOnIntersection) replays every time it re-enters.",
+  "design_language": "Same pure-typography component as the base variant — no chrome, ASCII scramble range [65, 125], sr-only original text, aria-hidden scrambled copy.",
+  "aesthetic": "Scroll-triggered hacker-style text scramble for section titles.",
+  "components_breakdown": [
+    "ScrambleText (forwardRef) — main component with built-in IntersectionObserver support",
+    "ScrambleTextHandle — imperative handle exposing start and reset"
+  ],
+  "key_features": [
+    "useIntersectionObserver prop triggers the scramble when the element enters view",
+    "Configurable intersectionThreshold (default 0.3) and intersectionRootMargin (default '0px')",
+    "retriggerOnIntersection to replay on every entry (otherwise plays once)",
+    "Imperative start/reset via ref",
+    "onComplete callback",
+    "sr-only span preserves the original text for screen readers"
+  ],
+  "interactions": [
+    "Scramble plays when the element scrolls into view",
+    "With retriggerOnIntersection, replays every time it re-enters",
+    "Imperative start/reset via ref still works"
+  ],
+  "when_to_use": [
+    "Section titles that should scramble when scrolled into view",
+    "Long-scroll pages where autoplaying all scrambles upfront would be wasteful",
+    "Anywhere scroll-triggered reveals add rhythm"
+  ],
+  "when_not_to_use": [
+    "Above-the-fold hero text (use autoStart instead)",
+    "Projects without the use-scramble library installed",
+    "Accessibility-critical content where the motion would confuse"
+  ],
+  "accessibility_notes": "Includes an sr-only span with the original text and marks the scrambled copy aria-hidden. The scramble motion has no reduced-motion guard — pair with prefers-reduced-motion to disable on sensitive pages.",
+  "customization_guide": "Pass text, useIntersectionObserver={true}, intersectionThreshold, intersectionRootMargin, retriggerOnIntersection, speed, className, and onComplete. The component handles the observer setup and teardown.",
+  "dependencies": {
+    "runtime": ["use-scramble"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 148,
+  "tags": ["text-animation", "scramble", "intersection-observer", "scroll-animation", "hacker", "terminal", "use-scramble", "imperative-ref", "developer-tools", "reveal-animation"],
+  "similar_components": ["deltacomponents/scramble-text", "danielpetho/scroll-and-swap-text"]
+}

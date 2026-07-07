@@ -1,0 +1,57 @@
+{
+  "uid": "ibelick/components/ibelick/progressive-blur/with-hover",
+  "name": "ProgressiveBlur",
+  "slug": "progressive-blur",
+  "author": "ibelick",
+  "source_path": "components/ibelick/progressive-blur/with-hover.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/progressive-blur/with-hover",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the ProgressiveBlur overlay — same component source shipped as a hover-triggered demo. The overlay stacks masked backdrop-blur layers to produce a smooth blur gradient in one direction (top/right/bottom/left), and the demo pairs it with hover interactions on a parent to reveal/hide the blur on demand.",
+  "design_language": "Same pure visual-effect primitive as the base ProgressiveBlur — pointer-events-none masked backdrop-blur layers, rounded-[inherit] so it composes over any card. Variant file is meant to be combined with framer-motion hover state on the parent.",
+  "aesthetic": "Glassmorphic blur-fade utility, hover-triggered.",
+  "components_breakdown": [
+    "ProgressiveBlur: overlay of stacked masked backdrop-blur layers (intended to be paired with hover state in this variant)"
+  ],
+  "key_features": [
+    "Stacked backdrop-blur layers with progressive intensity",
+    "Per-layer linear-gradient mask for smooth fade",
+    "Configurable direction, blurLayers, blurIntensity",
+    "Accepts HTMLMotionProps for hover-driven animation"
+  ],
+  "interactions": [
+    "Intended to be triggered on parent hover (variant's purpose)",
+    "Purely visual otherwise"
+  ],
+  "when_to_use": [
+    "Card hovers where a smooth blur reveal adds polish",
+    "Hover-revealed overlays over images or text",
+    "Image teasers that should blur into focus"
+  ],
+  "when_not_to_use": [
+    "Static blur strips — use the base ProgressiveBlur",
+    "Performance-tight lists with many backdrop-filter layers"
+  ],
+  "accessibility_notes": "Decorative overlay with pointer-events-none; ensure hover-only reveals have a keyboard-accessible equivalent.",
+  "customization_guide": "Pair with framer-motion `whileHover` on the parent or pass animate props through HTMLMotionProps. Tune `blurLayers`, `blurIntensity`, and `direction` for the desired falloff.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": ["blur", "backdrop-filter", "glassmorphism", "motion-primitive", "overlay", "mask", "tailwind", "visual-effect", "hover-animation", "fade"],
+  "similar_components": ["ibelick/progressive-blur", "ibelick/glow-effect", "ibelick/spotlight"]
+}

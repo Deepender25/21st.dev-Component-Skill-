@@ -1,0 +1,65 @@
+{
+  "uid": "shugar/components/shugar/radio/disabled",
+  "name": "radio",
+  "slug": "radio",
+  "author": "shugar",
+  "source_path": "components/shugar/radio/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/radio/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/radio/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a radio input for single-choice selection.",
+  "what_it_does": "Source file for the radio component shown in the 'disabled' example — demonstrates passing disabled=true (either at RadioGroup level to disable all items, or at standalone Radio level) to render non-interactive radios with gray-500 ring/border styling and cursor-not-allowed. Same underlying implementation as the base radio module.",
+  "design_language": "Geist disabled radio — gray-500 inner dot and border (instead of gray-1000/gray-700), no hover effect, cursor-not-allowed. Reads clearly as 'locked' while preserving the circular radio shape.",
+  "aesthetic": "disabled radio input, locked settings form",
+  "components_breakdown": [
+    "RadioGroup — context provider (disabled flag cascades to all items)",
+    "RadioGroup.Item — context-aware item with disabled styling",
+    "Radio — standalone radio with disabled prop",
+    "useRadio — hook for headless integration"
+  ],
+  "key_features": [
+    "Group-level disabled flag cascades to all items via context",
+    "Standalone Radio accepts disabled prop",
+    "Disabled items use gray-500 border and inner dot",
+    "No hover effect on disabled items",
+    "Native disabled attribute on input prevents interaction",
+    "cursor-not-allowed styling"
+  ],
+  "interactions": [
+    "Click on disabled radio → ignored (native disabled attribute)",
+    "No hover effect",
+    "No state changes"
+  ],
+  "when_to_use": [
+    "Locked form sections behind feature flags",
+    "Read-only views of previously-editable preferences",
+    "Loading states where options aren't yet available",
+    "Form sections disabled until upstream fields are valid"
+  ],
+  "when_not_to_use": [
+    "Active form fields (use the standard radio)",
+    "Where the disabled reason needs explanation (pair with a tooltip or text)",
+    "When only some radios should be disabled (use per-item disabled in standalone mode)"
+  ],
+  "accessibility_notes": "Native disabled attribute on the hidden input properly conveys 'unavailable' to screen readers. Consider adding aria-disabled and an explanatory title for the reason it's disabled.",
+  "customization_guide": "Pass disabled=true at RadioGroup level to disable all items, or pass disabled to a standalone Radio to disable just one. The disabled styling branches in RadioGroupItem and Radio handle the visual changes.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 132,
+  "tags": ["radio", "radio-group", "disabled-state", "form", "single-choice", "tailwind", "vercel", "design-system", "ui", "accessible", "locked", "settings"],
+  "similar_components": ["shugar/radio", "shugar/radio/required", "shugar/choicebox/choicebox"]
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/terms-conditions-dialog",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/terms-conditions-dialog.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/terms-conditions-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended to display Terms & Conditions content — a Radix Dialog with `overflow-y-auto` baked into DialogContent and `max-h-[calc(100%-4rem)]` so long legal text scrolls within the modal. Includes the built-in Cross2Icon close button, black/80 backdrop overlay and standard helpers. The shipped source is the generic Dialog; the listing preview composes it with a tall terms document and Accept/Decline buttons.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The scrollable content area accommodates long legal text without exceeding the viewport.",
+  "aesthetic": "Quiet, professional SaaS modal suited to legal-content review.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with overflow-y-auto, max-h-[calc(100%-4rem)], Cross2Icon close button",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically (overflow-y-auto) when long legal content exceeds max-h-[calc(100%-4rem)]",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Responsive footer stacks on mobile and goes row on sm+ — suitable for Accept/Decline button pairs"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Scroll inside DialogContent to read the full terms document",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Terms & Conditions or Privacy Policy review during sign-up",
+    "Legal-content acknowledgement prompts before a sensitive action",
+    "Changelog or release-notes display in a focused modal"
+  ],
+  "when_not_to_use": [
+    "Inline legal text where a dedicated page is more usable",
+    "Short confirmations where scroll is unnecessary",
+    "Mobile-only flows where a bottom-sheet is more ergonomic"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. Keyboard users can scroll the legal text with arrow keys once focused inside.",
+  "customization_guide": "Compose DialogHeader/Title/Description for the document title, drop the long-form legal text into the body (optionally with a sticky header), and place Accept/Decline buttons in DialogFooter. Override DialogContent's max-width via className to widen the reading column.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "legal", "terms", "scrollable", "shadcn", "radix", "tailwind", "overlay", "long-content"],
+  "similar_components": ["originui/dialog", "originui/dialog/scrollable-sticky-header", "originui/dialog/newsletter-dialog", "shadcn/dialog"]
+}

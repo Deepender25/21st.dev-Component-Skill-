@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/required-field",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/required-field.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/required-field",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The required variant of the hero_ui DateField. Setting `isRequired` on the root causes the bundled `Label` to render a red asterisk (`::after` content) so users see the field is mandatory, while the root carries `data-required=\"true\"`. The date itself is still a per-segment spinbutton input (month/day/year, optional time segments) with arrow-key and digit-buffer entry.",
+  "design_language": "Dark-mode-first design system using injected CSS with `data-slot` selectors. The required asterisk is rendered via `.heroui-description-label`-style `::after` rule in red (`rgb(244 63 94)`), matching the invalid border color so the two states feel cohesive. The input group is 36px tall, 12px radius, hairline border, violet focus ring.",
+  "aesthetic": "Modern SaaS dark UI with a required-field red asterisk affordance.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — sets `data-required` and exposes `isRequired` on context",
+    "Label — renders `data-required=\"true\"`, triggering the CSS `::after` asterisk",
+    "DateField.Group / Input / Segment — input shell and per-segment spinbuttons",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Description / FieldError — text slots, the latter with `role=\"alert\"`",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Required indicator (`*`) rendered via CSS `::after` on the label when `isRequired` is true",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled and uncontrolled modes",
+    "Granularity prop (day/hour/minute/second) toggles time segments",
+    "Disabled, invalid, and required states all wired to ARIA",
+    "Light and dark theme tokens via CSS variables"
+  ],
+  "interactions": [
+    "Type digits into a segment to fill it; auto-advances when the buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right navigate between segments",
+    "Backspace/Delete clear the value",
+    "Hover and focus states adjust the input-group background and ring"
+  ],
+  "when_to_use": [
+    "Required date-of-birth fields in sign-up flows",
+    "Booking forms where the check-in date is mandatory",
+    "Scheduling apps that block submission until a required date is set"
+  ],
+  "when_not_to_use": [
+    "Optional date filters where the asterisk would mislead users",
+    "Read-only summary fields where the required state is irrelevant"
+  ],
+  "accessibility_notes": "The required asterisk is decorative (added via CSS `::after`); the underlying required semantics are conveyed via `data-required` on the root and the standard label input pattern. Consider adding `aria-required=\"true\"` on the input group if you need explicit AT support — the bundled code does not currently set it.",
+  "customization_guide": "To recolor the required asterisk, override the `[data-required=\"true\"]::after` color in your own stylesheet. To change the required marker to something other than ` *`, override the `content` rule. All other field behavior is identical to the base DateField.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "required-field", "form-validation", "accessibility", "design-system", "heroui", "dark-mode", "form-input", "spinbutton"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__validation", "hero_ui/heroui-date-field__with-validation"]
+}

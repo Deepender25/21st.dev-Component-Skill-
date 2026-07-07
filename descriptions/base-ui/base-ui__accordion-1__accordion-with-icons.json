@@ -1,0 +1,74 @@
+{
+  "uid": "base-ui/components/base-ui/accordion-1/accordion-with-icons",
+  "name": "accordion-1",
+  "slug": "accordion-1",
+  "author": "base-ui",
+  "source_path": "components/base-ui/accordion-1/accordion-with-icons.tsx",
+  "url": "https://21st.dev/@base-ui/components/accordion-1/accordion-with-icons",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": null,
+  "what_it_does": "A single-open accordion with three sections (Product Information, Shipping Details, Return Policy) intended as an icon-decorated accordion demo. Built on shadcn/ui Accordion primitives with openMultiple=false and first item open. Source is identical to the parent accordion-1 demo.",
+  "design_language": "Minimal flat shadcn accordion — max-w-sm centered column with default AccordionTrigger styling and gap-4 content.",
+  "aesthetic": "E-commerce FAQ / product details accordion demo.",
+  "components_breakdown": [
+    "AccordionDemo (default) — Accordion with defaultValue=['item-1']",
+    "Accordion / AccordionItem / AccordionTrigger / AccordionContent — shadcn primitives",
+    "Three items: Product Information, Shipping Details, Return Policy"
+  ],
+  "key_features": [
+    "Single-open mode (openMultiple={false})",
+    "Default open first item",
+    "Centered max-w-sm column layout",
+    "Multi-paragraph content with gap-4 spacing"
+  ],
+  "interactions": [
+    "Click trigger to expand/collapse its panel",
+    "Opening one item closes the previous",
+    "Keyboard support via shadcn primitive"
+  ],
+  "when_to_use": [
+    "Icon-decorated accordion demonstration",
+    "Product detail / FAQ pages",
+    "Progressive disclosure patterns"
+  ],
+  "when_not_to_use": [
+    "Multi-open comparison scenarios",
+    "Single-section content (just render it)"
+  ],
+  "accessibility_notes": "shadcn Accordion renders proper button/heading and region ARIA roles with full keyboard support.",
+  "customization_guide": "Add lucide-react icons inside AccordionTrigger alongside the chevron. Add more items via AccordionItem blocks.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 60,
+  "tags": [
+    "accordion",
+    "icon",
+    "faq",
+    "shadcn",
+    "minimal",
+    "tailwind",
+    "demo",
+    "ecommerce",
+    "disclosure"
+  ],
+  "similar_components": [
+    "base-ui/accordion-1",
+    "base-ui/accordion-1__accordion-tabs",
+    "base-ui/accordion-1__accordion-multiple-items-open"
+  ]
+}

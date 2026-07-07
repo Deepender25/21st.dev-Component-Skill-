@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/bar-chart/bar-chart-with-tooltip",
+  "name": "Bar Chart With Tooltip",
+  "slug": "bar-chart",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/bar-chart/bar-chart-with-tooltip.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/bar-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe bar-chart component. Identical source to the base — wraps `@subframe/core`'s BarChart with the six-shade teal palette, dark mode forced on, and a `stacked` prop. The filename emphasizes the hover-tooltip behavior that comes from the underlying SubframeCore.BarChart primitive.",
+  "design_language": "Subframe dashboard bar chart — h-80 w-full, dark theme, six-step tonal teal palette. Tooltip is provided by the underlying primitive on hover.",
+  "aesthetic": "Dark teal bar chart with hover tooltips.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): SubframeCore.BarChart wrapper with teal palette and dark mode"
+  ],
+  "key_features": [
+    "Six-shade teal palette baked in",
+    "Dark mode forced",
+    "Hover tooltip from underlying SubframeCore.BarChart",
+    "Configurable stacked flag",
+    "Forwards all BarChart props"
+  ],
+  "interactions": [
+    "Hover bar: native tooltip from SubframeCore.BarChart"
+  ],
+  "when_to_use": [
+    "Dashboard bar charts where hover-value tooltips matter",
+    "Catalog variant requiring its own file"
+  ],
+  "when_not_to_use": [
+    "Light-theme surfaces (dark is hardcoded)",
+    "Projects not using @subframe/core"
+  ],
+  "accessibility_notes": "Delegates to SubframeCore.BarChart; consumer should add aria-label or data-table fallback.",
+  "customization_guide": "Pass data/categories/index. Fork to retint or disable dark mode.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 58,
+  "tags": ["chart", "bar-chart", "data-visualization", "dashboard", "subframe", "teal", "dark-mode", "analytics", "ui", "tooltip", "variant"],
+  "similar_components": ["SubframeApp/bar-chart", "SubframeApp/area-chart"]
+}

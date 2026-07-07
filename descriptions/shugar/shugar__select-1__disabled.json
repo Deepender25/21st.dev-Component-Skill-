@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/select-1/disabled",
+  "name": "select-1",
+  "slug": "select-1",
+  "author": "shugar",
+  "source_path": "components/shugar/select-1/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/select-1/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/select-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 89,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A select dropdown component with prefix/suffix slots, label, error state, and disabled state.",
+  "what_it_does": "Same Select component as the default, demonstrated with the `disabled` prop set. The disabled state applies a gray-100 background, gray-700 text color, cursor-not-allowed, and mutes the prefix/suffix icons to a flat #8f8f8f fill. The native `disabled` attribute is also set on the underlying <select> so it is excluded from the focus order.",
+  "design_language": "Vercel/Geist disabled select — desaturated gray-100 background with gray-700 text replaces the standard background-100/gray-1000 combination, signaling unavailability while keeping the layout identical. Icon fills swap to a flat #8f8f8f (no dark/light variants).",
+  "aesthetic": "SaaS disabled select dropdown, Vercel Geist style.",
+  "components_breakdown": [
+    "Select — exported labeled select component, disabled variant demo",
+    "ArrowBottom — inline 16x16 dropdown chevron SVG (muted in disabled state)"
+  ],
+  "key_features": [
+    "Native disabled attribute set on the <select>",
+    "gray-100 background + gray-700 text + cursor-not-allowed",
+    "Prefix/suffix icons fill flat #8f8f8f (no dark/light adaptive variants)",
+    "All other features (sizes, prefix/suffix, label, error) still apply"
+  ],
+  "interactions": [
+    "Select cannot be opened or changed",
+    "Hover does not change border (disabled style overrides)",
+    "Focus is blocked by the native disabled attribute"
+  ],
+  "when_to_use": [
+    "Read-only selects that should not be edited",
+    "Selects gated behind permissions or feature flags",
+    "Selects awaiting upstream data (e.g., dependent dropdowns without a parent selection)"
+  ],
+  "when_not_to_use": [
+    "Editable selects — disabled implies 'do not interact'",
+    "Hover-revealed editable selects — better to hide"
+  ],
+  "accessibility_notes": "Uses the native disabled attribute so screen readers correctly announce the select as unavailable and excludes it from the focus order. No aria-disabled fallback for custom logic.",
+  "customization_guide": "Pass `disabled` to enable. The disabled styling is hard-coded inside the clsx expression; tweak the gray-100/gray-700 tokens to match your palette. The flat #8f8f8f icon fill is also hard-coded in the parent div's fill class.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 139,
+  "tags": [
+    "select",
+    "dropdown",
+    "disabled-state",
+    "form",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/select-1",
+    "shugar/input/disabled",
+    "shugar/switch/disabled"
+  ]
+}

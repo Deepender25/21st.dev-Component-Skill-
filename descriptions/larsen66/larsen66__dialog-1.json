@@ -1,0 +1,66 @@
+{
+  "uid": "larsen66/components/larsen66/dialog-1",
+  "name": "dialog-1",
+  "slug": "dialog-1",
+  "author": "larsen66",
+  "source_path": "components/larsen66/dialog-1.tsx",
+  "url": "https://21st.dev/@reapollo/components/dialog-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "Self-contained file that defines a shadcn-style Button (with cva variants) and Dialog primitive set (Dialog, DialogTrigger, DialogContent, DialogHeader, DialogFooter, DialogTitle, DialogDescription, DialogClose, DialogOverlay, DialogPortal) on top of `@radix-ui/react-dialog` and `@radix-ui/react-slot`, then exports a `Dialog01` demo: a 'Show Dialog' button that opens a small centered modal with a green Check icon, 'Payment successful' title, lorem-ipsum description, and a 'Go back to dashboard' close button. The default close X button is intentionally removed so the custom button is the only way to close.",
+  "design_language": "Default shadcn/ui Dialog with a green success accent: rounded-lg border, max-w-sm, centered Check icon in a green-100 circle, and a primary full-width close button. The DialogContent uses animate-in zoom/fade keyframes from tailwindcss-animate.",
+  "aesthetic": "shadcn success-state dialog with green Check icon and centered content.",
+  "components_breakdown": [
+    "Button — cva-styled button with default/destructive/outline/secondary/ghost/link variants and default/sm/lg/icon sizes",
+    "Dialog — Radix Root wrapper",
+    "DialogTrigger / DialogClose / DialogPortal / DialogOverlay — Radix pass-throughs with shadcn classes",
+    "DialogContent — Radix Content with overlay, centered fixed positioning, zoom/fade animations",
+    "DialogHeader / DialogFooter / DialogTitle / DialogDescription — layout helpers",
+    "Dialog01 — demo export showing a success-state dialog"
+  ],
+  "key_features": [
+    "Self-contained: defines Button + Dialog primitives inline",
+    "Built on Radix UI Dialog and Slot",
+    "cva-based button variants",
+    "Centered fixed DialogContent with translate(-50%, -50%) positioning",
+    "animate-in/out zoom-95 + fade keyframes",
+    "Default close X button is removed (commented out) to allow a custom close button"
+  ],
+  "interactions": [
+    "Click 'Show Dialog' to open the modal",
+    "Click 'Go back to dashboard' to close",
+    "Escape key and overlay click close the dialog (Radix defaults)",
+    "Focus trap and restore handled by Radix"
+  ],
+  "when_to_use": [
+    "Success/confirmation dialogs after a payment or action",
+    "As a reference for building your own shadcn-style dialog",
+    "Apps that want a self-contained dialog + button bundle without external shadcn imports"
+  ],
+  "when_not_to_use": [
+    "Apps that already have @/components/ui/button and @/components/ui/dialog set up (use those instead)",
+    "Cases needing the default X close button (it's been intentionally removed)"
+  ],
+  "accessibility_notes": "Radix Dialog provides focus trap, escape-to-close, aria-labelledby/aria-describedby wiring, and overlay click to close. The Check icon is decorative but has no aria-hidden. The DialogClose button has no aria-label beyond its text content.",
+  "customization_guide": "Replace the green Check icon and 'Payment successful' copy for other use cases. To re-enable the default X close button, uncomment the DialogPrimitive.Close block in DialogContent. To use as a generic dialog, swap Dialog01's content.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-slot", "class-variance-authority", "clsx", "lucide-react", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 223,
+  "tags": ["dialog", "modal", "shadcn", "radix-ui", "success", "payment", "form", "cva", "primitive", "demo"],
+  "similar_components": ["larsen66/dialog-1/dialog-deactivation", "larsen66/dialog-1/dialog-two-step-deactivation", "larsen66/dialog-1/dialog-with-input", "larsen66/dialog-1/dialog-with-sharing", "larsen66/dialog-1/info-dialog", "larsen66/dialog-1/dialog-project-starter", "larsen66/dialog-1/info-dialog-with-avatar"]
+}

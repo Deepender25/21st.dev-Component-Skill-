@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-with-list",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-with-list.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/alert-with-list",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 9,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Packages the shadcn-style Alert primitive for a list-style message — typically a title plus a bulleted breakdown. The forwardRef div carries role='alert', cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification floating mode, and a layout prop ('row' or 'complex'). The complex layout stacks icon + AlertContent (which provides space-y-1) so children like AlertTitle and a <ul> render as a tidy vertical list inside the alert.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders and 50%-opacity semantic color borders. AlertContent's space-y-1 spacing plus the complex layout's mt-0.5 icon alignment produces a card that comfortably holds a heading and a list of items without looking cramped.",
+  "aesthetic": "Multi-line list alert, design-system grade, restrained.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with CVA variants and row/complex layouts",
+    "AlertTitle — h5 text-sm font-medium to introduce the list",
+    "AlertDescription — muted-foreground text block (use for subtext)",
+    "AlertContent — space-y-1 wrapper that holds title + list neatly",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Complex layout stacks icon + AlertContent vertically for list-friendly composition",
+    "AlertContent's space-y-1 gives list items consistent rhythm",
+    "Five semantic variants, two sizes, isNotification floating mode",
+    "Forwarded refs and role='alert' for screen readers"
+  ],
+  "interactions": [
+    "Standard alert — interactions are limited to whatever is rendered inside children (e.g. links in list items) or the optional action slot"
+  ],
+  "when_to_use": [
+    "Form validation summaries enumerating multiple field errors",
+    "Bulk-action outcomes ('3 items failed: ...')",
+    "Release notes preview with several bullet points"
+  ],
+  "when_not_to_use": [
+    "Single-line notices (use the row layout instead of complex)",
+    "Lists longer than ~5 items (consider a dedicated panel or modal)"
+  ],
+  "accessibility_notes": "role='alert' will read out the entire list on mount, which can be verbose — set role='status' for non-urgent lists. Use a real <ul>/<li> structure inside AlertContent for proper list semantics.",
+  "customization_guide": "Place AlertTitle and an unordered list inside AlertContent under the complex layout for the cleanest list appearance. Adjust the space-y-1 spacing on AlertContent or pass a className override.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "list", "shadcn", "cva", "design-system", "notification", "content-hierarchy", "semantic-colors", "forwardref", "primitive"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-with-description", "serafimcloud/alert-with-action"]
+}

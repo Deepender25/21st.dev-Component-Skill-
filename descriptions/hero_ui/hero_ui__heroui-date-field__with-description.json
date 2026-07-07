@@ -1,0 +1,67 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/with-description",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/with-description.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/with-description",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The with-description variant of the hero_ui DateField, demonstrating the bundled `Description` slot. Rendered below the label, the description is a muted-foreground helper span (`data-slot=\"description\"`) that disappears automatically when the field becomes invalid so only the field-error is shown. The date input itself is the standard per-segment spinbutton with arrow-key and digit-buffer entry.",
+  "design_language": "Dark-mode-first design system using injected CSS. The description uses `--muted-foreground` color at 12px/16px line-height with 4px horizontal padding so it aligns with the input edge. The CSS rule that hides the description when invalid ensures error messages don't compete with helpers.",
+  "aesthetic": "Modern SaaS dark UI with contextual helper text under the input.",
+  "components_breakdown": [
+    "Description — span with `data-slot=\"description\"`, hidden via CSS when the field is invalid",
+    "DateField (DateFieldRoot) — context provider",
+    "DateField.Group / Input / Segment — input shell and per-segment spinbuttons",
+    "Label — label with optional required asterisk",
+    "FieldError — `role=\"alert\"` shown when `isInvalid` is true",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Description slot auto-hides when the field becomes invalid",
+    "Muted-foreground color tied to `--muted-foreground` token for theming",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled and uncontrolled modes",
+    "Granularity prop (day/hour/minute/second) controls which time segments render",
+    "Light and dark theme tokens"
+  ],
+  "interactions": [
+    "Type digits into the focused segment; auto-advances when buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right move between segments",
+    "Backspace/Delete clear the value",
+    "When the field becomes invalid the description visually disappears"
+  ],
+  "when_to_use": [
+    "Form fields where the expected date format or constraint needs explanation",
+    "Settings pages with date inputs that have non-obvious rules (e.g., 'must be a business day')",
+    "Onboarding flows that need contextual guidance next to the input"
+  ],
+  "when_not_to_use": [
+    "Fields with self-explanatory labels — the description adds visual clutter",
+    "Forms where error messages already cover the helper content"
+  ],
+  "accessibility_notes": "The description is plain text in a span; consider adding `aria-describedby` on the input group pointing at the description's id so screen readers announce it. The auto-hide behavior when invalid is purely visual via CSS, so AT users will still encounter both helper and error unless explicitly linked.",
+  "customization_guide": "Recolor the description via the `--muted-foreground` token. To disable the auto-hide-on-invalid behavior, override the `[data-invalid=\"true\"] [data-slot=\"description\"] { display: none }` rule in your stylesheet.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "description", "helper-text", "design-system", "heroui", "dark-mode", "form-input", "spinbutton", "accessibility"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__validation"]
+}

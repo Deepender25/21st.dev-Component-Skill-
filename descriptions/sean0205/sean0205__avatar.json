@@ -1,0 +1,85 @@
+{
+  "uid": "sean0205/components/sean0205/avatar",
+  "name": "avatar",
+  "slug": "avatar",
+  "author": "sean0205",
+  "source_path": "components/sean0205/avatar.tsx",
+  "url": "https://21st.dev/@reui/components/avatar",
+  "preview_url": "https://cdn.21st.dev/sean0205/avatar/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "A polymorphic Avatar primitive built on Radix UI Avatar with five composable subcomponents: Avatar (root, default 40px), AvatarImage (rounded-full image wrapper), AvatarFallback (bordered accent-background initials fallback), AvatarIndicator (absolute 24px overlay slot for status badges or icons), and AvatarStatus (8px status dot with four CVA variants: online, offline, busy, away).",
+  "design_language": "Standard SaaS avatar system — circular image with a 2px border-background ring on status dots so they punch through the avatar edge cleanly. The fallback uses a bordered accent background (bg-accent text-accent-foreground) with text-xs for initials. AvatarIndicator's 24px absolute slot is sized to fit a small badge or icon overlay at any corner.",
+  "aesthetic": "Calm SaaS avatar — circular, presence-aware, composable.",
+  "components_breakdown": [
+    "Avatar — root container (relative flex shrink-0 size-10)",
+    "AvatarImage — relative overflow-hidden rounded-full image wrapper",
+    "AvatarFallback — bordered accent-background initials fallback",
+    "AvatarIndicator — absolute size-6 overlay slot for status badges or icons",
+    "AvatarStatus — 8px status dot with online/offline/busy/away CVA variants",
+    "avatarStatusVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Radix Avatar primitive with proper image-loading and fallback semantics",
+    "Four presence variants via CVA: online (green), offline (zinc), busy (yellow), away (blue)",
+    "Status dot has border-2 border-background for clean overlay on avatar edges",
+    "AvatarIndicator absolute-positioned 24px slot — drop any badge or icon in",
+    "asChild-friendly composition via Radix's standard props",
+    "Dark-mode aware (offline variant uses dark:bg-zinc-300)"
+  ],
+  "interactions": [
+    "Image load fails — Radix automatically switches to AvatarFallback",
+    "Hover — no built-in hover state (consumer can add via className)",
+    "Focus — no built-in focus state (consumer can add via className)"
+  ],
+  "when_to_use": [
+    "User avatars in headers, comment threads, and chat UIs",
+    "Member lists in team dashboards and admin panels",
+    "Author attribution in cards and activity feeds",
+    "Anywhere a presence indicator (online/offline/busy/away) is needed"
+  ],
+  "when_not_to_use": [
+    "Marketing testimonials that need larger, borderless photos — use a plain <img> with custom styling",
+    "Anonymous / system-generated content where initials would be meaningless",
+    "Mobile-only apps where 40px is too small for primary user identity"
+  ],
+  "accessibility_notes": "Radix Avatar renders with proper alt-text handling via AvatarImage's alt prop, and AvatarFallback provides text alternatives when images fail. Status dots are decorative — consumers should add aria-label for screen-reader support.",
+  "customization_guide": "Override the default size-10 via className. Add status dots by composing AvatarStatus inside AvatarIndicator. The four presence colors can be tweaked in avatarStatusVariants.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": [
+    "avatar",
+    "primitive",
+    "radix",
+    "presence",
+    "status-dot",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "user-identity",
+    "fallback",
+    "dark-mode"
+  ],
+  "similar_components": [
+    "sean0205/avatar/status",
+    "sean0205/avatar/fallback",
+    "sean0205/avatar/group",
+    "sean0205/avatar/indicator"
+  ]
+}

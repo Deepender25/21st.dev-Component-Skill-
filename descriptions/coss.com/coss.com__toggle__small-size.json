@@ -1,0 +1,82 @@
+{
+  "uid": "coss.com/components/coss.com/toggle/small-size",
+  "name": "Toggle",
+  "slug": "toggle",
+  "author": "coss.com",
+  "source_path": "components/coss.com/toggle/small-size.tsx",
+  "url": "https://21st.dev/@coss.com/components/toggle/small-size",
+  "preview_url": "https://cdn.21st.dev/coss.com/toggle/default/preview.1774356688951.png",
+  "video_url": "https://cdn.21st.dev/coss.com/toggle/default/video.1774356688951.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 6,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": "A two-state button that can be toggled on or off.",
+  "what_it_does": "The same Toggle component source shipped under the small-size demo: setting size=\"sm\" reduces the toggle height, min-width, and padding for a more compact tap target. The variant system is unchanged.",
+  "design_language": "shadcn-style toggle built on Base UI's Toggle primitive and class-variance-authority: rounded-lg button with two variants (default transparent, outline bordered with subtle inner shadow) and three sizes (sm, default, lg). Token-driven colors with accent hover and input-tinted pressed state.",
+  "aesthetic": "Modern SaaS toggle button, clean and minimal.",
+  "components_breakdown": [
+    "Toggle — Base UI Toggle primitive wrapped with cva-driven variant and size",
+    "toggleVariants — exported cva function for use on related controls",
+    "TogglePrimitive — re-exported for advanced composition"
+  ],
+  "key_features": [
+    "Two variants (default transparent, outline bordered with subtle inner shadow)",
+    "Three sizes (sm, default, lg) with responsive sm: scaling",
+    "Pressed state uses input-tinted background and accent-foreground text",
+    "Hover lights up with accent background",
+    "Coarse-pointer hit-area expansion via pointer-coarse:after pseudo-element",
+    "Focus-visible ring with offset for keyboard users",
+    "Token-driven colors with dark-mode-specific tints for the outline variant"
+  ],
+  "interactions": [
+    "Click toggles the pressed state (aria-pressed)",
+    "Hover lights up the background with accent",
+    "Focus-visible shows a 2px ring offset from the toggle",
+    "Disabled dims to 64% opacity and blocks pointer events",
+    "Coarse-pointer devices get an expanded 44px hit area"
+  ],
+  "when_to_use": [
+    "Compact toolbar toggles in dense UIs",
+    "Inline toggle groups with limited space",
+    "Anywhere a smaller toggle is preferred"
+  ],
+  "when_not_to_use": [
+    "Mobile-first UIs where larger tap targets matter",
+    "Hero toolbars"
+  ],
+  "accessibility_notes": "Built on Base UI's Toggle primitive which renders a button with aria-pressed. Focus-visible ring is provided. Label text or aria-label must be supplied by the consumer.",
+  "customization_guide": "Variants and sizes are defined in the exported toggleVariants cva — extend or override entries there. Colors map to Tailwind tokens (accent, input, foreground). The pressed-state styling can be tuned via the data-pressed selectors.",
+  "dependencies": {
+    "runtime": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 47,
+  "tags": [
+    "toggle",
+    "small",
+    "compact",
+    "size",
+    "base-ui",
+    "cva",
+    "shadcn",
+    "tailwind",
+    "react",
+    "responsive"
+  ],
+  "similar_components": []
+}

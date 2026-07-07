@@ -1,0 +1,55 @@
+{
+  "uid": "coss.com/components/coss.com/progress",
+  "name": "progress",
+  "slug": "progress",
+  "author": "coss.com",
+  "source_path": "components/coss.com/progress.tsx",
+  "url": "https://21st.dev/@coss.com/components/progress",
+  "preview_url": "https://cdn.21st.dev/larsen66/progress/default/preview.1750564134208.png",
+  "video_url": "https://cdn.21st.dev/larsen66/progress/default/video.1750564134208.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-06-22T03:48:57.853369",
+  "original_prompt": "Here is Progress component",
+  "what_it_does": "Despite the name, the source file does not render a progress bar — it renders a tiny counter demo with a `count` heading and `+` / `-` buttons that increment or decrement a useState integer inside a rounded, centered flex column. There is no progress visualization, no value formatting, and no label/value pairing.",
+  "design_language": "Plain Tailwind utility styling — bold heading, semibold count display, and two unstyled native buttons side by side. The container is a rounded-lg padded column with no decoration, shadows, or borders.",
+  "aesthetic": "Bare placeholder demo with no design language to speak of.",
+  "components_breakdown": [
+    "Component: default export that renders a counter with heading, value, and increment/decrement buttons"
+  ],
+  "key_features": [
+    "useState counter with simple +/- controls",
+    "Tailwind utility classes for layout and typography",
+    "No actual progress-bar rendering despite the file name"
+  ],
+  "interactions": [
+    "Click `+` increments the count",
+    "Click `-` decrements the count"
+  ],
+  "when_to_use": [
+    "Not suitable for actual progress display — the file is mislabeled",
+    "Could serve as a starter template for a useState counter exercise"
+  ],
+  "when_not_to_use": [
+    "Anywhere you need an actual progress indicator — look elsewhere",
+    "Production UI; the buttons are unstyled and have no accessibility wiring"
+  ],
+  "accessibility_notes": "Native `<button>` elements provide basic keyboard support, but the heading hierarchy and button labels (`-` and `+`) are not descriptive for screen reader users.",
+  "customization_guide": "Trivially tweak the heading text, button labels, or starting value via the useState initializer. Repurposing into a real progress bar would require replacing the entire body.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "demo", "usestate", "tailwind", "mislabeled", "placeholder", "minimal", "form-control"],
+  "similar_components": ["@coss.com/spinner"]
+}

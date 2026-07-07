@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/tooltip/light",
+  "name": "tooltip",
+  "slug": "tooltip",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tooltip/light.tsx",
+  "url": "https://21st.dev/@reui/components/tooltip/light",
+  "preview_url": "https://cdn.21st.dev/sean0205/tooltip/default/preview.1752082296386.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 69,
+  "likes": 0,
+  "bookmarks": 11,
+  "created_at": "2025-07-09T17:31:48.238448",
+  "original_prompt": "Displays brief, contextual information when hovering over or focusing on an element, improving clarity without cluttering the interface.",
+  "what_it_does": "Variant demo file for the sean0205 tooltip primitive, highlighting the 'light' visual variant. The source code is identical to the parent tooltip.tsx, exporting Tooltip, TooltipContent, TooltipProvider, and TooltipTrigger; the light variant uses border + bg-background tokens with shadow-black/5 instead of the dark zinc-950 fill.",
+  "design_language": "Light popover style with hairline border, white/neutral background tokens, and subtle shadow-black/5 shadow. Inherits the same cva structure as the parent tooltip.",
+  "aesthetic": "Clean light-mode tooltip demo for shadcn-style apps.",
+  "components_breakdown": [
+    "TooltipProvider — wraps radix Provider with default 0ms delay",
+    "Tooltip — root that auto-mounts the provider",
+    "TooltipTrigger — passthrough to radix Trigger",
+    "TooltipContent — styled content with sideOffset and variant prop",
+    "tooltipVariants — cva config with 'light' and 'dark' variants"
+  ],
+  "key_features": [
+    "Light variant with border + bg-background tokens",
+    "Side-aware slide animations",
+    "Default 0ms delay and 4px sideOffset",
+    "Composable Radix-based primitives"
+  ],
+  "interactions": [
+    "Hover/focus trigger to reveal light tooltip",
+    "Tooltip slides in from its placement side",
+    "Fades and zooms out on close"
+  ],
+  "when_to_use": [
+    "Light-themed dashboards preferring high-contrast tooltips",
+    "Demo of the light tooltip variant",
+    "Reference import matching the parent tooltip.tsx API"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical tooltip.tsx)",
+    "Dark-themed UIs (use the 'dark' variant)"
+  ],
+  "accessibility_notes": "Inherits Radix tooltip a11y; tooltip content is associated via aria-describedby on the trigger.",
+  "customization_guide": "Pass variant='light' on TooltipContent (this is the demo's focus). All other props mirror the parent tooltip.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 57,
+  "tags": ["tooltip", "radix-ui", "shadcn", "hover", "ui-primitive", "tailwind", "popover", "light-mode", "variant", "demo"],
+  "similar_components": ["sean0205/tooltip", "sean0205/tooltip/side"]
+}

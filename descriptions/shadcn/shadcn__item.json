@@ -1,0 +1,89 @@
+{
+  "uid": "shadcn/components/shadcn/item",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item.tsx",
+  "url": "https://21st.dev/@shadcn/components/item",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Renders a flexible list-item primitive with variants (default, outline, muted) and sizes (default, sm). Provides a full set of related parts: ItemGroup (role=list container), ItemSeparator, Item (with CVA variant/size and asChild via Radix Slot), ItemMedia (with variant default/icon/image), ItemContent, ItemTitle, ItemDescription (with line-clamp-2 and link styling), ItemActions, ItemHeader, and ItemFooter. The Item itself supports asChild so it can render as a link or button while keeping its layout.",
+  "design_language": "shadcn/ui minimal flat. Item uses flex items-center with rounded-md, border, transition-colors, and focus-visible ring. ItemMedia variant=image uses size-10 rounded-sm overflow-hidden with object-cover images. ItemMedia variant=icon uses size-8 border bg-muted for icon tiles. ItemDescription uses line-clamp-2 text-balance for clean truncation. ItemHeader and ItemFooter use basis-full to wrap to their own line in flex-wrap layouts.",
+  "aesthetic": "Editorial SaaS list item, dark-mode ready, link-aware.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container for grouping items",
+    "ItemSeparator — horizontal Separator with my-0",
+    "Item — flex container with variant (default/outline/muted), size (default/sm), and asChild",
+    "ItemMedia — flex shrink-0 media slot with variant (default/icon/image)",
+    "ItemContent — flex-1 inner wrapper for title + description",
+    "ItemTitle — small font-medium title",
+    "ItemDescription — muted line-clamp-2 description with link styling",
+    "ItemActions — flex items-center gap-2 actions slot",
+    "ItemHeader — basis-full row for header content (wraps to its own line)",
+    "ItemFooter — basis-full row for footer content (wraps to its own line)"
+  ],
+  "key_features": [
+    "Item variant CVA: default (transparent), outline (border), muted (bg-muted/50)",
+    "Item size CVA: default (p-4 gap-4), sm (py-3 px-4 gap-2.5)",
+    "ItemMedia variant CVA: default, icon (size-8 border bg-muted), image (size-10 rounded-sm overflow-hidden)",
+    "Item supports asChild via Radix Slot for link/button rendering",
+    "ItemDescription line-clamp-2 with link styling hooks",
+    "ItemHeader and ItemFooter use basis-full to wrap in flex-wrap layouts",
+    "Anchor children get hover:bg-accent/50 transition-colors"
+  ],
+  "interactions": [
+    "Hover on anchor-wrapped Item triggers bg-accent/50",
+    "Focus-visible on Item triggers border-ring and ring-[3px]",
+    "Disabled items inherit their own disabled styles"
+  ],
+  "when_to_use": [
+    "Notification lists with avatar + title + description + actions",
+    "Search-result lists with thumbnail + title + description + chevron",
+    "Comment threads with author + body + reply/like actions",
+    "Settings lists with icon + label + description + toggle action"
+  ],
+  "when_not_to_use": [
+    "Table rows (use a Table primitive)",
+    "Cards with rich content (use Card)",
+    "Single-value lists (use a simpler list element)"
+  ],
+  "accessibility_notes": "ItemGroup uses role=list. When Item is rendered as a link or button (asChild), it inherits that element's semantics. ItemMedia images should have alt text. The focus-visible ring ensures keyboard users can see which item is focused.",
+  "customization_guide": "Variant and size are set via props on Item (variant=\"outline\" size=\"sm\"). Media variant is set via variant prop on ItemMedia (\"default\" | \"icon\" | \"image\"). To make an entire Item clickable, set asChild on Item and wrap with an <a> or <button>. ItemDescription line-clamp can be removed via className override.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "list",
+    "list-item",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "radix-slot",
+    "accessibility",
+    "flexible-layout"
+  ],
+  "similar_components": [
+    "shadcn/card",
+    "shadcn/list",
+    "shadcn/field-1"
+  ]
+}

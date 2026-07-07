@@ -1,0 +1,73 @@
+{
+  "uid": "sshahaider/components/sshahaider/dialog/with-form",
+  "name": "dialog",
+  "slug": "dialog",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/dialog/with-form.tsx",
+  "url": "https://21st.dev/@efferd/components/dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the shadcn Dialog primitive intended to host a form. The source file ships the standard centered Radix Dialog with backdrop-blur overlay, zoom-in entrance and composable Header/Body/Footer/Title/Description subcomponents — consumers drop a form into the DialogBody and place submit/cancel actions in the DialogFooter.",
+  "design_language": "Standard shadcn dialog — muted header/footer bands, centered rounded-lg content, backdrop-blurred overlay and 200ms zoom transitions. Designed so the DialogBody can host form fields and the DialogFooter can host a right-aligned button row.",
+  "aesthetic": "Crisp shadcn modal primitive for form submission.",
+  "components_breakdown": [
+    "Dialog — Radix Root wrapper",
+    "DialogTrigger / DialogClose — Radix trigger and close",
+    "DialogPortal / DialogOverlay — portal + backdrop-blur overlay",
+    "DialogContent — centered modal panel with zoom-in/out animation",
+    "DialogHeader / DialogBody / DialogFooter — composed layout slots",
+    "DialogTitle / DialogDescription — accessible title and description text"
+  ],
+  "key_features": [
+    "Full Radix Dialog accessibility (focus trap, ESC, scroll lock, aria-*)",
+    "Backdrop-blur overlay with fade animation",
+    "Centered zoom-in/out content (95% scale, 200ms)",
+    "Optional header close button (hideCloseButton prop)",
+    "Composable subcomponents ready to host a form"
+  ],
+  "interactions": [
+    "Click trigger to open",
+    "Click overlay or close button, or press ESC, to close",
+    "Zoom-in animation on open; zoom-out on close"
+  ],
+  "when_to_use": [
+    "Create-edit resource modals",
+    "Quick form submissions that don't warrant a full page",
+    "Feedback, report or invite forms"
+  ],
+  "when_not_to_use": [
+    "Long multi-step forms that need a dedicated route",
+    "Slide-over panels (use the Sheet primitive instead)"
+  ],
+  "accessibility_notes": "Built on Radix Dialog so it inherits focus trapping, ESC-to-close, scroll lock and proper aria-* roles. Form fields must have explicit labels and the submit button should be marked type=\"submit\" inside a <form>.",
+  "customization_guide": "Compose Dialog, DialogTrigger, DialogContent, DialogHeader, DialogBody, DialogFooter, DialogTitle and DialogDescription. Wrap your inputs in a <form> inside DialogBody and place Submit / Cancel buttons in DialogFooter (which already right-aligns on sm+).",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": [
+    "dialog",
+    "modal",
+    "form",
+    "shadcn",
+    "radix-ui",
+    "ui-primitive",
+    "accessibility",
+    "zoom-animation"
+  ],
+  "similar_components": ["sshahaider/dialog"]
+}

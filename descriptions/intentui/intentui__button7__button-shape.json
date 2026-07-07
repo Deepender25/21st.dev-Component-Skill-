@@ -1,0 +1,77 @@
+{
+  "uid": "intentui/components/intentui/button7/button-shape",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7/button-shape.tsx",
+  "url": "https://21st.dev/@intentui/components/button7/button-shape",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Ships the IntentUI Button primitive intended to demonstrate its shape variants. The source defines an accessible Button on react-aria-components ButtonPrimitive with intent, size, isCircle (rounded-lg vs rounded-full), isDisabled, and isPending variants, plus dedicated icon and loader slot styling. The shape variant toggles between square (rounded-lg, default) and circle (rounded-full) via the isCircle prop.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, focus-visible ring, and dedicated icon and loader slot styling. The isCircle variant produces a fully rounded pill/circle button ideal for icon-only or compact CTAs.",
+  "aesthetic": "Design-system button / react-aria accessible primitive (shape variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "isCircle toggle for rounded-lg (square) vs rounded-full (circle)",
+    "Dedicated icon and loader slot styling via data-slot=icon / data-slot=loader",
+    "isDisabled and isPending visual states",
+    "Children can be a render prop receiving react-aria button values"
+  ],
+  "interactions": [
+    "Hover swaps to the --btn-overlay background",
+    "Pressed state darkens via pressed:bg-(--btn-overlay)",
+    "Focus-visible shows outline + 2px ring with offset",
+    "Shape change is purely visual (rounded-lg vs rounded-full)"
+  ],
+  "when_to_use": [
+    "Circular icon-only action buttons (FABs, tool buttons)",
+    "Showcasing the rounded-full vs rounded-lg shape toggle of the IntentUI Button",
+    "Compact CTAs where a pill shape fits the layout better than a rectangle"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Long-text buttons where a pill would look awkward",
+    "Showing the default/disabled/pending variants (use other button7 variants)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so it inherits native button semantics and focus management. The shape change is decorative and does not affect assistive-tech behavior, but icon-only circular buttons should still carry an aria-label.",
+  "customization_guide": "Pass isCircle={true} for rounded-full or omit for rounded-lg. Combine with size (sq-* sizes work particularly well for circular icon buttons) and any intent variant.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "shape-variant",
+    "circle",
+    "pill",
+    "variants",
+    "intent",
+    "icon-slot"
+  ],
+  "similar_components": []
+}

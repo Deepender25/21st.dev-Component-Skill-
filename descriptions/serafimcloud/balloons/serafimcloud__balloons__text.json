@@ -1,0 +1,57 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/balloons/text",
+  "name": "text",
+  "slug": "text",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/balloons/text.tsx",
+  "url": "https://21st.dev/@serafimcloud/components/balloons/text",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Currently identical to the parent balloons.tsx wrapper — a forwardRef React wrapper around balloons-js exposing an imperative launchAnimation method. Supports default (balloons()) and text (textBalloons) modes. Intended as a starter scaffold specialized for text-balloon celebrations; pass type='text' with text, fontSize and color props and call ref.launchAnimation() to fire.",
+  "design_language": "Empty container delegating to balloons-js. The text mode renders the supplied text as balloon-shaped letters in the chosen color and font size.",
+  "aesthetic": "Celebratory text-balloon animation, party/festive.",
+  "components_breakdown": [
+    "Balloons — forwardRef div wrapping balloons-js; exposes launchAnimation via useImperativeHandle"
+  ],
+  "key_features": [
+    "Two modes: default (balloons()) and text (textBalloons with text/fontSize/color)",
+    "Imperative launchAnimation exposed via ref",
+    "onLaunch callback fired after the animation is triggered",
+    "Configurable fontSize (default 120) and color (default #000000) for text mode"
+  ],
+  "interactions": [
+    "Parent calls ref.current.launchAnimation() to fire the balloon animation"
+  ],
+  "when_to_use": [
+    "Text-themed celebrations: 'CONGRATS!', 'WINNER', holiday greetings",
+    "Achievement unlocks where the message itself is the celebration",
+    "Party-themed apps needing custom-word balloon releases"
+  ],
+  "when_not_to_use": [
+    "Default balloon-only celebrations (use the parent balloons.tsx)",
+    "Apps that don't want the balloons-js dependency",
+    "Accessibility-critical confirmations"
+  ],
+  "accessibility_notes": "The text-balloons render as visual balloon shapes — not accessible to screen readers. Provide a parallel accessible confirmation message.",
+  "customization_guide": "Pass type='text', text, fontSize, color and onLaunch. Hold a ref and call ref.current.launchAnimation() when you want to fire the text-balloon effect.",
+  "dependencies": {
+    "runtime": ["balloons-js"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 46,
+  "tags": ["balloons", "text-balloons", "celebration", "animation", "balloons-js", "imperative-ref", "party", "festive"],
+  "similar_components": ["serafimcloud/balloons"]
+}

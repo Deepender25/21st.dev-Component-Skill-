@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/disclosure/card",
+  "name": "Disclosure",
+  "slug": "disclosure",
+  "author": "ibelick",
+  "source_path": "components/ibelick/disclosure/card.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/disclosure/card",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the Disclosure compound component, identical source to the base. Intended to demo composing Disclosure inside a card so the card body expands/collapses on trigger click with height:0 ↔ height:auto + opacity animation via AnimatePresence. Trigger is keyboard accessible (Enter/Space) and has aria-expanded.",
+  "design_language": "Same headless compound component as the base — MotionConfig + DisclosureProvider, DisclosureTrigger clones child to inject a11y + toggle, DisclosureContent animates height + opacity. Consumer wraps the whole thing in a Card for the variant.",
+  "aesthetic": "Collapsible card, accordion-style reveal.",
+  "components_breakdown": [
+    "Disclosure: MotionConfig-wrapped container",
+    "DisclosureTrigger: clones child to add a11y and toggle",
+    "DisclosureContent: AnimatePresence height + opacity animation"
+  ],
+  "key_features": [
+    "Controlled or uncontrolled open state",
+    "Trigger clones any child to inject a11y + toggle",
+    "Enter/Space keyboard support, aria-expanded",
+    "Height:0 ↔ auto + opacity animation",
+    "Custom expanded/collapsed Variants"
+  ],
+  "interactions": [
+    "Click trigger: toggles",
+    "Enter/Space on trigger: toggles"
+  ],
+  "when_to_use": [
+    "Collapsible card sections in dashboards",
+    "Expandable product details",
+    "Show/hide advanced options within a card"
+  ],
+  "when_not_to_use": [
+    "Simple accordions — use the base Disclosure",
+    "Tabs or modals — use a different pattern"
+  ],
+  "accessibility_notes": "Trigger is role=button with aria-expanded, tabIndex 0, Enter/Space support. Pair with aria-controls for full a11y.",
+  "customization_guide": "Wrap Disclosure inside a Card. Pass variants and transition for custom motion.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 191,
+  "tags": ["disclosure", "accordion", "card", "collapsible", "compound-component", "framer-motion", "motion-primitive", "tailwind", "accessibility", "dashboard"],
+  "similar_components": ["ibelick/disclosure", "shadcn/accordion", "ibelick/morphing-dialog"]
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "larsen66/components/larsen66/carousel/carousel-vertical",
+  "name": "carousel",
+  "slug": "carousel",
+  "author": "larsen66",
+  "source_path": "components/larsen66/carousel/carousel-vertical.tsx",
+  "url": "https://21st.dev/@reapollo/components/carousel",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Identical source to carousel.tsx — exports the shadcn/ui Carousel primitive built on embla-carousel-react with full subcomponent set (CarouselContent, CarouselItem, CarouselPrevious, CarouselNext) and React context. Designed as a vertical variant stub; consumers enable vertical scrolling by passing orientation='vertical' which flips the embla axis to 'y' and rotates the prev/next buttons 90 degrees.",
+  "design_language": "Minimal shadcn/ui primitive styling — relative positioning, rounded-full 8-unit icon buttons with outline variant, and standard Tailwind slot-based class names. Slides use basis-full with negative-margin spacing to allow configurable per-item gaps; vertical mode stacks items with -mt-4 / pt-4.",
+  "aesthetic": "Utility-first shadcn carousel primitive, vertical variant.",
+  "components_breakdown": [
+    "Carousel — Context provider that initializes embla with orientation axis and exposes api/scroll state",
+    "useCarousel — Hook returning the carousel context",
+    "CarouselContent — Overflow-hidden viewport wrapper with flex row/column track",
+    "CarouselItem — Single slide with role=group and aria-roledescription=slide",
+    "CarouselPrevious / CarouselNext — Outline-variant icon buttons rotated 90 degrees in vertical mode"
+  ],
+  "key_features": [
+    "Built on embla-carousel-react with optional opts and plugins passthrough",
+    "Vertical orientation supported by flipping axis to 'y' and repositioning prev/next buttons",
+    "ArrowLeft / ArrowRight keyboard navigation via onKeyDownCapture",
+    "Previous/Next buttons disable at scroll bounds",
+    "setApi callback exposes the raw embla API"
+  ],
+  "interactions": [
+    "Click Previous/Next to scroll one slide (vertically when orientation='vertical')",
+    "ArrowLeft/ArrowRight keyboard arrows scroll prev/next",
+    "reInit and select events re-evaluate can-scroll flags"
+  ],
+  "when_to_use": [
+    "Vertical scrollers for tall cards, testimonials, or step-by-step flows",
+    "Snap-scrolling vertical image stacks",
+    "shadcn/ui apps that need the canonical embla carousel primitive"
+  ],
+  "when_not_to_use": [
+    "When you need a different implementation — this file is byte-identical to carousel.tsx",
+    "Marquee-style continuous scrolling",
+    "Apps not using shadcn/ui Button and cn utilities"
+  ],
+  "accessibility_notes": "Carousel root has role=region and aria-roledescription=carousel, items have role=group with aria-roledescription=slide, and Previous/Next buttons include sr-only labels. Note: keyboard handler still listens for ArrowLeft/ArrowRight even in vertical mode.",
+  "customization_guide": "Pass orientation='vertical' to Carousel to enable vertical mode, and use opts/plugins/setApi as needed. Vertical item spacing is controlled by -mt-4 / pt-4 overrides on CarouselContent/CarouselItem.",
+  "dependencies": {
+    "runtime": ["embla-carousel-react", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 242,
+  "tags": [
+    "carousel",
+    "shadcn",
+    "embla",
+    "slider",
+    "vertical",
+    "keyboard",
+    "marketing",
+    "accessibility",
+    "primitive"
+  ],
+  "similar_components": ["larsen66/carousel"]
+}

@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/field-1/slider",
+  "name": "field-1",
+  "slug": "field-1",
+  "author": "shadcn",
+  "source_path": "components/shadcn/field-1/slider.tsx",
+  "url": "https://21st.dev/@shadcn/components/field-1/slider",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-1/default/preview.1760071813040.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 64,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T04:50:48.909417",
+  "original_prompt": "Here is Field component",
+  "what_it_does": "Variant of the shadcn Field-1 primitive intended for slider compositions (Field + FieldLabel + Slider + FieldDescription showing the current value). The shipped source is identical to the base field-1 module and exports FieldSet, FieldLegend, FieldGroup, Field, FieldContent, FieldLabel, FieldTitle, FieldDescription, FieldSeparator, and FieldError. The FieldContent wrapper provides flex-1 flex-col layout so a Slider can fill the available width with a value indicator and helper text below.",
+  "design_language": "shadcn/ui minimal flat. Field supports vertical, horizontal, and responsive orientations via CVA. For sliders, horizontal orientation is common — FieldLabel on the left, FieldContent (with slider and value) on the right. FieldDescription uses muted-foreground with text-balance.",
+  "aesthetic": "Editorial SaaS slider control, dark-mode ready.",
+  "components_breakdown": [
+    "FieldSet — semantic fieldset for grouping",
+    "FieldLegend — legend with variant=legend or label",
+    "FieldGroup — flex-col @container with responsive breakpoint",
+    "Field — flex container with orientation variants (horizontal works well for sliders)",
+    "FieldContent — flex-1 inner wrapper for Slider + value + description",
+    "FieldLabel — Label primitive for slider association",
+    "FieldTitle — non-form-label title",
+    "FieldDescription — muted helper text showing current value or range",
+    "FieldSeparator — hairline divider",
+    "FieldError — role=alert error renderer"
+  ],
+  "key_features": [
+    "FieldContent provides flex-1 layout for full-width sliders",
+    "Horizontal Field orientation pairs label with slider on one row",
+    "Three Field orientations via CVA (vertical, horizontal, responsive)",
+    "FieldDescription supports text-balance for clean value display",
+    "FieldError accepts errors array",
+    "Disabled state propagated to children"
+  ],
+  "interactions": [
+    "Slider drag updates value (Radix Slider behavior)",
+    "Field orientation switches based on @container width",
+    "Disabled field dims children to opacity-50"
+  ],
+  "when_to_use": [
+    "Volume / brightness / opacity sliders with a label and current value",
+    "Range filters (price range, distance) with min/max descriptions",
+    "Settings panels for thresholds (notification threshold, max results)",
+    "Onboarding questions with 1-10 sentiment sliders"
+  ],
+  "when_not_to_use": [
+    "Discrete choices (use radio or select instead)",
+    "Inputs requiring precise numeric entry (use a number input)",
+    "Sliders without a label or value display (just use Slider directly)"
+  ],
+  "accessibility_notes": "FieldLabel associates with the Slider via htmlFor. The underlying Radix Slider provides keyboard support (arrow keys, Home/End). Always wire aria-valuetext or a visible value indicator so screen readers announce the current value.",
+  "customization_guide": "Set Field orientation=\"horizontal\" for label-left / slider-right layouts. Use FieldContent to wrap the Slider with a value indicator and FieldDescription. The responsive orientation variant switches to vertical on mobile and horizontal on desktop at the @md/field-group breakpoint.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 244,
+  "tags": [
+    "field",
+    "slider",
+    "range",
+    "form",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "responsive",
+    "settings"
+  ],
+  "similar_components": [
+    "shadcn/field-1",
+    "shadcn/slider",
+    "shadcn/field-1/input"
+  ]
+}

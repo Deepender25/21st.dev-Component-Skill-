@@ -1,0 +1,55 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/checkbox-1/checkbox-disabled",
+  "name": "Checkbox Disabled",
+  "slug": "checkbox-1",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/checkbox-1/checkbox-disabled.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/checkbox-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe checkbox-1 component emphasizing the disabled state. Identical source to the base — wraps `@subframe/core`'s Checkbox.Root with a 16×16 white box that turns indigo-600 when checked. The disabled state is fully styled: border fades to zinc-200, background to zinc-100, and label text to zinc-400 (with dark-mode variants).",
+  "design_language": "Subframe form-control aesthetic — same indigo-600 active fill with explicit disabled-state styling (zinc-200 border, zinc-100 background, zinc-400 text) in light and dark variants.",
+  "aesthetic": "SaaS checkbox with prominent disabled-state styling.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): SubframeCore.Checkbox.Root wrapper with FeatherCheck icon, label, and full disabled styling"
+  ],
+  "key_features": [
+    "Disabled state styles: zinc-200 border, zinc-100 bg, zinc-400 text (dark variants included)",
+    "Indigo-600 checked fill maintained",
+    "Focus-visible ring with indigo-500 + ring-offset",
+    "Optional label prop",
+    "Light and dark variants"
+  ],
+  "interactions": [
+    "Click when enabled: toggles checked",
+    "Disabled: no pointer interaction; visual fades"
+  ],
+  "when_to_use": [
+    "Form fields that can be locked based on other state",
+    "Settings panels with permission-gated options",
+    "Catalog variant explicitly labeled as disabled"
+  ],
+  "when_not_to_use": [
+    "Projects not using @subframe/core",
+    "Always-enabled checkboxes (use base checkbox-1)"
+  ],
+  "accessibility_notes": "Renders as a real `<button>` driven by SubframeCore.Checkbox.Root which handles aria-checked and disabled semantics natively. Focus-visible ring is implemented.",
+  "customization_guide": "Pass `disabled` via `otherProps` (SubframeCore.Checkbox.Root supports it). The disabled palette is hardcoded — edit the `group-disabled:*` classes to retint. Override label via the `label` prop.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 105,
+  "tags": ["checkbox", "form", "saas", "subframe", "indigo", "ui", "input", "disabled-state", "dark-mode", "variant"],
+  "similar_components": ["SubframeApp/checkbox-1", "SubframeApp/checkbox-card", "SubframeApp/checkbox-group-1"]
+}

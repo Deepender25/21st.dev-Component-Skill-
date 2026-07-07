@@ -1,0 +1,75 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/line-chart/multi-line-chart",
+  "name": "line-chart",
+  "slug": "line-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/line-chart/multi-line-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/line-chart/multi-line-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components with dot / line / dashed indicators, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual multi-series `<LineChart>` (multiple `<Line>` elements, each keyed to its own ChartConfig color) on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, and tooltips rendered in a `bg-background` rounded-lg border card with tabular-nums values.",
+  "aesthetic": "shadcn chart-container harness — multi-series line chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with unique chart id and ChartContext provider",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark themes)",
+    "ChartTooltip — re-export of Recharts' Tooltip primitive",
+    "ChartTooltipContent — shadcn-styled tooltip body with dot/line/dashed indicators",
+    "ChartLegend — re-export of Recharts' Legend primitive",
+    "ChartLegendContent — shadcn-styled legend row with icon or color swatch",
+    "getPayloadConfigFromPayload — helper that resolves a payload back to its ChartConfig entry"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark) — ideal for multi-series theming",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Legend auto-renders a swatch per series for multi-line disambiguation",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors)"
+  ],
+  "interactions": [
+    "Hover the chart to trigger the shadcn-styled tooltip showing all series at that x value",
+    "Legend swatches identify each series"
+  ],
+  "when_to_use": [
+    "Comparing 2–5 series over the same x-axis (e.g. revenue vs. cost vs. profit)",
+    "Multi-segment time-series dashboards",
+    "A/B test result visualizations"
+  ],
+  "when_not_to_use": [
+    "Apps that don't use Recharts",
+    "Use cases with more than ~5 series (legend and tooltip become cluttered)"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Pair with a screen-reader-only data table for keyboard users.",
+  "customization_guide": "Pass a `config` prop mapping each series key (e.g. `revenue`, `cost`, `profit`) to its label and color. Compose with a Recharts `<LineChart>` containing one `<Line dataKey=\"...\">` per series. Override className to change aspect ratio or sizing.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "line-chart",
+    "multi-series",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "tooltip",
+    "legend",
+    "comparison"
+  ],
+  "similar_components": ["LegionWebDev/line-chart", "LegionWebDev/bar-chart/multiple-bar-chart"]
+}

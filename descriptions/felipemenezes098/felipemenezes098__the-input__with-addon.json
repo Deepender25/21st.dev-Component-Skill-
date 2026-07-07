@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/with-addon",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/with-addon.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/with-addon",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'with-addon' variant of the the-input registry family — likely an Input with a leading addon (icon or text). However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No leading icon, no addon span, no relative/absolute positioning is composed; consumers would need to add a leading icon element themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended with-addon treatment typically renders a lucide-react icon absolutely positioned at the left edge with left-padded input text, but the source does not include it.",
+  "aesthetic": "Placeholder example file for an input with a leading addon icon.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no addon rendered)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies leading addon, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Leading addon requires manually adding a relative wrapper and absolute-positioned icon"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no addon rendered)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a leading-addon input demo",
+    "When you want the basic Input01 example under a 'with-addon' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a leading addon — wrap the Input in a relative container and absolutely position a lucide-react icon at left-3, then pad the Input with pl-9",
+    "When you need trailing addons or both sides"
+  ],
+  "accessibility_notes": "Decorative addon icons should be aria-hidden so screen readers do not announce them. The source currently has no addon, so this is a future concern.",
+  "customization_guide": "Compose a with-addon demo by wrapping the Input in a relative div, adding an absolutely positioned lucide-react icon (e.g. <Mail className='absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground' aria-hidden />), and adding className='pl-9' to the Input.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "addon", "leading-icon", "demo", "variant", "placeholder", "minimal", "ui", "example"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

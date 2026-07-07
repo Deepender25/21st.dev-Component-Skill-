@@ -1,0 +1,62 @@
+{
+  "uid": "coss.com/components/coss.com/input-otp/invalid",
+  "name": "InputOTP",
+  "slug": "input-otp",
+  "author": "coss.com",
+  "source_path": "components/coss.com/input-otp/invalid.tsx",
+  "url": "https://21st.dev/@coss.com/components/input-otp",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `InputOTP` system — four composable parts (InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator) wrapping the `input-otp` library. The invalid visual is already wired into the base slot styling via `aria-invalid` selectors: when a slot has aria-invalid, it shows destructive red borders and ring. No example composition sets the invalid state; the consumer toggles it by passing aria-invalid to the slot or the parent OTPInput.",
+  "design_language": "Same modern shadcn OTP styling as the base. The invalid variant is purely a CSS state: aria-invalid swaps border-input → border-destructive/36 and adds a destructive ring under focus. Slot ring colors also flip to destructive variants when aria-invalid + data-active=true.",
+  "aesthetic": "Polished SaaS OTP input with destructive error state.",
+  "components_breakdown": [
+    "InputOTP: root OTPInput with spellCheck=false",
+    "InputOTPGroup: flex gap-2 grouping container with size=default|lg",
+    "InputOTPSlot: per-digit slot with built-in aria-invalid destructive styling",
+    "InputOTPSeparator: decorative separator",
+    "InputOTPPrimitive (OTPInput): re-exported underlying primitive"
+  ],
+  "key_features": [
+    "Built-in aria-invalid styling: destructive red border and ring on invalid slots",
+    "Active+invalid slot gets destructive ring color variants",
+    "Per-digit slot rendering with active/fake-caret states",
+    "Consumer must set aria-invalid themselves — no example composition included"
+  ],
+  "interactions": [
+    "Typing fills consecutive slots",
+    "Active slot shows ring and fake caret",
+    "Pass aria-invalid to slot or parent OTPInput to activate destructive styling"
+  ],
+  "when_to_use": [
+    "OTP forms with server-side validation that returns an invalid code error",
+    "Verification flows where the user enters a wrong code",
+    "Standard OTP entry needs"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made invalid-state demo — only the primitive ships here",
+    "Long-form text input"
+  ],
+  "accessibility_notes": "The aria-invalid attribute is the canonical way to expose validation errors to assistive tech; the input-otp primitive handles keyboard and paste. Pair aria-invalid with an aria-describedby message for full a11y.",
+  "customization_guide": "Pass `aria-invalid={true}` (or `aria-invalid={!!errorMessage}`) to InputOTP or to individual InputOTPSlots to trigger the destructive styling. To customize the error color, override the `border-destructive` and `ring-destructive` classes via the slot's className.",
+  "dependencies": {
+    "runtime": ["input-otp"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 105,
+  "tags": ["input-otp", "form-control", "invalid-state", "validation", "input-otp-lib", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/input-otp"]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/snippet-1/multi-line",
+  "name": "snippet-1",
+  "slug": "snippet-1",
+  "author": "shugar",
+  "source_path": "components/shugar/snippet-1/multi-line.tsx",
+  "url": "https://21st.dev/@shugar/components/snippet-1/multi-line",
+  "preview_url": "https://cdn.21st.dev/shugar/snippet-1/default/preview.1752151862320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 81,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T12:51:18.861907",
+  "original_prompt": "Display a snippet of copyable code for the command line.",
+  "what_it_does": "Same Snippet component as the base entry; the variant preview demonstrates passing an array of strings as the `text` prop, which renders each entry on its own line. Each line gets its own $ prompt (when prompt is enabled) and the copy icon is anchored to the top-right when multiple lines are present, rather than vertically centered.",
+  "design_language": "Identical Geist/Vercel snippet — the only difference is multi-line rendering. Each line is a separate div with the same monospaced 13px styling and before:content prompt; the copy icon's `top` shifts from top-1/2 to top-0 when more than one line is present.",
+  "aesthetic": "Multi-step terminal snippet.",
+  "components_breakdown": [
+    "Snippet — root container; maps over the text array rendering one div per line",
+    "Copy + Check SVGs — anchored top-0 (instead of top-1/2) when multi-line"
+  ],
+  "key_features": [
+    "Accepts string[] for multi-line snippets, each rendered as its own line",
+    "Each line independently receives the $ prompt prefix when prompt is enabled",
+    "Copy icon anchors to top-right for multi-line, vertically centered for single-line",
+    "Copy writes all lines joined with newlines to the clipboard"
+  ],
+  "interactions": [
+    "Click copy writes the joined multi-line text to clipboard",
+    "Icon swap copy → check for ~2s",
+    "Hover does not affect multi-line layout"
+  ],
+  "when_to_use": [
+    "Showing a sequence of CLI steps the user should run in order",
+    "Multi-line shell snippets with continued commands",
+    "Code excerpts that span several statements"
+  ],
+  "when_not_to_use": [
+    "Single-line commands — pass a string instead for the centered icon treatment",
+    "Very long listings where a full code block component would scroll better"
+  ],
+  "accessibility_notes": "Multi-line snippets render as sibling divs without a <pre> wrapper; screen readers may announce each line separately. Wrap in <pre> for better semantics if needed.",
+  "customization_guide": "Pass an array of strings — each becomes a line. The icon anchor switch is automatic via the `_text.length > 1` check in clsx; to override, edit the conditional class.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": ["snippet", "code-block", "copy-to-clipboard", "multi-line", "cli", "geist", "vercel-style", "tailwind", "terminal", "docs"],
+  "similar_components": ["shugar/snippet-1", "shugar/textarea", "shugar/note"]
+}

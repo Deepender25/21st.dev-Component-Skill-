@@ -1,0 +1,81 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/select-1/select-with-sections",
+  "name": "select-1",
+  "slug": "select-1/select-with-sections",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/select-1/select-with-sections.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/select-1/select-with-sections",
+  "preview_url": "https://cdn.21st.dev/larsen66/select-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Select component",
+  "what_it_does": "Variant registry entry for the jollyshopland select primitive library. The with-sections variant highlights the SelectSection, SelectHeader and SelectCollection re-exports (sourced from the list-box module) which let consumers group options into labeled sections inside the dropdown. The file is byte-identical to select-1.tsx and ships the same Select, SelectTrigger, SelectValue, SelectPopover, SelectListBox, SelectItem, SelectHeader, SelectSection, SelectCollection and JollySelect exports.",
+  "design_language": "shadcn-flavored form control whose dropdown content can be partitioned into sections with header labels, all rendered via the shared list-box primitives.",
+  "aesthetic": "Enterprise SaaS form control with grouped options.",
+  "components_breakdown": [
+    "Select: re-export of AriaSelect",
+    "SelectValue: single-line selected value display",
+    "SelectTrigger: bordered h-10 button with ChevronDown",
+    "SelectPopover: width-matched popover wrapper",
+    "SelectListBox: scrollable listbox hosting sections",
+    "SelectSection: ListBoxSection re-export for grouping items",
+    "SelectHeader: ListBoxHeader re-export for section titles",
+    "SelectCollection: AriaCollection re-export for nested collections",
+    "JollySelect: composed label/description/error/items component"
+  ],
+  "key_features": [
+    "Section grouping via SelectSection + SelectHeader",
+    "Collection re-export supports nested dynamic collections",
+    "Composed JollySelect accepts items iterable for dynamic data",
+    "Built on react-aria-components for full keyboard nav across sections"
+  ],
+  "interactions": [
+    "Click trigger opens dropdown with sections rendered",
+    "Keyboard navigation moves through headers and items",
+    "Section headers are non-selectable labels"
+  ],
+  "when_to_use": [
+    "Selects with many options that benefit from grouping (e.g., regions by continent)",
+    "Cascading categories like product type > subtype",
+    "Anywhere options need labeled partitions"
+  ],
+  "when_not_to_use": [
+    "Flat option lists with no grouping needed",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Sections use react-aria-components'ListBoxSection and Header, which expose proper group and separator semantics to assistive tech.",
+  "customization_guide": "Nest SelectSection > SelectHeader + SelectItem children inside JollySelect or SelectListBox. Style section headers via the underlying ListBoxHeader className in the list-box module.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 160,
+  "tags": [
+    "select",
+    "dropdown",
+    "sections",
+    "grouped-options",
+    "form",
+    "react-aria",
+    "shadcn",
+    "popover",
+    "listbox",
+    "minimalist",
+    "tailwind"
+  ],
+  "similar_components": [
+    "jollyshopland/select-1",
+    "jollyshopland/list-box"
+  ]
+}

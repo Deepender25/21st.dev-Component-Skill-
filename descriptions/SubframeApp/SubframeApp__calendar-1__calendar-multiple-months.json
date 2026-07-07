@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/calendar-1/calendar-multiple-months",
+  "name": "Calendar Multiple Months",
+  "slug": "calendar-1",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/calendar-1/calendar-multiple-months.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/calendar-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe calendar-1 component shipped as a separate demo file. Same underlying `@subframe/core` Calendar wrapper with the inline Tailwind class map; intended to be configured by the consumer (via `numberOfMonths`) to render multiple months side-by-side using the `months` flex-wrap slot.",
+  "design_language": "Identical to the base calendar-1 — Subframe zinc neutrals with an indigo selection accent and `max-w-fit` flex-wrap months container ready for multi-month layouts.",
+  "aesthetic": "Clean SaaS calendar ready for multi-month expansion.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): SubframeCore.Calendar wrapper with full Tailwind classNames map (same source as base calendar-1)"
+  ],
+  "key_features": [
+    "Same self-contained class map as calendar-1",
+    "Months container is `flex max-w-fit flex-wrap gap-4` so multiple months wrap naturally",
+    "All selection/range/outside states styled"
+  ],
+  "interactions": [
+    "Day click selects/deselects per consumer-supplied mode",
+    "Previous/Next chevrons navigate months"
+  ],
+  "when_to_use": [
+    "Booking flows where users compare two months at once",
+    "Long-range date range pickers",
+    "Scheduling dashboards"
+  ],
+  "when_not_to_use": [
+    "Mobile-narrow layouts where two months don't fit",
+    "Projects not using @subframe/core"
+  ],
+  "accessibility_notes": "Delegates to SubframeCore.Calendar's built-in ARIA and keyboard navigation.",
+  "customization_guide": "Pass `numberOfMonths={2}` (or more) through `otherProps` to render multiple months. Override the classNames map to retint.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": ["calendar", "date-picker", "multiple-months", "saas", "subframe", "indigo", "ui", "forms", "date-range", "variant"],
+  "similar_components": ["SubframeApp/calendar-1", "SubframeApp/calendar-1__calendar-range"]
+}

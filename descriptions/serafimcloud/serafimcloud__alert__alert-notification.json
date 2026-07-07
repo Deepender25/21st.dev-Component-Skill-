@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-notification",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-notification.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/alert-notification",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 4,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Bundles the shadcn-style Alert primitive for use as a floating notification. The component is a forwardRef div with role='alert', five cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification flag (z-[100], max-w-[400px], shadow-lg) that elevates it into toast territory, and a layout prop ('row' or 'complex') that switches between inline and stacked icon+content. Companion AlertTitle, AlertDescription and AlertContent subcomponents compose the message body.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders and 50%-opacity semantic color borders. The isNotification mode turns the inline card into a constrained 400px floating surface with a soft black/5 shadow — designed to sit in a notification stack.",
+  "aesthetic": "Design-system notification primitive, restrained, SaaS-grade.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with CVA variants, icon/action slots, row/complex layouts",
+    "AlertTitle — h5 text-sm font-medium heading",
+    "AlertDescription — muted-foreground text-sm supporting block",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function (variant, size, isNotification)"
+  ],
+  "key_features": [
+    "isNotification mode for floating toast-like surface (z-[100], max-w-[400px], shadow)",
+    "Five semantic variants and two sizes",
+    "Row and complex layouts to fit short or multi-line notifications",
+    "Forwarded refs and role='alert' for screen readers"
+  ],
+  "interactions": [
+    "Action slot renders at the trailing edge — useful for a 'Dismiss' or 'View' button on the notification"
+  ],
+  "when_to_use": [
+    "In-app notification stacks anchored to a viewport corner",
+    "Transient feedback messages triggered by async actions",
+    "Notification center items with an icon, title, description and an action button"
+  ],
+  "when_not_to_use": [
+    "Inline form validation (the shadow/max-width is overkill there)",
+    "Critical system errors that need a modal (an alert is too easy to miss)"
+  ],
+  "accessibility_notes": "role='alert' triggers assertive announcements which suits notifications but can be noisy if many stack up; consider role='status' for non-critical updates. AlertTitle's h5 may collide with the host page's heading outline.",
+  "customization_guide": "Toggle isNotification to switch between inline and floating-card visuals, then pass variant, icon, action and children. New severities can be added to the alertVariants CVA map; the 400px max-width and shadow can be tweaked via the className prop.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "notification", "toast", "shadcn", "cva", "design-system", "semantic-colors", "forwardref", "primitive", "feedback"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-for-event", "serafimcloud/alert-with-action"]
+}

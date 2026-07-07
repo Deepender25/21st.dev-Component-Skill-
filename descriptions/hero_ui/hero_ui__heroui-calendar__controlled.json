@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/controlled",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/controlled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The controlled variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase passes a `value` plus `onChange` so the parent owns the selection state — clicking a date calls `onChange` and the parent re-renders with the new value. All interaction, navigation, and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system. The controlled mode does not change the visual treatment; the selected date is highlighted using HeroUI's selection color token.",
+  "aesthetic": "HeroUI v3 design-system calendar in controlled mode.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts value + onChange for controlled usage"
+  ],
+  "key_features": [
+    "Controlled mode via `value` + `onChange` props",
+    "Year picker, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout",
+    "Custom styles via HeroUI v3 slot system"
+  ],
+  "interactions": [
+    "Click a date cell to fire `onChange` with the new value",
+    "Navigation arrows update the visible month without changing the selection",
+    "Year picker jumps across years"
+  ],
+  "when_to_use": [
+    "Forms where the selected date must drive other parts of the UI",
+    "Booking flows where the parent stores the date in app state",
+    "Dashboards where the calendar filters other widgets"
+  ],
+  "when_not_to_use": [
+    "Simple forms where uncontrolled state with defaultValue is sufficient",
+    "Read-only date display where there's no selection interaction"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the controlled mode does not affect ARIA semantics.",
+  "customization_guide": "Controlled usage is a prop swap on `Calendar`; the wrapper itself adds nothing. Theme via HeroUI tokens.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "controlled", "heroui", "design-system", "scheduling", "form-input", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__default-value"]
+}

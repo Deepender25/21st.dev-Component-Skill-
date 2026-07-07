@@ -1,0 +1,79 @@
+{
+  "uid": "shadcn/components/shadcn/kbd/kbd-button",
+  "name": "kbd",
+  "slug": "kbd",
+  "author": "shadcn",
+  "source_path": "components/shadcn/kbd/kbd-button.tsx",
+  "url": "https://21st.dev/@shadcn/components/kbd/kbd-button",
+  "preview_url": "https://cdn.21st.dev/larsen66/kbd/default/preview.1760078868967.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 26,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-10-10T06:48:03.046174",
+  "original_prompt": "Here is Kbd  component",
+  "what_it_does": "Variant of the shadcn Kbd primitive intended for embedding inside a Button to indicate its keyboard shortcut. The shipped source is identical to the base kbd module — it exports Kbd and KbdGroup. The kbd-button variant is composed by placing a Kbd as a child of a shadcn Button (typically with a gap-2 between the button label and the kbd). The Kbd inherits the button's text color via currentColor for natural contrast on different button variants.",
+  "design_language": "shadcn/ui minimal flat. Kbd uses bg-muted text-muted-foreground rounded-sm h-5 min-w-5 px-1 text-xs. When placed inside a button, the muted background creates a subtle inset look that reads as a keyboard shortcut hint. Tooltip-nested variant auto-applies bg-background/20 for inverse contrast in tooltips.",
+  "aesthetic": "Minimal SaaS in-button keyboard shortcut hint, dark-mode ready.",
+  "components_breakdown": [
+    "Kbd — semantic <kbd> element with bg-muted text-muted-foreground badge styling",
+    "KbdGroup — inline-flex gap-1 container for multi-key combinations"
+  ],
+  "key_features": [
+    "Semantic <kbd> HTML element",
+    "bg-muted text-muted-foreground reads as a subtle inset badge inside buttons",
+    "pointer-events-none and select-none so it doesn't interfere with button clicks",
+    "Tooltip-nested variant: bg-background/20 text-background for inverse contrast",
+    "Nested svgs auto-size via [&_svg:not([class*='size-'])]:size-3",
+    "KbdGroup composes multiple Kbd elements with gap-1"
+  ],
+  "interactions": [
+    "Kbd is non-interactive (pointer-events-none)",
+    "Click on the parent Button triggers its onClick handler"
+  ],
+  "when_to_use": [
+    "Command palette trigger button with a ⌘K hint",
+    "Save buttons with a Cmd+S hint",
+    "Search buttons with a / hint",
+    "Action buttons with keyboard shortcuts"
+  ],
+  "when_not_to_use": [
+    "Buttons without keyboard shortcuts (omit the Kbd)",
+    "Standalone keyboard indicators (use Kbd without a button)",
+    "Tooltip shortcuts (use the kbd-tooltip variant)"
+  ],
+  "accessibility_notes": "Uses semantic <kbd> HTML. When inside a button, ensure the button itself has an accessible name (the visible label). The Kbd content is decorative — screen readers should announce the button label, not the shortcut text.",
+  "customization_guide": "Place a Kbd as a child of a shadcn Button with gap-2 between label and kbd. Override bg-muted text-muted-foreground via className on the Kbd to recolor. To swap to a different shortcut icon, render a lucide icon inside the Kbd.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 28,
+  "tags": [
+    "kbd",
+    "button",
+    "keyboard-shortcut",
+    "shadcn",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "command-palette",
+    "semantic-html",
+    "menu-hint"
+  ],
+  "similar_components": [
+    "shadcn/kbd",
+    "shadcn/button",
+    "shadcn/kbd/kbd-tooltip"
+  ]
+}

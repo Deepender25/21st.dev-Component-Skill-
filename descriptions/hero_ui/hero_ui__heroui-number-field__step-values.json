@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-number-field/step-values",
+  "name": "heroui-number-field",
+  "slug": "heroui-number-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-number-field/step-values.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-number-field/step-values",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-number-field/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-number-field/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 NumberField — numeric input with stepper, format options, validation, variants, controlled state, and form integration.",
+  "what_it_does": "Re-exports HeroUI v3's NumberField primitive in the step-values variant, which demonstrates configuring custom step (and optional min/max) values so the stepper buttons and arrow keys move the value in defined increments. This is a thin client wrapper that imports HeroUI styles and re-exports NumberField.",
+  "design_language": "HeroUI v3 token-driven form-field styling with bordered/filled variants and consistent focus rings. Step values are a prop convention on the underlying primitive; visual treatment matches other NumberField variants.",
+  "aesthetic": "minimalist numeric input with stepper",
+  "components_breakdown": [
+    "NumberField — HeroUI accessible numeric input primitive with configurable step/min/max"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 NumberField with custom step values",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Stepper buttons and arrow keys respect the configured step"
+  ],
+  "interactions": [
+    "Stepper buttons increment/decrement by the step value",
+    "Arrow Up/Down keys also move by the step, clamped to min/max if set"
+  ],
+  "when_to_use": [
+    "Quantity inputs where users pick values in increments (e.g., packs of 5)",
+    "Sliders-as-number inputs with fixed step granularity",
+    "HeroUI v3 apps needing constrained numeric entry"
+  ],
+  "when_not_to_use": [
+    "Free-form numeric inputs that don't need stepping",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI NumberField primitive, which exposes spinbutton role with aria-valuenow, aria-valuemin, aria-valuemax, and aria-valuetext.",
+  "customization_guide": "step, min, and max are set via props at the call site; theme tokens control visual treatment. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["number-field", "numeric-input", "step-values", "stepper", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-number-field", "hero_ui/heroui-input"]
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "prebuiltui/prebuiltui/feature-sections/features-section-with-team",
+  "name": "feature-sections",
+  "slug": "feature-sections",
+  "author": "prebuiltui",
+  "source_path": "components/prebuiltui/feature-sections/features-section-with-team.tsx",
+  "url": "https://21st.dev/@prebuiltui/components/feature-sections/features-section-with-team",
+  "preview_url": "https://cdn.21st.dev/larsen66/feature-sections/default/preview.1757568317457.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 133,
+  "likes": 0,
+  "bookmarks": 91,
+  "created_at": "2025-09-11T07:04:08.910134",
+  "original_prompt": "Here is Feature Sections component",
+  "what_it_does": "Variant of the prebuiltui feature-sections component. The filename advertises a 'team' element but the source code is identical to the base — three image-led feature cards (Feedback analyser, User management, Better invoicing) that lift on hover. No team member photos, names or roles are rendered.",
+  "design_language": "Minimal SaaS feature grid with rounded-xl image tops, hover -translate-y-0.5 lift transition, and slate-600/500 typography. Uses Poppins font and a max-w-80 card width with 10 unit gap, plus a max-w-2xl centered heading block.",
+  "aesthetic": "SaaS marketing feature grid",
+  "components_breakdown": [
+    "Example (default export): section composing the heading block and three feature cards in a centered flex-wrap row"
+  ],
+  "key_features": [
+    "Three hardcoded feature cards with image, title and description",
+    "Hover -translate-y-0.5 lift with 300ms transition",
+    "Responsive flex-wrap layout (max-w-80 per card) that wraps on smaller screens",
+    "Poppins font loaded via inline Google Fonts @import",
+    "Card images loaded from prebuiltui GitHub raw assets"
+  ],
+  "interactions": [
+    "Hover a card: it lifts up by 0.5 (translate-y) over 300ms"
+  ],
+  "when_to_use": [
+    "SaaS marketing pages highlighting three core features",
+    "Product landing pages with a 'see it in action' image-led grid",
+    "Pricing pages that pair feature copy with screenshots",
+    "Anywhere a simple, hover-lift feature card grid fits"
+  ],
+  "when_not_to_use": [
+    "When you actually need team member cards — the filename promises this but the code does not deliver",
+    "Dynamic / data-driven feature lists — the three cards are hardcoded",
+    "Performance-critical pages — images are loaded from remote GitHub raw URLs"
+  ],
+  "accessibility_notes": "Card images use empty alt attributes, so screen readers will skip them. The hover lift has no focus equivalent, so keyboard users see no visual feedback. No semantic heading structure beyond a single h1.",
+  "customization_guide": "Replace the three card objects (image URL, title, description) with your own, adjust the slate-700/600 colour tokens for theming, and tweak the gap-10 spacing. To support a variable card count you would map over a prop array instead of hardcoding three divs.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": [
+    "feature-section",
+    "card",
+    "marketing",
+    "saas",
+    "poppins",
+    "hover-animation",
+    "image-card",
+    "landing-page",
+    "feature-grid",
+    "prebuiltui"
+  ],
+  "similar_components": [
+    "prebuiltui/feature-sections",
+    "prebuiltui/feature-sections/features-section-with-trusted-companies",
+    "prebuiltui/feature-sections/special-features-section"
+  ]
+}

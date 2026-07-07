@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/with-tooltip",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/with-tooltip.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/with-tooltip",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'with-tooltip' variant of the the-input registry family — an Input with a Tooltip attached (e.g. for help text on hover or focus). However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No Tooltip, no TooltipTrigger, no TooltipContent is composed; consumers would need to wrap with shadcn Tooltip themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended with-tooltip treatment typically wraps the Input (or a trailing info icon) in a TooltipTrigger so hovering or focusing shows a small TooltipContent panel with help text, but the source does not include it.",
+  "aesthetic": "Placeholder example file for an input with an attached tooltip.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no tooltip attached)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies attached tooltip, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Tooltip composition requires manually wrapping with shadcn Tooltip primitives"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no tooltip attached)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show an input-with-tooltip demo",
+    "When you want the basic Input01 example under a 'with-tooltip' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a tooltip — wrap the Input (or a trailing help icon) with shadcn Tooltip primitives yourself",
+    "When you need persistent helper text below the input (use a plain helper <p> instead)"
+  ],
+  "accessibility_notes": "Tooltips are not accessible for touch users; pair this pattern with a visible helper text or a help icon button with popover for full accessibility.",
+  "customization_guide": "Compose a with-tooltip demo by wrapping the Input in a TooltipProvider > Tooltip > TooltipTrigger asChild, then adding a TooltipContent with the help text. Set delayDuration to taste.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "tooltip", "help", "demo", "variant", "placeholder", "minimal", "ui", "example"],
+  "similar_components": ["felipemenezes098/the-input", "felipemenezes098/flexnative-tooltip"]
+}

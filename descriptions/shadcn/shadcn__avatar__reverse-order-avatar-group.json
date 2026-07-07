@@ -1,0 +1,58 @@
+{
+  "uid": "shadcn/components/shadcn/avatar/reverse-order-avatar-group",
+  "name": "Avatar",
+  "slug": "avatar",
+  "author": "shadcn",
+  "source_path": "components/shadcn/avatar/reverse-order-avatar-group.tsx",
+  "url": "https://21st.dev/@shadcn/components/avatar/reverse-order-avatar-group",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the file name suggesting a reverse-order avatar group, the source is the base shadcn Avatar primitive: a Radix AvatarPrimitive wrapper with Root (40px circle), Image (aspect-square), and Fallback (muted-bg placeholder). No reverse-order or group-overlap logic is included.",
+  "design_language": "Flat shadcn avatar — fixed 40px circle, overflow clipping, muted fallback background. The component is purely presentational with no z-index or order manipulation.",
+  "aesthetic": "SaaS dashboard primitive, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Avatar — root container, h-10 w-10 rounded-full overflow-hidden",
+    "AvatarImage — aspect-square fill image",
+    "AvatarFallback — muted-bg centered placeholder"
+  ],
+  "key_features": [
+    "Built on Radix AvatarPrimitive for accessible loading state",
+    "Automatic fallback swap",
+    "Forwarded refs",
+    "No internal group ordering logic"
+  ],
+  "interactions": [
+    "Image-loading state transitions automatically",
+    "No reverse-order or stacking behavior"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Avatar (the file does not implement reverse-order grouping)",
+    "As a building block for your own reverse-order group via flex-row-reverse and negative margins",
+    "Single-user profile pictures"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-built reverse-order avatar group — this file does not provide it"
+  ],
+  "accessibility_notes": "Radix AvatarPrimitive handles alt-text and aria-hidden semantics for decorative images.",
+  "customization_guide": "For a reverse-order group, render Avatars inside a flex-row-reverse container with -space-x-reverse. Override size via className on Avatar.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-avatar"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 51,
+  "tags": ["avatar", "shadcn", "primitive", "radix", "tailwind", "ui-primitive", "minimalist", "user", "profile", "neutral-palette"],
+  "similar_components": ["shadcn/components/shadcn/avatar", "shadcn/components/shadcn/avatar/avatar-group"]
+}

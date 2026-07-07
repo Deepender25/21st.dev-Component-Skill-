@@ -1,0 +1,82 @@
+{
+  "uid": "sean0205/components/sean0205/avatar/indicator",
+  "name": "avatar",
+  "slug": "avatar",
+  "author": "sean0205",
+  "source_path": "components/sean0205/avatar/indicator.tsx",
+  "url": "https://21st.dev/@reui/components/avatar/indicator",
+  "preview_url": "https://cdn.21st.dev/sean0205/avatar/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/avatar highlighting the AvatarIndicator subcomponent. The primitive renders an absolute-positioned 24px (size-6) flex container that overlays the avatar at any corner — used as a slot for status dots, notification badges, or small icons. The consumer controls positioning via className (e.g., -bottom-0.5 -right-0.5 for bottom-right).",
+  "design_language": "Standard SaaS avatar-overlay pattern — small absolute-positioned slot for status dots (AvatarStatus), notification count badges, or icon overlays (verified checkmark, lock icon, etc.). The 24px size is intentionally larger than the 8px status dot so it can host a wider variety of overlay content.",
+  "aesthetic": "SaaS avatar overlay slot — flexible, absolute-positioned, badge-ready.",
+  "components_breakdown": [
+    "Avatar — host container (relative, parent of the indicator)",
+    "AvatarIndicator — absolute size-6 flex slot for overlays (showcased here)",
+    "AvatarStatus — typical child of AvatarIndicator (8px status dot)",
+    "AvatarImage / AvatarFallback — avatar content",
+    "avatarStatusVariants — exported CVA function"
+  ],
+  "key_features": [
+    "absolute flex size-6 (24px) overlay slot",
+    "items-center justify-center for centered child content",
+    "Consumer controls corner positioning via className (e.g., -bottom-0.5 -right-0.5)",
+    "Hosts any overlay: AvatarStatus dots, count badges, verified icons, lock icons",
+    "Sits on top of AvatarImage/Fallback via absolute positioning"
+  ],
+  "interactions": [
+    "Hover (consumer-added) — typical pattern is tooltip on the indicator",
+    "Focus (consumer-added) — typical pattern is ring-2 ring-ring",
+    "Variant change — child content updates (e.g., status color)"
+  ],
+  "when_to_use": [
+    "Status dots on user avatars (compose AvatarStatus inside)",
+    "Notification count badges (e.g., unread message count)",
+    "Verified / premium account checkmark overlays",
+    "Lock / restricted-content icons on private profile avatars"
+  ],
+  "when_not_to_use": [
+    "Plain status dots — AvatarStatus can also be positioned directly without an indicator",
+    "Large overlays above 24px — the size-6 slot is too small for big badges",
+    "Multiple overlays on one avatar — pick the most important signal"
+  ],
+  "accessibility_notes": "AvatarIndicator itself has no semantic role — accessibility depends on the child. For status dots, add aria-label. For count badges, ensure the count is also announced via aria-label or visible text.",
+  "customization_guide": "Position via className (e.g., top-0 right-0 for top-right, -bottom-0.5 -right-0.5 for inset bottom-right). Override size-6 if you need a larger overlay slot. The flex centering keeps child content optically centered.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": [
+    "avatar",
+    "indicator",
+    "overlay",
+    "status-dot",
+    "notification-badge",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "absolute-positioned"
+  ],
+  "similar_components": [
+    "sean0205/avatar",
+    "sean0205/avatar/status",
+    "sean0205/avatar/fallback",
+    "sean0205/avatar/group"
+  ]
+}

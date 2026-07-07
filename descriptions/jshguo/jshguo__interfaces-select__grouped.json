@@ -1,0 +1,52 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-select/grouped",
+  "name": "Select",
+  "slug": "Select",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-select/grouped.tsx",
+  "url": "https://21st.dev/@jshguo/components/Select",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Same source as interfaces-select.tsx: a complete shadcn-style Select primitive family wrapping @radix-ui/react-select, exporting Select, SelectTrigger, SelectValue, SelectContent, SelectItem, SelectGroup, SelectLabel, SelectSeparator, and scroll buttons. Despite the 'grouped' filename, the code is the generic primitive — SelectGroup and SelectLabel are exported and ready to compose grouped option lists, but the file itself ships no pre-grouped demo markup.",
+  "design_language": "Standard shadcn form control aesthetic with bordered trigger, soft focus ring, popper-positioned dropdown, and accent-tinted hover. Identical to the base select.tsx.",
+  "aesthetic": "Polished shadcn dropdown primitive — no visual distinction from the base file.",
+  "components_breakdown": [
+    "Select, SelectTrigger, SelectValue, SelectContent, SelectItem, SelectGroup, SelectLabel, SelectSeparator, SelectScrollUpButton, SelectScrollDownButton — full primitive set"
+  ],
+  "key_features": [
+    "Radix-backed select with full keyboard navigation",
+    "SelectGroup and SelectLabel exported for grouping scenarios",
+    "sm/default trigger sizes, popper or item-aligned positioning",
+    "Check indicator on selected items, scroll buttons on overflow"
+  ],
+  "interactions": [
+    "Click trigger to open, arrow keys to navigate, Enter/Space to select, Escape to close"
+  ],
+  "when_to_use": [
+    "Form dropdowns where you want to group options with labels",
+    "Anywhere the shadcn Select primitive is expected"
+  ],
+  "when_not_to_use": [
+    "If you need a ready-made grouped demo with sample items — this is just the primitive",
+    "Multi-select use cases"
+  ],
+  "accessibility_notes": "Inherits Radix's full ARIA and keyboard support for combobox-style select. No additional a11y code added.",
+  "customization_guide": "Compose SelectGroup with SelectLabel and SelectItem children to build grouped options. Customize trigger, content, and item styles via className props.",
+  "dependencies": { "runtime": ["@radix-ui/react-select", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 188,
+  "tags": ["select", "dropdown", "shadcn", "radix", "form", "primitive", "grouped", "tailwind", "lucide", "ui-primitive", "accessible"],
+  "similar_components": ["jshguo/interfaces-select"]
+}

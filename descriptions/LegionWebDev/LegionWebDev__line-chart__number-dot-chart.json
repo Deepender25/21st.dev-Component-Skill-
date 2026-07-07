@@ -1,0 +1,75 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/line-chart/number-dot-chart",
+  "name": "line-chart",
+  "slug": "line-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/line-chart/number-dot-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/line-chart/number-dot-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components with dot / line / dashed indicators, and restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors) to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual `<LineChart>` with a numbered-dot series (e.g. `<Line dot={{ ... }}>` with per-point labels) on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, and tooltips rendered in a `bg-background` rounded-lg border card with tabular-nums values.",
+  "aesthetic": "shadcn chart-container harness — number-dot line chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with unique chart id and ChartContext provider",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark themes)",
+    "ChartTooltip — re-export of Recharts' Tooltip primitive",
+    "ChartTooltipContent — shadcn-styled tooltip body with dot/line/dashed indicators",
+    "ChartLegend — re-export of Recharts' Legend primitive",
+    "ChartLegendContent — shadcn-styled legend row with icon or color swatch",
+    "getPayloadConfigFromPayload — helper that resolves a payload back to its ChartConfig entry"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors)",
+    "Designed to be composed with a numbered-dot Line series by the consumer"
+  ],
+  "interactions": [
+    "Hover the chart to trigger the shadcn-styled tooltip",
+    "Tooltip indicator style is configurable (dot / line / dashed)"
+  ],
+  "when_to_use": [
+    "Line charts where each data point should show a numbered label",
+    "Analytics dashboards needing precise per-point value visibility",
+    "Time-series visualizations where individual data points matter"
+  ],
+  "when_not_to_use": [
+    "Apps that don't use Recharts",
+    "Dense time-series where numbered dots would create visual clutter"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Pair with a screen-reader-only data table for keyboard users.",
+  "customization_guide": "Pass a `config` prop mapping each series key to its label and color. Compose with a Recharts `<LineChart>` containing a `<Line dot={...}>` that renders numbered labels at each point. Override className to change aspect ratio or sizing.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "line-chart",
+    "dot",
+    "number",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "tooltip",
+    "legend"
+  ],
+  "similar_components": ["LegionWebDev/line-chart", "LegionWebDev/line-chart/pinging-dot-chart"]
+}

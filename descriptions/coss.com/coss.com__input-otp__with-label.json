@@ -1,0 +1,62 @@
+{
+  "uid": "coss.com/components/coss.com/input-otp/with-label",
+  "name": "InputOTP",
+  "slug": "input-otp",
+  "author": "coss.com",
+  "source_path": "components/coss.com/input-otp/with-label.tsx",
+  "url": "https://21st.dev/@coss.com/components/input-otp",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `InputOTP` system — four composable parts wrapping the `input-otp` library. No label element or label-prop is shipped; the consumer composes a `<label>` themselves next to the InputOTP and links them via `htmlFor` / `id`, or wraps the InputOTP in a labelled field.",
+  "design_language": "Same modern shadcn OTP styling as the base: rounded-lg bordered slots, 1px inset highlight shadows, focus ring on active slots, fake blinking caret, destructive styling under aria-invalid.",
+  "aesthetic": "Polished SaaS OTP input — label composition is consumer-side.",
+  "components_breakdown": [
+    "InputOTP: root OTPInput with spellCheck=false — accepts id for label association",
+    "InputOTPGroup: flex gap-2 grouping container with size=default|lg",
+    "InputOTPSlot: per-digit slot reading OTPInputContext",
+    "InputOTPSeparator: decorative separator",
+    "InputOTPPrimitive (OTPInput): re-exported underlying primitive"
+  ],
+  "key_features": [
+    "Per-digit slot rendering with active/fake-caret/invalid states",
+    "Two group sizes (default, lg) with responsive sm: breakpoints",
+    "Disabled state dims to 64% opacity",
+    "No actual label element or label prop — consumer must compose a <label> themselves"
+  ],
+  "interactions": [
+    "Typing fills consecutive slots",
+    "Active slot shows ring and fake caret",
+    "Click on the consumer-supplied label focuses the input via htmlFor/id"
+  ],
+  "when_to_use": [
+    "OTP forms where each field needs a visible label (e.g. 'Verification code')",
+    "Multi-step verification flows with field-level context",
+    "Standard OTP entry needs"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made label+input composition — only the primitive ships here",
+    "Long-form text input"
+  ],
+  "accessibility_notes": "The input-otp primitive handles keyboard, paste, and screen reader announcements. For full a11y, the consumer must attach a `<label htmlFor>` pointing at the InputOTP's id (or wrap with aria-labelledby) so screen readers announce the field purpose.",
+  "customization_guide": "Compose a `<label htmlFor={id}>` next to the InputOTP and pass `id={id}` to InputOTP. For form-library integration, the label can also be wired via aria-labelledby if you don't want native label-focus behavior.",
+  "dependencies": {
+    "runtime": ["input-otp"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 105,
+  "tags": ["input-otp", "form-control", "with-label", "input-otp-lib", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/input-otp"]
+}

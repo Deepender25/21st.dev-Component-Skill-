@@ -1,0 +1,95 @@
+{
+  "uid": "sean0205/components/sean0205/stepper",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper.tsx",
+  "url": "https://21st.dev/@reui/components/stepper",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "A composable Stepper primitive with full WAI-ARIA tablist semantics, controlled/uncontrolled state, horizontal/vertical orientation, and four step states (active, completed, inactive, loading). Built on two React Contexts (StepperContext and StepItemContext) for clean composition. The Stepper root renders role='tablist'; each StepperTrigger renders role='tab' with arrow-key, Home, End, Enter, and Space keyboard navigation.",
+  "design_language": "Standard SaaS stepper system — circular indicators (size-6 rounded-full) with semantic state fills (active/completed = bg-primary text-primary-foreground, inactive = bg-accent), connected by StepperSeparator lines that stretch to fill horizontal layouts or stack vertically in vertical mode. Title (text-sm font-medium) and description (text-sm text-muted-foreground) sit alongside each indicator.",
+  "aesthetic": "Calm SaaS stepper — semantic states, keyboard-accessible, horizontal or vertical.",
+  "components_breakdown": [
+    "Stepper — root with role='tablist', controlled (value + onValueChange) or uncontrolled (defaultValue)",
+    "StepperItem — wraps each step, computes state from activeStep comparison",
+    "StepperTrigger — button with role='tab', full keyboard nav (arrows, Home, End, Enter, Space)",
+    "StepperIndicator — circular indicator (size-6) with state-driven fills",
+    "StepperSeparator — connecting line (flex-1 horizontal, h-12 vertical)",
+    "StepperTitle — h3 text-sm font-medium leading-none",
+    "StepperDescription — div text-sm text-muted-foreground",
+    "StepperNav — nav wrapper with orientation-aware flex direction",
+    "StepperPanel — div for active step content (always renders)",
+    "StepperContent — conditional content (renders only when value matches activeStep, or forceMount)"
+  ],
+  "key_features": [
+    "Controlled (value + onValueChange) or uncontrolled (defaultValue) state",
+    "Horizontal or vertical orientation via orientation prop",
+    "Four step states: active, completed, inactive, loading (data-loading attribute)",
+    "Full WAI-ARIA tablist semantics with role='tablist' and role='tab'",
+    "Keyboard nav: ArrowRight/Down (next), ArrowLeft/Up (prev), Home (first), End (last), Enter/Space (select)",
+    "Custom indicators via indicators prop (active/completed/inactive/loading ReactNode slots)",
+    "StepperContent with forceMount option for keeping all step content in the DOM (hidden when inactive)",
+    "Trigger nodes registered via callback ref for focus management"
+  ],
+  "interactions": [
+    "Click trigger — sets active step via setActiveStep",
+    "ArrowRight/Down — focus next trigger (wraps)",
+    "ArrowLeft/Up — focus previous trigger (wraps)",
+    "Home — focus first trigger",
+    "End — focus last trigger",
+    "Enter/Space — select the focused trigger",
+    "Tab — moves between the tablist and the active panel"
+  ],
+  "when_to_use": [
+    "Multi-step forms (checkout, onboarding, signup)",
+    "Wizard flows with sequential steps",
+    "Setup wizards in SaaS apps (workspace creation, integration setup)",
+    "Progress tracking in operations UIs (deployment pipelines, data imports)"
+  ],
+  "when_not_to_use": [
+    "Single-screen forms — a stepper adds unnecessary structure",
+    "Non-linear flows where users can jump between any steps — use a sidebar nav instead",
+    "Marketing pages where the step count is unknown — a progress bar is more honest"
+  ],
+  "accessibility_notes": "Implements the WAI-ARIA Tabs pattern: role='tablist' on the root, role='tab' on each trigger with aria-selected and aria-controls, roving tabindex (only the active tab is in the tab order). The aria-orientation attribute reflects the orientation prop. Excellent keyboard support.",
+  "customization_guide": "Adjust indicator size via className on StepperIndicator (default size-6). Override state colors by editing the data-[state=...] classes. Custom indicators (e.g., checkmarks, spinners) can be passed via the indicators prop on Stepper.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "wizard",
+    "multi-step",
+    "tabs-pattern",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "onboarding",
+    "accessibility"
+  ],
+  "similar_components": [
+    "sean0205/stepper/controlled",
+    "sean0205/stepper/vertical",
+    "sean0205/stepper/states",
+    "sean0205/stepper/indicators"
+  ]
+}

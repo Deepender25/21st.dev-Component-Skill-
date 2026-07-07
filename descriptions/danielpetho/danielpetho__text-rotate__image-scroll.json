@@ -1,0 +1,61 @@
+{
+  "uid": "danielpetho/components/danielpetho/text-rotate/image-scroll",
+  "name": "TextRotate",
+  "slug": "text-rotate",
+  "author": "danielpetho",
+  "source_path": "components/danielpetho/text-rotate/image-scroll.tsx",
+  "url": "https://21st.dev/@danielpetho/components/text-rotate/image-scroll",
+  "preview_url": "https://cdn.21st.dev/user_danielpetho/text-rotate/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1474,
+  "likes": 105,
+  "bookmarks": 462,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "A text component that switches the rendered text from a list.",
+  "what_it_does": "This variant ships the same TextRotate component as the default export: a forwardRef text rotator that cycles through an array of strings on a timer, splitting each entry into characters/words/lines and revealing them with a configurable stagger. The source file is a byte-identical copy of the base text-rotate.tsx, so the image-scroll variant is configured at the consumer level rather than in the component itself.",
+  "design_language": "Same pure-typography motion component as the base variant: spring-driven y-axis slide (damping 25, stiffness 300), no opinions on color or chrome, and whitespace-pre-wrap wrapping for multi-line strings.",
+  "aesthetic": "Editorial marketing-hero typewriter meant to be paired with an image-scroll layout by the consumer.",
+  "components_breakdown": [
+    "TextRotate (forwardRef) — main rotating-text container that manages index state, splitting, and the auto-advance interval",
+    "TextRotateRef — imperative handle exposing next/previous/jumpTo/reset"
+  ],
+  "key_features": [
+    "Auto-rotation via rotationInterval with loop toggle",
+    "Grapheme-safe splitting via Intl.Segmenter (characters, words, lines, custom)",
+    "Staggered entrance with first/last/center/random/numeric origins",
+    "Configurable motion variants and AnimatePresence mode",
+    "sr-only span preserves active text for screen readers"
+  ],
+  "interactions": [
+    "Automatic timed rotation every 2000ms by default",
+    "Imperative next/previous/jumpTo/reset via ref",
+    "onNext(index) callback on index change"
+  ],
+  "when_to_use": [
+    "Image-scroll storytelling sections that want a rotating caption",
+    "Marketing hero with a paired image sequence",
+    "Editorial portfolios that want light typographic motion"
+  ],
+  "when_not_to_use": [
+    "When you actually need scroll-synchronized text (look at scroll-and-swap-text instead)",
+    "Rotating structured content blocks",
+    "Server components (declares \"use client\")"
+  ],
+  "accessibility_notes": "Includes an sr-only span with the active text and marks the animated copy aria-hidden, but the constant auto-rotation has no built-in reduced-motion guard.",
+  "customization_guide": "Pass texts, rotationInterval, splitBy, staggerDuration, and staggerFrom to control behavior. Pair with an image scroll layout at the consumer level since the component itself is the generic TextRotate.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 252,
+  "tags": ["text-animation", "typewriter", "marketing-hero", "framer-motion", "spring-physics", "staggered-animation", "text-rotate", "image-scroll", "character-split", "unicode-safe", "auto-rotation"],
+  "similar_components": ["danielpetho/text-rotate", "danielpetho/scroll-and-swap-text", "danielpetho/typewriter"]
+}

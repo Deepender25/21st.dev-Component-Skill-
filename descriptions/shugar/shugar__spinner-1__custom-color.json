@@ -1,0 +1,70 @@
+{
+  "uid": "shugar/components/shugar/spinner-1/custom-color",
+  "name": "spinner-1",
+  "slug": "spinner-1",
+  "author": "shugar",
+  "source_path": "components/shugar/spinner-1/custom-color.tsx",
+  "url": "https://21st.dev/@shugar/components/spinner-1/custom-color",
+  "preview_url": "https://cdn.21st.dev/shugar/spinner-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 122,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Indicate a loading state with a spinner animation.",
+  "what_it_does": "Same Spinner component as the default, demonstrated with a custom `color` prop. Passing any CSS color string overrides the default gray (#8f8f8f) and recolors all 12 bars uniformly, allowing brand-tinted loaders.",
+  "design_language": "iOS-style 12-bar chaser spinner with full color theming via the `color` prop. Animation behavior (animate-fade-spin with staggered -1.2s to -0.1s delays) is identical to the default.",
+  "aesthetic": "Mobile-first loading indicator, custom-colored variant.",
+  "components_breakdown": [
+    "Spinner — exported component, custom-color variant demo"
+  ],
+  "key_features": [
+    "Color prop accepts any CSS color string (hex, hsl, var(--token), etc.)",
+    "Same 12-bar radial chaser animation as default",
+    "Pairs naturally with brand accent tokens"
+  ],
+  "interactions": [
+    "Continuous infinite spin via CSS animation"
+  ],
+  "when_to_use": [
+    "Loaders that should match a brand color",
+    "Success/error contexts where green/red spinners reinforce semantics",
+    "Dark backgrounds where the default gray would disappear"
+  ],
+  "when_not_to_use": [
+    "Where a single neutral gray is preferable for visual restraint",
+    "Apps without the `animate-fade-spin` keyframe"
+  ],
+  "accessibility_notes": "Same as default — no role=\"status\" or aria-live. Provide a visually-hidden loading announcement at the call site.",
+  "customization_guide": "Pass any valid CSS color to the `color` prop. For token-based theming, pass `var(--your-token)` so the spinner follows design-token updates.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 73,
+  "tags": [
+    "spinner",
+    "loading-indicator",
+    "css-animation",
+    "ios-style",
+    "custom-color",
+    "ui-primitive",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/spinner-1",
+    "shugar/spinner-1/custom-size",
+    "shugar/button-1"
+  ]
+}

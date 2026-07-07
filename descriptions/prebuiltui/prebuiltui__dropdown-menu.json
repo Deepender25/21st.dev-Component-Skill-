@@ -1,0 +1,77 @@
+{
+  "uid": "prebuiltui/prebuiltui/dropdown-menu",
+  "name": "dropdown-menu",
+  "slug": "dropdown-menu",
+  "author": "prebuiltui",
+  "source_path": "components/prebuiltui/dropdown-menu.tsx",
+  "url": "https://21st.dev/@prebuiltui/components/dropdown-menu",
+  "preview_url": "https://cdn.21st.dev/larsen66/dropdown-menu/default/preview.1757565131835.png",
+  "video_url": "https://cdn.21st.dev/larsen66/dropdown-menu/default/video.1757565131835.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 2,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-09-11T04:32:22.943781",
+  "original_prompt": "Here is Dropdown Menu component",
+  "what_it_does": "Renders a country-selector dropdown button (w-44) backed by `React.useState`. The trigger shows the currently selected value (defaulting to 'Select') with a chevron SVG that rotates between -90° and 0° on open/close. Clicking the trigger toggles a `<ul>` of five countries (Germany, Canada, United States, Russia, India); clicking an item sets it as the selected value and closes the menu. Hover on each item turns the row indigo with white text. This is the canonical root dropdown-menu variant.",
+  "design_language": "Minimalist form-control dropdown — white card, gray-300 hairline border, soft shadow-md on the open list, gray-800 text. Single indigo-500 accent on hover. The chevron uses a CSS `transition-transform duration-200` rotate, not an animation library.",
+  "aesthetic": "Plain SaaS select dropdown",
+  "components_breakdown": [
+    "App (default export): renders the trigger button + conditionally-rendered <ul>, manages `isOpen` and `selected` state with `React.useState`, defines `countries` array, and `handleSelect` setter"
+  ],
+  "key_features": [
+    "Controlled dropdown with `isOpen` and `selected` state via `React.useState`",
+    "Five hardcoded countries: Germany, Canada, United States, Russia, India",
+    "Trigger chevron rotates -90° ↔ 0° with a 200ms transform transition",
+    "List items hover to `bg-indigo-500 text-white`",
+    "Trigger button has `focus:outline-none` (no focus ring)",
+    "Fixed width `w-44` and `text-sm` typography"
+  ],
+  "interactions": [
+    "Click the trigger button: toggles `isOpen` and rotates the chevron",
+    "Click an item in the open list: sets `selected`, closes the menu",
+    "Hover an item in the open list: row turns indigo with white text"
+  ],
+  "when_to_use": [
+    "Single-select form field with a short list of options (≤10)",
+    "Country / language / region pickers in forms",
+    "Filter or sort controls in dashboards",
+    "Anywhere a compact native-select replacement fits"
+  ],
+  "when_not_to_use": [
+    "Long option lists — there is no scroll container, no search, no virtualisation",
+    "Multi-select scenarios — this is single-select only",
+    "When you need keyboard arrow-key navigation or `aria-expanded` semantics",
+    "Click-outside-to-close is not handled — the menu only closes on item click or trigger re-click"
+  ],
+  "accessibility_notes": "The trigger has `focus:outline-none` with no replacement focus indicator, which is a keyboard-accessibility regression. There is no `aria-haspopup`, no `aria-expanded`, no `role=\"listbox\"`/`role=\"option\"`, and no `aria-selected`. Keyboard users cannot navigate the list — only mouse clicks work. This is a decorative dropdown, not an accessible select.",
+  "customization_guide": "Replace the `countries` array with your options list. To add click-outside-to-close, wrap in a `useRef` + `useEffect` listening for `mousedown` outside the ref. To make it accessible, add `aria-haspopup=\"listbox\"`/`aria-expanded={isOpen}` to the trigger and `role=\"option\"`/`aria-selected` to each item, and implement arrow-key navigation. The accent colour is `indigo-500` — replace in the list-item hover class to rebrand.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 38,
+  "tags": [
+    "dropdown",
+    "select",
+    "form",
+    "minimalist",
+    "flat",
+    "hover-animation",
+    "tailwind",
+    "settings",
+    "prebuiltui"
+  ],
+  "similar_components": [
+    "prebuiltui/dropdown-menu/quick-action-dropdown",
+    "prebuiltui/dropdown-menu/user-select-dropdown",
+    "prebuiltui/autocomplete"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "shadcn/components/shadcn/card",
+  "name": "Card",
+  "slug": "card",
+  "author": "shadcn",
+  "source_path": "components/shadcn/card.tsx",
+  "url": "https://21st.dev/@shadcn/components/card",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "A composable Card surface with five slot subcomponents: Card, CardHeader, CardTitle, CardDescription, CardContent, and CardFooter. Each is a forwardRef div (or h3/p for title and description) that accepts arbitrary className overrides and renders nothing more than layout primitives with consistent padding.",
+  "design_language": "Flat shadcn minimalism — rounded-lg, hairline border, soft shadow-sm, and bg-card token. Vertical rhythm comes from space-y-1.5 in the header and p-6 padding across regions. Title uses semibold 2xl tracking-tight, description uses muted-foreground small text.",
+  "aesthetic": "SaaS dashboard surface, minimalist, content-first.",
+  "components_breakdown": [
+    "Card — root surface div with border, bg-card, shadow-sm, rounded-lg",
+    "CardHeader — flex-col container with p-6 and space-y-1.5",
+    "CardTitle — h3 with 2xl semibold tracking-tight",
+    "CardDescription — muted-foreground small paragraph",
+    "CardContent — p-6 pt-0 body region",
+    "CardFooter — p-6 pt-0 with items-center row layout"
+  ],
+  "key_features": [
+    "Five subcomponents for header/title/description/content/footer composition",
+    "All subcomponents forward refs and accept className overrides",
+    "Themeable via CSS variables (bg-card, text-card-foreground)",
+    "No internal state, fully presentational"
+  ],
+  "interactions": [
+    "No built-in interactions — purely presentational",
+    "Hover, click, and focus states must be added by the consumer"
+  ],
+  "when_to_use": [
+    "Dashboard stat panels and KPI tiles",
+    "Settings sections grouped into discrete surfaces",
+    "Article or product cards in a grid",
+    "Login or signup form containers"
+  ],
+  "when_not_to_use": [
+    "Interactive media cards that need hover lift or play buttons (add your own styles)",
+    "Mobile-first cards that require tighter padding than p-6"
+  ],
+  "accessibility_notes": "CardTitle uses an h3 for semantic heading structure within a card. No other ARIA is enforced; consumers should add role/aria as needed for interactive cards.",
+  "customization_guide": "Override padding, radius, and shadow by passing className to Card. Swap CardTitle's heading level (e.g. h2) by replacing the JSX in your fork. The footer uses items-center so it pairs well with Button groups.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 80,
+  "tags": ["card", "shadcn", "surface", "primitive", "tailwind", "layout", "dashboard", "ui-primitive", "minimalist", "composition"],
+  "similar_components": ["shadcn/components/shadcn/skeleton/with-card", "shadcn/components/shadcn/tabs/with-card"]
+}

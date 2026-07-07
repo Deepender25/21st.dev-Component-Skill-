@@ -1,0 +1,97 @@
+{
+  "uid": "originui/components/originui/stepper/with-checkmarks",
+  "name": "Stepper",
+  "slug": "stepper",
+  "author": "originui",
+  "source_path": "components/originui/stepper/with-checkmarks.tsx",
+  "url": "https://21st.dev/@originui/components/stepper/with-checkmarks",
+  "preview_url": "https://cdn.21st.dev/user_originui/stepper/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1041,
+  "likes": 16,
+  "bookmarks": 8,
+  "created_at": "2025-02-11T10:38:09.437195",
+  "original_prompt": "Stepper",
+  "what_it_does": "Composable Stepper primitive that renders an ordered sequence of numbered step indicators connected by separators, supporting both horizontal and vertical orientations. Each step tracks an active/completed/inactive/loading state via React context, and a trigger button lets users jump to a step. Completed steps swap their numeric label for a check icon, and loading steps show a spinning LoaderCircle.",
+  "design_language": "Swiss-minimal flat UI with hairline muted separators and small (size-6) rounded-full indicators that swap to the primary color when active or completed. Typography uses small medium-weight titles and muted secondary descriptions, consistent with shadcn/ui design tokens. State transitions use scale + opacity crossfades driven by group-data attributes.",
+  "aesthetic": "Linear, content-dense SaaS onboarding flow — restrained, calm, and Apple-wizard-like.",
+  "components_breakdown": [
+    "Stepper — root context provider managing activeStep, orientation, and controlled/uncontrolled state",
+    "StepperItem — wraps a single step, derives state (active|completed|inactive|loading) from activeStep",
+    "StepperTrigger — button that calls setActiveStep(step) on click, supports asChild for custom triggers",
+    "StepperIndicator — circular indicator showing step number, CheckIcon when completed, LoaderCircle when loading",
+    "StepperTitle — h3 subcomponent for step label text",
+    "StepperDescription — p subcomponent for muted helper text",
+    "StepperSeparator — flexible divider bar that fills horizontally or vertically and turns primary on completion"
+  ],
+  "key_features": [
+    "Controlled (value + onValueChange) and uncontrolled (defaultValue) modes",
+    "Horizontal and vertical orientations via data-orientation attribute",
+    "Per-step loading state with spinning LoaderCircle icon overlay",
+    "Per-step completed state with CheckIcon crossfade",
+    "Per-step disabled state that disables the trigger button",
+    "asChild escape hatch on StepperTrigger and StepperIndicator for custom markup",
+    "Forwarded refs and displayName on all subcomponents",
+    "Built on Tailwind utility classes and shadcn design tokens"
+  ],
+  "interactions": [
+    "Click on a StepperTrigger sets that step as active",
+    "Completed steps auto-reveal a CheckIcon via opacity/scale transition",
+    "Loading steps overlay a spinning LoaderCircle and hide the step number",
+    "Disabled steps block pointer events and reduce opacity to 50%",
+    "Separators fill to primary color once their preceding step is completed"
+  ],
+  "when_to_use": [
+    "Multi-step forms (signup, checkout, KYC) where users navigate between steps",
+    "Onboarding wizards with discrete numbered stages",
+    "Installation or setup guides that benefit from progress visualization",
+    "Async workflows that need to show a loading step while a request is in flight"
+  ],
+  "when_not_to_use": [
+    "Single-screen forms with no notion of progression",
+    "Continuously tracked progress (use a progress bar instead)",
+    "Branching/non-linear flows — the component assumes a strictly ordered sequence"
+  ],
+  "accessibility_notes": "Uses real <button> elements for triggers (keyboard + screen-reader friendly) and aria-hidden on decorative icons, but step state is exposed only via data attributes — add aria-current or a live region if you need AT users to be notified of step changes.",
+  "customization_guide": "Tweak indicator size, colors, and separator thickness via the Tailwind classes on StepperIndicator and StepperSeparator. Orientation is set once on the root <Stepper> prop. For non-numeric indicators pass asChild and supply your own node. Adding keyboard arrows or step validation requires wrapping StepperTrigger or controlling value from outside.",
+  "complexity": "moderate",
+  "lines_of_code": 259,
+  "tags": [
+    "stepper",
+    "wizard",
+    "form-progress",
+    "shadcn",
+    "radix",
+    "tailwind",
+    "controlled-state",
+    "loading-state",
+    "horizontal-vertical",
+    "onboarding",
+    "minimalist",
+    "checkmarks",
+    "completed-state"
+  ],
+  "similar_components": [
+    "originui/stepper",
+    "shadcn/ui/stepper",
+    "originui/tabs",
+    "originui/accordion"
+  ],
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-icons",
+      "lucide-react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false
+}

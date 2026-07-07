@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/empty-state",
+  "name": "list-box",
+  "slug": "list-box/empty-state",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/empty-state.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/empty-state",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The empty-state variant highlights the data-[empty] styling on ListBox (p-6 text-center text-sm muted-foreground) which renders when the items collection is empty. The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style listbox with empty-state affordance — when no items are present, the panel shows p-6 centered muted-foreground text via the data-[empty] Tailwind variants.",
+  "aesthetic": "Enterprise SaaS list panel, empty state.",
+  "components_breakdown": [
+    "ListBox: aria listbox with data-[empty] p-6 text-center styling",
+    "ListBoxItem: aria item (not rendered when empty)",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "Empty-state styling via data-[empty] Tailwind variants",
+    "Built on react-aria-components for proper empty-state semantics",
+    "Muted-foreground centered copy when items is empty",
+    "Compatible with selectionMode, sections, and dynamic items"
+  ],
+  "interactions": [
+    "Empty state shows muted copy when no items present",
+    "No selection possible until items populate",
+    "Panel still renders border and shadow in empty state"
+  ],
+  "when_to_use": [
+    "Lists that may start empty (e.g., search results with no match)",
+    "Filter panels where empty state needs explanation",
+    "Anywhere the list may have zero items initially"
+  ],
+  "when_not_to_use": [
+    "Lists that always have items",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "react-aria-components announces the empty state to assistive tech; the muted-foreground text is read as the listbox's content.",
+  "customization_guide": "The empty state renders automatically when items is empty. Style via the data-[empty] utilities on ListBox or className overrides.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "empty-state",
+    "no-data",
+    "selection",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "shadcn/command"
+  ]
+}

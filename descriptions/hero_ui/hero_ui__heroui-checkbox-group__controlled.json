@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-checkbox-group/controlled",
+  "name": "heroui-checkbox-group",
+  "slug": "heroui-checkbox-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-checkbox-group/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-checkbox-group/controlled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-checkbox-group/default/preview.1782930743867.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 CheckboxGroup manages a set of related checkboxes as a single form field with a shared label, description and validation.",
+  "what_it_does": "The controlled variant of the hero_ui CheckboxGroup wrapper. The wrapper re-exports `CheckboxGroup` from `@heroui/react`; this showcase passes `value` plus `onChange` so the parent owns the selection array — toggling a checkbox calls `onChange` with the new array, and the parent re-renders. All interaction and form semantics are provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system. Controlled mode does not change the visual treatment; selected checkboxes receive the HeroUI selection color.",
+  "aesthetic": "HeroUI v3 design-system checkbox group in controlled mode.",
+  "components_breakdown": [
+    "CheckboxGroup — re-exported from @heroui/react, accepts value + onChange for controlled usage"
+  ],
+  "key_features": [
+    "Controlled mode via `value` array + `onChange` callback",
+    "Shared label, description, and validation across child checkboxes",
+    "Indeterminate select-all parent support",
+    "Disabled state, custom check indicators, custom render function",
+    "Surface variant for elevated card layout"
+  ],
+  "interactions": [
+    "Click a checkbox to fire `onChange` with the updated value array",
+    "Keyboard Space toggles the focused checkbox",
+    "Disabled checkboxes ignore input"
+  ],
+  "when_to_use": [
+    "Forms where the selection drives other parts of the UI",
+    "Settings panels where the parent stores the selected options in app state",
+    "Pricing flows where the selected add-ons update a total price"
+  ],
+  "when_not_to_use": [
+    "Simple forms where uncontrolled state with `defaultValue` is sufficient",
+    "Read-only display of pre-selected options"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the controlled mode does not affect ARIA semantics.",
+  "customization_guide": "Controlled usage is a prop swap on `CheckboxGroup`; the wrapper itself adds nothing. Theme via HeroUI tokens.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["checkbox-group", "controlled", "heroui", "design-system", "form-input", "multi-select", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-checkbox-group", "hero_ui/heroui-checkbox-group__indeterminate"]
+}

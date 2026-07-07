@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/with-icon",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/with-icon.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/with-icon",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 demonstrating the leading-or-trailing-icon pattern. The CVA primitive auto-sizes child SVGs via [&_svg:not([class*=size-])]:size-* per size variant (sm=size-3.5, md/lg=size-4) and applies [&_svg]:shrink-0 so icons never squish under flex. Compound rules dim icons to 60% opacity in default mode for ghost/outline/dashed/secondary variants.",
+  "design_language": "Standard SaaS icon+label button — leading icon for category affordance (Plus, Download, Upload), trailing icon (or ButtonArrow) for chevron affordance in dropdown triggers. The auto-size and shrink-0 rules keep icons pixel-aligned with the label across all sizes.",
+  "aesthetic": "SaaS labeled action button — icon reinforces meaning, label carries the verb.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with a leading or trailing Lucide icon child",
+    "ButtonArrow — dedicated trailing chevron helper for dropdown-trigger buttons",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Auto-sized child SVGs via [&_svg:not([class*=size-])]:size-* per size variant",
+    "[&_svg]:shrink-0 prevents icon squish under flex layouts",
+    "Compound icon-dimming rule for ghost/outline/dashed/secondary in default mode",
+    "Size-aware gap utilities (gap-1.25 / 1.5) keep icon and label aligned",
+    "ButtonArrow helper for trailing chevrons in dropdown triggers"
+  ],
+  "interactions": [
+    "Hover — variant-specific fill; icons brighten to full opacity",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Open/selected — data-state='open' triggers same visual as hover"
+  ],
+  "when_to_use": [
+    "Primary CTAs that benefit from a category icon (Plus for 'Add', Download for 'Export')",
+    "Dropdown-trigger buttons (label + ButtonArrow chevron)",
+    "Form submit buttons with a Send or Check icon",
+    "Onboarding continue buttons with a leading ArrowRight"
+  ],
+  "when_not_to_use": [
+    "Dense toolbars — prefer icon-only buttons to save horizontal space",
+    "Marketing CTAs where the icon adds noise without meaning",
+    "Buttons whose label is already unambiguous (e.g., 'Save' doesn't need a floppy-disk icon)"
+  ],
+  "accessibility_notes": "Decorative icons inside a labeled button should have aria-hidden='true' (Lucide icons set this by default). The icon-dimming rule does not affect screen readers.",
+  "customization_guide": "Override the default icon size by adding className='size-5' to the SVG. Use ButtonArrow instead of a raw chevron to get the auto ms-auto right-alignment for dropdown triggers.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "with-icon",
+    "leading-icon",
+    "trailing-icon",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "labeled-action",
+    "dropdown-trigger"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/icon-only",
+    "sean0205/button-1/size",
+    "sean0205/button-1/full-width"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/input/clear-button",
+  "name": "input",
+  "slug": "input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/input/clear-button.tsx",
+  "url": "https://21st.dev/@reui/components/input/clear-button",
+  "preview_url": "https://cdn.21st.dev/sean0205/input/default/preview.1751535692156.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-03T09:41:59.067106",
+  "original_prompt": "Displays a form input field, input groups, number input spinners, date input, date time input, time inputs, etc.",
+  "what_it_does": "Variant page for the clear-button flavor of the sean0205 input system. The source file mirrors the canonical input.tsx, exporting Input, InputAddon, InputGroup, and InputWrapper. This variant showcases a clear/reset button placed as a trailing addon or button next to an input inside an InputGroup — the group's :has() rules strip the shared border between input and button for a seamless control.",
+  "design_language": "Same shadcn token system as the parent. InputGroup's :has() rules apply to [data-slot=button] siblings: [&_[data-slot=input]+[data-slot=button]]:rounded-s-none strips the button's left radius and [&_[data-slot=input]:has(+[data-slot=button])]:rounded-e-none strips the input's right radius.",
+  "aesthetic": "Input with a trailing clear button demo for shadcn-style forms.",
+  "components_breakdown": [
+    "Input — styled <input> with size variants",
+    "InputGroup — flex container with [data-slot=button] join rules",
+    "InputAddon / InputWrapper — supporting primitives",
+    "inputVariants / inputAddonVariants / inputGroupVariants / inputWrapperVariants — cva exports"
+  ],
+  "key_features": [
+    "InputGroup :has() rules auto-join an Input with a trailing Button",
+    "Three coordinated sizes (sm/md/lg)",
+    "Full disabled/readonly/aria-invalid/file styling",
+    "Same composable primitive set as the parent"
+  ],
+  "interactions": [
+    "Type into the input to populate it",
+    "Click the clear button to reset the value",
+    "Border and radius join seamlessly between input and button"
+  ],
+  "when_to_use": [
+    "Search inputs with a clear (X) button",
+    "Form fields with a reset affordance",
+    "Any input where users frequently want to clear the value"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical input.tsx)",
+    "Inputs where the trailing element is decorative (use InputAddon mode='icon')"
+  ],
+  "accessibility_notes": "The clear button should be a real <button> with aria-label='Clear' for screen readers. Native <input> focus behavior is preserved.",
+  "customization_guide": "Wrap <Input/><Button data-slot='button'>...</Button> inside <InputGroup>. The group will strip shared borders automatically. Pass size to coordinate input and button heights.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 155,
+  "tags": ["input", "clear-button", "form", "shadcn", "tailwind", "ui-primitive", "cva", "group", "variant", "demo"],
+  "similar_components": ["sean0205/input", "sean0205/input/addon", "sean0205/input/icon"]
+}

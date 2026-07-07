@@ -1,0 +1,60 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-close-button/interactive",
+  "name": "heroui-close-button",
+  "slug": "heroui-close-button",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-close-button/interactive.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-close-button/interactive",
+  "preview_url": "https://cdn.21st.dev/hero_ui/heroui-close-button/default/preview.1783009277489.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 CloseButton — an accessible icon button for dismissing dialogs, drawers, alerts, chips and other transient UI.",
+  "what_it_does": "The interactive variant of the hero_ui CloseButton wrapper. The wrapper re-exports `CloseButton` from `@heroui/react`; this showcase demonstrates the hover, press, and focus render states so consumers can see how the button responds to each interaction. The underlying primitive accepts `onPress`, `isDisabled`, and full React Aria button props.",
+  "design_language": "Standard HeroUI v3 design system. The hover state typically lightens or darkens the background depending on theme; the press state applies a subtle scale or color shift; the focus state shows a 2px ring tied to HeroUI's focus token.",
+  "aesthetic": "HeroUI v3 design-system close button showing all interaction states.",
+  "components_breakdown": [
+    "CloseButton — re-exported from @heroui/react, accepts onPress and React Aria button props"
+  ],
+  "key_features": [
+    "Hover, press, and focus render states",
+    "Default X icon for dismissal affordance",
+    "Custom icon via children",
+    "`onPress`, `isDisabled`, and full React Aria button props",
+    "Accessible icon button semantics"
+  ],
+  "interactions": [
+    "Hover to see the hover-state background change",
+    "Press to see the press-state scale/shift",
+    "Focus (via keyboard) to see the focus ring",
+    "Click to fire `onPress`"
+  ],
+  "when_to_use": [
+    "Reference implementation showing the CloseButton's full interaction vocabulary",
+    "Design system docs pages that need to demo each state",
+    "QA flows where each state must be visually verified"
+  ],
+  "when_not_to_use": [
+    "Production dismissals where a single CloseButton instance is enough",
+    "Custom-styled close buttons that don't fit HeroUI v3 tokens"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the focus state is keyboard-accessible and the underlying button exposes an accessible name.",
+  "customization_guide": "Hover/press/focus states are driven by HeroUI v3 button tokens; the wrapper itself adds nothing. Override the tokens to retheme.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["close-button", "interactive", "hover-press-focus", "heroui", "design-system", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-close-button", "hero_ui/heroui-close-button__with-custom-icon"]
+}

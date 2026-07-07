@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/hover-slide",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/hover-slide.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/hover-slide",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'hover-slide' variant of the one-button registry family, but the actual source code renders only a default shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. The hover-slide animation effect (a content shift on hover) is not implemented in this file; consumers would need to add hover-only transform classes or framer-motion handlers themselves.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling and no custom decoration. The intended hover-slide animation would require translate-x utility classes on hover, but the source does not include them.",
+  "aesthetic": "Placeholder example file for a hover-slide animated shadcn button.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (no hover-slide applied)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies hover-slide animation, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Hover-slide behavior requires manually adding hover utilities or framer-motion"
+  ],
+  "interactions": [
+    "Click — native button click (no special hover behavior)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show hover-slide animation",
+    "When you want the basic Button01 example under a 'hover-slide' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need hover animation — add hover:translate-x-* or framer-motion handlers yourself",
+    "When you need a fully animated button system"
+  ],
+  "accessibility_notes": "The source does not implement any hover animation; respect prefers-reduced-motion if you add hover transforms yourself.",
+  "customization_guide": "Add hover:translate-x-1 or similar Tailwind utilities on the Button, or wrap it in motion.button with whileHover. The base shadcn primitive supports className passthrough so any hover utility works.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "hover-animation", "demo", "variant", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/breadcrumb/breadcrumb-truncrated",
+  "name": "Breadcrumb Truncated",
+  "slug": "breadcrumb",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/breadcrumb/breadcrumb-truncrated.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/breadcrumb",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe breadcrumb component shipped as a separate demo file. Identical source — compound breadcrumb with `Root`, `Item`, and `Divider` subcomponents. The Item uses `line-clamp-1` so long crumb text is truncated to a single line, with an `active` prop tinting the current-page crumb.",
+  "design_language": "Subframe design system — text-body font, subtext-color default with hover and active flipping to default-font color, chevron-right separators.",
+  "aesthetic": "Single-line-truncated SaaS breadcrumb with chevron separators.",
+  "components_breakdown": [
+    "Root (default export, forwardRef): flex row container",
+    "Item: span crumb with line-clamp-1 and active state",
+    "Divider: FeatherChevronRight icon",
+    "Component (Object.assign export): Root with Item and Divider as compound properties"
+  ],
+  "key_features": [
+    "line-clamp-1 per crumb for truncation",
+    "Compound API",
+    "Active crumb styling",
+    "Renders null on no children"
+  ],
+  "interactions": [
+    "Hover crumb: color shifts to default-font",
+    "Active crumb: persists default-font color"
+  ],
+  "when_to_use": [
+    "Deep navigation hierarchies where crumb text might be long",
+    "SaaS apps needing truncated crumbs"
+  ],
+  "when_not_to_use": [
+    "Projects not using @subframe/core",
+    "Sites needing semantic <nav>/<ol> breadcrumb structure"
+  ],
+  "accessibility_notes": "Renders spans, not semantic breadcrumb markup. No aria-label or aria-current — wrap with your own semantics.",
+  "customization_guide": "Compose crumbs with `<Item>` and `<Divider />`. The truncation is automatic via line-clamp-1; tune the parent width to control how aggressively crumbs truncate.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["breadcrumb", "navigation", "saas", "subframe", "ui", "compound-component", "chevron", "truncation", "variant"],
+  "similar_components": ["SubframeApp/breadcrumb"]
+}

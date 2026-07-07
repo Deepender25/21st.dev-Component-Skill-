@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/text-field-basic/text-field-disabled",
+  "name": "text-field-basic",
+  "slug": "text-field-basic/text-field-disabled",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/text-field-basic/text-field-disabled.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/text-field-basic/text-field-disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/text-field-basic/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TextField component",
+  "what_it_does": "Variant registry entry for the jollyshopland text-field primitive library. The text-field-disabled variant showcases the Input and FieldGroup's data-[disabled] styling: opacity-50 on the group, not-allowed cursor and opacity-50 on the input, and dimmed label. The file is byte-identical to text-field-basic.tsx and ships the same Label, FormDescription, FieldError, FieldGroup, TextField, Input, TextArea, JollyTextField exports.",
+  "design_language": "shadcn-style form input with explicit disabled affordance — 50% opacity, not-allowed cursor — preserving the h-10 bordered rounded-md shape.",
+  "aesthetic": "Enterprise SaaS form input, disabled state.",
+  "components_breakdown": [
+    "Label: dims via data-[disabled] opacity-70",
+    "Input: dims via data-[disabled] opacity-50 and cursor-not-allowed",
+    "FieldGroup: dims via data-[disabled] opacity-50",
+    "JollyTextField: composed component respecting isDisabled"
+  ],
+  "key_features": [
+    "Disabled styling via Tailwind data-[disabled] variants on Input and FieldGroup",
+    "Built on react-aria-components for proper disabled semantics",
+    "Label also dims when the group is disabled",
+    "All composed-field features (label, description, error) still wired"
+  ],
+  "interactions": [
+    "Disabled input blocks typing and shows not-allowed cursor",
+    "Disabled group dims opacity to 50%",
+    "Keyboard focus respects disabled state per react-aria"
+  ],
+  "when_to_use": [
+    "Forms where a field is visible but gated by another control",
+    "Read-only views that show stored values without allowing edits",
+    "Conditional form states where some fields are locked"
+  ],
+  "when_not_to_use": [
+    "Editable fields (use the basic-field variant)",
+    "Hidden controls (use conditional rendering instead)"
+  ],
+  "accessibility_notes": "Disabled inputs inherit react-aria's isDisabled semantics, exposing aria-disabled and preventing keyboard input while remaining visible to assistive tech.",
+  "customization_guide": "Pass isDisabled to JollyTextField or TextField to activate the disabled styling. Adjust dimming via the data-[disabled] utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 194,
+  "tags": [
+    "text-field",
+    "input",
+    "disabled",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "readonly"
+  ],
+  "similar_components": [
+    "jollyshopland/text-field-basic",
+    "shadcn/input"
+  ]
+}

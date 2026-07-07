@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/input/addon",
+  "name": "input",
+  "slug": "input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/input/addon.tsx",
+  "url": "https://21st.dev/@reui/components/input/addon",
+  "preview_url": "https://cdn.21st.dev/sean0205/input/default/preview.1751535692156.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-03T09:41:59.067106",
+  "original_prompt": "Displays a form input field, input groups, number input spinners, date input, date time input, time inputs, etc.",
+  "what_it_does": "Variant page for the addon flavor of the sean0205 input system. The source file mirrors the canonical input.tsx, exporting Input, InputAddon, InputGroup, and InputWrapper with the same size variants and group-join rules. This variant showcases the InputAddon primitive used as a leading or trailing label/icon next to an input inside an InputGroup.",
+  "design_language": "Same shadcn token system as the parent. InputAddon uses bg-muted border border-input shadow-xs with secondary-foreground text; the InputGroup's :has() rules strip shared borders and radii so the addon and input look like a single control.",
+  "aesthetic": "Input with leading/trailing addon (e.g. $, kg, @) demo.",
+  "components_breakdown": [
+    "Input — styled <input> with size variants",
+    "InputAddon — leading/trailing addon with default and icon modes",
+    "InputGroup — flex container that auto-strips borders/radii between adjacent inputs/addons/datefields/buttons",
+    "InputWrapper — border+ring wrapper hosting a bare inner Input",
+    "inputVariants / inputAddonVariants / inputGroupVariants / inputWrapperVariants — cva exports"
+  ],
+  "key_features": [
+    "InputAddon with default and icon modes",
+    "InputGroup :has() rules for clean addon-input joins",
+    "Three coordinated sizes (sm/md/lg)",
+    "Full disabled/readonly/aria-invalid/file styling"
+  ],
+  "interactions": [
+    "Focus the input to show a 3px ring + ring-colored border",
+    "Addon and input share a seamless border when grouped"
+  ],
+  "when_to_use": [
+    "Currency inputs with $ or € prefix",
+    "Unit inputs with kg, %, or @ suffix",
+    "URL inputs with https:// prefix"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical input.tsx)",
+    "Plain standalone inputs without addons"
+  ],
+  "accessibility_notes": "Native <input> with focus-visible ring; addon is decorative — pair with aria-label or visible label.",
+  "customization_guide": "Wrap <InputAddon><Input/></InputAddon> (or reverse) inside <InputGroup>. Pass mode='icon' on InputAddon to render an icon-only addon with px-0. Same size variants as the parent input.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 155,
+  "tags": ["input", "addon", "form", "shadcn", "tailwind", "ui-primitive", "cva", "group", "variant", "demo"],
+  "similar_components": ["sean0205/input", "sean0205/input/icon", "sean0205/input/clear-button"]
+}

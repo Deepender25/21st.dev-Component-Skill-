@@ -1,0 +1,77 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/menu-1/menu-selection",
+  "name": "menu-1",
+  "slug": "menu-1/menu-selection",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/menu-1/menu-selection.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/menu-1/menu-selection",
+  "preview_url": "https://cdn.21st.dev/larsen66/menu-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Menu component",
+  "what_it_does": "Variant registry entry for the jollyshopland menu primitive library. The menu-selection variant highlights the selectionMode=\"single\" prop on Menu, which renders a filled Circle icon (size-2 fill-current) at left of the selected item. The file is byte-identical to menu-1.tsx and ships the same MenuTrigger, Menu, MenuPopover, MenuItem, MenuHeader, MenuSeparator, MenuKeyboard, MenuSection, MenuSubTrigger, MenuCollection, JollyMenu exports.",
+  "design_language": "shadcn-style single-select dropdown menu — selected item shows a small filled Circle icon at left (size-2 fill-current), distinguishing single-select from multi-select (which uses Check), with pl-8 left padding hosting the icon.",
+  "aesthetic": "Single-select dropdown menu.",
+  "components_breakdown": [
+    "Menu: aria menu with selectionMode=\"single\"",
+    "MenuItem: aria item rendering filled Circle icon when selected (single mode)",
+    "JollyMenu: composed component passing selectionMode through"
+  ],
+  "key_features": [
+    "selectionMode=\"single\" allows one selected item",
+    "Filled Circle icon auto-rendered at left of selected item",
+    "pl-8 left padding hosts the Circle icon",
+    "Built on react-aria-components for full single-selection menu semantics"
+  ],
+  "interactions": [
+    "Click item selects it (replaces previous selection in single mode)",
+    "Selected item shows filled Circle icon at left",
+    "Keyboard arrow navigation with Enter/Space to select",
+    "Escape closes the menu"
+  ],
+  "when_to_use": [
+    "Single-choice dropdowns needing menu semantics (e.g., view-mode selector)",
+    "Sort-by menus with one active option",
+    "Anywhere single-select menu semantics are needed"
+  ],
+  "when_not_to_use": [
+    "Multi-select menus (use the menu-multiple-selection variant)",
+    "Non-selectable action menus (omit selectionMode)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Menu with selectionMode=\"single\", so the selected menuitem exposes proper aria-selected state for screen readers.",
+  "customization_guide": "Pass selectionMode=\"single\" to Menu. The Circle icon and pl-8 padding are wired automatically by the MenuItem renderProps.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": [
+    "menu",
+    "dropdown",
+    "selection",
+    "single-select",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "filter"
+  ],
+  "similar_components": [
+    "jollyshopland/menu-1",
+    "shadcn/dropdown-menu"
+  ]
+}

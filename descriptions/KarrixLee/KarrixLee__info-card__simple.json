@@ -1,0 +1,81 @@
+{
+  "uid": "KarrixLee/components/KarrixLee/info-card/simple",
+  "name": "info-card",
+  "slug": "info-card",
+  "author": "KarrixLee",
+  "source_path": "components/KarrixLee/info-card/simple.tsx",
+  "url": "https://21st.dev/@KarrixLee/components/info-card/simple",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Renders a compact, dismissible info card with a title, description, content body, optional footer that expands on hover, and an optional dismiss control. The card fades and slides in on mount, slides out on dismiss, and supports either 'once' (in-memory) or 'forever' (localStorage-backed) dismissal semantics via a `storageKey`.",
+  "design_language": "Minimal shadcn-style notification card — rounded-lg border, white background, p-3 padding, muted-foreground description and footer text. The footer expands with a spring animation on hover; the dismiss control is a click target nested inside the card body.",
+  "aesthetic": "Calm shadcn-style dismissible info / notification card with hover-revealed footer.",
+  "components_breakdown": [
+    "InfoCard — root component that owns hover, dismiss, and image-loaded state via context",
+    "InfoCardTitle — bold title text",
+    "InfoCardDescription — muted-foreground description",
+    "InfoCardContent — small text-xs column body",
+    "InfoCardFooter — flex row that expands on hover with spring animation",
+    "InfoCardDismiss — click target that fires the dismiss handler",
+    "InfoCardAction — generic action container",
+    "InfoCardMedia — supports image and video media items (present in this file but unused in the simple variant)"
+  ],
+  "key_features": [
+    "Fade-in + slide-up on mount; fade-out + slide-down on dismiss via AnimatePresence",
+    "Two dismissal modes: 'once' (in-memory) and 'forever' (localStorage with storageKey)",
+    "Throws if 'forever' is used without a storageKey",
+    "Hover-revealed footer with spring-based height/opacity animation",
+    "Memoized subcomponents to minimize re-renders",
+    "Context-based hover and dismiss state shared with all subcomponents",
+    "Configurable className pass-through on every subcomponent"
+  ],
+  "interactions": [
+    "Hover the card to reveal the footer (height auto, opacity 1)",
+    "Click the InfoCardDismiss element to dismiss (fades out via AnimatePresence)",
+    "Dismiss state persists across reloads when using dismissType='forever' + storageKey"
+  ],
+  "when_to_use": [
+    "In-app notification cards that users can dismiss",
+    "Onboarding hints that should appear once per session or once forever",
+    "Announcement banners with a footer of actions revealed on hover",
+    "Settings-panel tips that need persistence"
+  ],
+  "when_not_to_use": [
+    "Permanent content cards (dismiss UX would be confusing)",
+    "Apps without framer-motion / motion installed",
+    "Use cases requiring server-side persistence (only localStorage is supported)"
+  ],
+  "accessibility_notes": "The dismiss control is a plain `<div>` with onClick, not a real button — authors should add role=\"button\", tabIndex, and keyboard handlers. AnimatePresence transitions could affect screen-reader announcement timing; consider aria-live for important notices.",
+  "customization_guide": "Style by passing className to any subcomponent — they all use cn() to merge. Configure dismissal via `dismissType` ('once' | 'forever') and `storageKey`. The hover footer reveal is built into InfoCardFooter — to disable, use a plain div instead.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 435,
+  "tags": [
+    "card",
+    "info-card",
+    "notification",
+    "dismissible",
+    "shadcn",
+    "motion",
+    "hover-animation",
+    "announcement",
+    "localstorage",
+    "context"
+  ],
+  "similar_components": ["KarrixLee/info-card/with-images", "KarrixLee/info-card/with-video", "KarrixLee/unsave-popup"]
+}

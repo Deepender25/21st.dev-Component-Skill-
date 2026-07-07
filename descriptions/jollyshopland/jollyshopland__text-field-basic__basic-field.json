@@ -1,0 +1,74 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/text-field-basic/basic-field",
+  "name": "text-field-basic",
+  "slug": "text-field-basic/basic-field",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/text-field-basic/basic-field.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/text-field-basic/basic-field",
+  "preview_url": "https://cdn.21st.dev/larsen66/text-field-basic/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TextField component",
+  "what_it_does": "Variant registry entry for the jollyshopland text-field primitive library. The basic-field variant showcases the simplest usage of the composed JollyTextField with just a label and input — no description or error. The file is byte-identical to text-field-basic.tsx and ships the same Label, FormDescription, FieldError, FieldGroup, TextField, Input, TextArea, JollyTextField exports.",
+  "design_language": "shadcn-style basic form input — h-10 bordered rounded-md, focus ring, muted placeholder. No description or error is rendered, keeping the field minimal.",
+  "aesthetic": "Enterprise SaaS form input, basic variant.",
+  "components_breakdown": [
+    "Label: aria label with disabled/invalid styling",
+    "Input: aria input with h-10 border and focus ring",
+    "JollyTextField: composed label + Input (no description/error)"
+  ],
+  "key_features": [
+    "Minimal label + input usage of JollyTextField",
+    "Built on react-aria-components TextField for full semantics",
+    "Focus ring on focus, disabled dimming, file-input resets"
+  ],
+  "interactions": [
+    "Focus input shows ring-2 ring-ring ring-offset-2",
+    "Disabled input dims opacity and shows not-allowed cursor",
+    "Keyboard and screen reader navigation via react-aria"
+  ],
+  "when_to_use": [
+    "Simple form fields with just a label",
+    "Search inputs",
+    "Anywhere description or validation is not needed"
+  ],
+  "when_not_to_use": [
+    "Fields requiring helper text or validation (use the description or validation variants)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Label wires aria-labelledby for the input; the field is fully keyboard accessible via react-aria.",
+  "customization_guide": "Pass just a label prop to JollyTextField to render the basic variant. Add description or errorMessage later when needed.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 194,
+  "tags": [
+    "text-field",
+    "input",
+    "basic",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/text-field-basic",
+    "shadcn/input"
+  ]
+}

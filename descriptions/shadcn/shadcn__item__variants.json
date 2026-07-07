@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/item/variants",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item/variants.tsx",
+  "url": "https://21st.dev/@shadcn/components/item/variants",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Variant of the shadcn Item primitive that demonstrates the variant and size CVA options. The shipped source is identical to the base item module — it exports ItemGroup, ItemSeparator, Item, ItemMedia, ItemContent, ItemTitle, ItemDescription, ItemActions, ItemHeader, and ItemFooter. The variants variant is composed by rendering multiple Items with different combinations of variant (default, outline, muted) and size (default, sm) to showcase the available styling options.",
+  "design_language": "shadcn/ui minimal flat. Item CVA exposes variant (default=transparent, outline=border-border, muted=bg-muted/50) and size (default=p-4 gap-4, sm=py-3 px-4 gap-2.5). ItemMedia also exposes variant (default, icon, image). All variants share the same rounded-md, border, transition-colors, and focus-visible ring.",
+  "aesthetic": "Editorial SaaS list items at multiple variants and sizes, dark-mode ready.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container",
+    "ItemSeparator — horizontal divider",
+    "Item — flex container with variant (default/outline/muted) and size (default/sm) CVA",
+    "ItemMedia — media slot with variant (default/icon/image)",
+    "ItemContent — flex-1 inner wrapper",
+    "ItemTitle — small font-medium title",
+    "ItemDescription — muted line-clamp-2 description",
+    "ItemActions — actions slot",
+    "ItemHeader — basis-full header row",
+    "ItemFooter — basis-full footer row"
+  ],
+  "key_features": [
+    "Item variant CVA: default (transparent), outline (border), muted (bg-muted/50)",
+    "Item size CVA: default (p-4 gap-4), sm (py-3 px-4 gap-2.5)",
+    "ItemMedia variant CVA: default, icon (size-8 border bg-muted), image (size-10 rounded-sm)",
+    "Item supports asChild via Radix Slot",
+    "Anchor children get hover:bg-accent/50 transition",
+    "Focus-visible ring on Item for keyboard navigation"
+  ],
+  "interactions": [
+    "Hover on anchor-wrapped Item triggers bg-accent/50",
+    "Focus-visible on Item triggers border-ring and ring-[3px]",
+    "Variant and size props swap visual styling without code changes"
+  ],
+  "when_to_use": [
+    "Design system documentation showing available Item variants",
+    "Comparison pages where multiple Item styles sit side by side",
+    "Cases where the team needs to pick a variant before settling",
+    "Onboarding demos for new engineers learning the Item API"
+  ],
+  "when_not_to_use": [
+    "Production lists (pick a single variant and use it consistently)",
+    "Cases where mixing variants creates visual inconsistency",
+    "Lists where variant churn makes the UI feel unstable"
+  ],
+  "accessibility_notes": "All variants share the same focus-visible ring and hover affordances, so accessibility is consistent across variants. Muted variant uses bg-muted/50 which may reduce contrast — verify text colors meet WCAG AA against the muted background.",
+  "customization_guide": "Set variant and size props on Item to choose styling. Combine with ItemMedia variant (icon/image) and asChild for full flexibility. To add new variants, extend the itemVariants CVA in the source. To add new sizes, extend the size variants in the CVA.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "variants",
+    "list-item",
+    "design-system",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "outline",
+    "muted"
+  ],
+  "similar_components": [
+    "shadcn/item",
+    "shadcn/item/header",
+    "shadcn/button"
+  ]
+}

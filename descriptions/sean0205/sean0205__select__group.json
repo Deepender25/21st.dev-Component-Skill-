@@ -1,0 +1,66 @@
+{
+  "uid": "sean0205/components/sean0205/select/group",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select/group.tsx",
+  "url": "https://21st.dev/@reui/components/select/group",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix select primitive set as select.tsx, packaged as a demo focused on grouping options. SelectGroup wraps a set of SelectItem entries with an optional SelectLabel (muted text-xs font-medium) at the top, and SelectSeparator (h-px bg-border) divides groups visually. Useful for selects with many options organized into semantic categories (e.g. 'Americas' / 'Europe' / 'Asia' for country pickers).",
+  "design_language": "shadcn/Radix select with grouped options — SelectLabel uses text-xs text-muted-foreground font-medium with ps-8 inset alignment, SelectSeparator is a hairline h-px bg-border divider with -mx-1.5 horizontal inset.",
+  "aesthetic": "Enterprise SaaS select primitive — grouped options demo.",
+  "components_breakdown": [
+    "Select: Root context provider",
+    "SelectTrigger / SelectValue / SelectContent: standard slots",
+    "SelectGroup: semantic grouping container",
+    "SelectLabel: muted text-xs font-medium group label with ps-8 inset",
+    "SelectSeparator: h-px bg-border divider with -mx-1.5 horizontal inset",
+    "SelectItem: option",
+    "SelectIndicator / SelectScrollUpButton / SelectScrollDownButton: supporting primitives"
+  ],
+  "key_features": [
+    "SelectGroup wraps items into a semantic group",
+    "SelectLabel renders a muted group header with inset alignment",
+    "SelectSeparator divides groups with a hairline border",
+    "All Radix Select features intact (sizes, animations, keyboard nav, custom indicators)"
+  ],
+  "interactions": [
+    "Click trigger opens the select",
+    "Items within groups are individually selectable",
+    "Arrow keys navigate across groups",
+    "Type-ahead filter still works across groups"
+  ],
+  "when_to_use": [
+    "Country/region pickers grouped by continent",
+    "Time zone selects grouped by region",
+    "Category pickers grouped by parent category",
+    "Anywhere you have many options that benefit from semantic grouping"
+  ],
+  "when_not_to_use": [
+    "Selects with few options (no need for grouping)",
+    "When groups would have only one item each (use separators instead)"
+  ],
+  "accessibility_notes": "Built on Radix UI Select so groups expose role='group' with aria-labelledby pointing at the SelectLabel. Keyboard navigation crosses group boundaries seamlessly. The SelectLabel is announced when a screen reader enters the group.",
+  "customization_guide": "Wrap items in <SelectGroup> with a <SelectLabel> as the first child. Insert <SelectSeparator /> between groups for a visual divider. Override the label/separator styling via className through cn().",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "grouped", "group", "label", "separator", "radix-ui", "shadcn", "cva", "form", "design-system", "accessibility"],
+  "similar_components": ["sean0205/select", "sean0205/select/disabled-option", "sean0205/select/custom-indicator"]
+}

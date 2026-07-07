@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/in-form",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/in-form.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/in-form",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'in-form' variant of the the-input registry family — likely an Input wrapped with a label, helper text, and form layout. However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No form wrapper, label, or helper text is composed; consumers would need to wrap with a <form> and a <label> themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended in-form treatment typically pairs the Input with a FormField, FormLabel, FormMessage, and form submission handling, but the source does not include it.",
+  "aesthetic": "Placeholder example file for an input nested inside a form.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no form wrapper applied)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies in-form composition, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Form composition requires manually adding <form>, <label>, and helper text"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no form submit wired)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show an in-form input demo",
+    "When you want the basic Input01 example under an 'in-form' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need form integration — wrap with <form> and shadcn FormField yourself",
+    "When you need controlled inputs with validation messages"
+  ],
+  "accessibility_notes": "The source does not provide a label or aria-label. For a real in-form usage, associate a <label htmlFor> with the Input's id so screen readers can announce the field purpose.",
+  "customization_guide": "Compose an in-form demo by wrapping the Input in a <form> element with an associated <label>, optional helper text, and an onSubmit handler. Use shadcn Form primitives (react-hook-form + zod) for validation if needed.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "form", "demo", "variant", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/size-medium",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/size-medium.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/size-medium",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs highlighting `size='md'` (the default). The CVA primitive uses balanced padding (py-1.5 to py-2.5 px-3 depending on variant), gap-2, text-sm, and [&_svg]:size-4 for icons. The most common density for SaaS dashboards, settings pages, and detail panels.",
+  "design_language": "Balanced SaaS tab bar — comfortable density, not too cramped, not too spacious. The md size is the implicit default across all three variants (default, button, line). Used in the vast majority of SaaS UIs where tabs are a secondary navigation element rather than a primary focal point.",
+  "aesthetic": "Standard SaaS tab bar — balanced density, default for most UIs.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — list container with size='md' (default)",
+    "TabsTrigger — standard trigger (py-1.5 to py-2.5, text-sm, [&_svg]:size-4)",
+    "TabsContent — panel content"
+  ],
+  "key_features": [
+    "md size (default): gap-2 between triggers",
+    "Default variant md: py-1.5 px-3 rounded-md",
+    "Button variant md: py-2.5 px-3 rounded-lg",
+    "Line variant md: py-2.5 (no horizontal padding)",
+    "Icons: [&_svg]:size-4 (16px)",
+    "Text: text-sm"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Tab — move between tablist and active panel"
+  ],
+  "when_to_use": [
+    "SaaS dashboards and detail panels (default density)",
+    "Settings pages with grouped preferences",
+    "Product detail pages (Overview, Specs, Reviews)",
+    "Most SaaS UIs where tabs are secondary navigation"
+  ],
+  "when_not_to_use": [
+    "Marketing pages — lg feels more spacious and friendly",
+    "Dense data tables — sm or xs packs more tabs into less space",
+    "Mobile-first UIs — lg provides better touch targets"
+  ],
+  "accessibility_notes": "md size provides adequate touch targets for desktop (~32-40px tall). For mobile primary navigation, consider lg.",
+  "customization_guide": "size='md' is the default — no prop needed. Override individual tab styling via className on TabsTrigger.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "size",
+    "medium",
+    "md",
+    "default",
+    "balanced",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "dashboard"
+  ],
+  "similar_components": [
+    "sean0205/tabs",
+    "sean0205/tabs/size-large",
+    "sean0205/tabs/size-small",
+    "sean0205/tabs/size-xsmall"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-badge/destructive",
+  "name": "Badge",
+  "slug": "Badge",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-badge/destructive.tsx",
+  "url": "https://21st.dev/@jshguo/components/Badge",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-badge.tsx: the shadcn Badge primitive using class-variance-authority, exporting Badge and badgeVariants with default, secondary, destructive, and outline variants. The 'destructive' filename suggests the bg-destructive text-white variant (with a darker dark-mode bg), but the code itself ships the full primitive — consumers must pass variant=\"destructive\" at usage time.",
+  "design_language": "Standard shadcn pill badge — rounded-full, px-3 py-0.5, sm font-medium. No variant-specific styling in the file.",
+  "aesthetic": "Plain shadcn Badge primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Badge — span or Slot child with variant prop",
+    "badgeVariants — exported cva function"
+  ],
+  "key_features": [
+    "cva-driven variants with destructive baked in (bg-destructive text-white, darker dark-mode bg)",
+    "asChild via @radix-ui/react-slot",
+    "Focus-visible and destructive-tinted aria-invalid ring",
+    "data-slot=badge hook"
+  ],
+  "interactions": [
+    "Hover (when a link) tints the destructive bg",
+    "Focus-visible shows destructive-tinted ring"
+  ],
+  "when_to_use": [
+    "Error or destructive status badges where you'll pass variant=\"destructive\"",
+    "Anywhere you need the shadcn Badge primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked destructive-only demo — this is the full primitive",
+    "Buttons — use Button"
+  ],
+  "accessibility_notes": "Renders a span by default; child semantics apply when asChild is used. Destructive uses color plus a variant attribute, but consider an icon for stronger signaling.",
+  "customization_guide": "Pass variant=\"destructive\" at the call site. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["@radix-ui/react-slot", "class-variance-authority"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 46,
+  "tags": ["badge", "pill", "shadcn", "primitive", "cva", "tailwind", "ui-primitive", "destructive", "variant"],
+  "similar_components": ["jshguo/interfaces-badge"]
+}

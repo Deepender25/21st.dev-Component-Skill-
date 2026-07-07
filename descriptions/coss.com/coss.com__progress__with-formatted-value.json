@@ -1,0 +1,54 @@
+{
+  "uid": "coss.com/components/coss.com/progress/with-formatted-value",
+  "name": "progress",
+  "slug": "progress",
+  "author": "coss.com",
+  "source_path": "components/coss.com/progress/with-formatted-value.tsx",
+  "url": "https://21st.dev/@coss.com/components/progress",
+  "preview_url": "https://cdn.21st.dev/larsen66/progress/default/preview.1750564134208.png",
+  "video_url": "https://cdn.21st.dev/larsen66/progress/default/video.1750564134208.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-06-22T03:48:57.853369",
+  "original_prompt": "Here is Progress component",
+  "what_it_does": "Despite the filename suggesting a progress bar with a formatted value, the actual source renders a basic useState counter with `+` / `-` buttons — no progress bar, no value formatting, no label. The file content is identical to the base `progress.tsx` placeholder demo.",
+  "design_language": "Bare Tailwind utilities: bold heading, semibold count value, and two unstyled native buttons in a centered rounded column. No progress-specific styling exists.",
+  "aesthetic": "Placeholder demo, not a real progress variant.",
+  "components_breakdown": [
+    "Component: default export rendering a counter with increment and decrement buttons"
+  ],
+  "key_features": [
+    "useState-driven integer counter",
+    "Tailwind layout utilities only",
+    "Does not actually implement a formatted-value progress display"
+  ],
+  "interactions": [
+    "Click `+` to increment",
+    "Click `-` to decrement"
+  ],
+  "when_to_use": [
+    "Not usable as a real progress-with-formatted-value component — source is a counter demo"
+  ],
+  "when_not_to_use": [
+    "Any progress UI — the file is misnamed and contains placeholder code",
+    "Production code without first replacing the body"
+  ],
+  "accessibility_notes": "Buttons are native and keyboard-accessible, but their text labels (`-` and `+`) lack context for assistive tech, and the heading hierarchy is informal.",
+  "customization_guide": "Replace the entire component body to implement the intended formatted-value progress display; the current source offers no progress-specific hooks to extend.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "demo", "usestate", "tailwind", "placeholder", "mislabeled", "minimal", "form-control"],
+  "similar_components": ["@coss.com/progress"]
+}

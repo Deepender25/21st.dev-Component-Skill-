@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/select/icon",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select/icon.tsx",
+  "url": "https://21st.dev/@reui/components/select/icon",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix select primitive set as select.tsx, packaged as a demo focused on icon-leading SelectItem entries. Consumers render a lucide-react icon as the first child of SelectItem (e.g. <SelectItem value='apple'><Apple/>Apple</SelectItem>) and the select renders the icon beside the item text. The default selected-state Check indicator still appears on the configured side (left or right via indicatorPosition).",
+  "design_language": "shadcn/Radix select with icon-leading options — the icon is supplied as children content alongside the text, so it inherits the text-sm size and gap-1.25 spacing from the SelectItem.",
+  "aesthetic": "Enterprise SaaS select primitive — icon-leading options demo.",
+  "components_breakdown": [
+    "Select: Root context provider",
+    "SelectTrigger / SelectValue / SelectContent: standard slots",
+    "SelectItem: option accepting icon as part of its children alongside text",
+    "SelectIndicator: standalone ItemIndicator wrapper",
+    "SelectGroup / SelectLabel / SelectSeparator: supporting primitives"
+  ],
+  "key_features": [
+    "Icon-leading SelectItem entries via children composition",
+    "Default selected-state Check indicator still renders",
+    "Icon inherits the item's text-sm size",
+    "All other Radix Select features intact (sizes, animations, keyboard nav)"
+  ],
+  "interactions": [
+    "Click trigger opens the select",
+    "Click icon-leading item to select it",
+    "Hover/focus highlights items",
+    "Arrow keys navigate, type-ahead filter, Esc closes"
+  ],
+  "when_to_use": [
+    "Status/category selects where each option has an associated icon",
+    "Country selects with flag icons",
+    "File-type selects with mime-type icons",
+    "Anywhere visual scanning benefits from icons beside option text"
+  ],
+  "when_not_to_use": [
+    "Selects with text-only options (no icons needed)",
+    "Mobile selects where icons add visual clutter"
+  ],
+  "accessibility_notes": "Icons are decorative by default — add aria-hidden='true' on the icon SVG so screen readers only announce the text. Radix UI Select exposes role='option' with aria-selected regardless of icon presence.",
+  "customization_guide": "Pass the icon as part of SelectItem's children alongside the text (e.g. <SelectItem value='apple'><Apple /> Apple</SelectItem>). The icon inherits the item's text-sm size; pass a size-* class on the icon to override. Combine with indicatorPosition to control where the selected-state Check appears.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "icon", "leading-icon", "radix-ui", "shadcn", "cva", "form", "design-system", "tailwind", "accessibility", "lucide"],
+  "similar_components": ["sean0205/select", "sean0205/select/custom-indicator", "sean0205/select/group"]
+}

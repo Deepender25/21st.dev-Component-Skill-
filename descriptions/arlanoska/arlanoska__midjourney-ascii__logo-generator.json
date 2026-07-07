@@ -1,0 +1,59 @@
+{
+  "uid": "arlanoska/components/arlanoska/midjourney-ascii/logo-generator",
+  "name": "midjourney-ascii",
+  "slug": "midjourney-ascii",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/midjourney-ascii/logo-generator.tsx",
+  "url": "https://21st.dev/@arlanoska/components/midjourney-ascii/logo-generator",
+  "preview_url": "https://cdn.21st.dev/larsen66/midjourney-ascii/logo-generator/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/midjourney-ascii/logo-generator/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "An interactive rebuild of Midjourney Medical's ASCII intro: a vortex field of monospace cells that spins and condenses into a word, finished with a CRT post pass (scanlines, chromatic aberration, barrel curvature).",
+  "what_it_does": "Renders the SwirlPlayground with the LogoGenerator variant preset — a figlet-style block font that condenses out of the ASCII vortex into your own custom logo word, finished with the CRT post pass. The control panel still allows live retuning and variant switching.",
+  "design_language": "Terminal-cyberpunk — ASCII cells condensing into a chunky figlet-style block font logo, with CRT scanlines and chromatic aberration on top. Hairline-bordered panel keeps the controls Swiss-clean.",
+  "aesthetic": "CRT terminal logo generator, ASCII vortex, WebGL2 cyberpunk",
+  "components_breakdown": [
+    "SwirlPlayground — interactive canvas plus control panel (default export)",
+    "LogoGenerator — figlet-style block-font logo variant (previewed by this file)",
+    "SoundSwirl, CursorTrail, GradientInk, ClickShock — sibling variants re-exported",
+    "ExperimentStage, useSwirlStage hook — for custom stages"
+  ],
+  "key_features": [
+    "Figlet-style block-font logo condensation from the vortex",
+    "WebGL2 instanced text renderer with CRT post pass",
+    "Variant preset switcher across the experiments",
+    "Live controls for colours, zoom, scanlines, aberration, curvature",
+    "Graceful fallback when WebGL2 is unavailable"
+  ],
+  "interactions": [
+    "Pick a variant from the segmented control to swap presets and replay",
+    "Adjust colour pickers and sliders to retune the effect live",
+    "Click Replay to restart the logo condensation"
+  ],
+  "when_to_use": [
+    "Brand or product launch hero where the logo assembles on screen",
+    "Developer-tool landing pages that want a typewriter/block-font vibe",
+    "Demo playgrounds for WebGL text effects"
+  ],
+  "when_not_to_use": [
+    "Pages where the WebGL2 cost is prohibitive",
+    "Sections requiring screen-reader-friendly branding"
+  ],
+  "accessibility_notes": "The canvas has no semantic role beyond the WebGL2 fallback message. Controls are labelled but the swirl itself is decorative.",
+  "customization_guide": "Pick the LogoGenerator preset or use the re-exported LogoGenerator component directly. Override DEFAULT_TEXT in midjourney-ascii-utils/default-text to change the logo word.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 149,
+  "tags": ["ascii", "vortex", "webgl2", "crt", "logo", "figlet", "block-font", "interactive", "hero", "cyberpunk", "terminal"],
+  "similar_components": ["arlanoska/midjourney-ascii", "arlanoska/midjourney-ascii__gradient", "arlanoska/midjourney-ascii__sound", "arlanoska/midjourney-ascii__trail", "arlanoska/midjourney-ascii__waves"]
+}

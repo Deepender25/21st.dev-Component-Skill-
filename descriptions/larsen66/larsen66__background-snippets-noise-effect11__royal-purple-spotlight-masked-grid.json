@@ -1,0 +1,75 @@
+{
+  "uid": "larsen66/components/larsen66/background-snippets-noise-effect11/royal-purple-spotlight-masked-grid",
+  "name": "background-snippets-noise-effect11",
+  "slug": "background-snippets-noise-effect11",
+  "author": "larsen66",
+  "source_path": "components/larsen66/background-snippets-noise-effect11/royal-purple-spotlight-masked-grid.tsx",
+  "url": "https://21st.dev/@reapollo/components/background-snippets-noise-effect11",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Identical source to background-dots-radial-orange-noise.tsx — renders a fixed full-screen dark background (bg-slate-950) with a single orange radial spotlight (radial-gradient circle 560px at 50% 200px #f97316) overlaid by an animated canvas noise grain. NOTE: the filename suggests a royal purple spotlight with masked grid, but the actual source renders the same orange spotlight as other variants.",
+  "design_language": "Atmospheric background snippet pairing a single orange radial spotlight with a continuously refreshing film-grain canvas overlay on a slate-950 base.",
+  "aesthetic": "Cinematic noise-over-spotlight background snippet (filename mismatch).",
+  "components_breakdown": [
+    "Noise — Inline canvas component drawing random grayscale pixels via ImageData",
+    "Component — Default export composing the slate-950 background, orange radial, and Noise overlay"
+  ],
+  "key_features": [
+    "Canvas2D animated film grain via ImageData, redrawn every Nth frame",
+    "Single orange radial spotlight gradient",
+    "Pixelated imageRendering for crisp grain",
+    "Fixed -z-10 layer covers viewport",
+    "Resize listener re-applies canvas dimensions"
+  ],
+  "interactions": [
+    "No user interactions — purely decorative",
+    "Animation loop runs continuously via requestAnimationFrame"
+  ],
+  "when_to_use": [
+    "Reserved variant slot in the noise-effect11 collection — currently identical to base",
+    "Hero backgrounds needing textured atmosphere",
+    "Demo snippets showing the noise-overlay technique"
+  ],
+  "when_not_to_use": [
+    "When the filename's royal purple masked grid is actually required — source renders orange only",
+    "Performance-critical mobile pages — continuous canvas redraw is expensive",
+    "Pages sensitive to flicker from animated grain"
+  ],
+  "accessibility_notes": "Canvas is pointer-events-none and purely decorative; no aria-label provided. Continuous animation may affect motion-sensitive users.",
+  "customization_guide": "To match the filename, replace the orange radial with a royal purple spotlight and add a masked grid background layer. Tune patternAlpha for grain density.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 90,
+  "tags": [
+    "background",
+    "noise",
+    "canvas",
+    "radial-gradient",
+    "spotlight",
+    "orange",
+    "atmospheric",
+    "film-grain",
+    "decorative"
+  ],
+  "similar_components": [
+    "larsen66/background-dots-radial-orange-noise",
+    "larsen66/background-dots-dual-radial-indigo-cyan-noise",
+    "larsen66/background-grid-blur-emerald-noise",
+    "larsen66/background-snippets-noise-effect11"
+  ]
+}

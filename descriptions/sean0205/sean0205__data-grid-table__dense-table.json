@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/dense-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/dense-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/dense-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo that toggles the dense layout. Setting tableLayout.dense = true reduces row padding so more rows fit in the viewport — useful for power-user admin screens. All other features (sort, filter, pagination, drag-and-drop, expandable rows, skeleton loading) remain available.",
+  "design_language": "Enterprise SaaS data grid with compressed row density — same shadcn primitives as the base grid but tighter py-* padding to maximize rows per viewport.",
+  "aesthetic": "Linear/Notion-style admin grid — dense mode.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBase: <table> with dense-mode padding classes",
+    "DataGridTableHead / Body / Row / Cell: chrome slots with reduced padding",
+    "DataGridColumnHeader: header cell",
+    "DataGridPagination: footer pagination",
+    "DataGridTableDnd family: drag-and-drop variants"
+  ],
+  "key_features": [
+    "tableLayout.dense reduces row padding for more rows per viewport",
+    "All TanStack Table v8 features available",
+    "Drag-and-drop row/column reordering via @dnd-kit",
+    "Skeleton loading states",
+    "Pagination footer"
+  ],
+  "interactions": [
+    "Click header to sort",
+    "Open filter popover to filter values",
+    "Click pagination controls",
+    "Drag rows or columns when enabled"
+  ],
+  "when_to_use": [
+    "Power-user admin dashboards where every pixel of row height matters",
+    "Audit log tables that users scan in long sessions",
+    "CRM contact lists where users want to see 50+ rows without scrolling"
+  ],
+  "when_not_to_use": [
+    "Marketing or public-facing tables (dense feels cramped)",
+    "Touch-first mobile interfaces (rows too small to tap comfortably)"
+  ],
+  "accessibility_notes": "Built on TanStack Table with proper ARIA roles. Dense mode reduces row height but doesn't shrink interactive elements — checkbox and drag-handle targets remain accessible. Verify tap target size on touch devices.",
+  "customization_guide": "Toggle via tableLayout.dense boolean. Combine with cellBorder and rowBorder for different visual rhythm. Adjust the dense padding scale by overriding the tableClassNames.bodyRow string.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "dense", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting", "high-density"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/auto-width-table", "sean0205/data-grid-table/striped-table"]
+}

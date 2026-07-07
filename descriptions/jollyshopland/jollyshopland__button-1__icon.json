@@ -1,0 +1,73 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/button-1/icon",
+  "name": "button-1",
+  "slug": "button-1/icon",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/button-1/icon.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/button-1/icon",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Variant registry entry for the jollyshopland button primitive library. The icon variant highlights the size=\"icon\" axis of buttonVariants, which renders a square size-10 button intended to hold only an icon. The file is byte-identical to button-1.tsx and ships the same Button + buttonVariants exports.",
+  "design_language": "shadcn-style square icon button — size-10 dimensions, rounded-md, inherits the chosen variant's background and hover treatment, plus the standard focus-visible ring offset.",
+  "aesthetic": "Enterprise SaaS icon-only button.",
+  "components_breakdown": [
+    "buttonVariants: cva config with size: icon (size-10)",
+    "Button: aria button wrapper accepting size=\"icon\""
+  ],
+  "key_features": [
+    "Square size-10 icon-only button size",
+    "Built on react-aria-components Button for full semantics",
+    "All six variants (default, destructive, outline, secondary, ghost, link) compatible"
+  ],
+  "interactions": [
+    "Hover triggers variant-specific background change",
+    "Focus-visible ring offset for keyboard users",
+    "Disabled dims to opacity-50"
+  ],
+  "when_to_use": [
+    "Icon-only actions like edit, delete, share, or menu",
+    "Toolbar buttons in dense UIs",
+    "Anywhere a square button is needed to host a lucide icon"
+  ],
+  "when_not_to_use": [
+    "Buttons with text labels — use the default or sm/lg size",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Icon-only buttons must include an aria-label or sr-only text — the primitive does not enforce this, so consumers are responsible.",
+  "customization_guide": "Pass size=\"icon\" to render the square variant. Pair with a lucide icon and an aria-label for accessibility.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 73,
+  "tags": [
+    "button",
+    "icon-button",
+    "cta",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas",
+    "toolbar"
+  ],
+  "similar_components": [
+    "jollyshopland/button-1",
+    "shadcn/button"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/note/violet",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/violet.tsx",
+  "url": "https://21st.dev/@shugar/components/note/violet",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates `type=\"violet\"`. Violet notes use purple-900 text and fill, with a transparent or purple-200 filled background (depending on the `fill` prop) and the default info-style leading icon. The link color CSS variable is set to ds-purple-1000.",
+  "design_language": "Geist/Vercel violet Note — purple-900 text and icon, hairline purple-400 border (or purple-100 border with purple-200 fill when fill=true). Default info icon (circle-i) in matching purple-900.",
+  "aesthetic": "Branded / premium violet callout.",
+  "components_breakdown": [
+    "Note — root; type=\"violet\" selects purple color tokens",
+    "DefaultIcon — leading info icon (circle-i) in purple-900",
+    "linkColor.violet — sets --geist-link-color to var(--ds-purple-1000)"
+  ],
+  "key_features": [
+    "Purple/violet color palette (text-purple-900, fill-purple-900)",
+    "Transparent or purple-200 filled background based on fill prop",
+    "Default info-style leading icon",
+    "All base Note features (sizes, label, action, disabled) preserved"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is user-controlled"
+  ],
+  "when_to_use": [
+    "Premium-tier or branded callouts where violet/purple is part of the palette",
+    "Informational banners that should feel distinct from semantic types",
+    "Marketing or upgrade hints with a softer color story"
+  ],
+  "when_not_to_use": [
+    "Success/warning/error messaging — use the dedicated types for semantic clarity",
+    "When violet clashes with your brand palette"
+  ],
+  "accessibility_notes": "Color paired with icon and text — good practice. Purple-900 on light backgrounds meets WCAG AA contrast.",
+  "customization_guide": "Pass type=\"violet\" to enable. Color tokens are in the clsx conditionals — swap purple-* tokens to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "violet", "purple", "branded", "geist", "vercel-style", "tailwind", "feedback"],
+  "similar_components": ["shugar/note", "shugar/note/cyan", "shugar/note/secondary"]
+}

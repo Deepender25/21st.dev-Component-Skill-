@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/avatar/verified",
+  "name": "Avatar",
+  "slug": "avatar",
+  "author": "originui",
+  "source_path": "components/originui/avatar/verified.tsx",
+  "url": "https://21st.dev/@originui/components/avatar/verified",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Avatar",
+  "what_it_does": "Ships the originui Avatar primitive intended for a verified-account variant — a styled Radix Avatar (h-10 w-10 rounded-full overflow-hidden with AvatarImage and AvatarFallback). Callers layer a small verified-checkmark badge (e.g. lucide BadgeCheck icon in primary colour) absolutely-positioned over the Avatar to indicate verified status. The shipped source is the generic Avatar; the listing preview shows it with a verified checkmark in the bottom-right corner.",
+  "design_language": "Swiss-minimal shadcn-derived design with a perfectly circular cropped image container and a muted secondary background fallback. The verified badge is typically a small primary-coloured checkmark icon layered over a background-coloured ring.",
+  "aesthetic": "Quiet, professional SaaS avatar augmented with a verified-account checkmark.",
+  "components_breakdown": [
+    "Avatar: forwardRef wrapper around Radix AvatarPrimitive.Root — relative, h-10 w-10, rounded-full, overflow-hidden",
+    "AvatarImage: forwardRef wrapper around Radix AvatarPrimitive.Image — aspect-square, full width/height",
+    "AvatarFallback: forwardRef wrapper around Radix AvatarPrimitive.Fallback — centered, bg-secondary, text-xs, inherits border radius"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-avatar — automatic fallback rendering when image fails to load",
+    "Default 10×10 size with rounded-full clip for consistent circular avatars",
+    "AvatarFallback uses bg-secondary and text-xs for a neutral initials placeholder",
+    "Border radius inherits via `rounded-[inherit]` so the fallback matches the root shape",
+    "The `relative` root makes it easy to absolutely-position a verified-checkmark badge"
+  ],
+  "interactions": [
+    "Image loads → AvatarImage is visible",
+    "Image fails or is still loading → AvatarFallback is shown (Radix behaviour)",
+    "Verified checkmark is presentation-only — wire to your account-verification data source"
+  ],
+  "when_to_use": [
+    "Profile cards for verified accounts (e.g. celebrities, brands, official orgs)",
+    "Comment threads where verified status adds credibility",
+    "User lists where the verified badge disambiguates official from unofficial accounts"
+  ],
+  "when_not_to_use": [
+    "Avatars where verification is irrelevant (e.g. internal team members)",
+    "Contexts where the badge would be confused with a status dot",
+    "Anonymous accounts where verified status should not be displayed"
+  ],
+  "accessibility_notes": "Built on Radix Avatar which provides ARIA fallback handling. Mark the verified-checkmark icon `aria-label=\"Verified account\"` (or wrap in a `<span title=\"Verified\">`) so screen readers can announce the verification status.",
+  "customization_guide": "Layer a small absolute-positioned BadgeCheck icon (lucide-react) over the Avatar — e.g. `<BadgeCheck className=\"absolute bottom-0 right-0 size-4 text-primary fill-background\" />`. Pass a `className` to Avatar to change size; the checkmark size should track the avatar size.",
+  "dependencies": { "runtime": ["@radix-ui/react-avatar"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 48,
+  "tags": ["avatar", "verified", "checkmark", "shadcn", "radix", "tailwind", "image", "user", "saas", "social"],
+  "similar_components": ["originui/avatar", "originui/avatar/with-badge", "originui/avatar/avatar-online", "shadcn/avatar"]
+}

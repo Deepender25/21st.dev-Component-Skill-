@@ -1,0 +1,64 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/code-snippets-3/tabbed-code-snippets",
+  "name": "code-snippets-3",
+  "slug": "code-snippets-3",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/code-snippets-3/tabbed-code-snippets.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/code-snippets-3/tabbed-code-snippets",
+  "preview_url": "https://cdn.21st.dev/larsen66/code-snippets-3/default/preview.1756870824458.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Code Snippets component",
+  "what_it_does": "Tabbed variant of the code-snippets-3 component. The source file is a byte-identical copy of the base code-snippets-3.tsx — the same prism-react-renderer-based component with adaptive light/dark theme detection. Consumers enable tabs by passing a tabs prop ({key: {code, language?}}) plus activeTab and onTabChange; the component renders an underline-style tab bar in the header that switches the displayed code.",
+  "design_language": "Same rounded-2xl container and prism theming as the base variant. Tabs are underline-style buttons with border-b-2 indicators that adapt to the theme's background (zinc-900 on white, zinc-50 on dark).",
+  "aesthetic": "Developer-docs code block with tabbed file switching.",
+  "components_breakdown": [
+    "CodeSnippet — main component with tabs support",
+    "CopyButton (inline) — clipboard-write button with execCommand fallback",
+    "defaultTheme / lightTheme (inline) — built-in Prism themes"
+  ],
+  "key_features": [
+    "Tabbed code switching via tabs prop + activeTab + onTabChange",
+    "Underline-style tab indicators that adapt to the theme background",
+    "Adaptive light/dark theme via MutationObserver",
+    "Copy-to-clipboard with execCommand fallback",
+    "Optional line numbers and per-line hover background",
+    "Max-height with overflow scroll"
+  ],
+  "interactions": [
+    "Click a tab to switch the displayed code",
+    "Click copy button to copy the current tab's code",
+    "Hover a line to highlight it",
+    "Theme switches automatically when dark mode changes"
+  ],
+  "when_to_use": [
+    "Multi-file code examples (e.g. component + styles + test)",
+    "Documentation that shows the same concept in multiple languages",
+    "Anywhere tabbed code switching improves readability"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Single-file snippets (use the no-tabs mode instead)",
+    "Projects without prism-react-renderer installed"
+  ],
+  "accessibility_notes": "Tabs are real <button> elements but lack role='tab' / aria-selected — add these for full ARIA tab semantics. Copy button has aria-label and title attributes.",
+  "customization_guide": "Pass tabs ({filename: {code, language?}}), activeTab, onTabChange, theme (optional), showLineNumbers, border, and className. The component manages the tab bar and code switching.",
+  "dependencies": {
+    "runtime": ["prism-react-renderer"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 320,
+  "tags": ["code-snippet", "prism", "tabs", "syntax-highlighting", "dark-mode", "copy-to-clipboard", "shadcn", "documentation", "developer-tools", "multi-file"],
+  "similar_components": ["deltacomponents/code-snippets-3", "deltacomponents/tabs-6"]
+}

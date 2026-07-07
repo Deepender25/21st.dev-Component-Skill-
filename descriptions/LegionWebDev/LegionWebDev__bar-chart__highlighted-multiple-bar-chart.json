@@ -1,0 +1,73 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/bar-chart/highlighted-multiple-bar-chart",
+  "name": "bar-chart",
+  "slug": "bar-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/bar-chart/highlighted-multiple-bar-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/bar-chart/highlighted-multiple-bar-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual multi-series `<BarChart>` where one or more bars across series are highlighted in a distinct color on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; highlights are supplied per-cell by the consumer via fill callbacks. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — highlighted multi-series bar chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, sectors)",
+    "Designed to be composed with multiple `<Bar>` elements, each with a per-cell fill callback for highlighting"
+  ],
+  "interactions": [
+    "Hover bars to trigger the shadcn-styled tooltip showing all series at that x value",
+    "Highlighted bars stand out across series"
+  ],
+  "when_to_use": [
+    "Multi-series comparisons where one category (e.g. current period) should stand out",
+    "Dashboards comparing actual vs. target with the latest actual highlighted",
+    "Reports emphasizing the most recent data point across multiple series"
+  ],
+  "when_not_to_use": [
+    "Use cases where no single bar should be emphasized",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Highlight conveys emphasis visually only; pair with a textual callout for screen-reader users.",
+  "customization_guide": "Pass a `config` prop mapping each series key to its label, base color, and highlight color. Compose with a Recharts `<BarChart>` containing multiple `<Bar>` elements, each with a `fill` callback that returns the highlight color for the targeted cell.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "bar-chart",
+    "highlight",
+    "multiple-series",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "comparison",
+    "emphasis",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/bar-chart/highlighted-bar-chart", "LegionWebDev/bar-chart/multiple-bar-chart"]
+}

@@ -1,0 +1,78 @@
+{
+  "uid": "educlopez/components/educlopez/animated-progress-bar",
+  "name": "animated-progress-bar",
+  "slug": "animated-progress-bar",
+  "author": "educlopez",
+  "source_path": "components/educlopez/animated-progress-bar.tsx",
+  "url": "https://21st.dev/@educalvolpz/components/animated-progress-bar",
+  "preview_url": "https://cdn.21st.dev/larsen66/animated-progress-bar/default/preview.1756780277455.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 11,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-09-02T02:31:21.209001",
+  "original_prompt": "Here is Animated Progress Bar component",
+  "what_it_does": "A simple animated progress bar that springs from 0% to the target value (clamped 0-100) on mount via framer-motion. Supports an optional label above the bar, a configurable color (default indigo #6366f1), and className overrides for the bar, label, and container. Replay the animation by changing the React key prop.",
+  "design_language": "Minimalist shadcn progress bar — bg-background track with border and rounded corners, h-3 height, and a colored fill. Spring transition (damping 10, mass 0.75, stiffness 100) for a soft bouncy entry.",
+  "aesthetic": "Clean spring-animated progress bar with configurable color.",
+  "components_breakdown": [
+    "AnimatedProgressBar — exported default component",
+    "SPRING constant — type:spring, damping:10, mass:0.75, stiffness:100",
+    "Optional label — text-sm font-medium above the bar",
+    "Track div — bg-background border rounded h-3 overflow-hidden",
+    "Fill motion.div — animated width 0→value% with spring"
+  ],
+  "key_features": [
+    "Spring entry animation (damping 10, mass 0.75, stiffness 100)",
+    "Value clamped to 0-100",
+    "Configurable color (default #6366f1 indigo)",
+    "Optional label above the bar",
+    "className overrides for bar, label, container",
+    "Replay via React key prop change"
+  ],
+  "interactions": [
+    "Bar springs from 0% to value% on mount",
+    "Change the key prop to replay the animation"
+  ],
+  "when_to_use": [
+    "Skill or completion percentages",
+    "Loading or upload progress indicators",
+    "Anywhere a spring-animated bar adds polish"
+  ],
+  "when_not_to_use": [
+    "Apps without motion/react dependency",
+    "Surfaces needing real-time progress updates (this animates on mount/key change only)",
+    "Indeterminate loading states (this requires a 0-100 value)"
+  ],
+  "accessibility_notes": "The bar is decorative; provide an aria-valuenow/min/max and role='progressbar' on the container for screen reader access. The label is real text. Color contrast should be checked for the chosen color against the track background.",
+  "customization_guide": "Pass value (0-100), optional label, color (default #6366f1), and className/barClassName/labelClassName. The spring config (damping 10, mass 0.75, stiffness 100) is a constant — tune for snappier or softer animation. Replay by changing the React key prop on the component.",
+  "dependencies": {
+    "runtime": [
+      "motion"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 49,
+  "tags": [
+    "progress-bar",
+    "framer-motion",
+    "spring",
+    "tailwind",
+    "shadcn",
+    "animated",
+    "configurable",
+    "minimalist"
+  ],
+  "similar_components": []
+}

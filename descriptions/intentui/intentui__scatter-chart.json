@@ -1,0 +1,79 @@
+{
+  "uid": "intentui/components/intentui/scatter-chart",
+  "name": "scatter-chart",
+  "slug": "scatter-chart",
+  "author": "intentui",
+  "source_path": "components/intentui/scatter-chart.tsx",
+  "url": "https://21st.dev/@intentui/components/scatter-chart",
+  "preview_url": "https://cdn.21st.dev/larsen66/scatter-chart/default/preview.1750537837720.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 12,
+  "likes": 0,
+  "bookmarks": 30,
+  "created_at": "2025-06-21T20:30:41.806963",
+  "original_prompt": "Here is Scatter Chart component ",
+  "what_it_does": "Ships the IntentUI Chart wrapper infrastructure that any recharts visualization (scatter, area, bar, pie, etc.) builds on. It defines a Chart container with a ChartContext for sharing a ChartConfig, injects per-instance CSS custom properties via ChartStyle for light/dark theming, and exposes ChartTooltip/ChartTooltipContent plus ChartLegend/ChartLegendContent primitives that render indicator dots/lines/dashed markers with labels and values.",
+  "design_language": "shadcn-derived chart wrapper using tailwind-merge and CSS custom properties (e.g. --color-<key>) for token-driven series theming in light and dark modes. A single aspect-video container with recharts-targeted arbitrary CSS selectors neutralizes default recharts styling so the chart inherits the surrounding design system.",
+  "aesthetic": "Design-system chart wrapper / shadcn-style chart toolkit",
+  "components_breakdown": [
+    "Chart: container that scopes a ChartContext, generates a unique chartId, injects ChartStyle, and wraps ResponsiveContainer",
+    "ChartStyle: emits a <style> tag with --color-<key> CSS variables per theme (light/dark) from the config",
+    "ChartTooltip: re-export of recharts Tooltip",
+    "ChartTooltipContent: custom tooltip body with dot/line/dashed indicators, label formatting, and per-item values",
+    "ChartLegend: re-export of recharts Legend",
+    "ChartLegendContent: horizontal legend row with optional icons or color swatches",
+    "getPayloadConfigFromPayload: helper that resolves the correct config entry from a recharts payload",
+    "ChartConfig / useChart: shared type and context hook"
+  ],
+  "key_features": [
+    "Token-driven theming via injected CSS custom properties per series key",
+    "Light/dark theme support through THEMES map",
+    "Unified tooltip body with three indicator shapes (dot/line/dashed) and nestable label",
+    "Unified legend body with icon-or-swatch rows",
+    "Scoped recharts CSS overrides to neutralize default grid/cursor/sector styling"
+  ],
+  "interactions": [
+    "Renders inside ResponsiveContainer so it scales with parent width",
+    "Tooltip and Legend bodies consume the shared ChartContext config"
+  ],
+  "when_to_use": [
+    "As the foundation layer when building scatter/area/bar/pie chart components in an IntentUI app",
+    "Any shadcn-style chart toolkit that needs token-driven theming for recharts",
+    "When you want consistent tooltip and legend presentation across multiple chart types"
+  ],
+  "when_not_to_use": [
+    "Standalone use without composing an actual recharts series (this file alone renders no chart)",
+    "Apps that don't use recharts or tailwind-merge",
+    "One-off static SVG visualizations that don't need theming infrastructure"
+  ],
+  "accessibility_notes": "The wrapper does not add aria roles itself; accessibility depends on the composed recharts primitives and the developer-supplied chart title/description. The tooltip body uses semantic divs but no explicit role.",
+  "customization_guide": "Pass a ChartConfig mapping series keys to {label, color} or {label, theme: {light, dark}} to theme each series. Compose <Chart config={...}><ResponsiveContainer>...recharts children...</ResponsiveContainer></Chart> and use ChartTooltipContent/ChartLegendContent as the content props of recharts Tooltip/Legend.",
+  "dependencies": {
+    "runtime": ["recharts", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 318,
+  "tags": [
+    "chart-wrapper",
+    "recharts",
+    "shadcn",
+    "intentui",
+    "design-system",
+    "theming",
+    "css-variables",
+    "tooltip",
+    "legend",
+    "context",
+    "data-visualization",
+    "tailwind-merge"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/unavailable-dates",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/unavailable-dates.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/unavailable-dates",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The unavailable-dates variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase passes an `isDateUnavailable` callback (or equivalent) so specific dates within the allowed range are marked as unavailable — e.g., weekends, holidays, or already-booked slots — and cannot be selected. All interaction and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system with unavailable dates styled distinctly from selectable cells (often struck-through or visually muted). Available dates retain the default treatment.",
+  "aesthetic": "HeroUI v3 design-system calendar with per-date availability flags.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts isDateUnavailable callback"
+  ],
+  "key_features": [
+    "Per-date availability via `isDateUnavailable` callback",
+    "Year picker, controlled state, week/day views, min/max",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "Unavailable dates ignore clicks and keyboard selection",
+    "Hover states on unavailable dates are typically suppressed"
+  ],
+  "when_to_use": [
+    "Booking flows where specific dates are closed (holidays, weekends, blackout days)",
+    "Service scheduling with operator availability constraints",
+    "Forms where certain dates are excluded by business rules"
+  ],
+  "when_not_to_use": [
+    "Open-ended date pickers where any date is valid",
+    "Reports where all dates within the range are equally selectable"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; unavailable dates typically expose `aria-disabled` so screen readers announce them as unavailable.",
+  "customization_guide": "Pass an `isDateUnavailable` callback on `Calendar` that returns true for closed dates; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "unavailable-dates", "booking", "heroui", "design-system", "scheduling", "form-validation", "wrapper"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__min-max-dates"]
+}

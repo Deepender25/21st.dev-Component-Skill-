@@ -1,0 +1,54 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-carousel/loop",
+  "name": "Carousel",
+  "slug": "Carousel",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-carousel/loop.tsx",
+  "url": "https://21st.dev/@jshguo/components/Carousel",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-carousel.tsx: the full shadcn Carousel primitive built on embla-carousel-react, exporting Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext, and CarouselApi. The 'loop' filename suggests a looping carousel demo, but the code itself ships only the primitive — consumers enable looping by passing opts={{ loop: true }} at usage time.",
+  "design_language": "Standard shadcn carousel — rounded-full outline icon buttons positioned outside slides, overflow-hidden viewport, flex inner row. No variant-specific styling in the file.",
+  "aesthetic": "Plain shadcn Carousel primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext — primitive set identical to the base file",
+    "useCarousel — context hook",
+    "CarouselApi — exported type"
+  ],
+  "key_features": [
+    "embla-carousel-react under the hood with opts passthrough for loop configuration",
+    "Horizontal or vertical orientation",
+    "ArrowLeft/ArrowRight keyboard nav",
+    "canScrollPrev/canScrollNext tracking with button disabling"
+  ],
+  "interactions": [
+    "Click Previous/Next, ArrowLeft/ArrowRight keyboard nav, button disable at boundaries"
+  ],
+  "when_to_use": [
+    "Looping image galleries or testimonials where you'll pass opts={{ loop: true }}",
+    "Anywhere you need the shadcn Carousel primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked looping demo with sample items — this is just the primitive",
+    "Single-image showcases"
+  ],
+  "accessibility_notes": "Inherits the base file's ARIA roles and keyboard nav. Looping carousels should also auto-pause on hover/focus — add that via embla plugins.",
+  "customization_guide": "Pass opts={{ loop: true }} at the call site to enable looping. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["embla-carousel-react", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 241,
+  "tags": ["carousel", "slider", "shadcn", "embla", "primitive", "tailwind", "lucide", "ui-primitive", "loop", "variant"],
+  "similar_components": ["jshguo/interfaces-carousel"]
+}

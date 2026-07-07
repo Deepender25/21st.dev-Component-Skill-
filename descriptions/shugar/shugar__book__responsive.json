@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/book/responsive",
+  "name": "book",
+  "slug": "book",
+  "author": "shugar",
+  "source_path": "components/shugar/book/responsive.tsx",
+  "url": "https://21st.dev/@shugar/components/book/responsive",
+  "preview_url": "https://cdn.21st.dev/shugar/book/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 67,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A 3D book cover component for showcasing titles with cover art.",
+  "what_it_does": "Same Book component as the default, demonstrated with the `width` prop set to a responsive object ({sm, md, lg, xl}). The useResponsive hook picks the appropriate width based on the current viewport breakpoint, so the book scales smoothly from small mobile to large desktop.",
+  "design_language": "Vercel/Geist 3D book with responsive width — same flat cover + 3D spine, but the width value comes from a ResponsiveProp<number> that resolves at render time via the useResponsive hook.",
+  "aesthetic": "SaaS / marketing 3D book cover, responsive width variant.",
+  "components_breakdown": [
+    "Book — exported 3D book cover component, responsive variant demo",
+    "useResponsive — sibling hook that resolves {sm, md, lg, xl} to a single width"
+  ],
+  "key_features": [
+    "width accepts number or {sm, md, lg, xl} object",
+    "useResponsive hook resolves to the matching breakpoint value",
+    "All 3D transform calculations (spine, back face) use the resolved pixel width",
+    "containerType: inline-size + cqw units keep the title fluid regardless of width"
+  ],
+  "interactions": [
+    "Hover triggers the same CSS `book-rotate` class as the default"
+  ],
+  "when_to_use": [
+    "Marketing pages that need to scale the book from mobile to desktop",
+    "Responsive layouts where a single fixed width would break",
+    "Anywhere the book should adapt to its container"
+  ],
+  "when_not_to_use": [
+    "Fixed-width contexts where a number is simpler",
+    "Apps without the useResponsive hook available (it's a sibling component)"
+  ],
+  "accessibility_notes": "Same as default — no role or alt text; provide an aria-label on the wrapper.",
+  "customization_guide": "Pass `width={{ sm: 120, md: 160, lg: 196, xl: 240 }}` to scale per breakpoint. The useResponsive hook must be importable from `@/components/ui/use-responsive`.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": [
+    "book",
+    "3d",
+    "cover",
+    "responsive",
+    "marketing",
+    "vercel-geist",
+    "tailwind",
+    "perspective",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/book",
+    "shugar/book/width",
+    "shugar/book/variants"
+  ]
+}

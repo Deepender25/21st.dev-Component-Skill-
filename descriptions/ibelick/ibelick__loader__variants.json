@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/loader/variants",
+  "name": "Loader",
+  "slug": "loader",
+  "author": "ibelick",
+  "source_path": "components/ibelick/loader/variants.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/loader/variants",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the Loader component, identical source to the base. Ships all twelve loader variants (circular, classic, pulse, pulse-dot, dots, typing, wave, bars, terminal, text-blink, text-shimmer, loading-dots) via a single switch component plus individual named exports. Intended to demo rendering multiple variants side by side.",
+  "design_language": "Same shadcn-style design tokens — bg-primary/border-primary/text-primary, three size presets, pure-CSS keyframe animations defined externally.",
+  "aesthetic": "Multi-variant loading indicator showcase.",
+  "components_breakdown": [
+    "Loader: switch component picking a variant",
+    "CircularLoader, ClassicLoader, PulseLoader, PulseDotLoader, DotsLoader, TypingLoader, WaveLoader, BarsLoader, TerminalLoader, TextBlinkLoader, TextShimmerLoader, TextDotsLoader: individually exported variants"
+  ],
+  "key_features": [
+    "Twelve named variants via single `variant` prop",
+    "Each variant also exported individually",
+    "Three size presets (sm/md/lg)",
+    "Theme-aware via bg-primary/border-primary/text-primary",
+    "sr-only 'Loading' label on every variant",
+    "Text variants accept custom `text` prop"
+  ],
+  "interactions": [
+    "Continuously animates",
+    "No direct user interaction"
+  ],
+  "when_to_use": [
+    "Showcase pages comparing loader styles",
+    "Design system documentation",
+    "Apps that need to switch variants dynamically"
+  ],
+  "when_not_to_use": [
+    "Pages without the required CSS keyframes",
+    "Apps not using shadcn tokens"
+  ],
+  "accessibility_notes": "Every variant includes an sr-only 'Loading' label. No reduced-motion handling built in.",
+  "customization_guide": "Render multiple Loader instances with different variant/size props. Add required keyframes to global CSS.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 499,
+  "tags": ["loader", "spinner", "shadcn", "tailwind", "variants", "showcase", "loading", "indicator", "css-animation", "design-system"],
+  "similar_components": ["ibelick/loader", "shadcn/loader"]
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "arihantcodes_1f7b8c4d/components/arihantcodes_1f7b8c4d/navbars",
+  "name": "Navbardemo",
+  "slug": "navbars",
+  "author": "arihantcodes_1f7b8c4d",
+  "source_path": "components/arihantcodes_1f7b8c4d/navbars.tsx",
+  "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/navbars",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-12-30T16:13:09.972281",
+  "original_prompt": null,
+  "what_it_does": "Renders a dashboard-style navigation demo with a left vertical nav (Home, Team, Messages, Settings) and a resizable two-panel layout. On screens below lg breakpoint, a hamburger menu opens a Sheet containing the same vertical nav. The main panel shows a simple 'Content' placeholder. Note: the slug 'navbars' is shared with four sibling files (circular-navbar, floating-navbar, sidebar-navbar, tab-navbar) that all contain identical code despite their distinct names.",
+  "design_language": "shadcn-style dashboard chrome using a ResizablePanelGroup with a visible handle, ghost-button nav items with Lucide icons, and a Sheet drawer for mobile. Flat, minimal, design-system-native Tailwind aesthetic with rounded-lg borders and a max-w-md constraint for the demo container.",
+  "aesthetic": "Dashboard sidebar navigation demo with resizable panels.",
+  "components_breakdown": [
+    "Navbardemo — default export with Sheet mobile drawer + ResizablePanelGroup layout",
+    "VerticalNav — internal component rendering ScrollArea nav with Dashboard heading and four ghost Buttons"
+  ],
+  "key_features": [
+    "Responsive: Sheet drawer on mobile (<lg), inline sidebar on desktop",
+    "Resizable two-panel horizontal layout with handle",
+    "ScrollArea-enabled vertical nav list",
+    "Ghost-button nav items with Lucide icons (Home, Users, MessageSquare, Settings)",
+    "State-driven Sheet open/close via useState"
+  ],
+  "interactions": [
+    "Click hamburger menu button to open Sheet drawer on mobile",
+    "Drag ResizableHandle to resize the two panels",
+    "Click ghost nav buttons (no routing wired in this demo)"
+  ],
+  "when_to_use": [
+    "Dashboard or admin app sidebars needing a resizable content area",
+    "Demos showcasing shadcn Sheet + ResizablePanel composition",
+    "Responsive nav patterns that collapse to a drawer on small screens"
+  ],
+  "when_not_to_use": [
+    "Production apps needing real routing — buttons have no onClick handlers",
+    "Pages requiring a top horizontal navbar (this is a vertical sidebar layout)"
+  ],
+  "accessibility_notes": "Sheet provides focus trapping and Escape-to-close via Radix. Nav buttons use semantic Button components with icon+text, but no aria-current state for active items is implemented.",
+  "customization_guide": "Swap the four Button items for actual nav links, wire an active state via aria-current, and adjust ResizablePanel defaultSize values to control initial panel widths. Replace 'Content' placeholder with your route outlet.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 78,
+  "tags": ["navbar", "sidebar", "dashboard", "sheet", "resizable", "shadcn", "lucide-react", "tailwind", "responsive", "navigation", "drawer"],
+  "similar_components": ["arihantcodes_1f7b8c4d/navbars/circular-navbar", "arihantcodes_1f7b8c4d/navbars/floating-navbar", "arihantcodes_1f7b8c4d/navbars/sidebar-navbar", "arihantcodes_1f7b8c4d/navbars/tab-navbar"]
+}

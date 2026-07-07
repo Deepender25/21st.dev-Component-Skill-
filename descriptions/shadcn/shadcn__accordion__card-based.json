@@ -1,0 +1,61 @@
+{
+  "uid": "shadcn/components/shadcn/accordion/card-based",
+  "name": "Accordion",
+  "slug": "accordion",
+  "author": "shadcn",
+  "source_path": "components/shadcn/accordion/card-based.tsx",
+  "url": "https://21st.dev/@shadcn/components/accordion/card-based",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the card-based file name, the source is the base shadcn Accordion primitive: a Radix AccordionPrimitive wrapper with bordered items, chevron-rotating triggers, and data-state-animated content panels. No card surface styling is included.",
+  "design_language": "Flat shadcn accordion — single-pixel bottom borders, hover-underline triggers, semibold medium text, chevron rotation on open, and CSS keyframe height animation. No card backgrounds or rounded corners by default.",
+  "aesthetic": "SaaS dashboard primitive, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Accordion — Radix Root re-export (single/multiple modes)",
+    "AccordionItem — bordered bottom container",
+    "AccordionTrigger — flex header with chevron and hover-underline",
+    "AccordionContent — overflow-hidden panel with data-state animations"
+  ],
+  "key_features": [
+    "Built on Radix AccordionPrimitive for accessible keyboard handling",
+    "Chevron rotates 180deg on open",
+    "Content animates height via custom keyframes",
+    "Supports single or multiple open items via Radix type prop"
+  ],
+  "interactions": [
+    "Click trigger toggles the panel",
+    "Hover underlines the trigger text",
+    "Chevron rotates on open",
+    "Keyboard: Enter/Space toggles, arrows navigate between triggers"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Accordion (the file does not include card surfaces)",
+    "FAQ sections and settings panels",
+    "As a building block for your own card-based accordion by wrapping items in Cards"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-styled card-based accordion with rounded corners and shadow — this file does not provide that"
+  ],
+  "accessibility_notes": "Radix AccordionPrimitive provides aria-expanded, aria-controls, and keyboard navigation. Ensure trigger text is descriptive.",
+  "customization_guide": "To achieve the card-based look the file name implies, wrap each AccordionItem in a Card with mb-2 and remove the default border-b. Replace chevron or extend animation keyframes as needed.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-accordion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 59,
+  "tags": ["accordion", "shadcn", "primitive", "radix", "disclosure", "tailwind", "ui-primitive", "minimalist", "faq", "accessibility"],
+  "similar_components": ["shadcn/components/shadcn/accordion", "shadcn/components/shadcn/accordion/separate-card-based", "shadcn/components/shadcn/accordion/with-icons"]
+}

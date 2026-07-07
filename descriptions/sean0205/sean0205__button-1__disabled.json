@@ -1,0 +1,78 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/disabled",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/disabled.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/disabled",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 demonstrating the disabled state. The underlying CVA Button primitive applies `disabled:pointer-events-none disabled:opacity-60` globally, plus an asChild-specific `pointer-events-none opacity-50` rule when slotted children carry the disabled flag. This entry previews the dimmed, non-interactive look consumers get when passing the `disabled` prop.",
+  "design_language": "Same flat SaaS design system as the parent; the disabled state is intentionally restrained — opacity-dimmed rather than greyed-out, preserving the variant color so users still recognise which action is unavailable. Pointer events are disabled to prevent hover-state confusion.",
+  "aesthetic": "Calm SaaS disabled affordance — dim without colour shift.",
+  "components_breakdown": [
+    "Button — same CVA primitive, showcased with the disabled prop set",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Global disabled:pointer-events-none and disabled:opacity-60",
+    "asChild-specific override: pointer-events-none opacity-50 when slotted element is disabled",
+    "Disabled state available across every variant, size, and mode",
+    "Inherits focus-visible ring styles but cannot receive focus when disabled"
+  ],
+  "interactions": [
+    "Hover — no response (pointer-events disabled)",
+    "Focus — cannot receive focus while disabled",
+    "Click — no-op"
+  ],
+  "when_to_use": [
+    "Form submit buttons while async validation is pending",
+    "Save buttons when no changes have been made",
+    "Next-step buttons gated on required fields",
+    "Pricing-plan CTAs for the user's current plan"
+  ],
+  "when_not_to_use": [
+    "Marketing CTAs — disabled state kills conversion; prefer a clear 'unavailable' label",
+    "Loading states — use a loading spinner variant instead of disabling",
+    "Actions that should remain hoverable for tooltip explanations"
+  ],
+  "accessibility_notes": "Native disabled attribute on <button> prevents focus and click, which is correct. For asChild slots rendered as <a>, the consumer should add aria-disabled instead since <a> has no disabled attribute.",
+  "customization_guide": "Adjust the dim opacity by overriding disabled:opacity-* in the CVA base classes, or remove pointer-events-none if you need hover tooltips on disabled buttons.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "disabled-state",
+    "variant",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "accessibility",
+    "non-interactive"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/loading",
+    "sean0205/button-1/ghost",
+    "sean0205/button-1/primary"
+  ]
+}

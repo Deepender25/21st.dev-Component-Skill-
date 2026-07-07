@@ -1,0 +1,64 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-color-swatch/transparency",
+  "name": "ColorSwatch",
+  "slug": "heroui-color-swatch",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-color-swatch/transparency.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-color-swatch/transparency",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-color-swatch/default/preview.1780278032535.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-color-swatch/default/video.1780278032535.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "A visual preview of a color value with accessibility support.",
+  "what_it_does": "Renders an inline color swatch that visualizes any hex color — including colors with alpha channels — over a checkerboard background so transparency is visible at a glance. This variant is the transparency showcase for the hero_ui ColorSwatch; the underlying component converts 3/4/6/8-digit hex into rgba via `hexToRgba` and exposes `color`, `colorName`, `shape`, `size`, `style`, and `render` props.",
+  "design_language": "Minimalist utility primitive using an injected `<style>` block with BEM-style modifiers (`.color-swatch--{size|shape}`). The transparency pattern is built from a `repeating-conic-gradient` of light greys layered behind the actual color via two stacked `linear-gradient` layers, with a 1px inset shadow for definition.",
+  "aesthetic": "Clean design-system primitive tuned for alpha/transparency previews.",
+  "components_breakdown": [
+    "ColorSwatch — main renderer that accepts color, colorName, shape, size, style, render and aria-label props",
+    "ColorSwatchStyles — injects the global CSS rules for all size/shape/focus variants",
+    "hexToRgba — converts hex strings (3/4/6/8 digit) into rgba() with proper alpha scaling",
+    "colorObject — wraps the color into a render-prop payload with `value` and `toString()`",
+    "getAccessibleName — derives the accessible label from colorName, aria-label, or raw color"
+  ],
+  "key_features": [
+    "Alpha-aware hex parsing (4- and 8-digit hex produce a 0-1 alpha)",
+    "Checkerboard transparency background rendered behind every fill",
+    "Five size presets (xs/sm/md/lg/xl) and two shapes (circle/square)",
+    "Accessible by default with `role=\"img\"`, computed `aria-label`, and focus-visible ring tied to the `--ring` CSS variable",
+    "Render-prop escape hatch and function-style `style` prop that receives `{ color }` render state",
+    "`forcedColorAdjust: none` so alpha chips remain legible in Windows High Contrast mode"
+  ],
+  "interactions": [
+    "Keyboard focus reveals a 2px outline ring offset 2px using the `--ring` token",
+    "No default hover/click behavior; consumers wire interactions via `render` or DOM-event passthrough"
+  ],
+  "when_to_use": [
+    "Color pickers and palette editors that need to show partial transparency",
+    "Design token browsers displaying palette entries with alpha channels",
+    "Layer-style editors (Figma-like fill/stroke pickers) where opacity is adjustable",
+    "Marketing pages rendering brand color chips that include subtle alpha tints"
+  ],
+  "when_not_to_use": [
+    "When the user must edit the color value — use a native `<input type=\"color\">` instead",
+    "Static docs pages where a plain colored block would suffice without the accessibility scaffolding"
+  ],
+  "accessibility_notes": "The swatch uses `role=\"img\"` with a programmatically-derived `aria-label` (colorName + aria-label + raw color fallback), and exposes a focus-visible outline via the `--ring` CSS variable so theme authors can keep it on-brand.",
+  "customization_guide": "Tweak colors entirely through props; to add sizes or shapes, extend the union types and add matching `.color-swatch--{modifier}` rules in `ColorSwatchStyles`. Override the focus ring by setting `--ring` on any ancestor, or replace the inner element completely via the `render` prop while keeping the ARIA wiring intact.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 145,
+  "tags": ["color-swatch", "primitive", "alpha-transparency", "hex-to-rgba", "checkerboard", "accessibility", "design-system", "design-tokens", "heroui", "size-variants"],
+  "similar_components": ["hero_ui/heroui-color-swatch__sizes"]
+}

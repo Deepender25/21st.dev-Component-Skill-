@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/gauge-1/custom-color-range",
+  "name": "gauge-1",
+  "slug": "gauge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/gauge-1/custom-color-range.tsx",
+  "url": "https://21st.dev/@shugar/components/gauge-1/custom-color-range",
+  "preview_url": "https://cdn.21st.dev/shugar/gauge-1/default/preview.1751634980606.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-04T13:16:37.789708",
+  "original_prompt": "A circular visual for conveying a percentage.",
+  "what_it_does": "Source file for the Gauge component shown in the 'custom color range' example — demonstrates passing a custom colors threshold map (e.g. {0:'#hex', 50:'#hex', 80:'#hex'}) so the primary arc color shifts at custom value boundaries instead of the default 0/34/68 red/amber/green. Same underlying SVG gauge as the base Gauge.",
+  "design_language": "Geist-style SVG gauge with custom threshold coloring — the primary arc color is picked by finding the largest threshold key <= the current value, so you can build a 0/50/80 blue/orange/red scale or any other custom range.",
+  "aesthetic": "custom-threshold circular gauge, branded SaaS KPI",
+  "components_breakdown": [
+    "Gauge — main export taking size/value/colors/showValue/arcPriority/indeterminate",
+    "defaultColors — fallback threshold map (overridden in this example)",
+    "rotate/gapPercent maps — per-size geometry helpers"
+  ],
+  "key_features": [
+    "Custom threshold-based color map for the primary arc",
+    "Color picked by largest threshold key <= value",
+    "Four sizes: tiny/small/medium/large",
+    "Optional secondary color for the track arc",
+    "Optional center value label",
+    "Indeterminate mode"
+  ],
+  "interactions": [
+    "Value change → arc length and color update based on threshold map",
+    "Purely presentational"
+  ],
+  "when_to_use": [
+    "Custom health/score gauges with brand-specific thresholds",
+    "SLA/SLO gauges with non-default green/yellow/red boundaries",
+    "Branded dashboards where the default red/amber/green doesn't fit",
+    "Anywhere the value-to-color mapping needs custom breakpoints"
+  ],
+  "when_not_to_use": [
+    "When the default red/amber/green at 0/34/68 is fine",
+    "Linear progress (use Progress instead)",
+    "Where color is the only signal (pair with a numeric label for accessibility)"
+  ],
+  "accessibility_notes": "role='progressbar' with aria-valuemin/max/now on the wrapper; SVG and label are aria-hidden so screen readers get the value via aria-valuenow without color dependence.",
+  "customization_guide": "Pass colors={{ '0':'#hex', '50':'#hex', '80':'#hex' }} with numeric string keys representing thresholds. The component picks the largest key <= value to determine the color.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 157,
+  "tags": ["gauge", "circular-progress", "svg", "indicators", "tailwind", "vercel", "design-system", "ui", "kpi", "custom-color", "threshold", "dashboard"],
+  "similar_components": ["shugar/gauge-1", "shugar/gauge-1/default-color-scale", "shugar/gauge-1/custom-secondary-color"]
+}

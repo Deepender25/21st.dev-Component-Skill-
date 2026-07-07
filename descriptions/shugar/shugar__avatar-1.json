@@ -1,0 +1,69 @@
+{
+  "uid": "shugar/components/shugar/avatar-1",
+  "name": "avatar-1",
+  "slug": "avatar-1",
+  "author": "shugar",
+  "source_path": "components/shugar/avatar-1.tsx",
+  "url": "https://21st.dev/@shugar/components/avatar-1",
+  "preview_url": "https://cdn.21st.dev/shugar/avatar-1/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 31,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display an avatar image, optionally with a Git provider badge.",
+  "what_it_does": "Exports a family of avatar components: a basic Avatar (image or skeleton placeholder), GitHubAvatar / GitLabAvatar / BitbucketAvatar (avatar with a small provider badge in the bottom-left corner), and an AvatarGroup for rendering stacked overlapping avatars with a +N overflow counter. All variants accept a size prop and an optional src image.",
+  "design_language": "Geist/Vercel-style avatars — perfectly circular images with hairline gray-alpha borders, 200ms duration hover transitions. Git provider badges are small circular icons (GitHub mark, GitLab tanuki, Bitbucket gradient) absolutely positioned at -3px/-5px bottom-left. AvatarGroup overlaps avatars with -ml-2 and z-index stacking.",
+  "aesthetic": "developer-tool avatars, GitHub/GitLab/Bitbucket integration UI",
+  "components_breakdown": [
+    "Avatar — basic circular avatar with optional skeleton placeholder",
+    "GitHubAvatar — avatar with a white-badge GitHub mark in the bottom-left",
+    "GitLabAvatar — avatar with a purple-badge GitLab tanuki in the bottom-left",
+    "BitbucketAvatar — avatar with a blue-badge Bitbucket logo in the bottom-left",
+    "AvatarGroup — stacked overlapping avatars with +N overflow counter",
+    "GitHubIcon / GitLabIcon / BitbucketIcon — inline SVG brand marks"
+  ],
+  "key_features": [
+    "Basic avatar with optional skeleton loading placeholder",
+    "Three Git-provider variants: GitHub, GitLab, Bitbucket",
+    "Provider badge in the bottom-left corner with brand color background",
+    "AvatarGroup with overlap stacking (-ml-2) and z-index layering",
+    "AvatarGroup overflow counter (+N) when members exceed the limit",
+    "AvatarGroup special case: when members.length === limit, shows a 'rauchg' placeholder avatar",
+    "Configurable size prop (default 24px)",
+    "Proper alt text on all avatar images"
+  ],
+  "interactions": [
+    "Hover on basic avatar → 200ms border transition",
+    "AvatarGroup displays up to limit-1 avatars when over the limit, plus a +N counter",
+    "Purely presentational otherwise"
+  ],
+  "when_to_use": [
+    "User profile cards with avatars",
+    "Comment threads and activity feeds showing participant avatars",
+    "GitHub/GitLab/Bitbucket integration UIs showing commit authors",
+    "Team member rosters with stacked AvatarGroup"
+  ],
+  "when_not_to_use": [
+    "When you need avatar upload/crop functionality (display-only)",
+    "For non-Git provider badges (only GitHub/GitLab/Bitbucket are supported)",
+    "Where the +N overflow UX isn't desired (limit logic is opinionated)"
+  ],
+  "accessibility_notes": "All avatar images have alt text (e.g. 'Avatar for {username}'). AvatarGroup wrappers have aria-label like '3 more avatars in this group'. The Skeleton placeholder uses a div, not an img, which is fine for loading states.",
+  "customization_guide": "Pass size to scale all avatars. Pass placeholder=true on the basic Avatar to show a skeleton. For Git-provider variants, pass username (for alt text) and src. For AvatarGroup, pass members array and an optional limit (default 3). The +N counter styling can be tweaked via the className on the counter span.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/skeleton-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 239,
+  "tags": ["avatar", "avatar-group", "github", "gitlab", "bitbucket", "tailwind", "vercel", "design-system", "ui", "shadcn", "developer-tools", "stack"],
+  "similar_components": ["shugar/avatar-1/git", "shugar/avatar-1/placeholder", "shugar/status-dot"]
+}

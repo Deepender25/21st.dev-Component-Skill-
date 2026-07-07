@@ -1,0 +1,59 @@
+{
+  "uid": "arihantcodes_1f7b8c4d/components/arihantcodes_1f7b8c4d/loading-button/loading-buttons",
+  "name": "LoadingButton",
+  "slug": "loading-button",
+  "author": "arihantcodes_1f7b8c4d",
+  "source_path": "components/arihantcodes_1f7b8c4d/loading-button/loading-buttons.tsx",
+  "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/loading-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-12-30T16:13:09.972281",
+  "original_prompt": null,
+  "what_it_does": "Identical to the parent loading-button.tsx — exports the same LoadingButton primitive (shadcn Button + loading prop with Loader2 spinner, asChild polymorphism via Radix Slot, cva variants and sizes). The pluralized 'loading-buttons' filename suggests a demo with multiple variants but the content is the same single primitive.",
+  "design_language": "Standard shadcn/ui Button with cva variants and a Loader2 spinner overlay. Focus-visible ring and disabled:opacity-50 follow shadcn conventions.",
+  "aesthetic": "shadcn Button with loading spinner (pluralized filename but same primitive).",
+  "components_breakdown": [
+    "LoadingButton — forwardRef Button with asChild + loading props, prepends Loader2 spinner when loading",
+    "buttonVariants — exported cva function with variant and size props"
+  ],
+  "key_features": [
+    "Loading prop disables button and shows Loader2 animate-spin icon",
+    "asChild polymorphism via Radix Slot",
+    "6 variants: default, destructive, outline, secondary, ghost, link",
+    "4 sizes: default, sm, lg, icon"
+  ],
+  "interactions": [
+    "Set loading=true: button disabled, Loader2 spinner renders before children",
+    "Set loading=false: button enabled, spinner removed",
+    "Hover variants apply bg color shifts",
+    "Focus-visible: 2px ring with ring-offset"
+  ],
+  "when_to_use": [
+    "Async form submission buttons",
+    "Any shadcn Button needing a loading state"
+  ],
+  "when_not_to_use": [
+    "Buttons needing custom loading UI",
+    "Apps not using shadcn tokens"
+  ],
+  "accessibility_notes": "Loading properly sets disabled attribute. Consider adding aria-busy='true' for explicit screen reader state.",
+  "customization_guide": "Pass `loading` prop to toggle spinner. Use `asChild` to render as Link or custom element. Extend buttonVariants cva for new variants.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 100,
+  "tags": ["button", "loading", "spinner", "shadcn", "cva", "radix-slot", "lucide-react", "tailwind", "forward-ref", "mislabeled"],
+  "similar_components": ["arihantcodes_1f7b8c4d/loading-button", "arihantcodes_1f7b8c4d/base-button/loading-button"]
+}

@@ -1,0 +1,73 @@
+{
+  "uid": "ShadcnStudio/components/ShadcnStudio/buttons/button-notifications",
+  "name": "buttons",
+  "slug": "buttons",
+  "author": "ShadcnStudio",
+  "source_path": "components/ShadcnStudio/buttons/button-notifications.tsx",
+  "url": "https://21st.dev/@ShadcnStudio/components/buttons/button-notifications",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 69,
+  "likes": 0,
+  "bookmarks": 7,
+  "created_at": "2025-10-14T07:01:23.399677",
+  "original_prompt": "Here is Buttons Components",
+  "what_it_does": "Renders the shadcn Button primitive with default label 'Button' and no props. The filename 'button-notifications' implies a notifications button, but the implementation is an unstyled placeholder that simply mounts the base Button from @/components/ui/button.",
+  "design_language": "Vanilla shadcn/ui \u2014 the Button primitive ships with default Tailwind variants (rounded-md, h-10 px-4 py-2, bg-primary text-primary-foreground) and inherits the design tokens of whatever theme wraps it. No custom styling, animation, or visual differentiation is added by this file.",
+  "aesthetic": "Minimal shadcn placeholder \u2014 a single neutral primary button suitable for design-system scaffolding.",
+  "components_breakdown": [
+    "ButtonDemo: default export that returns the unadorned shadcn Button with text 'Button'"
+  ],
+  "key_features": [
+    "Single shadcn Button primitive, no props passed",
+    "No state, no handlers, no icons",
+    "Inherits all variants/sizes from @/components/ui/button",
+    "Zero external runtime deps beyond shadcn UI"
+  ],
+  "interactions": [
+    "Native button click/focus behavior from the underlying shadcn Button"
+  ],
+  "when_to_use": [
+    "As a quick sanity-check that the shadcn Button primitive is wired up",
+    "As a starting template to fork into a specific button variant",
+    "In docs or playgrounds that need a minimal Button render"
+  ],
+  "when_not_to_use": [
+    "Anywhere you actually need the action implied by the filename (approve, delete, copy, etc.) \u2014 the code does not implement it",
+    "Production UI where a real, working button is expected"
+  ],
+  "accessibility_notes": "Relies entirely on the underlying shadcn Button, which renders a native <button> element with focus rings and keyboard activation. No additional ARIA attributes, labels, or roles are added in this file.",
+  "customization_guide": "Replace the children text and pass standard shadcn Button props (variant, size, asChild, onClick). To match the filename's intent, add an icon (lucide-react), wire an onClick handler, and pick a destructive/outline/ghost variant as appropriate.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": [
+    "button",
+    "shadcn",
+    "ui-primitive",
+    "placeholder",
+    "notification-action",
+    "minimalist",
+    "react",
+    "design-system",
+    "scaffold",
+    "stub"
+  ],
+  "similar_components": [
+    "ShadcnStudio/buttons",
+    "ShadcnStudio/button-group"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "micka_design/components/micka_design/select/borderless",
+  "name": "Select",
+  "slug": "select",
+  "author": "micka_design",
+  "source_path": "components/micka_design/select/borderless.tsx",
+  "url": "https://21st.dev/@micka_design/components/select",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "A compound select dropdown variant showcasing the borderless trigger variant — the combobox button has no visible border, with hover revealing a muted background. The dropdown is rendered via portal with proximity-based hover tracking, animated checkmark on selected items, and full keyboard navigation. Supports controlled/uncontrolled value, leading icons, and error states.",
+  "design_language": "Soft-functional pill-based UI with rounded-[20px] containers, neutral tints, and a 6B97FF focus ring. The borderless variant uses transparent borders and reveals a muted background on hover. Spring physics drive the dropdown entry, hover pill position, and checkmark draw.",
+  "aesthetic": "Refined SaaS form control with a borderless, minimal trigger.",
+  "components_breakdown": [
+    "Select — root context provider with controlled/uncontrolled value, open state, and labelMap",
+    "SelectTrigger — combobox button (variant=\"borderless\" shown) with leading icon, placeholder, and error slot",
+    "SelectContent — portal-rendered listbox with proximity hover, animated checked/active/focus pills",
+    "SelectItem — option row with optional icon, animated checkmark on selected",
+    "SelectGroup / SelectLabel / SelectSeparator — grouping primitives",
+    "triggerVariants — cva definition with bordered (default) and borderless variants"
+  ],
+  "key_features": [
+    "Borderless trigger variant with transparent border and hover-reveal background",
+    "Controlled and uncontrolled value",
+    "Portal-rendered dropdown positioned relative to trigger rect",
+    "Proximity-based hover pill animates between options",
+    "Animated checked background and checkmark path-length draw",
+    "Full keyboard navigation: arrows, Home, End, Enter, Space, Escape",
+    "Outside-click and Escape close handlers"
+  ],
+  "interactions": [
+    "Click trigger opens dropdown",
+    "Hover over borderless trigger reveals muted background",
+    "Mouse move over dropdown animates hover pill to nearest option",
+    "Click option selects and closes dropdown, focus returns to trigger",
+    "Keyboard arrow keys navigate options with roving tabindex",
+    "Escape closes dropdown and returns focus to trigger"
+  ],
+  "when_to_use": [
+    "Inline filters where a bordered trigger would feel heavy",
+    "Toolbar-style controls needing a minimal look",
+    "Top-of-table column filters with subtle affordance",
+    "Apps wanting a non-native dropdown with custom motion"
+  ],
+  "when_not_to_use": [
+    "Forms requiring native select semantics and browser autofill",
+    "Dense forms where bordered triggers aid scannability",
+    "Apps without Framer Motion or Radix UI available"
+  ],
+  "accessibility_notes": "Uses ARIA combobox/listbox/option roles, aria-expanded, aria-haspopup, aria-selected, aria-invalid. Full keyboard navigation with roving tabindex, Home/End, and Escape is implemented. Focus is returned to trigger on close.",
+  "customization_guide": "Pass variant=\"borderless\" to SelectTrigger to use this variant. Adjust the `springs` and `shape` constants to change motion and corner radius. Add new trigger variants in the cva definition. The hover pill and checked pill colors use neutral tints — override via className.",
+  "dependencies": {
+    "runtime": ["framer-motion", "lucide-react", "clsx", "tailwind-merge", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 439,
+  "tags": [
+    "select",
+    "dropdown",
+    "combobox",
+    "borderless",
+    "proximity-hover",
+    "spring-animation",
+    "portal",
+    "compound-component",
+    "minimalist",
+    "saas",
+    "form-control",
+    "keyboard-nav"
+  ],
+  "similar_components": []
+}

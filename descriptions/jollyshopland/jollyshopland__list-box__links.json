@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/links",
+  "name": "list-box",
+  "slug": "list-box/links",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/links.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/links",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The links variant demonstrates using ListBoxItem with a router Link child (instead of selection) — each item hosts a Link that navigates on click, with hover/focus accent still applying. The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style listbox used as a link list — each ListBoxItem hosts a Link child rather than a selectable label, preserving the rounded-sm hover/focus accent backgrounds.",
+  "aesthetic": "Link list panel / navigation menu.",
+  "components_breakdown": [
+    "ListBox: aria listbox (selectionMode=\"none\" typically passed)",
+    "ListBoxItem: aria item hosting a Link child",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "ListBoxItem can host router Link or anchor children for navigation",
+    "Hover/focus accent backgrounds still apply to link items",
+    "Built on react-aria-components for full link-list semantics",
+    "Compatible with sections and headers for grouped link lists"
+  ],
+  "interactions": [
+    "Click link navigates via the inner Link (router or anchor)",
+    "Hover highlights the item with accent background",
+    "Keyboard focus moves through link items"
+  ],
+  "when_to_use": [
+    "Navigation menus with link items",
+    "Search-result lists where each item links to a detail page",
+    "Anywhere a list of links is preferred over a static list"
+  ],
+  "when_not_to_use": [
+    "Selectable lists (use selectionMode single or multiple)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ListBox; consumers should ensure each Link child has a meaningful accessible name.",
+  "customization_guide": "Nest a Link or anchor inside each ListBoxItem. Omit selectionMode or set to none for pure navigation lists.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "links",
+    "navigation",
+    "menu",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "router",
+    "sidebar"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "jollyshopland/menu-1"
+  ]
+}

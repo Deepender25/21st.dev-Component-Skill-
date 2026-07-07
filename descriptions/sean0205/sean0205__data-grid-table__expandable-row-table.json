@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/expandable-row-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/expandable-row-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/expandable-row-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on expandable rows. Each row renders an expand chevron (CirclePlus) that toggles a DataGridTableBodyRowExpandded panel beneath the row, rendering custom content via the column meta's expandedContent callback. TanStack's getExpandedRowModel handles the expand state, allowing one or many rows to be expanded simultaneously.",
+  "design_language": "Enterprise SaaS data grid with master-detail row expansion — expand chevron in the first cell, expanded panel rendered as a full-width row beneath the parent with subtle background tint.",
+  "aesthetic": "Linear/Notion-style admin grid — expandable master-detail rows.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBodyRow: row with expand-chevron toggle",
+    "DataGridTableBodyRowExpandded: expanded content renderer using column meta expandedContent callback",
+    "DataGridTableBody / Row / Cell: chrome slots",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Expandable rows via TanStack getExpandedRowModel",
+    "Per-row expand chevron (CirclePlus icon)",
+    "Custom expandedContent callback per column meta",
+    "Expanded panel renders as full-width row beneath the parent",
+    "All TanStack features remain available"
+  ],
+  "interactions": [
+    "Click expand chevron to toggle the row's expanded panel",
+    "Expanded panel reveals the custom expandedContent for the row",
+    "Sort/filter/pagination still apply to parent rows"
+  ],
+  "when_to_use": [
+    "Master-detail tables where each row has nested data (line items, subtasks, related records)",
+    "Order/invoice tables where users occasionally need to see line items without navigating away",
+    "Audit log tables with detailed payload previews per entry",
+    "Issue tracker tables with comments/metadata expanded inline"
+  ],
+  "when_not_to_use": [
+    "Tables where every row needs full detail visible (use Card list instead)",
+    "Mobile tables (expanded panels eat vertical space)"
+  ],
+  "accessibility_notes": "The expand chevron should be a real button with aria-expanded reflecting state. TanStack's expandedRowModel keeps the expanded content in the table semantics, so screen readers encounter it as a row. Verify that the expanded content itself is keyboard-navigable.",
+  "customization_guide": "Set column.meta.expandedContent to a (row) => ReactNode callback to define what renders when expanded. Toggle single vs. multiple expanded rows via TanStack's expandRowsMode option. Override the chevron icon by importing a different lucide-react icon into DataGridTableBodyRow.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "expandable-rows", "master-detail", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table/row-selection-table", "sean0205/data-grid-table", "sean0205/data-grid-table/draggable-rows-table"]
+}

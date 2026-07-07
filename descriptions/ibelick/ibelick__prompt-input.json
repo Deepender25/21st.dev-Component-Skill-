@@ -1,0 +1,67 @@
+{
+  "uid": "ibelick/components/ibelick/prompt-input",
+  "name": "PromptInput",
+  "slug": "prompt-input",
+  "author": "ibelick",
+  "source_path": "components/ibelick/prompt-input.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/prompt-input",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Compound chat-prompt input component with context-driven state, an auto-sizing textarea, a tooltip-wrapped action button slot, and an actions row. Enter submits (Shift+Enter inserts newline), the textarea grows up to a maxHeight before scrolling, and disabled state propagates from the PromptInput to its actions. Built on shadcn's Textarea and Tooltip primitives.",
+  "design_language": "shadcn-style compound component using CSS variable tokens (bg-background, border-input, text-primary, text-card-foreground) — rounded-3xl border with shadow-xs container, transparent borderless textarea inside. The Tooltip integration makes action buttons feel like a native chat composer (e.g. attach, send, model picker).",
+  "aesthetic": "Modern chat composer, shadcn design system.",
+  "components_breakdown": [
+    "PromptInput: container/provider that wraps everything in TooltipProvider",
+    "PromptInputTextarea: auto-sizing textarea (grows to maxHeight) with Enter-to-submit",
+    "PromptInputActions: flex row container for action buttons",
+    "PromptInputAction: tooltip-wrapped trigger for an action",
+    "usePromptInput: context hook exposing value, setValue, isLoading, maxHeight, onSubmit, disabled"
+  ],
+  "key_features": [
+    "Controlled or uncontrolled value via value + onValueChange",
+    "Auto-sizing textarea capped at maxHeight (default 240px)",
+    "Enter submits, Shift+Enter inserts newline",
+    "Disabled state propagates to all action triggers",
+    "Tooltip-wrapped actions via shadcn Tooltip primitive",
+    "isLoading flag exposed via context for spinner states"
+  ],
+  "interactions": [
+    "Type to update value (controlled or uncontrolled)",
+    "Enter to submit (calls onSubmit)",
+    "Shift+Enter to insert a newline",
+    "Click tooltip-wrapped action buttons"
+  ],
+  "when_to_use": [
+    "Chat composer UIs (ChatGPT/Claude-style)",
+    "AI prompt input forms",
+    "Comment or message composers with action toolbars",
+    "Search-with-actions inputs"
+  ],
+  "when_not_to_use": [
+    "Simple single-line inputs — overkill",
+    "Forms without an action toolbar — use a plain Textarea",
+    "Apps not already using shadcn/ui (would pull in the primitives)"
+  ],
+  "accessibility_notes": "Built on shadcn Textarea and Tooltip which provide proper ARIA semantics; action buttons inherit disabled state. Enter-to-submit is conventional but should be communicated to users.",
+  "customization_guide": "Compose PromptInput > PromptInputTextarea + PromptInputActions > PromptInputAction children. Pass className on any subcomponent to override styling. Replace the shadcn Tooltip/Textarea imports with your own if you need a different design system.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 191,
+  "tags": ["prompt-input", "chat", "composer", "textarea", "shadcn", "compound-component", "tailwind", "form", "ai", "tooltip"],
+  "similar_components": ["shadcn/prompt-input", "ibelick/prompt-suggestion", "ibelick/promt-input-with-actions"]
+}

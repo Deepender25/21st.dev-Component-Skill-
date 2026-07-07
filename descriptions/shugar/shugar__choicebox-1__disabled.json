@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/choicebox-1/disabled",
+  "name": "choicebox-1",
+  "slug": "choicebox-1",
+  "author": "shugar",
+  "source_path": "components/shugar/choicebox-1/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/choicebox-1/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/choicebox-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 78,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A choicebox component for selecting one or more options from a list of titled, described cards.",
+  "what_it_does": "Same Choicebox component as the default, demonstrated with the `disabled` prop on the parent ChoiceboxGroup (propagated to all children) or on individual Items. Disabled Items mute text to gray-500, add cursor-not-allowed, and short-circuit the onClick handler so selection is blocked. The underlying hidden input also receives the native disabled attribute.",
+  "design_language": "Vercel/Geist choice card in disabled state — title and description text desaturate to gray-500, cursor swaps to not-allowed, and the selection indicator stays in its unselected state. The card border remains gray-400.",
+  "aesthetic": "SaaS choice card with disabled item, Vercel Geist style.",
+  "components_breakdown": [
+    "ChoiceboxGroup — exported parent component, disabled variant demo",
+    "ChoiceboxGroup.Item — child item with disabled prop"
+  ],
+  "key_features": [
+    "Disabled Item: text mutes to gray-500, cursor-not-allowed, click blocked",
+    "Native disabled attribute set on the hidden input",
+    "Parent-level `disabled` prop propagates to all Items via cloneElement",
+    "Other Items in the same group remain interactive"
+  ],
+  "interactions": [
+    "Click on a disabled Item does nothing",
+    "Hover on a disabled Item does not change styling",
+    "Other Items behave normally"
+  ],
+  "when_to_use": [
+    "Plan selectors where one tier is gated behind permissions",
+    "Onboarding flows where some options are unavailable",
+    "Feature-flagged choices that should appear but not be selectable"
+  ],
+  "when_not_to_use": [
+    "When the disabled option should be hidden entirely — filter it out instead",
+    "Apps that need a tooltip explaining why the option is disabled"
+  ],
+  "accessibility_notes": "Native disabled attribute on the hidden input correctly excludes the item from the focus order and announces it as disabled. No aria-disabled fallback for custom logic.",
+  "customization_guide": "Pass `disabled` on individual ChoiceboxGroup.Item elements, or on the parent ChoiceboxGroup to disable all children. The disabled text color (gray-500) is hard-coded; tweak in the clsx expression.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 170,
+  "tags": [
+    "choicebox",
+    "radio-card",
+    "disabled-state",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/choicebox-1",
+    "shugar/switch/disabled",
+    "shugar/button-1/disabled"
+  ]
+}

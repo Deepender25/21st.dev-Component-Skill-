@@ -1,0 +1,78 @@
+{
+  "uid": "shadcn/components/shadcn/spinner/spinner-size",
+  "name": "spinner",
+  "slug": "spinner",
+  "author": "shadcn",
+  "source_path": "components/shadcn/spinner/spinner-size.tsx",
+  "url": "https://21st.dev/@shadcn/components/spinner/spinner-size",
+  "preview_url": "https://cdn.21st.dev/larsen66/spinner/default/preview.1760079695249.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 55,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-10T07:02:04.690527",
+  "original_prompt": "Here is Spinner component",
+  "what_it_does": "Variant of the shadcn Spinner that demonstrates different sizes. The shipped source is identical to the base spinner module — it renders lucide-react's Loader2Icon at size-4 with animate-spin, role=status, and aria-label=Loading. The spinner-size variant is composed by passing various size utility classes (size-3, size-4, size-6, size-8) via className to demonstrate how the spinner scales.",
+  "design_language": "shadcn/ui minimal — the Spinner scales cleanly from size-3 (12px, compact button-icon) to size-8 (32px, empty-state hero) because it uses lucide's [class*='size-'] svg-aware sizing. Continuous rotation via animate-spin works at any size.",
+  "aesthetic": "Minimal SaaS loading indicator at multiple sizes, monochrome.",
+  "components_breakdown": [
+    "Spinner — Loader2Icon with animate-spin, role=status, aria-label=Loading; size overridable via className"
+  ],
+  "key_features": [
+    "Built on lucide-react Loader2Icon",
+    "Default size-4 (16px) — override with size-3, size-6, size-8, etc.",
+    "animate-spin Tailwind utility for continuous rotation",
+    "role=status and aria-label=Loading for screen readers",
+    "Scales cleanly via Tailwind size-* utilities (lucide handles svg-aware sizing)",
+    "Color follows currentColor"
+  ],
+  "interactions": [
+    "Continuous CSS rotation (animate-spin)",
+    "No direct user interaction"
+  ],
+  "when_to_use": [
+    "Compact button-icon spinners (size-3)",
+    "Standard inline spinners (size-4 default)",
+    "Empty-state hero spinners (size-6 to size-8)",
+    "Documentation showing size options side by side"
+  ],
+  "when_not_to_use": [
+    "Cases where the size is already fixed (use base Spinner with a single size)",
+    "Spinners inside containers that constrain size (let the container's size cascade)",
+    "Print layouts where rotation doesn't make sense"
+  ],
+  "accessibility_notes": "Spinner sets role=status and aria-label=Loading so screen readers announce the loading state. Larger sizes (size-8+) may be more accessible for users with low vision, but ensure they don't overwhelm the surrounding layout.",
+  "customization_guide": "Size is set via the size-* Tailwind class — size-3 (12px), size-4 (16px default), size-5 (20px), size-6 (24px), size-8 (32px). For non-square sizes use h-4 w-4 syntax. Color follows currentColor — set text-primary or any text-* class to recolor.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": [
+    "spinner",
+    "size",
+    "loader",
+    "loading",
+    "lucide",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "responsive",
+    "variants"
+  ],
+  "similar_components": [
+    "shadcn/spinner",
+    "shadcn/spinner/spinner-customization",
+    "shadcn/spinner/color-spinner"
+  ]
+}

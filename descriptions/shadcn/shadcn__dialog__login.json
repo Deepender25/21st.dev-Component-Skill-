@@ -1,0 +1,63 @@
+{
+  "uid": "shadcn/components/shadcn/dialog/login",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "shadcn",
+  "source_path": "components/shadcn/dialog/login.tsx",
+  "url": "https://21st.dev/@shadcn/components/dialog/login",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the login file name, the source is the full base shadcn Dialog primitive: a 10-piece Radix DialogPrimitive wrapper with fade+zoom animations, built-in X close button, and Header/Footer/Title/Description layout slots. No login-specific form fields are pre-wired.",
+  "design_language": "Flat shadcn modal — black/80 overlay, centered max-w-lg content with border + shadow-lg, gap-4 grid, sm:rounded-lg. Zoom+fade on content, fade on overlay.",
+  "aesthetic": "SaaS app modal, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Dialog — Radix Root re-export",
+    "DialogTrigger / DialogClose / DialogPortal — Radix re-exports",
+    "DialogOverlay — bg-black/80 fade overlay",
+    "DialogContent — centered surface with X close",
+    "DialogHeader / DialogFooter — layout slots",
+    "DialogTitle / DialogDescription — accessible Radix primitives"
+  ],
+  "key_features": [
+    "Built on Radix DialogPrimitive for accessibility",
+    "Auto-included X close button with sr-only label",
+    "Responsive footer layout",
+    "Zoom + fade animations",
+    "Portal-rendered"
+  ],
+  "interactions": [
+    "Click trigger opens, X/overlay/Esc closes",
+    "Focus trap inside the dialog",
+    "Tab cycles through focusable elements"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Dialog (no login form is bundled)",
+    "As the starting point for composing a login dialog",
+    "Confirmation and form dialogs"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built login form with email/password fields — this file does not provide it"
+  ],
+  "accessibility_notes": "Radix DialogPrimitive provides role=\"dialog\", aria-modal, focus trap, and Esc-to-close. Add DialogTitle (e.g. \"Log in\") and DialogDescription for screen reader announcement.",
+  "customization_guide": "Compose a login dialog by placing shadcn Input + Label inside DialogContent for email/password, with DialogFooter containing a submit Button. Override max-width to max-w-sm for a tighter login modal.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["dialog", "shadcn", "primitive", "radix", "modal", "tailwind", "ui-primitive", "minimalist", "auth", "overlay"],
+  "similar_components": ["shadcn/components/shadcn/dialog", "shadcn/components/shadcn/dialog/basic", "shadcn/components/shadcn/sheet/login"]
+}

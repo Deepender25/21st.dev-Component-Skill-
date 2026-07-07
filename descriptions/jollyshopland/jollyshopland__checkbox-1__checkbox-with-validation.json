@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/checkbox-1/checkbox-with-validation",
+  "name": "checkbox-1",
+  "slug": "checkbox-1/checkbox-with-validation",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/checkbox-1/checkbox-with-validation.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/checkbox-1/checkbox-with-validation",
+  "preview_url": "https://cdn.21st.dev/larsen66/checkbox-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Checkbox component",
+  "what_it_does": "Variant registry entry for the jollyshopland checkbox primitive library. The checkbox-with-validation variant highlights the JollyCheckboxGroup errorMessage prop (a string or a function receiving a ValidationResult) and the destructive border/fill styling on invalid checkboxes (group-data-[invalid]/checkbox:border-destructive). The file is byte-identical to checkbox-1.tsx and ships the same Checkbox, CheckboxGroup, JollyCheckboxGroup exports.",
+  "design_language": "shadcn-style checkbox with validation feedback — invalid checkboxes show a destructive border and selected-destructive fill; the composed group renders a destructive-toned FieldError below.",
+  "aesthetic": "Enterprise SaaS form checkbox with validation error.",
+  "components_breakdown": [
+    "CheckboxGroup: re-export of AriaCheckboxGroup (validation via react-aria)",
+    "Checkbox: aria checkbox with group-data-[invalid] destructive border styling",
+    "JollyCheckboxGroup: composed with errorMessage prop for FieldError"
+  ],
+  "key_features": [
+    "errorMessage accepts a string or a ValidationResult-aware function",
+    "Invalid state shows destructive border and selected-destructive fill",
+    "FieldError wired to react-aria's invalid state via aria-invalid",
+    "Composed JollyCheckboxGroup bundles all validation plumbing"
+  ],
+  "interactions": [
+    "Invalid checkbox shows destructive border and (when selected) destructive fill",
+    "Error text renders below the group when validation fails",
+    "Validation can be sync or async via react-aria's validate prop"
+  ],
+  "when_to_use": [
+    "Required-checkbox forms with explicit error messaging (e.g., 'You must accept the terms')",
+    "Forms requiring server-side or client-side checkbox validation",
+    "Anywhere conditional error text needs to render below a checkbox group"
+  ],
+  "when_not_to_use": [
+    "Checkboxes that never fail validation",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "FieldError wires aria-invalid and aria-describedby automatically; the error message is announced when validation fails.",
+  "customization_guide": "Pass errorMessage as a string or a function returning one. Pair with react-aria's validate prop on CheckboxGroup for custom validation logic. Style error color via the FieldError className.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": [
+    "checkbox",
+    "validation",
+    "error-message",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "input"
+  ],
+  "similar_components": [
+    "jollyshopland/checkbox-1",
+    "shadcn/checkbox"
+  ]
+}

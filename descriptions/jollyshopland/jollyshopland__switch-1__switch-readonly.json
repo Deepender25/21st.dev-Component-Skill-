@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/switch-1/switch-readonly",
+  "name": "switch-1",
+  "slug": "switch-1/switch-readonly",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/switch-1/switch-readonly.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/switch-1/switch-readonly",
+  "preview_url": "https://cdn.21st.dev/larsen66/switch-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Switch component",
+  "what_it_does": "Variant registry entry for the jollyshopland switch primitive library. The readonly variant showcases the Switch's group-data-[readonly] styling: cursor-default on the track to indicate the value is shown but not editable. The file is byte-identical to switch-1.tsx and ships the same Switch export with its h-6 w-11 pill track and size-5 sliding thumb.",
+  "design_language": "shadcn-style toggle switch with a cursor-default readonly affordance on the track; selected state still renders primary fill but the switch signals non-editability.",
+  "aesthetic": "Enterprise SaaS form toggle, readonly state.",
+  "components_breakdown": [
+    "Switch: aria switch wrapper with readonly styling baked in",
+    "Track div: h-6 w-11 pill with group-data-[readonly]:cursor-default",
+    "Thumb div: size-5 rounded-full shadowed circle"
+  ],
+  "key_features": [
+    "Readonly state via group-data-[readonly] Tailwind variant",
+    "Built on react-aria-components Switch for proper readonly semantics",
+    "Visual selected state still rendered (primary fill, translated thumb)",
+    "Same pill track + sliding thumb as the base component"
+  ],
+  "interactions": [
+    "Readonly switch shows default cursor instead of pointer",
+    "Interaction is gated by react-aria's isReadOnly prop",
+    "Selected visual still reflects the current value"
+  ],
+  "when_to_use": [
+    "Audit/history views that display a stored toggle value",
+    "Settings pages where some toggles are admin-locked",
+    "Forms that show context but block edits"
+  ],
+  "when_not_to_use": [
+    "Editable toggles — use the base switch-1 component",
+    "Hidden controls (use conditional rendering instead)"
+  ],
+  "accessibility_notes": "Readonly switches inherit react-aria's isReadOnly semantics; the value is announced but the control is not focus-editable.",
+  "customization_guide": "Pass isReadOnly to Switch to activate the readonly styling. Adjust the cursor via the group-data-[readonly] utility.",
+  "dependencies": {
+    "runtime": ["react-aria-components"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 53,
+  "tags": [
+    "switch",
+    "toggle",
+    "readonly",
+    "form",
+    "react-aria",
+    "accessible",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas",
+    "input"
+  ],
+  "similar_components": [
+    "jollyshopland/switch-1",
+    "shadcn/switch"
+  ]
+}

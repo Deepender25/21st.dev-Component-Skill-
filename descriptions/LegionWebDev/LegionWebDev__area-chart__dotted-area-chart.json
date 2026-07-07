@@ -1,0 +1,71 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/area-chart/dotted-area-chart",
+  "name": "area-chart",
+  "slug": "area-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/area-chart/dotted-area-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/area-chart/dotted-area-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual `<AreaChart>` whose `<Area>` uses a dotted stroke (via `strokeDasharray`) or a dot pattern fill on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; the dotted stroke is supplied by the consumer via `strokeDasharray` on the area line. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — dotted-stroke area chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors)",
+    "Designed to be composed with an `<Area>` whose `strokeDasharray=\"3 3\"` produces a dotted line"
+  ],
+  "interactions": [
+    "Hover the chart to trigger the shadcn-styled tooltip"
+  ],
+  "when_to_use": [
+    "Time-series where the line should feel lighter / less assertive",
+    "Editorial charts where dotted strokes fit the publication style",
+    "Background context series (vs. a solid primary series)"
+  ],
+  "when_not_to_use": [
+    "Charts where a solid line is needed for clarity",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Dotted strokes can be harder to perceive for users with low vision; pair with a data table.",
+  "customization_guide": "Pass a `config` prop for series labels and colors. Compose with a Recharts `<AreaChart>` and an `<Area>` whose `strokeDasharray=\"3 3\"` (or other dash pattern) produces the dotted effect. Tune the dasharray values for dot vs. dash spacing.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "area-chart",
+    "dotted",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "time-series",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/area-chart", "LegionWebDev/area-chart/hatched-area-chart"]
+}

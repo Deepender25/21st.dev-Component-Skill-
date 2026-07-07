@@ -1,0 +1,66 @@
+{
+  "uid": "shugar/components/shugar/scroller-1/vertical-with-buttons",
+  "name": "scroller-1",
+  "slug": "scroller-1",
+  "author": "shugar",
+  "source_path": "components/shugar/scroller-1/vertical-with-buttons.tsx",
+  "url": "https://21st.dev/@shugar/components/scroller-1/vertical-with-buttons",
+  "preview_url": "https://cdn.21st.dev/shugar/scroller-1/default/preview.1752153815553.png",
+  "video_url": "https://cdn.21st.dev/shugar/scroller-1/default/video.1752153815553.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 30,
+  "likes": 0,
+  "bookmarks": 15,
+  "created_at": "2025-07-10T13:23:49.139396",
+  "original_prompt": "Display an overflowing list of items.",
+  "what_it_does": "Source file for the Scroller component shown in the 'vertical-with-buttons' example — overflow set to 'y' with withButtons enabled, rendering up/down arrow buttons above the vertical list. Clicking a button snaps to the next/previous item, or to the nearest visible item if the user just wheel-scrolled.",
+  "design_language": "Geist flat vertical scroller — up/down arrow buttons in a secondary ghost style centered above the list, hidden native scrollbar, white-to-transparent gradient overlays at top and bottom edges that fade in when more content exists in that direction.",
+  "aesthetic": "vertical list scroller with arrow controls, SaaS activity feed",
+  "components_breakdown": [
+    "Scroller — main export taking children/overflow/height/width/withButtons",
+    "ArrowUp/ArrowDown — inline 16×16 SVG arrow icons for prev/next buttons",
+    "handleButtonClick — computes target index based on currentIndex or nearest visible item",
+    "scrollToIndex — uses scrollIntoView with smooth behavior"
+  ],
+  "key_features": [
+    "Vertical-only scroll mode (overflow='y')",
+    "Up/down arrow buttons with aria-labels",
+    "Smart snap to next item or nearest visible item after wheel scroll",
+    "Top/bottom edge fade overlays",
+    "Hidden native scrollbar",
+    "Smooth scroll behavior"
+  ],
+  "interactions": [
+    "Click up arrow → snaps to previous item (or nearest visible item above after wheel)",
+    "Click down arrow → snaps to next item (or nearest visible item below after wheel)",
+    "Wheel inside container → tracks lastScrollByWheel, affects next button click",
+    "Edge overlays fade in/out (300ms) based on scroll position"
+  ],
+  "when_to_use": [
+    "Activity feeds with limited height",
+    "Comment threads with prev/next navigation",
+    "Step-through wizard panels in a vertical layout",
+    "Anywhere users prefer explicit arrow navigation over free vertical scroll"
+  ],
+  "when_not_to_use": [
+    "Horizontal carousels (use horizontal-with-buttons variant)",
+    "Long lists where free scroll is more natural",
+    "Touch-first scrollers (no swipe gesture support)"
+  ],
+  "accessibility_notes": "Arrow buttons have aria-labels ('scroll top', 'scroll bottom'). The scroll container remains keyboard-scrollable; no per-item focus management.",
+  "customization_guide": "Pass overflow='y' and withButtons to enable the vertical-with-buttons layout. The button row sits above the scroller — adjust the JSX layout to reposition. Edge overlay colors are hardcoded; edit the gradient classes for theming.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/button-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 251,
+  "tags": ["scroller", "vertical-scroll", "arrow-buttons", "snap", "edge-overlay", "tailwind", "vercel", "design-system", "ui", "overflow", "vertical", "list"],
+  "similar_components": ["shugar/scroller-1", "shugar/scroller-1/horizontal-with-buttons", "shugar/scroller-1/free"]
+}

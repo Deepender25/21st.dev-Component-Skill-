@@ -1,0 +1,57 @@
+{
+  "uid": "danielpetho/components/danielpetho/gooey-filter",
+  "name": "GooeyFilter",
+  "slug": "gooey-filter",
+  "author": "danielpetho",
+  "source_path": "components/danielpetho/gooey-filter.tsx",
+  "url": "https://21st.dev/@danielpetho/components/gooey-filter",
+  "preview_url": "https://cdn.21st.dev/user_danielpetho/gooey-filter/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": null,
+  "what_it_does": "A tiny SVG filter definition that produces the classic 'gooey' metaball effect: an feGaussianBlur smooths the source, an feColorMatrix sharpens the alpha channel so adjacent blurred shapes merge into a single organic blob, and an feComposite composites the result back on top. The SVG itself is hidden — consumers reference the filter by its id.",
+  "design_language": "Pure SVG filter primitive — no visual chrome, just a <defs> block. The strength prop controls the Gaussian blur radius (default 10), and the color matrix uses the canonical 19 -9 alpha-contrast values that give the effect its characteristic sticky-edge look.",
+  "aesthetic": "Metaball/gooey filter for sticky, organic shape transitions between adjacent elements.",
+  "components_breakdown": [
+    "GooeyFilter — hidden SVG that defines a #goo-filter filter for use by other elements"
+  ],
+  "key_features": [
+    "Configurable filter id (default 'goo-filter')",
+    "Adjustable blur strength (default 10)",
+    "Standard feGaussianBlur + feColorMatrix pipeline for the metaball look",
+    "Zero render footprint — the SVG is hidden via Tailwind 'hidden absolute' classes"
+  ],
+  "interactions": [
+    "No interaction — applies the filter when referenced via CSS filter: url(#id) on sibling elements"
+  ],
+  "when_to_use": [
+    "Liquid toggle switches (deepaksslibra/liquid-toggle is a perfect example)",
+    "Menu items that should morph together when hovered",
+    "Background blobs that should merge and split organically"
+  ],
+  "when_not_to_use": [
+    "Anywhere the filter would degrade text legibility (it blurs content)",
+    "Performance-critical pages with many simultaneously filtered elements",
+    "Older browsers without SVG filter support"
+  ],
+  "accessibility_notes": "The SVG is hidden from the layout (Tailwind 'hidden absolute') so it presents nothing to assistive tech; the gooey effect is purely decorative and shouldn't be applied to text content users need to read.",
+  "customization_guide": "Render <GooeyFilter id='goo-filter' strength={10} /> once near the root, then apply filter: url(#goo-filter) via CSS to any element you want to participate in the metaball effect. Higher strength increases the blur (and the gooey look).",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 31,
+  "tags": ["svg-filter", "gooey", "metaball", "liquid", "filter-effect", "decorative", "visual-effect", "tailwind", "react-component"],
+  "similar_components": ["deepaksslibra/liquid-toggle", "danielpetho/gooey-filter/menu", "danielpetho/gooey-filter/background", "danielpetho/gooey-filter/tabs"]
+}

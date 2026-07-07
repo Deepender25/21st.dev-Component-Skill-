@@ -1,0 +1,63 @@
+{
+  "uid": "ibelick/components/ibelick/carousel/with-custom-sizes-and-spacing",
+  "name": "Carousel",
+  "slug": "carousel",
+  "author": "ibelick",
+  "source_path": "components/ibelick/carousel/with-custom-sizes-and-spacing.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/carousel/with-custom-sizes-and-spacing",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the Carousel compound component, identical source to the base. Intended to demo rendering multiple items per slide with custom widths and gap spacing, leveraging the IntersectionObserver that auto-detects how many items are visible at once and translates by the correct percentage.",
+  "design_language": "Same headless shadcn-style compound component. Items get custom widths via className on CarouselItem (e.g. basis-1/3) and spacing via gap on CarouselContent.",
+  "aesthetic": "Minimal editorial carousel, multi-item demo.",
+  "components_breakdown": [
+    "Carousel: container/provider",
+    "CarouselContent: draggable motion.div with IntersectionObserver for visible-count",
+    "CarouselItem: per-slide wrapper (width customizable via className)",
+    "CarouselNavigation: prev/next pills",
+    "CarouselIndicator: dot indicators",
+    "useCarousel: context hook"
+  ],
+  "key_features": [
+    "Multiple items visible per slide",
+    "IntersectionObserver auto-detects visible count for correct translate",
+    "Custom item widths and gap spacing via className",
+    "Drag-to-navigate, controlled or uncontrolled index"
+  ],
+  "interactions": [
+    "Drag horizontally to navigate",
+    "Click prev/next buttons",
+    "Click dot indicators"
+  ],
+  "when_to_use": [
+    "Multi-item product grids that scroll horizontally",
+    "Logo or feature carousels showing 3-4 items per view",
+    "Image grids with peek-through adjacent items"
+  ],
+  "when_not_to_use": [
+    "Single-item heroes — use the base Carousel with full-width items",
+    "Contexts where a CSS grid would communicate the same content statically"
+  ],
+  "accessibility_notes": "Navigation and indicator buttons have aria-labels; the carousel lacks ARIA slider roles and arrow-key support.",
+  "customization_guide": "Set CarouselItem widths via className (e.g. `basis-1/3`) and CarouselContent gap via className. The IntersectionObserver handles the rest automatically.",
+  "dependencies": {
+    "runtime": ["motion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 351,
+  "tags": ["carousel", "slider", "multi-item", "motion-primitive", "framer-motion", "drag-and-drop", "tailwind", "gallery", "responsive", "compound-component"],
+  "similar_components": ["ibelick/carousel", "shadcn/carousel"]
+}

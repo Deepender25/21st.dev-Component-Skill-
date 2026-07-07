@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/avatar-2/avatar-with-image",
+  "name": "Avatar With Image",
+  "slug": "avatar-2",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/avatar-2/avatar-with-image.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/avatar-2",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe avatar component emphasizing the circular image presentation. Identical source — renders the avatar with rounded-full corners and an `image` URL filling the container via object-cover. Still supports all five sizes, five semantic variants, and the `square` flag (off by default).",
+  "design_language": "Subframe design system — circular avatar with image as the primary content. Variant background still applies behind a transparent image.",
+  "aesthetic": "Circular SaaS avatar with photo content.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): avatar with `image` filling the rounded-full container"
+  ],
+  "key_features": [
+    "Circular (rounded-full) default shape",
+    "Image rendered with object-cover",
+    "All five sizes and five variants supported",
+    "Initials fallback if no image"
+  ],
+  "interactions": [
+    "No interactive behavior — display only"
+  ],
+  "when_to_use": [
+    "User profile photos",
+    "Comment and chat avatars",
+    "Anywhere a circular photo avatar fits"
+  ],
+  "when_not_to_use": [
+    "Square product imagery (use avatar-with-squared-image)",
+    "Custom corner radius requirements"
+  ],
+  "accessibility_notes": "Plain div; image alt is empty (decorative). Provide a meaningful aria-label or surrounding text to identify the person.",
+  "customization_guide": "Pass `image=\"url\"` to render the photo. Size and variant are still configurable via their respective props.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": ["avatar", "saas", "subframe", "ui", "image", "circle", "rounded-full", "user", "photo"],
+  "similar_components": ["SubframeApp/avatar-2", "SubframeApp/avatar-2__avatar-with-squared-image", "SubframeApp/avatar-2__avatar-mixed"]
+}

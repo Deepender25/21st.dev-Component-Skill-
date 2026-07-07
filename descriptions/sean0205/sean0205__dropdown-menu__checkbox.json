@@ -1,0 +1,76 @@
+{
+  "uid": "sean0205/components/sean0205/dropdown-menu/checkbox",
+  "name": "dropdown-menu",
+  "slug": "dropdown-menu",
+  "author": "sean0205",
+  "source_path": "components/sean0205/dropdown-menu/checkbox.tsx",
+  "url": "https://21st.dev/@reui/components/dropdown-menu/checkbox",
+  "preview_url": "https://cdn.21st.dev/sean0205/dropdown-menu/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix dropdown-menu primitive set as the parent file — Root, Trigger, Portal, Content, Group, Item, Label, Separator, Shortcut, Sub, plus CheckboxItem, RadioGroup, RadioItem — packaged to highlight the checkbox pattern. CheckboxItem entries work independently so multiple can be checked at once, with a lucide-react Check icon (text-primary) shown when the item's checked prop is true.",
+  "design_language": "Shadcn/Radix popover chrome with hairline borders, bg-popover fill, shadow-md/black-5 elevation, rounded-md corners, and full open/close animation suite (fade + zoom + directional slide). Checkbox indicator uses an h-4 w-4 Check icon in primary color inside a 3.5×3.5 absolute-positioned box at start-2.",
+  "aesthetic": "Enterprise SaaS menu — multi-select checkbox items.",
+  "components_breakdown": [
+    "DropdownMenu: Root context",
+    "DropdownMenuTrigger: select-none trigger",
+    "DropdownMenuContent: portal-rendered animated content",
+    "DropdownMenuGroup: semantic grouping",
+    "DropdownMenuItem: standard item with inset/destructive variants",
+    "DropdownMenuCheckboxItem: checkmark-indicator item with checked prop",
+    "DropdownMenuRadioGroup / RadioItem: single-select alternative",
+    "DropdownMenuLabel: muted section label",
+    "DropdownMenuSeparator: h-px divider",
+    "DropdownMenuShortcut: shortcut hint span",
+    "DropdownMenuSub / SubTrigger / SubContent: nested submenu"
+  ],
+  "key_features": [
+    "Independent toggle CheckboxItems for multi-select",
+    "Primary-colored Check icon indicator",
+    "Animated open/close transitions (fade + zoom + slide)",
+    "Destructive item variant",
+    "Inset alignment for indented items",
+    "RTL-aware submenu indicator",
+    "Full keyboard navigation via Radix primitives"
+  ],
+  "interactions": [
+    "Click a checkbox item to toggle its checked state",
+    "Click trigger opens menu",
+    "Hover/focus highlights items via focus:bg-accent",
+    "Arrow keys move between items",
+    "Esc closes the menu"
+  ],
+  "when_to_use": [
+    "Column visibility menus in data tables (show/hide columns)",
+    "Filter menus with multi-select tags",
+    "Notification preferences (Email, Push, SMS)",
+    "Bulk action target pickers (Apply to: selected, all, filtered)",
+    "Bulk-edit field pickers in CRMs"
+  ],
+  "when_not_to_use": [
+    "Single-select menus (use RadioItem instead)",
+    "Form checkboxes on full pages (use Checkbox primitive)",
+    "Long lists of toggles (use a dedicated settings panel)"
+  ],
+  "accessibility_notes": "Built on Radix UI so checkbox items expose role='menuitemcheckbox' with proper aria-checked state. Keyboard navigation with arrow keys, Enter/Space to toggle, and Escape to close is fully supported out of the box.",
+  "customization_guide": "CheckboxItem accepts the standard Radix checked/onCheckedChange props. Swap the indicator icon by replacing the lucide-react Check in DropdownMenuCheckboxItem. Override checkbox item padding/alignment via className through cn(). The check icon is fixed at h-4 w-4 — change the className string to resize.",
+  "dependencies": {
+    "runtime": ["radix-ui", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 225,
+  "tags": ["dropdown", "menu", "checkbox", "radix-ui", "shadcn", "multi-select", "navigation", "design-system", "tailwind", "animated", "rtl", "accessibility"],
+  "similar_components": ["sean0205/dropdown-menu", "sean0205/dropdown-menu/radio-group", "sean0205/select"]
+}

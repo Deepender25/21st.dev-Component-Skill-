@@ -1,0 +1,77 @@
+{
+  "uid": "micka_design/components/micka_design/button/loading",
+  "name": "Button",
+  "slug": "button",
+  "author": "micka_design",
+  "source_path": "components/micka_design/button/loading.tsx",
+  "url": "https://21st.dev/@micka_design/components/button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "The Button component (showcased in its loading state). When loading is true, the button renders its content invisibly (preserving width) and overlays an animated infinity-loop SVG spinner. The spinner uses CSS keyframes (spinner-move for dashoffset, spinner-dash for dasharray) to create a flowing, continuous motion. The button is disabled during loading.",
+  "design_language": "Pill-shaped minimal button. The loading spinner is an infinity-loop SVG path with stroke-dasharray and stroke-dashoffset animated via custom keyframes — 2s linear for the move loop and 4s ease-in-out for the dash morph, creating a flowing infinity trail. 80ms transitions throughout for non-loading states.",
+  "aesthetic": "Refined SaaS button with a custom infinity-loop loading spinner.",
+  "components_breakdown": [
+    "Button — forwardRef component with loading prop that swaps content for spinner overlay",
+    "buttonVariants — cva definition with primary/secondary/tertiary/ghost variants and six sizes",
+    "Inline <style> — defines spinner-move (dashoffset 100 to 0) and spinner-dash (15-85 to 50-50 dasharray) keyframes"
+  ],
+  "key_features": [
+    "Loading state preserves button width by rendering content invisibly behind spinner",
+    "Custom infinity-loop SVG spinner with dual CSS keyframe animations",
+    "Spinner uses pathLength=100 normalization for consistent dash math",
+    "Button disabled during loading (disabled || loading)",
+    "Four variants and six sizes still apply in loading state",
+    "Leading/trailing icons render invisibly during loading to preserve layout"
+  ],
+  "interactions": [
+    "When loading, button is disabled and shows spinner overlay",
+    "Spinner animates continuously via CSS keyframes",
+    "Outside loading state: hover darkens background, active reduces opacity, focus shows ring"
+  ],
+  "when_to_use": [
+    "Submit buttons during async form submission",
+    "Action buttons triggering API calls",
+    "Buttons whose click triggers a multi-second operation",
+    "Apps wanting a non-standard, branded loading spinner"
+  ],
+  "when_not_to_use": [
+    "Buttons that don't have loading semantics",
+    "Apps where a standard circular spinner is preferred",
+    "Apps without Radix Slot, cva, or lucide-react available"
+  ],
+  "accessibility_notes": "Button is properly disabled during loading. The spinner is decorative — add aria-busy=\"true\" and an sr-only status text (e.g. \"Loading...\") to communicate state to screen-reader users. The disabled attribute prevents click events natively.",
+  "customization_guide": "Pass loading={true} to enter loading state. Tune the spinner animation by modifying the spinner-move and spinner-dash keyframes in the inline <style> block — adjust duration (2s/4s) and dasharray values for different effects. The spinner inherits currentColor so it adapts to the button variant.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority", "lucide-react", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 149,
+  "tags": [
+    "button",
+    "loading-state",
+    "spinner",
+    "infinity-loop",
+    "pill",
+    "variants",
+    "radix-slot",
+    "cva",
+    "minimalist",
+    "saas",
+    "form-control",
+    "css-animation"
+  ],
+  "similar_components": []
+}

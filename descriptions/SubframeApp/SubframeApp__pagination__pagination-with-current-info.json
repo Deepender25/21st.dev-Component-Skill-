@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/pagination/pagination-with-current-info",
+  "name": "Pagination With Current Info",
+  "slug": "pagination",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/pagination/pagination-with-current-info.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/pagination",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe pagination component emphasizing the current-page info display. Identical source to the base — desktop bar with Previous / numbered pages / Next, and mobile variant shows a 'Page X of N' summary in a bordered white pill between Previous and Next buttons.",
+  "design_language": "Hyperui-style minimal pagination — gray-600 text, indigo accent for active/hover, rounded-md pills, white bordered summary pill on mobile.",
+  "aesthetic": "SaaS pagination with prominent current-page indicator on mobile.",
+  "components_breakdown": [
+    "Pagination (default export): desktop numbered pagination + mobile current-info summary"
+  ],
+  "key_features": [
+    "Mobile 'Page X of N' summary in a bordered white pill",
+    "Indigo active page state",
+    "aria-current='page' on active link",
+    "Ellipsis support in pages list"
+  ],
+  "interactions": [
+    "Click page: no-op (javascript:void(0))",
+    "Hover page or chevron: indigo tint"
+  ],
+  "when_to_use": [
+    "Mobile-first paginated lists",
+    "Surfaces where current-page context matters"
+  ],
+  "when_not_to_use": [
+    "Production apps needing real navigation handlers",
+    "Paginators needing URL sync"
+  ],
+  "accessibility_notes": "Has aria-label and aria-current; mobile summary is non-semantic text. Previous/Next anchors use javascript:void(0).",
+  "customization_guide": "Wire onClick to set currentPage and navigate. Replace `pages.length` with a real total-pages value.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 74,
+  "tags": ["pagination", "navigation", "saas", "indigo", "responsive", "ui", "list", "mobile", "current-page", "variant"],
+  "similar_components": ["SubframeApp/pagination", "SubframeApp/pagination__pagination-stacked", "SubframeApp/pagination__pagination-with-next-n-previous-link"]
+}

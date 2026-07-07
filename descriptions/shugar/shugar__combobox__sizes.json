@@ -1,0 +1,55 @@
+{
+  "uid": "shugar/components/shugar/combobox/sizes",
+  "name": "combobox",
+  "slug": "combobox",
+  "author": "shugar",
+  "source_path": "components/shugar/combobox/sizes.tsx",
+  "url": "https://21st.dev/@shugar/components/combobox/sizes",
+  "preview_url": "https://cdn.21st.dev/shugar/combobox/default/preview.1752568679204.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-15T08:38:17.281849",
+  "original_prompt": "Filters large lists to selectable options based on the matching query.",
+  "what_it_does": "Same Combobox component as the base entry; the variant preview showcases the `size` prop (small/medium/large). Size flows from the root Combobox through context into both the Input (height/text-size) and the List/Option (text-sm vs text-base for large).",
+  "design_language": "Identical Geist/Vercel combobox system — the size prop scales input height, font, and option text together. Default is medium.",
+  "aesthetic": "Combobox size gallery.",
+  "components_breakdown": [
+    "Combobox — root provider; size prop (small/medium/large) flows through context",
+    "Combobox.Input — uses context.size to pick the underlying Input size",
+    "Combobox.List / Option — use context.size to pick text-sm vs text-base for the large size"
+  ],
+  "key_features": [
+    "Three sizes: small, medium (default), large",
+    "Size scales Input height/text and List/Option text together",
+    "Large size uses text-base for options; others use text-sm",
+    "All base Combobox features (filter, smart-position, clear-X, empty message) preserved"
+  ],
+  "interactions": [
+    "Size is static per-render",
+    "All interactions (focus, type, select, clear) work the same across sizes"
+  ],
+  "when_to_use": [
+    "Dense tables or toolbars where small is needed",
+    "Marketing/hero forms where large feels more inviting",
+    "Default medium for general SaaS forms"
+  ],
+  "when_not_to_use": [
+    "When you need a custom size not in the small/medium/large set"
+  ],
+  "accessibility_notes": "Same as base — List and Options lack role=\"option\"/aria-selected. Larger sizes improve tap-target usability on mobile.",
+  "customization_guide": "Pass size=\"small\"/\"medium\"/\"large\" to the root Combobox. The mapping for List/Option text is hardcoded as `context?.size === \"large\" ? \"text-base\" : \"text-sm\"`.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 339,
+  "tags": ["combobox", "autocomplete", "search", "sizes", "form-control", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/combobox", "shugar/select-1", "shugar/button"]
+}

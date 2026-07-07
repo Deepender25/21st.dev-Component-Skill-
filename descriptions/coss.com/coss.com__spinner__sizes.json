@@ -1,0 +1,56 @@
+{
+  "uid": "coss.com/components/coss.com/spinner/sizes",
+  "name": "Spinner",
+  "slug": "spinner",
+  "author": "coss.com",
+  "source_path": "components/coss.com/spinner/sizes.tsx",
+  "url": "https://21st.dev/@coss.com/components/spinner",
+  "preview_url": "https://cdn.21st.dev/coss.com/spinner/default/preview.1774356688951.png",
+  "video_url": "https://cdn.21st.dev/coss.com/spinner/default/video.1774356688951.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a sizes variant showcase, the source is identical to the base `Spinner` — a single Loader2Icon with `animate-spin`, `role=\"status\"`, and `aria-label=\"Loading\"`. No size presets, size prop, or size demo is included; size is delegated entirely to the consumer through the forwarded className prop.",
+  "design_language": "Same minimal lucide-react spinner as the base component — inherits currentColor, no shipped size variants. The variant name describes intent rather than implementation.",
+  "aesthetic": "Quiet utility spinner; the variant file doesn't actually demo sizes.",
+  "components_breakdown": [
+    "Spinner: Loader2Icon with animate-spin, role=status, and aria-label=Loading"
+  ],
+  "key_features": [
+    "Indeterminate rotation via Tailwind animate-spin",
+    "ARIA status role and aria-label for screen readers",
+    "Size customization delegated to consumer via className (e.g. size-4, size-8)",
+    "No actual size presets shipped despite the file name"
+  ],
+  "interactions": [
+    "Visual only — spins continuously while mounted"
+  ],
+  "when_to_use": [
+    "Loading indicators where you want to set size per usage via Tailwind classes",
+    "Inline button loaders, table cell loaders, etc.",
+    "Anywhere a minimal indeterminate spinner fits"
+  ],
+  "when_not_to_use": [
+    "When you expect prebuilt size variants out of the box — they aren't here",
+    "Determinate progress UIs"
+  ],
+  "accessibility_notes": "Includes aria-label and role=status so assistive tech announces it as a loading state; very small sizes may fall below comfortable contrast/tap targets but the icon is decorative.",
+  "customization_guide": "Set size with `className=\"size-4\"` or any Tailwind sizing utility — the underlying Loader2Icon accepts SVG sizing props too. The file ships no preset size list despite the name.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["spinner", "loader", "indeterminate", "lucide-react", "tailwind", "size-theming", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/spinner"]
+}

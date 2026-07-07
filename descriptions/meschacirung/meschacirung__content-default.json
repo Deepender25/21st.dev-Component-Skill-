@@ -1,0 +1,76 @@
+{
+  "uid": "meschacirung/components/meschacirung/content-default",
+  "name": "content-default",
+  "slug": "content-default",
+  "author": "meschacirung",
+  "source_path": "components/meschacirung/content-default.tsx",
+  "url": "https://21st.dev/@tailark/components/content-default",
+  "preview_url": "https://cdn.21st.dev/larsen66/content-default/default/preview.1753819021754.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 123,
+  "likes": 0,
+  "bookmarks": 30,
+  "created_at": "2025-07-29T19:57:28.476675",
+  "original_prompt": "Here is Content component",
+  "what_it_does": "Renders a two-column content section: a framed product screenshot (with light/dark variants) on one side, and on the other an ecosystem pitch paragraph, a supporting paragraph, and a blockquote testimonial with the author's name plus a customer logo. The screenshot uses a subtle gradient border treatment that adapts to dark mode.",
+  "design_language": "Editorial SaaS content block with generous vertical rhythm (py-16/py-32), muted-foreground body copy, an accent-foreground bolded phrase for emphasis, and a left-bordered blockquote — classic long-form marketing layout. The image frame uses a 1px gradient 'border' via p-px on a linear-gradient parent.",
+  "aesthetic": "Editorial SaaS content section with testimonial blockquote.",
+  "components_breakdown": [
+    "ContentSection (default export) — section wrapper, heading, and 2-column grid",
+    "Gradient-bordered image — wrapper with bg-linear-to-b + dark variant for the screenshot",
+    "Blockquote testimonial — left-bordered quote with cite and dark-inverted logo"
+  ],
+  "key_features": [
+    "Responsive 1/2-column grid (sm:grid-cols-2)",
+    "Light/dark image variants via next/image with dark:hidden / hidden dark:block",
+    "1px gradient border on image via p-px + bg-linear-to-b technique",
+    "Blockquote with semantic <cite> for testimonial attribution",
+    "Customer logo dark-mode invert via Tailwind dark:invert utility"
+  ],
+  "interactions": [
+    "Static — no interactive handlers"
+  ],
+  "when_to_use": [
+    "Product or feature narrative section that pairs a screenshot with copy",
+    "Marketing page where a customer testimonial needs to sit beside an image",
+    "Editorial-style long-form content blocks in SaaS sites",
+    "Templates that want a clean 'ecosystem' pitch layout"
+  ],
+  "when_not_to_use": [
+    "Cases where you need a multi-variant carousel of testimonials",
+    "Pages where the screenshot must be local (URLs are hardcoded to tailark.com)",
+    "Sections that need interactive tab/accordion switching"
+  ],
+  "accessibility_notes": "Uses semantic <blockquote> and <cite>, with descriptive alt text on images. The customer logo has alt='Nvidia Logo' which is appropriate.",
+  "customization_guide": "Swap the tailark.com image URLs and the headline/copy text inline. The gradient border color can be themed by changing the from-zinc-300/to-zinc-700 utilities. To replace the testimonial with a list of features, swap the blockquote block for a <ul>.",
+  "dependencies": {
+    "runtime": ["next/image"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 37,
+  "tags": [
+    "content",
+    "marketing",
+    "testimonial",
+    "blockquote",
+    "screenshot",
+    "two-column",
+    "tailwind",
+    "nextjs",
+    "dark-mode",
+    "editorial",
+    "saas"
+  ],
+  "similar_components": [
+    "meschacirung/content-default/content-one",
+    "meschacirung/content-default/content-five"
+  ]
+}

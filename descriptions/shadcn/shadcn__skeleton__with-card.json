@@ -1,0 +1,55 @@
+{
+  "uid": "shadcn/components/shadcn/skeleton/with-card",
+  "name": "Skeleton",
+  "slug": "skeleton",
+  "author": "shadcn",
+  "source_path": "components/shadcn/skeleton/with-card.tsx",
+  "url": "https://21st.dev/@shadcn/components/skeleton/with-card",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the with-card file name, the source is the base shadcn Skeleton primitive: a single-purpose div with animate-pulse, rounded-md, and bg-muted. No Card wrapping is pre-applied; consumers compose their own card-loading layout by combining Skeleton primitives inside a Card.",
+  "design_language": "Minimalist shadcn skeleton — solid muted background with the Tailwind animate-pulse keyframe. No internal sizing.",
+  "aesthetic": "SaaS loading state, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Skeleton — div with animate-pulse rounded-md bg-muted and full attribute passthrough"
+  ],
+  "key_features": [
+    "Tailwind animate-pulse shimmer",
+    "bg-muted token follows theme",
+    "Accepts arbitrary className for size/shape",
+    "No Card wrapping bundled"
+  ],
+  "interactions": [
+    "No interactions — purely visual loading placeholder"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Skeleton (no Card wrapping is bundled)",
+    "As a building block for composing your own skeleton-with-card layout",
+    "Content placeholders during data fetching"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built Card-shaped skeleton with title/text lines — this file does not provide it"
+  ],
+  "accessibility_notes": "The skeleton is decorative. Add aria-busy=\"true\" on the parent container to indicate loading state.",
+  "customization_guide": "Compose a with-card skeleton by placing multiple Skeletons inside a shadcn Card — e.g. size-10 rounded-full for an avatar, h-4 w-full for a title, h-3 w-2/3 for a description. Add animate-pulse on the Card itself or rely on the Skeleton's built-in animation.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": ["skeleton", "shadcn", "primitive", "loading", "tailwind", "ui-primitive", "minimalist", "placeholder", "card", "neutral-palette"],
+  "similar_components": ["shadcn/components/shadcn/skeleton", "shadcn/components/shadcn/card"]
+}

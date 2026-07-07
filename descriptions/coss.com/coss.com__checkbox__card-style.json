@@ -1,0 +1,60 @@
+{
+  "uid": "coss.com/components/coss.com/checkbox/card-style",
+  "name": "Checkbox",
+  "slug": "checkbox",
+  "author": "coss.com",
+  "source_path": "components/coss.com/checkbox/card-style.tsx",
+  "url": "https://21st.dev/@coss.com/components/checkbox",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a card-style variant, the source is identical to the base `Checkbox` — a single component wrapping @base-ui/react Checkbox with check/indeterminate SVG indicators. No card layout, label, or description wrapper is included; the consumer would need to compose those themselves around this primitive.",
+  "design_language": "Same minimal shadcn checkbox as the base: hairline border, primary fill on check, dark-mode adaptive inset shadows, responsive 4.5/4px box. The card-style arrangement isn't shipped here — only the bare checkbox control.",
+  "aesthetic": "Crisp SaaS form control; card-style composition left to consumer.",
+  "components_breakdown": [
+    "Checkbox: bare checkbox primitive with check/indeterminate indicators",
+    "CheckboxPrimitive.Indicator: render-prop indicator swapping SVGs by state",
+    "CheckboxPrimitive: re-exported base primitive"
+  ],
+  "key_features": [
+    "Check and indeterminate inline SVG indicators",
+    "Focus-visible ring, aria-invalid destructive styling, disabled dimming",
+    "Dark-mode adaptive inset shadows",
+    "No card wrapper, label, or description shipped in the source"
+  ],
+  "interactions": [
+    "Click toggles checked state",
+    "Space toggles when focused",
+    "Focus-visible shows a 2px ring with offset"
+  ],
+  "when_to_use": [
+    "As the inner control of a card-style checkbox the consumer composes themselves",
+    "Standard form checkbox needs",
+    "Tables, settings panels, filter sheets"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made card-with-checkbox layout — this file ships only the bare control",
+    "Mutually exclusive choices"
+  ],
+  "accessibility_notes": "The base primitive provides aria-checked semantics and keyboard activation; consumers building the card wrapper must attach labels via aria-labelledby or visible text near the checkbox.",
+  "customization_guide": "Wrap this primitive in a labelled card layout yourself; the checkbox itself only exposes sizing/color via className overrides. To pre-style as a card you'd compose a sibling label and apply hover/focus-within styling on the wrapper.",
+  "dependencies": {
+    "runtime": ["@base-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 69,
+  "tags": ["checkbox", "form-control", "card-style", "base-ui", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/checkbox"]
+}

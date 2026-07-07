@@ -1,0 +1,65 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/default/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/default/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup; the depth is layers stacked on the same element (a gradient body, inset shadows for the bevel and glow, a brighter hover layer, a specular sheen), never one drop shadow. Metal and Foil are cursor-reactive (the glint follows the pointer); Glass refracts whatever is behind it via backdrop-filter.",
+  "what_it_does": "Renders DepthButton, DepthIconButton, DepthToggle, and GlassFilter — a material system that gives flat buttons real perceived depth through layered gradients, inset shadows, hover sheens, and specular highlights rather than drop shadows. Ten materials ship from one file (glossy, glow, metal, foil, layered, inset, glass, neon, duotone, satin). Metal and Foil are cursor-reactive (the glint tracks the pointer); Glass uses an SVG displacement filter for refraction over whatever sits behind it.",
+  "design_language": "Tactile material UI — each variant is a different METHOD (glossy specular bar, internal glow, brushed metal with cursor-tracking glint, holographic foil with five stacked layers, translucent overlays, recessed inset, glass refraction, neon double ring, two-tone fill, soft matte satin). One stylesheet is mounted once per document via a useDepthStyles hook; CSS variables (--pointer-x/y, --glare-x/y, --shine-angle) drive the cursor-reactive materials.",
+  "aesthetic": "physical-material buttons, glossy/brushed/holographic/glass/satin UI",
+  "components_breakdown": [
+    "DepthButton — the label pill; set variant to pick material",
+    "DepthIconButton — square silhouette with the same material set",
+    "DepthToggle — material track with a textured sliding knob (role=switch, aria-checked)",
+    "GlassFilter — SVG displacement filter, mount ONCE for the 'glass' variant to refract backdrop",
+    "FoilUnder / FoilOver — internal helpers rendering the five stacked foil layers",
+    "useDepthPointer — internal hook writing --pointer-x/y on metal/foil for cursor-reactive glints",
+    "useDepthStyles — internal hook that mounts the verbatim color-depth stylesheet"
+  ],
+  "key_features": [
+    "Ten material variants from one shared base + per-type rules",
+    "Cursor-reactive glint on Metal and Foil via CSS variables",
+    "Glass refraction via SVG feDisplacementMap backdrop-filter",
+    "Toggle switch with role=switch, aria-checked, textured sliding knob",
+    "Honours prefers-reduced-motion (disables pointer tracking)",
+    "Stylesheet mounted once per document"
+  ],
+  "interactions": [
+    "Hover fades in brighter sheen/glow layers per material",
+    "Press (active) flattens the sheen on layered variant",
+    "Metal/Foil: glint tracks the cursor x/y across the surface",
+    "Toggle: click flips the data-on state and slides the knob",
+    "Glass: refracts whatever sits behind it via backdrop-filter"
+  ],
+  "when_to_use": [
+    "Marketing or product CTAs that deserve a tactile, premium feel",
+    "Design systems wanting a single material-button API with multiple looks",
+    "Hero sections where the button itself is part of the visual identity"
+  ],
+  "when_not_to_use": [
+    "Admin tables where dense flat buttons are more appropriate",
+    "Apps that must avoid backdrop-filter (e.g. older browsers)"
+  ],
+  "accessibility_notes": "The toggle uses role=\"switch\" with aria-checked and aria-label. Buttons are real <button type=\"button\"> elements. Color contrast depends on the variant palette and must be validated per use; the dark knobs on pale materials (inset/satin/metal/glass) maintain reasonable contrast.",
+  "customization_guide": "Pass `variant` (one of glossy/glow/metal/foil/layered/inset/glass/neon/duotone/satin) to DepthButton, DepthIconButton, or DepthToggle. To add a new material, append a `.depth-<name>` rule to the verbatim CSS string and extend the DepthVariant union. For Glass, mount <GlassFilter /> once near the root.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "toggle", "material", "glossy", "metal", "foil", "glass", "neon", "satin", "tactile", "cursor-reactive"],
+  "similar_components": ["arlanoska/color-depth__glow", "arlanoska/color-depth__metal", "arlanoska/color-depth__foil", "arlanoska/color-depth__glass", "arlanoska/amo-hover-button"]
+}

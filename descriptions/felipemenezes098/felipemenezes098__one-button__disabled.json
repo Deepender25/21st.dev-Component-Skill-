@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/disabled",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/disabled.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'disabled' variant of the one-button registry family, but the actual source code renders only a default shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. The disabled visual state (pointer-events-none, opacity-50) is not actually applied in this file; consumers would need to pass the disabled prop themselves to see it.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling and no custom decoration. The disabled variant is meant to layer on reduced opacity and disabled cursor, but the source does not implement it.",
+  "aesthetic": "Placeholder example file for a disabled shadcn button.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (no disabled state applied)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies disabled state, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Disabled appearance requires manually passing disabled prop to Button"
+  ],
+  "interactions": [
+    "Click — native button click (no disabled behavior applied)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a disabled button",
+    "When you want the basic Button01 example under a 'disabled' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need to demonstrate a disabled button — pass disabled to Button or write the variant manually",
+    "When you need a custom disabled treatment beyond shadcn defaults"
+  ],
+  "accessibility_notes": "The source does not set a disabled state; consumers must pass disabled to the Button primitive to get the shadcn disabled pointer-events and aria-disabled treatment.",
+  "customization_guide": "Apply the disabled prop directly to <Button> in this file to realize the variant. Additional customization requires editing the underlying Button primitive or wrapping it with custom logic.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "disabled", "demo", "variant", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

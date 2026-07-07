@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/cell-border-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/cell-border-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/cell-border-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo that toggles the cell-border layout. Setting tableLayout.cellBorder = true draws vertical hairline borders between cells so columns read as discrete grid lanes — useful for spreadsheets and accounting-style tables. All other features remain available.",
+  "design_language": "Enterprise SaaS data grid with spreadsheet-style vertical cell dividers — shadcn primitives with hairline left/right borders on each cell.",
+  "aesthetic": "Spreadsheet-style admin grid — cell-bordered.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBase: <table> with cell-border classes",
+    "DataGridTableBodyRowCell: cells with vertical hairline borders when cellBorder=true",
+    "DataGridTableHead / Body / Row: chrome slots",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "tableLayout.cellBorder draws vertical hairline borders between cells",
+    "All TanStack Table v8 features available",
+    "Drag-and-drop row/column reordering via @dnd-kit",
+    "Skeleton loading states",
+    "Pagination footer"
+  ],
+  "interactions": [
+    "Click header to sort",
+    "Open filter popover to filter values",
+    "Click pagination controls",
+    "Drag rows or columns when enabled"
+  ],
+  "when_to_use": [
+    "Spreadsheet-like data entry tables where columns are visually distinct",
+    "Accounting/finance tables with numeric columns that benefit from vertical alignment",
+    "Inventory grids where users scan down columns rather than across rows"
+  ],
+  "when_not_to_use": [
+    "Modern minimalist dashboards (cell borders add visual noise)",
+    "Tables with very wide columns (borders feel heavy)"
+  ],
+  "accessibility_notes": "Built on TanStack Table with proper ARIA roles. Cell borders are purely visual; screen-reader behavior is unchanged.",
+  "customization_guide": "Toggle via tableLayout.cellBorder boolean. Combine with dense and rowBorder for different visual rhythms. Override the border color by editing the cn() class string in DataGridTableBodyRowCell.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "cell-border", "spreadsheet", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/dense-table", "sean0205/data-grid-table/striped-table"]
+}

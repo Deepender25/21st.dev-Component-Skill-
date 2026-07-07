@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/loading",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/loading.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/loading",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 demonstrating the loading pattern. The CVA primitive itself does not ship a built-in loading state — consumers compose it by passing `disabled` plus a spinner SVG as the leading child, taking advantage of the [&_svg]:shrink-0 and gap-1.5 utilities built into each size. This entry previews that composed loading look (button label + spinner, dimmed and non-interactive).",
+  "design_language": "Same flat SaaS system as the parent. Loading is conventionally expressed by combining the existing disabled dim (opacity-60, pointer-events-none) with a leading Lucide Loader2 icon (with animate-spin supplied by the consumer). The gap utilities keep the spinner optically centered with the label.",
+  "aesthetic": "Calm SaaS loading affordance — dimmed label + spinner, no layout shift.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with disabled + leading spinner SVG",
+    "ButtonArrow — trailing icon helper (rarely used in loading state)",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Composable loading pattern: disabled prop + leading spinner SVG",
+    "[&_svg]:shrink-0 prevents the spinner from squishing under flex",
+    "Size-aware gap utilities (gap-1.25 / 1.5 / 1.5) keep label and spinner aligned",
+    "Available across all variants and modes",
+    "No layout shift because the button keeps its size while disabled"
+  ],
+  "interactions": [
+    "Hover — no response (disabled)",
+    "Focus — cannot receive focus while disabled",
+    "Click — no-op"
+  ],
+  "when_to_use": [
+    "Async form submission (Save, Submit, Confirm)",
+    "Async auth flows (Sign in, Sign up, Verify)",
+    "Export / import operations that take >300ms",
+    "Checkout and payment confirmations"
+  ],
+  "when_not_to_use": [
+    "Quick local actions — disabling for <300ms feels jittery",
+    "Background polling — use a separate progress indicator outside the button",
+    "Destructive confirmations — keep the button interactive until the second confirmation step"
+  ],
+  "accessibility_notes": "Disabled buttons cannot receive focus, so screen readers may not announce the loading state. Consider aria-busy='true' or a live region announcement for accessibility-critical flows.",
+  "customization_guide": "Use any Lucide spinner (Loader2, LoaderCircle) with className='size-4 animate-spin'. For per-variant spinner colors, the SVG inherits text color from the button automatically.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "loading",
+    "spinner",
+    "async",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "disabled-state",
+    "form-submit"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/disabled",
+    "sean0205/button-1/full-width",
+    "sean0205/button-1/with-icon"
+  ]
+}

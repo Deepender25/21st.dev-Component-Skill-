@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/item/group",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item/group.tsx",
+  "url": "https://21st.dev/@shadcn/components/item/group",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Variant of the shadcn Item primitive intended for grouped list compositions. The shipped source is identical to the base item module — it exports ItemGroup, ItemSeparator, Item, ItemMedia, ItemContent, ItemTitle, ItemDescription, ItemActions, ItemHeader, and ItemFooter. The group variant is composed by rendering ItemGroup as the outer container (role=list) with multiple Items and ItemSeparators between them, producing a stacked list with hairline dividers between rows.",
+  "design_language": "shadcn/ui minimal flat. ItemGroup uses group/item-group flex flex-col so children stack vertically. ItemSeparator uses horizontal orientation with my-0 to render hairline dividers flush against the items. Each Item uses rounded-md, border, transition-colors, and inherits its own variant/size props.",
+  "aesthetic": "Editorial SaaS grouped list, dark-mode ready.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container for stacking items",
+    "ItemSeparator — horizontal hairline divider with my-0",
+    "Item — flex container with variant/size/asChild",
+    "ItemMedia — media slot (icon, image, or avatar)",
+    "ItemContent — flex-1 inner wrapper",
+    "ItemTitle — small font-medium title",
+    "ItemDescription — muted line-clamp-2 description",
+    "ItemActions — actions slot",
+    "ItemHeader — basis-full header row",
+    "ItemFooter — basis-full footer row"
+  ],
+  "key_features": [
+    "ItemGroup provides role=list flex-col container for stacking",
+    "ItemSeparator renders hairline dividers between items",
+    "Item supports variant (default/outline/muted) and size (default/sm)",
+    "ItemMedia supports default/icon/image variants",
+    "Item supports asChild via Radix Slot for link rendering",
+    "Anchor children get hover:bg-accent/50 transition"
+  ],
+  "interactions": [
+    "Hover on anchor-wrapped Item triggers bg-accent/50",
+    "Focus-visible on Item triggers border-ring and ring-[3px]",
+    "Separator is decorative (no interaction)"
+  ],
+  "when_to_use": [
+    "Notification lists grouped by date (Today, Yesterday, Earlier)",
+    "Search results grouped by category",
+    "Activity feed grouped by event type",
+    "Settings lists grouped by section"
+  ],
+  "when_not_to_use": [
+    "Single items (use Item directly without a group)",
+    "Tables (use the Table primitive instead)",
+    "Cards (use Card for richer content blocks)"
+  ],
+  "accessibility_notes": "ItemGroup uses role=list so screen readers announce it as a list. Item children should be role=listitem semantically — when Item is a div, consider adding role=listitem explicitly or using semantic <li> via asChild. Separators are decorative and don't need ARIA.",
+  "customization_guide": "Wrap multiple Items in ItemGroup and insert ItemSeparator between them for visual separation. To group by category, render multiple ItemGroups with section headers (ItemHeader) above each. Override my-0 on ItemSeparator to add vertical breathing room.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "group",
+    "list",
+    "stacked",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "notification-list",
+    "separator"
+  ],
+  "similar_components": [
+    "shadcn/item",
+    "shadcn/list",
+    "shadcn/item/header"
+  ]
+}

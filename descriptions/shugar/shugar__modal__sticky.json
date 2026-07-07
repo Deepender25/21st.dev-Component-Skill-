@@ -1,0 +1,59 @@
+{
+  "uid": "shugar/components/shugar/modal/sticky",
+  "name": "modal",
+  "slug": "shugar",
+  "author": "shugar",
+  "source_path": "components/shugar/modal/sticky.tsx",
+  "url": "https://21st.dev/@shugar/components/modal/sticky",
+  "preview_url": "https://cdn.21st.dev/shugar/modal/default/preview.1752056473033.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 82,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-07-09T10:21:27.72596",
+  "original_prompt": "Display popup content that requires attention or provides additional information.",
+  "what_it_does": "Same Modal component as the base entry; the variant preview demonstrates the `sticky` prop, which is cloned into Modal.Body and Modal.Header so that the header stays pinned to the top with a background and border-b while the body scrolls beneath it. The footer (Modal.Actions) is already sticky at the bottom by default.",
+  "design_language": "Geist/Vercel modal with a pinned header: when sticky is on, the Header gains sticky top-0, bg-background-200, border-b border-gray-alpha-400 and negative horizontal margins so it spans the full panel width. The body padding shifts from p-6 to px-6 pb-6 to compensate.",
+  "aesthetic": "Long-form modal with a fixed header and footer sandwiching a scrollable body.",
+  "components_breakdown": [
+    "Modal.Modal — root container; clones sticky into Body when present",
+    "Modal.Body — propagates sticky to Header and switches padding to px-6/pb-6 when sticky",
+    "Modal.Header — gains sticky top-0 with bg-background-200 and border-b when sticky is set",
+    "Modal.Actions — already sticky bottom-0 by default"
+  ],
+  "key_features": [
+    "Sticky header pinned to top with hairline border-b when sticky is true",
+    "Body padding adapts (px-6 pb-6) so content starts below the sticky header",
+    "Sticky footer (Actions) is on by default — together they bracket a scrollable middle",
+    "All base Modal features (responsive, Escape, click-outside, focus management) unchanged"
+  ],
+  "interactions": [
+    "Scroll the body — header and footer stay pinned",
+    "Escape dismisses",
+    "Backdrop click calls onClickOutside",
+    "Auto-focus on the first Action still applies"
+  ],
+  "when_to_use": [
+    "Long-form modals with a title that should always be visible",
+    "Forms with many fields where the submit button must stay reachable",
+    "Documentation or terms modals with lots of scrolling content"
+  ],
+  "when_not_to_use": [
+    "Short modals where everything fits without scrolling — the sticky border adds visual noise",
+    "Mobile Drawer contexts — sticky positioning can conflict with the Drawer's own scroll behavior"
+  ],
+  "accessibility_notes": "Sticky headers should retain their heading semantics (Modal.Title renders an <h2>); make sure focus order still makes sense when content scrolls under the pinned header.",
+  "customization_guide": "Just pass `sticky` to Modal.Modal and the prop drills through Body → Header. To customize sticky styling, edit the Header className block — the negative -mx-6 keeps the header full-bleed relative to the body padding.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["modal", "dialog", "overlay", "sticky-header", "sticky-footer", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/modal", "shugar/drawer", "shugar/note"]
+}

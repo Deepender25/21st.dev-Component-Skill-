@@ -1,0 +1,62 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map/custom-styles",
+  "name": "Map",
+  "slug": "mapcn-map",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map/custom-styles.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map/default/preview.1755259790000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map/default/video.1755259790000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 145,
+  "likes": 0,
+  "bookmarks": 234,
+  "created_at": "2025-08-15T11:27:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the full mapcn maplibre library as a custom-styles variant. The Map component accepts a styles prop with { light, dark } MapLibreGL style spec URLs or objects, overriding the default CARTO dark-matter and positron styles. Theme detection still drives which style is active.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded control buttons, theme-aware styles, default three-dot pulse loader. Custom styles let you swap basemap providers (Mapbox, Stadia, custom tile server) while keeping the same UI.",
+  "aesthetic": "custom-styles maplibre wrapper variant",
+  "components_breakdown": [
+    "Map — accepts styles={ light, dark } prop overriding default CARTO styles, with theme detection driving the active style",
+    "Plus full library: useMap, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapRoute, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "styles prop overrides default CARTO dark-matter and positron URLs",
+    "Accepts string URLs or MapLibreGL.StyleSpecification objects",
+    "Theme detection still drives which style is active",
+    "setStyle called when theme or styles change",
+    "forwardRef exposes the raw MapLibreGL.Map instance"
+  ],
+  "interactions": [
+    "Toggle dark/light theme (via document class or system preference) to swap styles",
+    "Update the styles prop to swap basemap provider",
+    "All other library interactions work as usual"
+  ],
+  "when_to_use": [
+    "Apps needing branded or custom basemaps (Mapbox, Stadia, self-hosted tiles)",
+    "Lightweight style swapping without code changes",
+    "A/B testing different map styles",
+    "Premium tile providers requiring custom style specs"
+  ],
+  "when_not_to_use": [
+    "Apps satisfied with CARTO dark-matter / positron defaults",
+    "Apps without maplibre-gl",
+    "Cases where the default styles suffice"
+  ],
+  "accessibility_notes": "Custom styles don't change accessibility. Map keyboard navigation depends on MapLibreGL's built-in support. Ensure custom styles have sufficient contrast for labels.",
+  "customization_guide": "Pass styles={ light: 'https://...' | StyleSpecification, dark: 'https://...' | StyleSpecification } to override the defaults. Theme detection (document class or matchMedia) drives which style is active. Use forwardRef for imperative map access.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "custom-styles", "maplibre", "geospatial", "basemap", "theme-detection", "shadcn", "tailwind", "dark-mode"],
+  "similar_components": ["mapcn/mapcn-map", "mapcn/mapcn-map__controlled", "mapcn/mapcn-map-controls"]
+}

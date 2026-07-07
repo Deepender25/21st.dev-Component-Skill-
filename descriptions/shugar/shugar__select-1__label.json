@@ -1,0 +1,58 @@
+{
+  "uid": "shugar/components/shugar/select-1/label",
+  "name": "select-1",
+  "slug": "select-1",
+  "author": "shugar",
+  "source_path": "components/shugar/select-1/label.tsx",
+  "url": "https://21st.dev/@shugar/components/select-1/label",
+  "preview_url": "https://cdn.21st.dev/shugar/select-1/default/preview.1751589081998.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 104,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-04T00:31:43.888722",
+  "original_prompt": "Display a dropdown list of items.",
+  "what_it_does": "Same Select component as the base entry, but the variant preview highlights the optional label. Passing a `label` string renders a 13px capitalized gray-900 label above the select and wires it to the input via htmlFor/id so clicking the label focuses the control.",
+  "design_language": "Geist-flat restraint: the label is a small, uppercase-styled, gray-900 text block with mb-2 spacing, then the same bordered 5px-rounded select below. Tight, editorial, no decoration.",
+  "aesthetic": "SaaS form field with a clear affordance above the control.",
+  "components_breakdown": [
+    "Select — renders optional <label htmlFor=\"select\"> when label prop is set",
+    "ArrowBottom — default chevron suffix SVG",
+    "Option interface — {value, label} pair for options prop"
+  ],
+  "key_features": [
+    "Optional label prop renders a 13px capitalized label above the control",
+    "Label is wired via htmlFor/id pairing for click-to-focus behavior",
+    "All other Select features (sizes, variants, prefix/suffix, error, disabled) remain available",
+    "Label sits on a cursor-text affordance hint"
+  ],
+  "interactions": [
+    "Click on the label focuses the select",
+    "Hover darkens the chevron",
+    "Focus triggers a 3px gray-alpha ring",
+    "Click opens the native dropdown"
+  ],
+  "when_to_use": [
+    "Any field where the user benefits from a visible question above the dropdown",
+    "Settings panels with multiple selects where labels disambiguate purpose",
+    "Forms that should pass basic accessibility label-pairing checks"
+  ],
+  "when_not_to_use": [
+    "Compact toolbar filters where space is at a premium — inline placeholders read better",
+    "When the same label text repeats for many rows — consider a column header instead"
+  ],
+  "accessibility_notes": "Label/input pairing via htmlFor=\"select\" works but the id is hardcoded to \"select\", which will collide if multiple Selects render on the same page — generate a unique id if you stack them.",
+  "customization_guide": "The label's typography and spacing live in a single className string — easy to swap. The hardcoded id=\"select\" is the main pitfall if you reuse the component multiple times in one view.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 140,
+  "tags": ["select", "dropdown", "form-control", "labeled-input", "geist", "vercel-style", "tailwind", "shadcn-pattern", "accessibility", "input"],
+  "similar_components": ["shugar/select-1", "shugar/textarea", "shugar/checkbox"]
+}

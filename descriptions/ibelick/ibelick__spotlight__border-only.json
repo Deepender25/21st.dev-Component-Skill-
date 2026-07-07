@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/spotlight/border-only",
+  "name": "Spotlight",
+  "slug": "spotlight",
+  "author": "ibelick",
+  "source_path": "components/ibelick/spotlight/border-only.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/spotlight/border-only",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Border-only variant of the Spotlight primitive — same source as the base, intended to demo masking the radial gradient so only the parent's border lights up as the cursor moves. The component attaches a mousemove listener to its parent (forcing position:relative + overflow:hidden), springs the mouse coordinates, and renders a blurred radial-gradient circle that follows the cursor and fades in/out on hover.",
+  "design_language": "Same motion primitive as the base — pointer-events-none absolute motion.div with a radial-gradient background, blur-xl, transition-opacity. Default palette is zinc-50 → zinc-100 → zinc-200 with transparent 80% stop. The border-only variant is meant to be paired with a CSS mask that clips the spotlight to the parent's border.",
+  "aesthetic": "Border-following spotlight, premium hover accent.",
+  "components_breakdown": [
+    "Spotlight: overlay that tracks parent mousemove and renders a springy blurred radial-gradient circle"
+  ],
+  "key_features": [
+    "Tracks parent element's mousemove via spring motion values",
+    "Auto-sets parent position:relative and overflow:hidden",
+    "Configurable size (default 200px) and springOptions (default bounce: 0)",
+    "Fades in on mouseenter, out on mouseleave",
+    "Polymorphic via className for color/size overrides",
+    "Border-only variant intended for CSS-mask clipping"
+  ],
+  "interactions": [
+    "Mouse move: spotlight follows cursor",
+    "Mouse enter/leave: fade in/out"
+  ],
+  "when_to_use": [
+    "Card borders that should glow as the cursor passes",
+    "CTA button outlines with a following light",
+    "Premium grid items with subtle hover accent"
+  ],
+  "when_not_to_use": [
+    "Touch-only interfaces — needs mousemove",
+    "Dense layouts where many spotlights would compete",
+    "Without a CSS mask, behaves like the base Spotlight"
+  ],
+  "accessibility_notes": "Purely decorative pointer-events-none overlay; no a11y concerns. Consider disabling on prefers-reduced-motion.",
+  "customization_guide": "Compose inside a relative/overflow-hidden parent and add a CSS mask to clip the gradient to the border. Tune size and springOptions. Override the gradient via className.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 81,
+  "tags": ["spotlight", "border", "hover-animation", "framer-motion", "motion-primitive", "gradient", "tailwind", "card", "interactive", "mouse-tracking"],
+  "similar_components": ["ibelick/spotlight", "ibelick/glow-effect", "ibelick/tilt"]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/admonition/custom-icons-admonition",
+  "name": "admonition",
+  "slug": "admonition",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/admonition/custom-icons-admonition.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/admonition/custom-icons-admonition",
+  "preview_url": "https://cdn.21st.dev/larsen66/admonition/default/preview.1756838970222.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 11,
+  "likes": 0,
+  "bookmarks": 14,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Admonition component",
+  "what_it_does": "Custom-icons variant of the admonition component. The source file is a byte-identical copy of the base admonition.tsx — the same documentation-style callout component with seven built-in types. Consumers override the default lucide icon per type by passing an icon prop (a React component accepting a className prop), so the callout can use brand-specific or domain-specific icons while keeping the type's color palette.",
+  "design_language": "Same rounded-lg border p-4 card as the base variant, with type-specific Tailwind color tokens. The custom icon is rendered with the type's iconColor class so it matches the callout palette.",
+  "aesthetic": "Docs-site callout with brand-aligned custom icons instead of the default lucide set.",
+  "components_breakdown": [
+    "Admonition — single component with type, title, children, icon (optional custom component), and className props",
+    "admonitionConfig — internal config mapping each type to bg, border, text, icon color, and default lucide icon"
+  ],
+  "key_features": [
+    "Custom icon override via the icon prop (React component accepting className)",
+    "Custom icon inherits the type's iconColor class for palette consistency",
+    "Seven built-in types with light/dark color tokens",
+    "Optional title above the body content",
+    "Falls back to the default lucide icon when icon is not provided"
+  ],
+  "interactions": [
+    "Purely presentational — no interactive state"
+  ],
+  "when_to_use": [
+    "Brand-aligned documentation with custom icons (e.g. company logo for the 'note' type)",
+    "Domain-specific callouts (e.g. medical, financial) where the default lucide icons are too generic",
+    "Design systems that want a consistent icon style across admonition types"
+  ],
+  "when_not_to_use": [
+    "When the default lucide icons suffice (use the base variant)",
+    "Projects without Tailwind dark mode configured",
+    "Apps that need interactive (dismissible) alerts"
+  ],
+  "accessibility_notes": "The custom icon is decorative (no aria-hidden); consider adding aria-hidden='true' for screen-reader cleanliness. Add role='note' or role='alert' for stricter semantics if needed.",
+  "customization_guide": "Pass type, title, children, and icon (a React component accepting a className prop, e.g. a lucide icon or your own SVG). The icon is rendered with the type's iconColor class so it matches the callout palette.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 112,
+  "tags": ["admonition", "callout", "custom-icons", "documentation", "alert", "tailwind", "lucide-react", "dark-mode", "brand-aligned", "design-system"],
+  "similar_components": ["deltacomponents/admonition", "deltacomponents/admonition/all-types-admonition"]
+}

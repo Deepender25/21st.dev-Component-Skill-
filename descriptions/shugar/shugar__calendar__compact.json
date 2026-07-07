@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/calendar/compact",
+  "name": "calendar",
+  "slug": "calendar",
+  "author": "shugar",
+  "source_path": "components/shugar/calendar/compact.tsx",
+  "url": "https://21st.dev/@shugar/components/calendar/compact",
+  "preview_url": "https://cdn.21st.dev/shugar/calendar/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 217,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A calendar component for selecting date ranges.",
+  "what_it_does": "Same Calendar component as the default, demonstrated with the `compact` prop enabled. Compact mode shrinks the trigger button to a fixed 180px width with tighter gap-1.5 spacing and repositions the presets popover to sit to the right of the trigger rather than below, making the picker suitable for space-constrained toolbars.",
+  "design_language": "Vercel/Geist calendar aesthetic in a narrower form factor — same flat surfaces and hairline borders, but with a 180px trigger and adjusted popover positioning that places presets inline (rounded-r-none) rather than stacked.",
+  "aesthetic": "SaaS analytics date-range picker, compact toolbar variant.",
+  "components_breakdown": [
+    "Calendar — exported range-picker component, compact variant demo"
+  ],
+  "key_features": [
+    "180px-wide trigger button (vs 250px default)",
+    "Tighter gap-1.5 internal spacing",
+    "Presets popover positioned to the right of the trigger when compact + presets",
+    "All other features (range select, timezone, min/max) unchanged"
+  ],
+  "interactions": [
+    "Same click-hover-click range selection as the default",
+    "Same click-outside dismissal"
+  ],
+  "when_to_use": [
+    "Filter toolbars where horizontal space is limited",
+    "Inline filter chips in tables and lists",
+    "Header filters that should not push other content"
+  ],
+  "when_not_to_use": [
+    "Wide dashboards where the default 250px trigger reads better",
+    "Apps where presets should stack vertically (use stacked mode)"
+  ],
+  "accessibility_notes": "Same as default Calendar — keyboard navigation of the date grid is not implemented.",
+  "customization_guide": "Pass `compact` to enable. The 180px width is hard-coded in the trigger Button className; tweak there for a different compact width.",
+  "dependencies": {
+    "runtime": ["date-fns", "date-fns-tz", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 881,
+  "tags": [
+    "calendar",
+    "date-range-picker",
+    "compact",
+    "popover",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "dashboard",
+    "toolbar",
+    "date-fns",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/calendar",
+    "shugar/calendar/stacked",
+    "shugar/calendar/horizontal-layout"
+  ]
+}

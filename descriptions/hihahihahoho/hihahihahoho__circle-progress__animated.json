@@ -1,0 +1,56 @@
+{
+  "uid": "hihahihahoho/components/hihahihahoho/circle-progress/animated",
+  "name": "CircleProgress",
+  "slug": "circle-progress",
+  "author": "hihahihahoho",
+  "source_path": "components/hihahihahoho/circle-progress/animated.tsx",
+  "url": "https://21st.dev/@hihahihahoho/components/circle-progress",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Animated variant of the CircleProgress component — an SVG circular progress ring that animates from its previous value to the new `value` using requestAnimationFrame and easeOutQuad easing over a configurable `animationDuration` (default 300ms). The colour can use a default traffic-light scale, a custom `getColor` function, or a multi-stop gradient, and callbacks (`onColorChange`, `onValueChange`) fire as the ring fills. This file is byte-identical to the parent circle-progress.tsx export.",
+  "design_language": "Flat Tailwind utility colour palette (emerald → amber → red) for status semantics, with optional multi-stop SVG linearGradient for a more decorative look. Stroke-linecap round gives a soft, modern feel.",
+  "aesthetic": "minimal animated SVG progress ring with status colours",
+  "components_breakdown": [
+    "CircleProgress: animated SVG ring with progressbar ARIA role, gradient support, direction toggle, and animation callbacks"
+  ],
+  "key_features": [
+    "requestAnimationFrame animation with easeOutQuad easing",
+    "Configurable animationDuration (default 300ms) and disableAnimation flag",
+    "Default traffic-light colour scale, custom getColor function, or multi-stop gradientColors",
+    "Counter-clockwise fill direction toggle",
+    "onColorChange / onValueChange callbacks during animation",
+    "Descriptive aria-valuetext fallback for screen readers"
+  ],
+  "interactions": [
+    "Changing the value prop triggers a smooth eased re-fill from the previous value",
+    "Setting disableAnimation snaps the value instantly"
+  ],
+  "when_to_use": [
+    "Animated dashboard KPI rings where the value updates over time",
+    "Goal/budget trackers that need a smooth transition between states",
+    "Anywhere the parent circle-progress component would be used but you want the animated variant path importable separately"
+  ],
+  "when_not_to_use": [
+    "Indeterminate loading (requires a numeric value)",
+    "Static design-system documentation where the base file already suffices"
+  ],
+  "accessibility_notes": "Root div has role=\"progressbar\" with aria-valuenow/min/max and a descriptive aria-valuetext fallback that includes the percentage complete.",
+  "customization_guide": "Switch colour modes via useGradient, getColor, or the default scale. Adjust size, strokeWidth, and animationDuration via props. The traffic-light thresholds (<0.7, <0.9) live inside defaultGetColor — replace it with your own getColor to change them.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 214,
+  "tags": ["progress", "circular-progress", "svg", "animation", "gradient", "dashboard", "accessibility", "shadcn", "indicator", "variant"],
+  "similar_components": ["hihahihahoho/circle-progress"]
+}

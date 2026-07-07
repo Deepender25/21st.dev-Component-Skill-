@@ -1,0 +1,65 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/granularity",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/granularity.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/granularity",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The granularity variant of the hero_ui DateField. The `granularity` prop (`day` | `hour` | `minute` | `second`) controls which time segments render after the date portion: `day` shows mm/dd/yyyy, `hour` adds `, hh`, `minute` adds `:mm`, and `second` adds `:ss`. Each visible segment is a `role=\"spinbutton\"` that responds to arrow keys and digit-buffer typing.",
+  "design_language": "Dark-mode-first design system using injected CSS with `data-slot` selectors. Segments are right-aligned inline blocks with 6px radius, and literals (slashes, colons, commas) get a muted-foreground color. Focused segments glow violet; invalid segments turn red.",
+  "aesthetic": "Modern SaaS dark UI demonstrating day/hour/minute/second precision.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — accepts `granularity` and threads it through context",
+    "getSegments — helper that builds the segment array based on granularity (date only, +hour, +minute, +second)",
+    "DateField.Group / Input / Segment — input shell and per-segment spinbuttons",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Label / Description / FieldError — text slots",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Four granularity levels (day/hour/minute/second) toggle which segments appear",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled and uncontrolled modes",
+    "Required, disabled, and invalid states with ARIA",
+    "Light and dark theme tokens via CSS variables"
+  ],
+  "interactions": [
+    "Type digits into the focused segment; auto-advances when buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right move between segments",
+    "Backspace/Delete clear the value",
+    "Hover and focus adjust the input-group background and ring"
+  ],
+  "when_to_use": [
+    "Event scheduling where the time of day matters (granularity = minute)",
+    "Stopwatch/timer setup flows needing seconds-level precision",
+    "Logging tools that capture a precise timestamp"
+  ],
+  "when_not_to_use": [
+    "Birthday fields where day granularity is plenty — adding time segments clutters the UI",
+    "Date-only calendar filters where time is irrelevant"
+  ],
+  "accessibility_notes": "Each segment is a `role=\"spinbutton\"` with `aria-label` set to the segment type (`month`, `day`, `year`, `hour`, `minute`, `second`) and `aria-valuetext` for the current text. Literal separators are not focusable so keyboard users move cleanly between editable segments.",
+  "customization_guide": "To add a custom granularity (e.g. millisecond), extend the union type and update `getSegments` and `setDatePart`. The segment max-length helper (`segmentMaxLength`) controls how many digits a segment accepts before auto-advancing.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "granularity", "time-input", "spinbutton", "design-system", "heroui", "dark-mode", "form-input", "keyboard-navigation"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__controlled"]
+}

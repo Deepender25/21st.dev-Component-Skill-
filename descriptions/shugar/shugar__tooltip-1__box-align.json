@@ -1,0 +1,54 @@
+{
+  "uid": "shugar/components/shugar/tooltip-1/box-align",
+  "name": "tooltip-1",
+  "slug": "tooltip-1",
+  "author": "shugar",
+  "source_path": "components/shugar/tooltip-1/box-align.tsx",
+  "url": "https://21st.dev/@shugar/components/tooltip-1/box-align",
+  "preview_url": "https://cdn.21st.dev/shugar/tooltip-1/default/preview.1751892199167.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 72,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-07T12:43:33.957713",
+  "original_prompt": "A set of headings, vertically stacked, that each reveal an related section of content. Commonly referred to as an accordion.",
+  "what_it_does": "Same Tooltip component as the base entry; the variant preview demonstrates the `boxAlign` prop (left/right/center). When combined with a position (e.g. \"top\"), boxAlign appends \"-start\" or \"-end\" to the place so the tooltip's box aligns to the left or right edge of the anchor rather than centering.",
+  "design_language": "Identical Geist/Vercel tooltip styling — only the alignment of the tooltip box relative to the anchor differs. Same 13px font-sans, max-w-52, rounded-lg and five color types.",
+  "aesthetic": "Edge-aligned tooltip variant.",
+  "components_breakdown": [
+    "Tooltip — root wrapper; boxAlign appends -start/-end/(empty) to the place string for react-tooltip",
+    "types map — same five color tokens as base"
+  ],
+  "key_features": [
+    "boxAlign prop maps left→-start, right→-end, center→(empty)",
+    "Useful for tooltips on elements at screen edges where centering would clip",
+    "All base Tooltip features (position, delay, type, tip, center text) preserved"
+  ],
+  "interactions": [
+    "Hover for delay (default 500ms) shows the tooltip aligned to the chosen edge",
+    "Mouseleave hides the tooltip",
+    "Alignment is fixed per-render"
+  ],
+  "when_to_use": [
+    "Buttons in the top-right of a panel where a centered tooltip would overflow",
+    "List items where tooltips should align with the row's left edge",
+    "Any anchor near a viewport edge where centering clips"
+  ],
+  "when_not_to_use": [
+    "Default centered alignment is usually fine — only switch when you observe clipping"
+  ],
+  "accessibility_notes": "Same as base — relies on react-tooltip's a11y behavior; wrap focusable children for keyboard support.",
+  "customization_guide": "Pass boxAlign=\"left\" or \"right\" per use; the mapping is hardcoded in the place template string.",
+  "dependencies": { "runtime": ["react-tooltip", "clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": ["tooltip", "popover", "hover", "box-align", "react-tooltip", "geist", "vercel-style", "tailwind", "progressive-disclosure", "label"],
+  "similar_components": ["shugar/tooltip-1", "shugar/tooltip", "shugar/context-card"]
+}

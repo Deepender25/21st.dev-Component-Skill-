@@ -1,0 +1,63 @@
+{
+  "uid": "shadcn/components/shadcn/sheet/onlu-content",
+  "name": "Sheet",
+  "slug": "sheet",
+  "author": "shadcn",
+  "source_path": "components/shadcn/sheet/onlu-content.tsx",
+  "url": "https://21st.dev/@shadcn/components/sheet/onlu-content",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the onlu-content (only-content) file name, the source is the full base shadcn Sheet primitive: a 10-piece Radix DialogPrimitive wrapper with four side variants (default right), an X close button, and Header/Footer/Title/Description layout slots. The default content layout includes the X button — no minimal content-only variant is pre-configured.",
+  "design_language": "Flat shadcn sheet — full-height panel sliding from one edge with shadow-lg and bg-background. Open animation is 500ms, close is 300ms; overlay is black/80 fade.",
+  "aesthetic": "SaaS app drawer, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Sheet — Radix Root re-export",
+    "SheetTrigger / SheetClose / SheetPortal — Radix re-exports",
+    "SheetOverlay — bg-black/80 fade overlay",
+    "SheetContent — slide-in panel with side variant and X close",
+    "SheetHeader / SheetFooter — layout slots",
+    "SheetTitle / SheetDescription — accessible Radix primitives"
+  ],
+  "key_features": [
+    "Built on Radix DialogPrimitive for accessibility",
+    "Four side variants: top, bottom, left, right",
+    "Different open/close durations (500ms/300ms)",
+    "Auto-included X close button",
+    "Default right panel: w-3/4 with sm:max-w-sm"
+  ],
+  "interactions": [
+    "Click trigger opens, X/overlay/Esc closes",
+    "Panel slides in/out from configured side",
+    "Focus trap inside the sheet"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Sheet (no minimal content-only variant is bundled)",
+    "As a starting point for a content-only sheet by omitting Header/Title",
+    "Mobile nav drawers and side-panel forms"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-configured minimal sheet with no header/title — this file does not provide that"
+  ],
+  "accessibility_notes": "Radix DialogPrimitive provides role=\"dialog\", aria-modal, focus trap, and Esc-to-close. Even when omitting visible Header/Title, keep a SheetTitle with sr-only class for screen readers.",
+  "customization_guide": "For an only-content sheet, omit SheetHeader/Footer and place arbitrary children directly in SheetContent. Keep SheetTitle with sr-only styling to satisfy accessibility requirements.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 141,
+  "tags": ["sheet", "shadcn", "primitive", "radix", "drawer", "tailwind", "ui-primitive", "minimalist", "accessibility", "overlay"],
+  "similar_components": ["shadcn/components/shadcn/sheet", "shadcn/components/shadcn/sheet/login", "shadcn/components/shadcn/sheet/with-form"]
+}

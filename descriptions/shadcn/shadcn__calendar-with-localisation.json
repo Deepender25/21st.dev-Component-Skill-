@@ -1,0 +1,75 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-with-localisation",
+  "name": "calendar-with-localisation",
+  "slug": "calendar-with-localisation",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-with-localisation.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-with-localisation",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-with-localisation/default/preview.1749972605587.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 19,
+  "likes": 0,
+  "bookmarks": 22,
+  "created_at": "2025-06-15T07:30:13.618673",
+  "original_prompt": "here is calendar component by Shadcn with language changing functionality",
+  "what_it_does": "Intended to render a shadcn Calendar with locale-switching functionality (e.g., switch between English, French, Spanish). The preview image and original prompt confirm a calendar with language-changing UI. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar and locale logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar and date-fns locale dependencies.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual visual in the preview follows shadcn Calendar aesthetic — bg-background, rounded-md, with month/day labels localized to the selected language, and a language selector above or beside the calendar.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn calendar with locale selector.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a shadcn Calendar with locale prop driven by a language selector"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended component: select a language to update month/day labels in the calendar"
+  ],
+  "when_to_use": [
+    "Multi-language booking flows where users can pick their preferred locale",
+    "International scheduling tools with locale-aware date displays",
+    "Calendar widgets in global SaaS products with locale switching",
+    "Documentation showing calendar behavior across locales"
+  ],
+  "when_not_to_use": [
+    "Single-locale calendars (use base shadcn Calendar)",
+    "Date pickers where locale is fixed at app load (set locale once on Calendar)",
+    "Cases where the source file's placeholder counter is the only thing needed"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended component should ensure the language selector is keyboard accessible and that the calendar's aria-labels are also localized (react-day-picker supports this via the locale prop and labels prop).",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real component, import Calendar from @/components/ui/calendar and pass a locale prop (a date-fns Locale object). Wire a shadcn Select to update the locale state. Import locales from date-fns/locale (e.g., fr, es, de).",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "localisation",
+    "i18n",
+    "locale",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "date-picker",
+    "internationalization",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/dual-calendar",
+    "shadcn/calendar-input",
+    "shadcn/calendar-with-event-slots"
+  ]
+}

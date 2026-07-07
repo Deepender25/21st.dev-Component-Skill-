@@ -1,0 +1,77 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/controlled",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/controlled",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "A segmented date/time input field where each part (month, day, year, hour, minute, second) is a separate `role=\"spinbutton\"` segment that responds to arrow keys, digit typing, and backspace. This is the controlled variant: passing a `value` prop plus `onChange` makes the component fully controlled, while omitting `value` lets it manage its own state internally.",
+  "design_language": "Dark-mode-first design system with a 36px-tall rounded (12px) input group, hairline 1px borders, and a subtle box-shadow. The segment that has focus glows in a violet accent (`oklab(0.62 -0.054 -0.187)`); invalid segments tint red. Light theme overrides are scoped under `.light` and `[data-theme=\"light\"]` selectors. All styles are injected via a `<style>` tag at runtime using `data-slot` attribute selectors.",
+  "aesthetic": "Modern SaaS dark UI with violet accent focus ring, React Aria-inspired segmented input.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — context provider that holds value/setValue/granularity/disabled/invalid/required state",
+    "DateField.Group (DateInputGroup) — visual input shell with primary/secondary variants and full-width support",
+    "DateField.Input (DateInput) — renders the segmented input area and wires keyboard navigation between segments",
+    "DateField.Segment (DateSegment) — individual spinbutton segment with digit buffering and arrow-key increment/decrement",
+    "DateField.Prefix / Suffix — non-interactive adornment slots (e.g., calendar icon, help icon)",
+    "DateField.InputContainer — layout wrapper for prefix/input/suffix",
+    "Label / Description / FieldError — accessible text slots linked by data-slot selectors",
+    "Surface — elevated container used by in-surface variants",
+    "Button / Select / ListBox / Tooltip / CalendarIcon / ChevronDownIcon / CircleQuestionIcon — companion primitives bundled in the same file",
+    "parseDate / parseZonedDateTime / today / getLocalTimeZone — date-value helpers exposed for consumers"
+  ],
+  "key_features": [
+    "Controlled (`value` + `onChange`) and uncontrolled (`defaultValue`) modes from the same root",
+    "Granularity prop (day/hour/minute/second) toggles which time segments render",
+    "Per-segment spinbutton with arrow-key increment/decrement, digit-buffer entry, Backspace/Delete to clear",
+    "Arrow Left/Right navigation moves focus between editable segments",
+    "Required asterisk, disabled dimming, invalid red ring and field-error alert role",
+    "Primary and secondary input-group variants plus full-width mode",
+    "Prefix/Suffix icon slots, in-Surface elevated layout, and bundled Select/Tooltip/Listbox companions",
+    "Light and dark theme tokens via `--foreground`, `--field`, `--border`, `--ring`, etc.",
+    "Custom `DateValue` type with `toString` and `compare`, plus parse/today helpers"
+  ],
+  "interactions": [
+    "Click the input group to focus the first editable segment",
+    "Type digits to fill the focused segment; full buffer auto-advances focus to the next segment",
+    "ArrowUp/ArrowDown increment/decrement the focused segment by 1",
+    "ArrowLeft/ArrowRight move focus between segments",
+    "Backspace/Delete clear the current value and reset the segment buffer",
+    "Hover changes the input group background to a `--field-hover` token; focus-within adds a violet ring"
+  ],
+  "when_to_use": [
+    "Forms that require precise date entry without a full calendar popover",
+    "Booking flows where the user already knows the exact date and benefits from typing it",
+    "Dashboards with date-range filters that need keyboard-first input",
+    "Settings pages collecting time-of-day values (granularity = minute/second)"
+  ],
+  "when_not_to_use": [
+    "When users pick dates visually — use a Calendar or DatePicker instead",
+    "Single-line free-text dates where validation isn't a concern",
+    "Mobile-only flows where a native date input is friendlier"
+  ],
+  "accessibility_notes": "Each editable segment is a `role=\"spinbutton\"` with `aria-label`, `aria-valuetext`, `aria-invalid`, and `aria-disabled`. The trigger button exposes `aria-controls`/`aria-expanded`, and the field-error slot uses `role=\"alert\"`. Keyboard navigation among segments is fully wired, though the bundled Select/Tooltip primitives are simplified and lack full Roving Tabindex support.",
+  "customization_guide": "Theme the field by overriding the CSS variables (`--foreground`, `--field`, `--border`, `--ring`, `--field-hover`, `--field-placeholder`) on an ancestor, or by injecting overrides for the `data-slot` selectors. Add new granularity levels by extending the union and the `getSegments` switch. To swap the date model, replace `DateValue`/`parseDate`/`parseZonedDateTime` with your library of choice (e.g., Temporal, date-fns).",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "spinbutton", "controlled", "keyboard-navigation", "accessibility", "design-system", "heroui", "dark-mode", "time-input", "form-input"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__disabled-state", "hero_ui/heroui-date-field__with-validation"]
+}

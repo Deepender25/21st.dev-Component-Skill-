@@ -1,0 +1,75 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-with-booked-days",
+  "name": "calendar-with-booked-days",
+  "slug": "calendar-with-booked-days",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-with-booked-days.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-with-booked-days",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-with-booked-days/default/preview.1749434391925.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 34,
+  "likes": 0,
+  "bookmarks": 24,
+  "created_at": "2025-06-09T02:00:00.387858",
+  "original_prompt": "Here is calendar component with booked days",
+  "what_it_does": "Intended to render a shadcn Calendar with certain dates marked as booked (disabled and visually indicated). The preview image and original prompt confirm a calendar with booked-day indicators. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar dependency.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual calendar visual in the preview follows shadcn Calendar aesthetic — bg-background, rounded-md, booked days shown as disabled with a strikethrough or muted style.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn calendar with booked-day indicators.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual calendar implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a shadcn Calendar with booked-day modifiers"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended calendar: booked days are disabled and visually distinct"
+  ],
+  "when_to_use": [
+    "Booking calendars where already-booked dates are unavailable",
+    "Scheduling UIs where unavailable dates are visually indicated",
+    "Reservation systems with capacity-based disabling",
+    "Appointment booking with existing-appointment indicators"
+  ],
+  "when_not_to_use": [
+    "Unconstrained date pickers (use base shadcn Calendar)",
+    "Range pickers (use range-selection-calendar variant)",
+    "Cases where the source file's placeholder counter is the only thing needed"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended calendar (built on react-day-picker) marks disabled dates with aria-disabled so screen readers announce them as unavailable.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real calendar, import Calendar from @/components/ui/calendar and pass a disabled prop array of booked Date objects. Style booked days via modifiers.booked classNames.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "booked-days",
+    "disabled-days",
+    "booking",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "date-picker",
+    "scheduling",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/calendar-with-disabled-days",
+    "shadcn/calendar-with-event-slots",
+    "shadcn/dual-calendar"
+  ]
+}

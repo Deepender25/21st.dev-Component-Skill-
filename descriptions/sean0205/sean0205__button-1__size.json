@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/size",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/size.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 demonstrating all four size options side-by-side. The CVA primitive supports sm (28px), md (34px default), lg (40px), and icon (34px square) — each with tuned padding, gap, text-size, and child-SVG sizing via [&_svg:not([class*=size-])]:size-*. This entry previews the size ramp so consumers can pick the right density.",
+  "design_language": "Dense SaaS size ramp — sm is for inline table-row actions, md is the default form/button density, lg is for marketing CTAs and mobile touch targets, and icon is the square equivalent of md for icon-only buttons. All sizes share the same variant surface so they compose cleanly in mixed-density UIs.",
+  "aesthetic": "SaaS size scale — same button, three densities, one design system.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased across sm / md / lg / icon sizes",
+    "ButtonArrow — trailing icon helper (auto-resizes via [&_svg] rules)",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "sm: h-7, px-2.5, text-xs, gap-1.25, svg size-3.5",
+    "md: h-8.5, px-3, text-[0.8125rem], gap-1.5, svg size-4",
+    "lg: h-10, px-4, text-sm, gap-1.5, svg size-4",
+    "icon: size-8.5 square, svg size-4 (shrink-0)",
+    "autoHeight option lifts the min-height while letting content wrap"
+  ],
+  "interactions": [
+    "Hover — variant-specific fill or dim",
+    "Focus-visible — ring-2 ring-ring with offset (preserved across sizes)",
+    "Disabled — pointer-events-none, 60% opacity"
+  ],
+  "when_to_use": [
+    "sm — inline table-row actions, dense toolbars, badge-like buttons",
+    "md — default form buttons, dialog actions, nav bars",
+    "lg — marketing hero CTAs, mobile-first forms, onboarding continue buttons",
+    "icon — square icon-only buttons (combine with aria-label)"
+  ],
+  "when_not_to_use": [
+    "Custom sizes outside the ramp — extend the CVA config instead of hacking className",
+    "sm for primary CTAs on mobile — below the 44px touch target guideline",
+    "lg for dense data-table rows — overshadows neighbouring content"
+  ],
+  "accessibility_notes": "sm (28px) and md (34px) fall below the 44px touch-target guideline — fine for mouse-driven desktop UIs but inadequate for mobile primary actions. Use lg on mobile.",
+  "customization_guide": "Add a new size by extending the size variant map in buttonVariants and providing matching compound rules for icon mode. The autoHeight flag works alongside any size to allow wrapping.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "size",
+    "density",
+    "sm",
+    "md",
+    "lg",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "responsive"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/full-width",
+    "sean0205/button-1/icon-only",
+    "sean0205/button-1/with-icon"
+  ]
+}

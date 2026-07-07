@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/spinner-1",
+  "name": "spinner-1",
+  "slug": "spinner-1",
+  "author": "shugar",
+  "source_path": "components/shugar/spinner-1.tsx",
+  "url": "https://21st.dev/@shugar/components/spinner-1",
+  "preview_url": "https://cdn.21st.dev/shugar/spinner-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 122,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Indicate a loading state with a spinner animation.",
+  "what_it_does": "Renders a circular spinner built from 12 small rounded rectangles arranged radially around a center point, each with a staggered animation delay (-1.2s through -0.1s) producing a fade-spin chase animation. Accepts `size` (default 20) and `color` (default #8f8f8f) props that scale the entire spinner and recolor every bar.",
+  "design_language": "iOS-style activity spinner reimagined with Tailwind's animate-fade-spin keyframes — 12 rounded bars rotating around an invisible center, fading in sequence. Minimal monochrome gray default that pairs with the Vercel/Geist palette but is fully recolorable via the `color` prop.",
+  "aesthetic": "Mobile-first loading indicator, iOS-inspired chaser spinner.",
+  "components_breakdown": [
+    "Spinner — exported component",
+    "bars — array of 12 transform/animation-delay configurations"
+  ],
+  "key_features": [
+    "12-bar radial chaser animation (animate-fade-spin keyframe must be defined in your Tailwind config)",
+    "Configurable size in pixels (default 20)",
+    "Configurable color as a CSS string (default #8f8f8f)",
+    "Pure CSS animation — no JS frame loop"
+  ],
+  "interactions": [
+    "Continuous infinite spin via CSS animation",
+    "No user interaction (display-only)"
+  ],
+  "when_to_use": [
+    "Inline loading state inside buttons (paired with shugar's Button loading prop)",
+    "Tiny inline loaders next to text in dashboards",
+    "Anywhere a non-blocking loading indicator is needed"
+  ],
+  "when_not_to_use": [
+    "Full-page loaders where a branded skeleton would be better",
+    "Apps without the `animate-fade-spin` keyframe defined — the bars will not animate"
+  ],
+  "accessibility_notes": "No role=\"status\" or aria-live region — screen readers will not announce that loading is happening. Wrap with a visually-hidden status message at the call site.",
+  "customization_guide": "The two props (size, color) cover most needs. To change the chaser style, edit the `bars` array (more/fewer bars, different rotation steps). The keyframe `animate-fade-spin` must exist in your Tailwind config — define it if missing.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 73,
+  "tags": [
+    "spinner",
+    "loading-indicator",
+    "css-animation",
+    "ios-style",
+    "chaser",
+    "ui-primitive",
+    "tailwind",
+    "saas",
+    "design-system",
+    "vercel-geist",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/button-1",
+    "magicui/spinner",
+    "shadcn/skeleton"
+  ]
+}

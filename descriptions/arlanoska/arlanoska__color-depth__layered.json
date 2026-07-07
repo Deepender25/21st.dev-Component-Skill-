@@ -1,0 +1,57 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth/layered",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth/layered.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth/layered",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/layered/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/layered/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup.",
+  "what_it_does": "Renders DepthButton with the 'layered' variant — depth from soft translucent overlays stacked over any fill. A translucent black base plus a gentle top-to-bottom lightening dome, a soft top sheen (::before, fades on press), and a clean even hairline rim (::after). It adds depth to a button of any fill colour without baking in a palette. The file also ships the other nine materials.",
+  "design_language": "Layered translucent material UI — no baked colours, so it works over any fill. One smooth translucent body (a gentle top-to-bottom dome), a soft top sheen, and a clean hairline rim. Nothing heavy or uneven.",
+  "aesthetic": "translucent layered pill, neutral depth overlays, universal-fill button",
+  "components_breakdown": [
+    "DepthButton — the pill (layered variant previewed here)",
+    "DepthIconButton — square silhouette with the same material",
+    "DepthToggle — material track with a sliding knob",
+    "GlassFilter — SVG displacement filter for the glass variant",
+    "useDepthStyles — mounts the shared stylesheet"
+  ],
+  "key_features": [
+    "Translucent overlays work over any fill colour",
+    "Soft top sheen (::before) fades on press",
+    "Clean hairline rim (::after)",
+    "Ten materials in one file, shared base stylesheet"
+  ],
+  "interactions": [
+    "Hover brightens the top sheen",
+    "Press flattens the sheen to zero (snap transition)"
+  ],
+  "when_to_use": [
+    "Design systems needing one depth treatment over many fill colours",
+    "Buttons whose palette is theme-driven and changes at runtime"
+  ],
+  "when_not_to_use": [
+    "Material-driven designs wanting a specific physical look",
+    "Pages where a translucent overlay is too subtle"
+  ],
+  "accessibility_notes": "Real <button> element so keyboard-accessible. Contrast depends on the chosen fill; validate per use.",
+  "customization_guide": "Pass `variant=\"layered\"` to DepthButton/DepthIconButton/DepthToggle. Edit the .depth-layered CSS rule to retune the body dome, sheen opacity, and rim width.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "material", "layered", "translucent", "neutral", "overlays", "tactile", "pill", "universal-fill"],
+  "similar_components": ["arlanoska/color-depth", "arlanoska/color-depth__duotone", "arlanoska/color-depth__satin"]
+}

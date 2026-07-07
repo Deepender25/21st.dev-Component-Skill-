@@ -1,0 +1,63 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-route/route-planning",
+  "name": "MapRoute",
+  "slug": "mapcn-map-route",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-route/route-planning.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-route",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-route/default/preview.1755259670000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-route/default/video.1755259670000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 124,
+  "likes": 0,
+  "bookmarks": 198,
+  "created_at": "2025-08-15T11:16:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the full mapcn maplibre library as a route-planning variant, exposing the MapRoute primitive for drawing a coordinate path with configurable color, width, opacity, and dash array. Suitable for trip planners where the route updates as the user adds waypoints.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded control buttons, dark/light theme detection, and shadcn design tokens. Route layer uses MapLibreGL line with round joins and caps.",
+  "aesthetic": "route-planning maplibre wrapper variant",
+  "components_breakdown": [
+    "MapRoute — geojson line layer with live updates to coordinates and paint properties",
+    "Full library: Map, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "Live coordinate and paint updates without recreating the layer",
+    "Configurable color, width, opacity, and dash array",
+    "Click/hover handlers wired through refs",
+    "Round line-join and line-cap for smooth paths",
+    "Auto-generated id for source/layer naming",
+    "interactive flag to disable hit detection"
+  ],
+  "interactions": [
+    "Click the route to fire onClick",
+    "Hover to fire onMouseEnter, leave for onMouseLeave",
+    "Update coordinates prop to redraw the path"
+  ],
+  "when_to_use": [
+    "Trip and route planners with sequential waypoints",
+    "Delivery vehicle tracking",
+    "Activity tracker maps (runs, rides)",
+    "Any map showing a path between ordered points"
+  ],
+  "when_not_to_use": [
+    "Curved arc connections (use MapArc instead)",
+    "Apps without maplibre-gl",
+    "Static maps where interactivity isn't needed"
+  ],
+  "accessibility_notes": "Routes are pointer-interactive only and not keyboard-focusable. Provide a textual turn list for keyboard users.",
+  "customization_guide": "Pass coordinates: [lng, lat][] (≥2 points). Tune color, width, opacity, dashArray. Combine with MapMarker waypoints and MapControls for a full planner UI.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "route", "maplibre", "route-planning", "geospatial", "navigation", "interactive", "dark-mode", "shadcn", "tailwind"],
+  "similar_components": ["mapcn/mapcn-map-route", "mapcn/mapcn-map", "mapcn/mapcn-map-arc"]
+}

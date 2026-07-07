@@ -1,0 +1,59 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/balloons/text",
+  "name": "Balloons",
+  "slug": "balloons",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/balloons/text.tsx",
+  "url": "https://21st.dev/@serafim/components/balloons/text",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/balloons/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 138,
+  "likes": 0,
+  "bookmarks": 83,
+  "created_at": "2025-04-01T15:37:57.047762",
+  "original_prompt": "shadcn/ui-like implementation of balloons.js",
+  "what_it_does": "A React wrapper around the balloons-js library that fires either a default balloon shower or a text-balloons animation that launches balloons carrying a configurable text string. The component renders an empty container div and exposes a launchAnimation imperative method via forwardRef + useImperativeHandle, so callers can trigger the celebration on demand (e.g. on a button click). Props let you choose the type ('default' or 'text'), the text content, font size, color, an onLaunch callback, and an optional className override.",
+  "design_language": "Pure delegation to balloons-js — the component itself renders an empty .balloons-container div; all visual fireworks (balloon shapes, float-up animation, text rendering) come from the underlying library. Use this as a behaviour primitive, not a styled component.",
+  "aesthetic": "Confetti / celebratory effect, lightweight, imperative.",
+  "components_breakdown": [
+    "Balloons — forwardRef container that holds an empty div and exposes launchAnimation via useImperativeHandle",
+    "launchAnimation — calls balloons() (default) or textBalloons([{text, fontSize, color}]) (text mode) and then fires onLaunch",
+    "BalloonsProps — type, text, fontSize, color, className, onLaunch"
+  ],
+  "key_features": [
+    "Two animation modes: 'default' (balloon shower) and 'text' (text-bearing balloons)",
+    "Imperative launchAnimation exposed via ref + useImperativeHandle",
+    "Configurable text, fontSize, color props for the text mode",
+    "onLaunch callback fired after the animation starts"
+  ],
+  "interactions": [
+    "Caller triggers launchAnimation() via the ref (typically on a button click or after a success state)",
+    "No DOM interactions on the component itself — it's purely a host"
+  ],
+  "when_to_use": [
+    "Goal-completion celebrations ('You finished the quiz!')",
+    "Birthday / anniversary modals that need a text-balloons effect",
+    "Marketing CTA buttons that fire a confetti-style celebration"
+  ],
+  "when_not_to_use": [
+    "Persistent ambient animation (this is a one-shot fire-and-forget effect)",
+    "Accessibility-sensitive contexts where motion should be reduced — respect prefers-reduced-motion externally"
+  ],
+  "accessibility_notes": "The component renders an empty div and triggers a decorative animation; it has no ARIA semantics. The launched balloons are visual only and not announced to assistive technology — pair with an audible or text-based success message for screen reader users.",
+  "customization_guide": "Switch the type prop between 'default' and 'text' to pick the animation; for text mode, supply text, fontSize (default 120) and color (default #000000). Trigger via a ref: balloonRef.current?.launchAnimation().",
+  "dependencies": {
+    "runtime": ["balloons-js"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 47,
+  "tags": ["balloons", "confetti", "celebration", "animation", "imperative-ref", "balloons-js", "primitive", "decorative", "text-effect", "forwardref"],
+  "similar_components": ["serafimcloud/balloons"]
+}

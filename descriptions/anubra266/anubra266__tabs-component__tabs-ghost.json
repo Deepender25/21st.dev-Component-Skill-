@@ -1,0 +1,87 @@
+{
+  "uid": "anubra266/tabs-component/tabs-ghost",
+  "name": "tabs-component",
+  "slug": "tabs-component",
+  "author": "anubra266",
+  "source_path": "components/anubra266/tabs-component/tabs-ghost.tsx",
+  "url": "https://21st.dev/@anubra266/components/tabs-component/tabs-ghost",
+  "preview_url": "https://cdn.21st.dev/larsen66/tabs-component/default/preview.1756152302655.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 47,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-08-25T20:05:54.174505",
+  "original_prompt": "Here is Tabs component",
+  "what_it_does": "Filename suggests a ghost (no background) tab style — a basic horizontal tabs widget built on Ark UI's Tabs primitive. Renders three pre-baked tabs (Dashboard, Analytics, Settings) inside a pill-style gray-100 trigger list, with a content panel that swaps as the active tab changes (controlled by defaultValue='tab1').",
+  "design_language": "Minimalist shadcn / Ark UI styling — pill-shaped trigger list inside a gray-100 container, white selected background with a soft shadow, text-gray-600 → text-gray-900 color shift on selection, full dark mode via gray-700/gray-800 backgrounds.",
+  "aesthetic": "Minimal SaaS dashboard tabs, monochrome with subtle selected-state shadow.",
+  "components_breakdown": [
+    "TabsBasic (default export) — full tabs widget",
+    "tabs data array — three tab definitions (value/label/content)",
+    "Tabs.Root — state context with defaultValue='tab1'",
+    "Tabs.List — horizontal trigger container",
+    "Tabs.Trigger — individual clickable tab",
+    "Tabs.Content — panel shown when its tab is selected"
+  ],
+  "key_features": [
+    "Ark UI tabs state machine (keyboard arrows, roving focus)",
+    "Tailwind data-selected styling",
+    "defaultValue for uncontrolled initial tab",
+    "Dark mode variant classes",
+    "Centered, full-width content panel"
+  ],
+  "interactions": [
+    "Click a trigger to activate that tab",
+    "Arrow Left/Right to move between triggers",
+    "Selected trigger gets white bg + shadow-sm",
+    "Content panel swaps on selection"
+  ],
+  "when_to_use": [
+    "Dashboard sections (overview / analytics / settings)",
+    "Product detail pages with multiple facets",
+    "Settings panels with grouped sections",
+    "Any content that benefits from progressive disclosure"
+  ],
+  "when_not_to_use": [
+    "When the tab labels are long or numerous (consider a select or accordion)",
+    "When content needs to be visible simultaneously (use a grid or stack)",
+    "When you need vertical orientation (this stub is horizontal only)"
+  ],
+  "accessibility_notes": "Ark UI's Tabs primitive provides automatic ARIA tablist/tab/tabpanel roles and arrow-key navigation; the file relies on this built-in accessibility.",
+  "customization_guide": "Edit the tabs array to change labels and content. Variant filenames in this batch (ghost, outline, pills, underline, vertical, with-icons, with-badges) all ship byte-identical pill-style code, so producing those looks requires forking the file — only the canonical pill tabs render here.",
+  "dependencies": {
+    "runtime": [
+      "@ark-ui/react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 55,
+  "tags": [
+    "tabs",
+    "tablist",
+    "ark-ui",
+    "tailwind",
+    "dark-mode",
+    "navigation",
+    "progressive-disclosure",
+    "minimalist",
+    "react",
+    "dashboard",
+    "ghost"
+  ],
+  "similar_components": [
+    "ShadcnStudio/tabs-1",
+    "anubra266/segment-group"
+  ]
+}

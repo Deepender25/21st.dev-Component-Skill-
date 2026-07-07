@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-list-box/custom-check-icon",
+  "name": "heroui-list-box",
+  "slug": "heroui-list-box",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-list-box/custom-check-icon.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-list-box/custom-check-icon",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ListBox — accessible selectable list with controlled/uncontrolled state, multi-select, sections, virtualization, custom icons and render functions.",
+  "what_it_does": "Re-exports HeroUI v3's ListBox and supporting primitives in the custom-check-icon variant, which demonstrates replacing the default selection checkmark icon with a custom one. This is a thin client wrapper that imports HeroUI styles and re-exports ListBox, Label, Description, Header, Separator, Surface, Avatar, Kbd, Virtualizer, and ListLayout.",
+  "design_language": "HeroUI v3 token-driven list styling with the selection indicator swapped out for a custom icon at the call site. Row padding, hover, and selection colors are unchanged from the default ListBox.",
+  "aesthetic": "modern saas selectable list with custom check icon",
+  "components_breakdown": [
+    "ListBox — HeroUI accessible selectable list primitive",
+    "Label — field label element",
+    "Description — secondary description text for list items",
+    "Header — section header element",
+    "Separator — visual divider between sections",
+    "Surface — HeroUI container primitive",
+    "Avatar — HeroUI avatar element for list items",
+    "Kbd — keyboard shortcut indicator element",
+    "Virtualizer — virtualization helper for long lists",
+    "ListLayout — layout helper for list content"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ListBox with custom check-icon support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Includes Virtualizer and ListLayout helpers"
+  ],
+  "interactions": [
+    "Custom icon shown on the selected item",
+    "Keyboard navigation handled by the underlying primitive"
+  ],
+  "when_to_use": [
+    "Branded lists where the default checkmark doesn't fit the design",
+    "Multi-select panels needing a distinctive selection indicator",
+    "HeroUI v3 apps wanting consistent list behaviour with a custom icon"
+  ],
+  "when_not_to_use": [
+    "Lists where the default checkmark is fine",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI ListBox primitive. Custom check icons should still convey selection state to screen readers via the underlying aria-selected attribute.",
+  "customization_guide": "The custom icon is supplied via the ListBox's slot/render prop at the call site; theme tokens control the rest. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 29,
+  "tags": ["list-box", "selectable-list", "custom-icon", "heroui", "client-component", "ui-primitive", "re-export", "accessible-list"],
+  "similar_components": ["hero_ui/heroui-list-box", "hero_ui/heroui-select"]
+}

@@ -1,0 +1,73 @@
+{
+  "uid": "sshahaider/components/sshahaider/dialog/share",
+  "name": "dialog",
+  "slug": "dialog",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/dialog/share.tsx",
+  "url": "https://21st.dev/@efferd/components/dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the shadcn Dialog primitive intended to host a share dialog. The source file ships the standard centered Radix Dialog with backdrop-blur overlay, zoom-in entrance and composable Header/Body/Footer/Title/Description subcomponents — consumers add social buttons and a copy-link input into the body slot.",
+  "design_language": "Standard shadcn dialog — muted header/footer bands, centered rounded-lg content, backdrop-blurred overlay and 200ms zoom transitions. Designed so the DialogBody slot can host share targets and a copy-to-clipboard input.",
+  "aesthetic": "Crisp shadcn modal primitive for share flows.",
+  "components_breakdown": [
+    "Dialog — Radix Root wrapper",
+    "DialogTrigger / DialogClose — Radix trigger and close",
+    "DialogPortal / DialogOverlay — portal + backdrop-blur overlay",
+    "DialogContent — centered modal panel with zoom-in/out animation",
+    "DialogHeader / DialogBody / DialogFooter — composed layout slots",
+    "DialogTitle / DialogDescription — accessible title and description text"
+  ],
+  "key_features": [
+    "Full Radix Dialog accessibility (focus trap, ESC, scroll lock, aria-*)",
+    "Backdrop-blur overlay with fade animation",
+    "Centered zoom-in/out content (95% scale, 200ms)",
+    "Optional header close button (hideCloseButton prop)",
+    "Composable subcomponents ready to host share targets"
+  ],
+  "interactions": [
+    "Click trigger to open",
+    "Click overlay or close button, or press ESC, to close",
+    "Zoom-in animation on open; zoom-out on close"
+  ],
+  "when_to_use": [
+    "Share-to-social dialogs",
+    "Copy-link modals with QR code or URL preview",
+    "Invite-by-email flows"
+  ],
+  "when_not_to_use": [
+    "Inline share buttons that don't need a modal",
+    "Slide-over panels (use the Sheet primitive instead)"
+  ],
+  "accessibility_notes": "Built on Radix Dialog so it inherits focus trapping, ESC-to-close, scroll lock and proper aria-* roles. Any copy-to-clipboard action inside should announce success via aria-live.",
+  "customization_guide": "Compose Dialog, DialogTrigger, DialogContent, DialogHeader, DialogBody, DialogFooter, DialogTitle and DialogDescription. Drop your share targets and copy-link input inside DialogBody and wire actions via DialogFooter's buttons.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": [
+    "dialog",
+    "modal",
+    "share",
+    "shadcn",
+    "radix-ui",
+    "ui-primitive",
+    "accessibility",
+    "zoom-animation"
+  ],
+  "similar_components": ["sshahaider/dialog"]
+}

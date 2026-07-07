@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/note/success",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/success.tsx",
+  "url": "https://21st.dev/@shugar/components/note/success",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 16,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates `type=\"success\"`. Success notes use blue-900 text and fill (Geist's success color is blue, not green), with a transparent or blue-200 filled background (depending on the `fill` prop) and a circle-check SuccessIcon as the leading icon. The link color CSS variable is set to ds-blue-1000.",
+  "design_language": "Geist/Vercel success Note — blue-900 text and icon (Geist uses blue for success, not green), hairline blue-400 border (or blue-100 border with blue-200 fill when fill=true). Circle-check icon in matching blue-900.",
+  "aesthetic": "Affirmative success callout.",
+  "components_breakdown": [
+    "Note — root; type=\"success\" selects blue color tokens",
+    "SuccessIcon — leading circle-check icon",
+    "linkColor.success — sets --geist-link-color to var(--ds-blue-1000)"
+  ],
+  "key_features": [
+    "Blue color palette (text-blue-900, fill-blue-900) — Geist's success color is blue",
+    "Transparent or blue-200 filled background based on fill prop",
+    "Circle-check SuccessIcon",
+    "All base Note features (sizes, label, action, disabled) preserved"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is user-controlled (e.g. a \"View receipt\" button)"
+  ],
+  "when_to_use": [
+    "Successful form submissions with optional follow-up action",
+    "Confirmation banners after a destructive action (e.g. \"Project archived\")",
+    "Positive-state callouts where blue is the desired success color"
+  ],
+  "when_not_to_use": [
+    "When your design system uses green for success — override the blue-* tokens to green",
+    "Errors or warnings — use the dedicated types"
+  ],
+  "accessibility_notes": "Color paired with icon (circle-check) and text — good practice. Blue-900 on light backgrounds meets WCAG AA contrast.",
+  "customization_guide": "Pass type=\"success\" to enable. Color tokens are in the clsx conditionals — swap blue-* to green-* if your design system uses green for success.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "success", "blue", "confirmation", "geist", "vercel-style", "tailwind", "feedback"],
+  "similar_components": ["shugar/note", "shugar/note/warning", "shugar/note/error"]
+}

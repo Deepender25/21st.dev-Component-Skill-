@@ -1,0 +1,65 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-popup",
+  "name": "MapPopup",
+  "slug": "mapcn-map-popup",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-popup.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-popup",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-popup/default/preview.1755259730000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-popup/default/video.1755259730000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 134,
+  "likes": 0,
+  "bookmarks": 212,
+  "created_at": "2025-08-15T11:21:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the mapcn maplibre library with a focus on the MapPopup primitive: a standalone popup anchored at a longitude/latitude, with React children rendered via portal, an onClose callback, and live updates to popup options (offset, maxWidth, closeOnClick, etc.) without recreating the instance.",
+  "design_language": "Same shadcn-flavoured maplibre token system: popup container with bg-background text-foreground, rounded-md shadow, and an optional close button rendered via lucide-react X icon.",
+  "aesthetic": "standalone popup maplibre wrapper",
+  "components_breakdown": [
+    "MapPopup — standalone popup at lng/lat, React portal children, onClose callback, live popup option updates",
+    "Plus full library: Map, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapControls, MapRoute, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "Popup anchored at longitude/latitude props",
+    "React children rendered into the popup via createPortal",
+    "Optional closeButton prop renders an X button",
+    "onClose callback fired when the popup closes",
+    "Live updates to popup options (offset, maxWidth, closeOnClick, focusAfterOpen) without recreating",
+    "setMaxWidth('none') default so children control width"
+  ],
+  "interactions": [
+    "Open the popup by mounting the component",
+    "Click the X close button (if enabled) to close",
+    "Click outside (if closeOnClick=true) to close",
+    "Update lng/lat props to reposition",
+    "Update children to re-render popup content"
+  ],
+  "when_to_use": [
+    "Popups at arbitrary coordinates (not tied to a marker)",
+    "Search-result detail cards on a map",
+    "Click-on-map-to-add-popup interactions",
+    "Info windows for selected features"
+  ],
+  "when_not_to_use": [
+    "Popups tied to a marker (use MarkerPopup instead)",
+    "Hover tooltips (use MarkerTooltip instead)",
+    "Apps without maplibre-gl"
+  ],
+  "accessibility_notes": "Popup content is rendered via portal into a MapLibreGL.Popup container, which is not keyboard-focusable by default. The close button uses lucide-react X with aria-label. Consider managing focus when the popup opens.",
+  "customization_guide": "Pass longitude/latitude and children. Optionally pass closeButton=true and onClose callback. Forward popupOptions (offset, maxWidth, closeOnClick, focusAfterOpen) which are applied live. Set className on the popup container via the className prop.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "popup", "maplibre", "geospatial", "interactive", "shadcn", "tailwind", "dark-mode", "info-window"],
+  "similar_components": ["mapcn/mapcn-marker-popup", "mapcn/mapcn-map", "mapcn/mapcn-marker-tooltip"]
+}

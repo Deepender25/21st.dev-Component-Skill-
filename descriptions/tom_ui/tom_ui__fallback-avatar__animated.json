@@ -1,0 +1,61 @@
+{
+  "uid": "tom_ui/components/tom_ui/fallback-avatar/animated",
+  "name": "FallbackAvatar",
+  "slug": "fallback-avatar",
+  "author": "tom_ui",
+  "source_path": "components/tom_ui/fallback-avatar/animated.tsx",
+  "url": "https://21st.dev/@tom_ui/components/fallback-avatar",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-09T23:00:00",
+  "original_prompt": null,
+  "what_it_does": "Variant of the FallbackAvatar component showcasing the animated mode (the source default). Generates a deterministic WebGL avatar from a name string with three animated gradient blobs that breathe and shift on hover. OKLCH color space derives a per-name hue, and a lazy-initialized shared WebGL context renders all avatars. The file is identical to the main fallback-avatar.tsx and ships as the animated usage example.",
+  "design_language": "Generative identicon with three soft radial-gradient blobs blended additively, animated via sinusoidal breathing in a fragment shader. OKLCH color space ensures perceptually consistent lightness across hues. Hover triggers RAF-driven time uniform updates; static frame holds when not hovering.",
+  "aesthetic": "generative avatar, animated gradient blobs, webgl identicon",
+  "components_breakdown": [
+    "FallbackAvatar — main canvas component (this file ships the animated example, default `animated: true`)",
+    "hashString / mulberry32 / deriveHue / oklchToRgb / getColors — hash, PRNG, and color helpers",
+    "computeUniforms — bundles shader uniforms from name",
+    "ensureGL / renderToCanvas — lazy WebGL context and per-frame rendering"
+  ],
+  "key_features": [
+    "Deterministic per-name avatar generation",
+    "Hover-triggered breathing animation (RAF loop)",
+    "OKLCH color space for perceptual consistency",
+    "Shared lazy-initialized WebGL context",
+    "Static frame hold when not hovering",
+    "DPR-aware crisp rendering"
+  ],
+  "interactions": [
+    "Hover: blob centers breathe and shift colors continuously",
+    "Mouse leave: animation pauses and holds last frame"
+  ],
+  "when_to_use": [
+    "User cards wanting a playful hover-reveal avatar",
+    "Profile previews in admin panels",
+    "Generative art-style placeholders for named entities",
+    "Comment thread avatars with motion on hover"
+  ],
+  "when_not_to_use": [
+    "Pages where WebGL is unavailable",
+    "Lists with hundreds of avatars (per-avatar GL state)",
+    "Reduced-motion contexts without manual guards"
+  ],
+  "accessibility_notes": "Canvas has no alt text — wrap with `aria-label` or `role=\"img\"` to convey user identity. Decorative by default.",
+  "customization_guide": "Pass `name` for deterministic generation, `size` (px), and keep `animated: true` for hover motion. The OKLCH palette is hardcoded in `getColors` — edit to shift colors.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 314,
+  "tags": ["avatar", "fallback", "generative", "webgl", "shader", "identicon", "animated", "hover-animation", "oklch", "deterministic", "variant", "fragment-shader"],
+  "similar_components": ["tom_ui/fallback-avatar", "tom_ui/fallback-avatar/sizes"]
+}

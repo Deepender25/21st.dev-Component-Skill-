@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/field-1/profile-card",
+  "name": "field-1",
+  "slug": "field-1",
+  "author": "shadcn",
+  "source_path": "components/shadcn/field-1/profile-card.tsx",
+  "url": "https://21st.dev/@shadcn/components/field-1/profile-card",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-1/default/preview.1760071813040.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 64,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T04:50:48.909417",
+  "original_prompt": "Here is Field component",
+  "what_it_does": "Variant of the shadcn Field-1 primitive intended for profile-card-style forms (avatar + name + bio + role fields). The shipped source is identical to the base field-1 module and exports FieldSet, FieldLegend, FieldGroup, Field, FieldContent, FieldLabel, FieldTitle, FieldDescription, FieldSeparator, and FieldError. Consumers compose a FieldSet containing Fields for avatar URL, display name, bio textarea, and role select, with the FieldLegend as the card title.",
+  "design_language": "shadcn/ui minimal flat. FieldSet uses semantic fieldset with gap-6; FieldLegend renders as a section heading. Field supports vertical, horizontal, and responsive orientations via CVA. FieldSeparator can split the card into \"Profile\" and \"Account\" sections with centered text on a hairline divider.",
+  "aesthetic": "Editorial SaaS profile editor, dark-mode ready.",
+  "components_breakdown": [
+    "FieldSet — semantic fieldset for the profile card",
+    "FieldLegend — section heading (variant=legend) or compact label (variant=label)",
+    "FieldGroup — flex-col @container with responsive breakpoint",
+    "Field — flex container with orientation variants",
+    "FieldContent — inner content wrapper",
+    "FieldLabel — Label primitive for field association",
+    "FieldTitle — non-form-label title",
+    "FieldDescription — muted helper text",
+    "FieldSeparator — hairline divider with optional centered text",
+    "FieldError — role=alert error renderer"
+  ],
+  "key_features": [
+    "Semantic fieldset/legend for accessible profile-card grouping",
+    "FieldSeparator splits card into named sections (Profile / Account)",
+    "Three Field orientations via CVA (vertical, horizontal, responsive)",
+    "FieldError accepts errors array for multi-field validation",
+    "Disabled state propagated to children",
+    "FieldLabel doubles as a choice-card surface when wrapping a checkbox/radio"
+  ],
+  "interactions": [
+    "Field orientation switches based on @container width",
+    "FieldDescription links get text-primary on hover",
+    "Disabled field dims children to opacity-50"
+  ],
+  "when_to_use": [
+    "User profile editors (name, avatar, bio, role)",
+    "Account settings forms split into Profile and Security sections",
+    "Onboarding step 2 (personal info) with grouped fields",
+    "Admin user-management edit panels"
+  ],
+  "when_not_to_use": [
+    "Read-only profile display (use a card component instead)",
+    "Inline profile editing (use InputGroup)",
+    "Multi-column profile layouts (Field is row-oriented)"
+  ],
+  "accessibility_notes": "FieldSet uses native fieldset element and FieldLegend uses native legend — these provide implicit grouping semantics. FieldError uses role=alert for live announcement of validation errors.",
+  "customization_guide": "FieldLegend variant is set via the variant prop. FieldSeparator accepts children to render centered text on the divider (e.g., \"Account\"). Field orientation is set via the orientation prop. To add a leading avatar, compose an img inside FieldLabel.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 244,
+  "tags": [
+    "field",
+    "profile-card",
+    "form",
+    "settings",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "responsive",
+    "accessibility"
+  ],
+  "similar_components": [
+    "shadcn/field-1",
+    "shadcn/form",
+    "shadcn/card"
+  ]
+}

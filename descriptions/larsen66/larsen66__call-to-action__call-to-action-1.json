@@ -1,0 +1,68 @@
+{
+  "uid": "larsen66/components/larsen66/call-to-action/call-to-action-1",
+  "name": "call-to-action",
+  "slug": "call-to-action",
+  "author": "larsen66",
+  "source_path": "components/larsen66/call-to-action/call-to-action-1.tsx",
+  "url": "https://21st.dev/@reapollo/components/call-to-action",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Identical source to call-to-action.tsx — renders a minimal centered CTA section with a 'Build 10x Faster with Mist' headline and two shadcn Buttons (primary 'Get Started' and outline 'Get a Demo') wrapped as next/link via asChild. Layout uses max-w-5xl, py-12, and centered text-balance typography.",
+  "design_language": "Tailark-style minimal shadcn CTA with centered text-balance heading and twin primary/outline buttons.",
+  "aesthetic": "Minimal shadcn call-to-action with twin buttons (variant 1).",
+  "components_breakdown": [
+    "StatsSection — Default export rendering section with headline and two CTA buttons",
+    "Button asChild — shadcn Button with next/link as child"
+  ],
+  "key_features": [
+    "shadcn/ui Button with asChild composition (primary + outline variants)",
+    "next/link for client-side navigation",
+    "Tailwind text-balance utility",
+    "Responsive flex with centered gap-3"
+  ],
+  "interactions": [
+    "Click 'Get Started' navigates to #",
+    "Click 'Get a Demo' navigates to #"
+  ],
+  "when_to_use": [
+    "Reserved variant slot in the CTA collection — currently identical to base",
+    "Minimal SaaS marketing CTAs",
+    "shadcn/ui apps needing a quick two-button CTA"
+  ],
+  "when_not_to_use": [
+    "When distinct styling is required — this file is byte-identical to call-to-action.tsx",
+    "CTAs needing background imagery or stats",
+    "Apps without shadcn/ui Button or next/link"
+  ],
+  "accessibility_notes": "Buttons render as next/link with text content, accessible by default.",
+  "customization_guide": "Edit headline text and Button labels directly. Swap href='#' for real routes.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom", "next"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 29,
+  "tags": [
+    "call-to-action",
+    "cta",
+    "shadcn",
+    "button",
+    "minimal",
+    "marketing",
+    "next-js",
+    "variant"
+  ],
+  "similar_components": ["larsen66/call-to-action", "larsen66/call-to-action-info"]
+}

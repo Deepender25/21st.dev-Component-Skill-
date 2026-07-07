@@ -1,0 +1,62 @@
+{
+  "uid": "lovesickfromthe6ix/components/lovesickfromthe6ix/iphone-mockup",
+  "name": "iphone-mockup",
+  "slug": "iphone-mockup",
+  "author": "lovesickfromthe6ix",
+  "source_path": "components/lovesickfromthe6ix/iphone-mockup.tsx",
+  "url": "https://21st.dev/@Scottclayton3d/components/iphone-mockup",
+  "preview_url": "https://cdn.21st.dev/lovesickfromthe6ix/iphone-mockup/default/preview.1756345469638.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 105,
+  "likes": 0,
+  "bookmarks": 521,
+  "created_at": "2025-08-27T17:31:09.637906",
+  "original_prompt": null,
+  "what_it_does": "A pixel-accurate iPhone mockup component supporting six device models (X, 14, 14-pro, 15, 15-pro, plain) with correct logical dimensions, corner radii, bezels, safe areas, and per-model notch or Dynamic Island cutouts. It renders a frame gradient from a preset color, optional wallpaper image, home indicator, and inner/outer shadows, then accepts arbitrary children as the screen content.",
+  "design_language": "Apple-grade industrial-design mockup with subtle 135° frame gradients derived by shading the chosen color hex ±8/−14%. Uses precise corner radius + bezel math per device spec so the rendered silhouette matches real hardware.",
+  "aesthetic": "Photorealistic iOS device frame for app-screen showcases.",
+  "components_breakdown": [
+    "IPhoneMockup: main exported component that resolves spec, computes frame/screen styles, and renders cutouts",
+    "DEVICE_SPECS: per-model lookup table of width/height/radius/bezel/safe areas and notch or island dimensions",
+    "PRESET_COLORS: named color presets (black, midnight, silver, starlight, space-black, gold, blue, pink, titanium, etc.)",
+    "shade(): hex lighten/darken helper used to build the diagonal frame gradient"
+  ],
+  "key_features": [
+    "Six device models with accurate dimensions and cutout specs",
+    "Per-model Dynamic Island or notch rendering (with manual overrides)",
+    "Preset frame colors plus arbitrary hex acceptance",
+    "Diagonal frame gradient with inner and outer shadows",
+    "Optional wallpaper image with cover/contain/fill fit modes",
+    "Safe-area-aware content slot with overrideable insets",
+    "Portrait/landscape orientation switch and scale transform",
+    "Optional home indicator and inner shadow for depth"
+  ],
+  "interactions": [
+    "Pure presentational; no built-in interaction beyond hover styles consumers add to children"
+  ],
+  "when_to_use": [
+    "App landing pages showcasing screenshots inside a realistic device",
+    "Design-system docs illustrating mobile component behavior",
+    "Marketing mockups for iOS app releases",
+    "Portfolio pieces displaying mobile UI work"
+  ],
+  "when_not_to_use": [
+    "Android-only app contexts (incorrect device language)",
+    "Production app shells (this is a marketing mockup, not a real frame)",
+    "Performance-critical lists rendering many mockups (each is absolute-positioned)"
+  ],
+  "accessibility_notes": "The frame wrapper exposes aria-label='iPhone mockup ({model})' and decorative cutouts/wallpaper are aria-hidden. Children remain in normal tab order. Color presets meet AA contrast for the white screen text typically shown inside.",
+  "customization_guide": "Choose model and color via top-level props, override bezel/radius/shadow for non-standard looks, and pass children as the screen content. safeAreaOverrides lets you tune insets; showDynamicIsland/showNotch toggle cutouts regardless of model. Frame and screen style props allow surgical CSS overrides.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 356,
+  "tags": ["mockup", "iphone", "device", "ios", "showcase", "marketing", "presentation", "apple", "frame", "design-system", "ui-kit", "premium"],
+  "similar_components": []
+}

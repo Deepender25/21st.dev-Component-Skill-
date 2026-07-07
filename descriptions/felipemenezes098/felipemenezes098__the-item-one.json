@@ -1,0 +1,64 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-item-one",
+  "name": "the-item-one",
+  "slug": "the-item-one",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-item-one.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-item-one",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-item-one/default/preview.1780008708681.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "Here is The Item  components",
+  "what_it_does": "Despite the 'the-item-one' registry name, the actual source file is the canonical shadcn Button primitive built on @radix-ui/react-slot and class-variance-authority. It exports a forwardRef'd Button component plus a buttonVariants cva helper that defines six visual variants (default, destructive, outline, secondary, ghost, link) and four sizes (default, sm, lg, icon). The base file is what sibling variant files (item-with-avatar, item-with-icon, items-group, pricing-tiers-items, etc.) build demos on top of.",
+  "design_language": "Standard shadcn/ui Button aesthetic: rounded-md, font-medium, whitespace-nowrap, ring-offset-background, focus-visible:ring-2 ring styling, and disabled pointer-events-none / opacity-50. Variant tokens cover the usual shadcn palette — primary fill, destructive red, outline border, secondary muted, ghost transparent, and link text — sized from sm (h-9) through default (h-10) and lg (h-11) to icon (10x10 square).",
+  "aesthetic": "Shadcn design-system button — flat, monochrome, token-driven, with focus ring and cva variants.",
+  "components_breakdown": [
+    "buttonVariants — cva helper that returns className strings for given variant + size combinations",
+    "Button — forwardRef'd button (or Slot when asChild) merging buttonVariants className with consumer props",
+    "ButtonProps — extends React.ButtonHTMLAttributes plus VariantProps (variant, size, asChild)"
+  ],
+  "key_features": [
+    "Six cva variants: default, destructive, outline, secondary, ghost, link",
+    "Four cva sizes: default (h-10), sm (h-9), lg (h-11), icon (h-10 w-10)",
+    "asChild prop swaps the rendered element from <button> to Radix Slot for composition (anchor, Link, etc.)",
+    "forwardRef'd for ref forwarding",
+    "Disabled state via disabled:pointer-events-none and disabled:opacity-50",
+    "Focus-visible ring styling for keyboard accessibility"
+  ],
+  "interactions": [
+    "Click — native button click behavior (or anchor click when asChild)",
+    "Hover — variant-specific hover background shift (e.g. bg-primary/90, bg-accent)",
+    "Focus — focus-visible:ring-2 ring with ring-offset-background",
+    "Disabled — pointer-events none and 50% opacity"
+  ],
+  "when_to_use": [
+    "As the foundational Button primitive for any shadcn-based project",
+    "When sibling 'the-item-one' variant files (item-with-avatar, item-with-icon, pricing-tiers-items, etc.) need a primitive to compose on top of",
+    "When you need a forwardRef'd, cva-driven, asChild-capable button with full variant support"
+  ],
+  "when_not_to_use": [
+    "When you actually need an 'item' list component — despite the registry name, the source is a Button primitive, not an item list",
+    "When you need a custom button with state (loading, icon) — extend this primitive or wrap it",
+    "When you need full-width or block buttons — add w-full className manually"
+  ],
+  "accessibility_notes": "Provides focus-visible ring styling for keyboard users and disabled pointer-events for non-interactive states. When using asChild with an anchor, ensure the anchor has an href or role='button' for proper semantics.",
+  "customization_guide": "Override className on Button to tweak padding, color, or sizing — cn() merges it with the cva variant className. Add new variants by extending the buttonVariants cva configuration. Use asChild to swap the rendered element (e.g. wrap a Next.js Link).",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 57,
+  "tags": ["button", "shadcn", "primitive", "cva", "variants", "as-child", "radix-slot", "ui", "design-system", "minimal"],
+  "similar_components": ["shadcn/ui/button"]
+}

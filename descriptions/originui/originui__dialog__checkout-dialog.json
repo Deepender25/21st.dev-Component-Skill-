@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/checkout-dialog",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/checkout-dialog.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/checkout-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended to host a checkout flow — a Radix Dialog with centered translate animation, scrollable content area, built-in Cross2Icon close button, black/80 backdrop overlay, and standard header/footer/title/description helpers. The shipped source is the generic Dialog; the listing preview composes it with order summary, payment method selection, and Pay button inside.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The scrollable content area accommodates multi-section checkout content (cart, shipping, payment) without exceeding the viewport.",
+  "aesthetic": "Quiet, professional SaaS modal suited to focused checkout flows.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with Cross2Icon close button, scrollable, animated",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically when checkout content exceeds viewport",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Responsive footer stacks on mobile and goes row on sm+ — suitable for Pay/Cancel button pairs"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Tab cycles through cart items, payment method selector, and Pay button",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Quick-checkout flows triggered from a product page or cart",
+    "In-app purchase flows for digital goods and subscriptions",
+    "One-click upsell modals launched during a purchase"
+  ],
+  "when_not_to_use": [
+    "Full e-commerce checkouts where a dedicated multi-step page is more usable",
+    "Inline purchase forms that fit a side panel",
+    "Mobile-only flows where a bottom-sheet is more ergonomic"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. Ensure payment inputs have proper labels, autocomplete attributes (cc-number, cc-exp, cc-csc), and clear error messaging.",
+  "customization_guide": "Compose DialogHeader/Title/Description for the checkout summary, drop order items and payment inputs into the body, and place Pay/Cancel buttons in DialogFooter. Override DialogContent's max-width via className to widen the checkout layout.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "checkout", "payment", "ecommerce", "shadcn", "radix", "tailwind", "overlay", "saas"],
+  "similar_components": ["originui/dialog", "originui/dialog/card-details-dialog", "originui/dialog/payment-plan-dialog", "shadcn/dialog"]
+}

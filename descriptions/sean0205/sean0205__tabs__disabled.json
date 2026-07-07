@@ -1,0 +1,82 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/disabled",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/disabled.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/disabled",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:2922.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs demonstrating the disabled state. The CVA primitive applies `disabled:pointer-events-none disabled:opacity-50 data-disabled:pointer-events-none data-disabled:opacity-50` to TabsTrigger — Radix sets data-disabled when the disabled prop is true. This entry previews the dimmed, non-interactive look consumers get when disabling individual tabs.",
+  "design_language": "Standard SaaS disabled tab — dimmed to 50% opacity, no pointer events. The disabled tab still renders in the list (preserving visual layout) but is clearly unavailable. Used to gate features behind permissions, plan limits, or incomplete setup steps.",
+  "aesthetic": "Calm SaaS disabled tab — dim without colour shift, layout preserved.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — list container",
+    "TabsTrigger — showcased with disabled prop (or data-disabled attribute)",
+    "TabsContent — panel content (corresponding panel may also be hidden)"
+  ],
+  "key_features": [
+    "disabled prop on TabsTrigger sets data-disabled attribute",
+    "CVA classes: disabled:pointer-events-none disabled:opacity-50",
+    "data-disabled variant also handled (for asChild compositions)",
+    "Disabled tabs remain in the layout (no layout shift)",
+    "Keyboard nav skips disabled tabs automatically (Radix behavior)"
+  ],
+  "interactions": [
+    "Click — no-op (pointer-events disabled)",
+    "Hover — no visual change",
+    "Arrow keys — Radix skips disabled tabs",
+    "Tab — moves to the active panel, not the disabled trigger"
+  ],
+  "when_to_use": [
+    "Feature-gated tabs (e.g., 'Analytics' tab disabled on free plan)",
+    "Setup-dependent tabs (e.g., 'Integrations' disabled until first project created)",
+    "Permission-gated tabs (e.g., 'Admin' tab disabled for non-admins)",
+    "Multi-step flows where later tabs are unlocked progressively"
+  ],
+  "when_not_to_use": [
+    "Tabs that should be hidden entirely rather than shown as unavailable",
+    "Loading states — use a spinner inside an enabled tab instead",
+    "Tabs where the disabled reason isn't obvious — pair with a tooltip"
+  ],
+  "accessibility_notes": "Radix sets aria-disabled='true' on disabled tabs and excludes them from the roving tabindex. Screen readers announce them as disabled. Consider adding a tooltip explaining why the tab is disabled.",
+  "customization_guide": "Pass disabled prop to TabsTrigger to disable it. Adjust the dim opacity by overriding disabled:opacity-* in the tabsTriggerVariants CVA config.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "disabled-state",
+    "feature-gated",
+    "non-interactive",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "accessibility",
+    "wai-aria"
+  ],
+  "similar_components": [
+    "sean0205/tabs",
+    "sean0205/tabs/button",
+    "sean0205/tabs/line",
+    "sean0205/tabs/icon"
+  ]
+}

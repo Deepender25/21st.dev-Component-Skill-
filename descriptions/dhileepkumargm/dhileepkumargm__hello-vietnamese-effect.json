@@ -1,0 +1,77 @@
+{
+  "uid": "dhileepkumargm/components/dhileepkumargm/hello-vietnamese-effect",
+  "name": "hello-vietnamese-effect",
+  "slug": "hello-vietnamese-effect",
+  "author": "dhileepkumargm",
+  "source_path": "components/dhileepkumargm/hello-vietnamese-effect.tsx",
+  "url": "https://21st.dev/@dhiluxui/components/hello-vietnamese-effect",
+  "preview_url": "https://cdn.21st.dev/dhileepkumargm/hello-vietnamese-effect/default/preview.1749538114584.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 2,
+  "likes": 0,
+  "bookmarks": 24,
+  "created_at": "2025-06-10T06:48:55.09952",
+  "original_prompt": "$28",
+  "what_it_does": "Exports two named SVG text-effect components — SamsungHelloVietnameseEffect drawing 'xin chào' and SamsungHelloEnglishEffect drawing 'hello' — each with stroke-based geometric letterforms that animate path-length, opacity, scale, and a subtle rotateY on mount. Per-letter delays build a coordinated drawing-in sequence, with optional speed multiplier and onAnimationComplete callback for chaining.",
+  "design_language": "Bold tech-brand aesthetic inspired by Samsung-style geometric type, using square line caps, miter joins, thick 18-20px strokes, and accent strokes in cyan and blue. Letterforms are constructed from straight geometric paths (X, diamond-O, bracketed corners) for a futuristic engineering feel.",
+  "aesthetic": "futuristic tech-brand SVG text reveal",
+  "components_breakdown": [
+    "SamsungHelloVietnameseEffect — animated SVG spelling 'xin chào' with per-letter path-draw, accent strokes, and trailing horizontal accent lines",
+    "SamsungHelloEnglishEffect — animated SVG spelling 'hello' with per-letter path-draw and bracket-style corner accents"
+  ],
+  "key_features": [
+    "Per-letter pathLength animation with staggered spring transitions",
+    "Speed multiplier prop scales all per-letter delays and durations",
+    "onAnimationComplete callback on the final letter enables sequencing",
+    "Accent elements (corner brackets, horizontal lines) draw in after the main letters",
+    "Blur-to-sharp filter transition on the Vietnamese accent mark",
+    "Accepts standard motion.svg props for further customization"
+  ],
+  "interactions": [
+    "On mount: letters draw in sequentially with spring physics",
+    "Optional speed prop remaps the entire timeline",
+    "onAnimationComplete fires once the last letter/element finishes"
+  ],
+  "when_to_use": [
+    "Brand intros or splash screens wanting a high-tech text reveal",
+    "Localized hero sections pairing Vietnamese and English greetings",
+    "Product launch pages where the headline itself is the showpiece",
+    "Loading sequences that benefit from a scripted choreography callback"
+  ],
+  "when_not_to_use": [
+    "Body text or any context where readable paragraphs are needed",
+    "Lightweight pages where a 500+ line SVG animation would bloat the bundle",
+    "Apps requiring screen-reader-equivalent text — the SVG has a <title> but no visible DOM text"
+  ],
+  "accessibility_notes": "Each SVG includes a <title> element for screen readers, but the text is rendered as animated SVG paths rather than selectable DOM text. No keyboard interaction is provided; the animation runs automatically on mount.",
+  "customization_guide": "Use the speed prop to speed up or slow down the entire reveal, and pass className to size the SVG. Stroke color is inherited via currentColor, so wrapping text color classes recolor the letters. Editing letter geometry or removing accents requires modifying the path 'd' attributes directly.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 577,
+  "tags": [
+    "svg-animation",
+    "text-effect",
+    "path-drawing",
+    "handwriting",
+    "samsung",
+    "motion",
+    "hero",
+    "branding",
+    "intro-animation",
+    "tech",
+    "bold",
+    "geometric",
+    "reveal"
+  ],
+  "similar_components": []
+}

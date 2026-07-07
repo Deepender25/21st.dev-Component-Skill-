@@ -1,0 +1,75 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-with-time-piker",
+  "name": "calendar-with-time-piker",
+  "slug": "calendar-with-time-piker",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-with-time-piker.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-with-time-piker",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-with-time-piker/default/preview.1749904539679.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 30,
+  "likes": 0,
+  "bookmarks": 27,
+  "created_at": "2025-06-14T12:35:45.107799",
+  "original_prompt": "Here is calendar by shadcn with time piker ",
+  "what_it_does": "Intended to render a shadcn Calendar combined with a single time picker (date + time). The preview image and original prompt confirm a date+time picker. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar and time-picker logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar and time-picker dependencies.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual visual in the preview follows shadcn aesthetic — calendar on the left, time picker (hours/minutes) on the right, with a single selected date-time.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn date+time picker.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a shadcn Calendar with a single time picker"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended component: pick a date then a time"
+  ],
+  "when_to_use": [
+    "Reminder creation with a specific date and time",
+    "Appointment scheduling with a single date-time slot",
+    "Alarm setting with date-time precision",
+    "Post scheduling on social media"
+  ],
+  "when_not_to_use": [
+    "Date-only pickers (use base shadcn Calendar)",
+    "Date-time range pickers (use calendar-date-time-range variant)",
+    "Time-only pickers (use a dedicated time picker)"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended time picker requires ARIA wiring (role=spinbutton, aria-valuemin/max/now) on the hour and minute inputs for screen-reader accessibility.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real component, combine a single-mode Calendar with a time-picker input (hours/minutes). Use a single Date object as state and update its time component when the user picks a time.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "time-picker",
+    "date-time",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "date-picker",
+    "scheduling",
+    "reminder",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/calendar-date-time-range",
+    "shadcn/calendar-date-and-time-range",
+    "shadcn/calendar-input"
+  ]
+}

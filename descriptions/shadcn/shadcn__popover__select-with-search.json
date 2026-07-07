@@ -1,0 +1,60 @@
+{
+  "uid": "shadcn/components/shadcn/popover/select-with-search",
+  "name": "Popover",
+  "slug": "popover",
+  "author": "shadcn",
+  "source_path": "components/shadcn/popover/select-with-search.tsx",
+  "url": "https://21st.dev/@shadcn/components/popover/select-with-search",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the select-with-search file name, the source is the base shadcn Popover primitive: a three-piece Radix PopoverPrimitive wrapper with Root, Trigger, and Content (default w-72, p-4, center align, 4px sideOffset, zoom+fade+slide animations). No search input or option list is pre-wired.",
+  "design_language": "Flat shadcn popover — rounded-md surface with border, shadow-md, bg-popover, p-4 padding. Zoom+fade+side-aware slide animations.",
+  "aesthetic": "SaaS app popover, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Popover — Radix Root re-export",
+    "PopoverTrigger — Radix Trigger re-export",
+    "PopoverContent — portal-rendered panel with align/sideOffset"
+  ],
+  "key_features": [
+    "Built on Radix PopoverPrimitive for accessibility",
+    "Default align=center, sideOffset=4",
+    "Default w-72, p-4",
+    "Side-aware slide animations",
+    "Portal-rendered"
+  ],
+  "interactions": [
+    "Click trigger toggles",
+    "Click outside or Esc closes",
+    "Content repositions on viewport overflow"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Popover (no select-with-search is bundled)",
+    "As the floating layer for a custom select-with-search built on top",
+    "Inline configuration panels"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built select-with-search component — this file does not provide it (consider pairing with Command)"
+  ],
+  "accessibility_notes": "Radix PopoverPrimitive handles aria-haspopup, aria-expanded, and focus management. When composing a select-with-search, ensure the search input receives focus on open.",
+  "customization_guide": "Compose a select-with-search by placing a shadcn Command (or Input + filterable list) inside PopoverContent. Use PopoverTrigger as the button that opens the panel and shows the current selection.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-popover"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 32,
+  "tags": ["popover", "shadcn", "primitive", "radix", "tailwind", "ui-primitive", "minimalist", "accessibility", "select", "search"],
+  "similar_components": ["shadcn/components/shadcn/popover", "shadcn/components/shadcn/command", "shadcn/components/shadcn/popover/with-form"]
+}

@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/avatar/fallback",
+  "name": "avatar",
+  "slug": "avatar",
+  "author": "sean0205",
+  "source_path": "components/sean0205/avatar/fallback.tsx",
+  "url": "https://21st.dev/@reui/components/avatar/fallback",
+  "preview_url": "https://cdn.21st.dev/sean0205/avatar/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/avatar highlighting the AvatarFallback subcomponent. The CVA primitive renders a Radix Avatar.Fallback with a bordered accent background (bg-accent text-accent-foreground border border-border) and text-xs sizing — used as the initials or icon fallback when the AvatarImage fails to load or hasn't loaded yet.",
+  "design_language": "Standard SaaS initials fallback — bordered accent background, centered text, full-height rounded-full. The border-border hairline keeps the fallback visually distinct from loaded images (which have no border), so users can tell at a glance which avatars have missing photos.",
+  "aesthetic": "Calm SaaS initials avatar — minimal, semantic, always available.",
+  "components_breakdown": [
+    "Avatar — root container (used implicitly as the parent)",
+    "AvatarFallback — the showcased subcomponent (bordered accent bg, text-xs)",
+    "AvatarImage — paired sibling for the loading state",
+    "AvatarIndicator / AvatarStatus — optional presence overlays",
+    "avatarStatusVariants — exported CVA function"
+  ],
+  "key_features": [
+    "bg-accent text-accent-foreground with border-border hairline",
+    "text-xs font sizing (suitable for 2-letter initials)",
+    "rounded-full to match the avatar's circular shape",
+    "Auto-rendered by Radix Avatar when image fails or hasn't loaded",
+    "Centered via flex h-full w-full items-center justify-center"
+  ],
+  "interactions": [
+    "Image load succeeds — Radix hides the fallback automatically",
+    "Image load fails — Radix displays the fallback automatically",
+    "No image prop set — fallback displays by default"
+  ],
+  "when_to_use": [
+    "User avatars where photos may be missing (new signups, anonymous users)",
+    "Comment threads and chat messages where initials are sufficient",
+    "Author attribution in audit logs and activity feeds",
+    "Anywhere a graceful image-failure fallback is needed"
+  ],
+  "when_not_to_use": [
+    "Marketing testimonials where missing photos break the layout — use a placeholder image instead",
+    "System / bot avatars where a fixed icon would be clearer than initials",
+    "Empty states where 'No user' should be shown rather than blank initials"
+  ],
+  "accessibility_notes": "Radix Avatar.Fallback renders as a <span> with the consumer's text content. Screen readers will read the initials — ensure they are meaningful (e.g., 'JS' for Jane Smith).",
+  "customization_guide": "Override the accent colors via Tailwind's --accent and --accent-foreground tokens. Change the font size via className — text-sm or text-base for larger avatars.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": [
+    "avatar",
+    "fallback",
+    "initials",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "user-identity",
+    "image-failure"
+  ],
+  "similar_components": [
+    "sean0205/avatar",
+    "sean0205/avatar/status",
+    "sean0205/avatar/size",
+    "sean0205/avatar/group"
+  ]
+}

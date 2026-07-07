@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/with-email-domain",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/with-email-domain.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/with-email-domain",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'with-email-domain' variant of the the-input registry family — an email Input with an attached domain selector (e.g. @gmail.com, @outlook.com). However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No email type, no domain suffix, no Select is composed; consumers would need to add type='email' and a domain selector themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended with-email-domain treatment typically renders an Input with type='email' and an inline suffix Select for the domain, but the source does not include it.",
+  "aesthetic": "Placeholder example file for an email input with a domain suffix selector.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no email type or domain selector rendered)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies email + domain select, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Email + domain composition requires manually adding type='email' and a domain Select"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no email type or domain selector rendered)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show an email-domain input demo",
+    "When you want the basic Input01 example under a 'with-email-domain' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need email + domain select — add type='email' and compose with a shadcn Select for the domain suffix yourself",
+    "When you need a plain text input without email validation"
+  ],
+  "accessibility_notes": "Use type='email' for native email validation and keyboard hint (mobile shows @ on the keyboard). Give the domain Select an aria-label like 'Email domain'.",
+  "customization_guide": "Compose a with-email-domain demo by rendering an inline-flex group with an Input (type='email', placeholder='username') on the left and a shadcn Select (options: @gmail.com, @outlook.com) on the right, sharing a single rounded border.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "email", "domain", "select", "demo", "variant", "placeholder", "ui", "example"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

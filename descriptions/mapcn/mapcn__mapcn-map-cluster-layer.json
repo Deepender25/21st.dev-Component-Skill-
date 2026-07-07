@@ -1,0 +1,65 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-cluster-layer",
+  "name": "MapClusterLayer",
+  "slug": "mapcn-map-cluster-layer",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-cluster-layer.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-cluster-layer",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-cluster-layer/default/preview.1755259680000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-cluster-layer/default/video.1755259680000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 134,
+  "likes": 0,
+  "bookmarks": 224,
+  "created_at": "2025-08-15T11:17:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the mapcn maplibre library with a focus on the MapClusterLayer primitive: a React component that adds a supercluster-enabled geojson source with circle layers for clustered and unclustered points. Clicking a cluster zooms in; clicking a point fires onPointClick. Cluster circle radius scales with the point count.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded control buttons, theme-aware styles, and shadcn design tokens. Clusters are larger blue circles with white borders; unclustered points are smaller blue circles with white borders.",
+  "aesthetic": "cluster-layer maplibre wrapper for many-point datasets",
+  "components_breakdown": [
+    "MapClusterLayer — adds a clustered geojson source with cluster and unclustered circle layers, plus click handlers",
+    "Plus full library: Map, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapRoute, MapArc"
+  ],
+  "key_features": [
+    "Supercluster via MapLibreGL source cluster: true",
+    "Cluster circle radius scales with point count via interpolate expression",
+    "Cluster color shifts with count (yellow → orange → red)",
+    "Click cluster zooms in to bounds via getClusterExpansionZoom",
+    "Click unclustered point fires onPointClick with feature properties",
+    "Mouse enter/leave cursor changes",
+    "Auto-generated or explicit ids for source/layer naming"
+  ],
+  "interactions": [
+    "Click a cluster to zoom in to its expansion bounds",
+    "Click an unclustered point to fire onPointClick",
+    "Hover a cluster/point to set the canvas cursor to pointer",
+    "Zoom out to re-cluster"
+  ],
+  "when_to_use": [
+    "Maps with thousands of points needing clustering",
+    "Store locator or POI maps",
+    "Real-estate or event-listing maps with many markers",
+    "Sensor or device dashboards with geo-distributed points"
+  ],
+  "when_not_to_use": [
+    "Maps with fewer than ~50 points (clustering is overkill)",
+    "Apps without maplibre-gl",
+    "Cases requiring custom cluster icons (this uses circle layers)"
+  ],
+  "accessibility_notes": "Cluster and point layers are pointer-interactive only. Provide a list view of points as a keyboard-accessible alternative.",
+  "customization_guide": "Pass data: GeoJSON.FeatureCollection. Tune clusterMaxZoom, clusterRadius via the source options. Customise cluster and unclustered circle paint properties by editing the addLayer calls. onClusterClick and onPointClick callbacks fire with relevant feature data.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "cluster", "maplibre", "geospatial", "supercluster", "markers", "interactive", "dark-mode", "shadcn", "tailwind"],
+  "similar_components": ["mapcn/mapcn-layer-markers", "mapcn/mapcn-map", "mapcn/mapcn-map-marker"]
+}

@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/avatar/size",
+  "name": "avatar",
+  "slug": "avatar",
+  "author": "sean0205",
+  "source_path": "components/sean0205/avatar/size.tsx",
+  "url": "https://21st.dev/@reui/components/avatar/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/avatar/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/avatar demonstrating multiple sizes side-by-side. The underlying Avatar primitive ships with a default size-10 (40px) but is fully size-driven via className — consumers pass size-6, size-8, size-10, size-12, size-14, etc. to scale. The AvatarImage's aspect-square and full-width rules keep the image circular at any size.",
+  "design_language": "Standard SaaS avatar size ramp — 24px for inline mentions, 32px for table rows, 40px for default UI, 48px+ for profile headers. The AvatarFallback's text-xs is sized for the default 40px; consumers bump to text-sm or text-base for larger avatars. AvatarStatus dots (8px) scale visually rather than literally.",
+  "aesthetic": "SaaS size scale — same avatar, multiple densities, one design system.",
+  "components_breakdown": [
+    "Avatar — root container (size overridden via className)",
+    "AvatarImage — aspect-square full-width image (scales with parent)",
+    "AvatarFallback — text-xs default (override per size)",
+    "AvatarStatus — 8px status dot (visually scales with avatar)",
+    "avatarStatusVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Default size-10 (40px), fully overridable via className",
+    "AvatarImage uses aspect-square h-full w-full — image always fills the circle",
+    "AvatarFallback text-xs default (override per size for optical balance)",
+    "AvatarStatus 8px dot (visually appropriate at all avatar sizes)",
+    "AvatarIndicator 24px overlay (override per size if needed)"
+  ],
+  "interactions": [
+    "Image load fails — Radix switches to AvatarFallback at any size",
+    "Hover (consumer-added) — typical pattern is ring or scale-105",
+    "Focus (consumer-added) — ring-2 ring-ring for keyboard users"
+  ],
+  "when_to_use": [
+    "size-6 (24px) — inline @mentions in chat and comments",
+    "size-8 (32px) — table rows and dense list items",
+    "size-10 (40px) — default UI: headers, cards, comment threads",
+    "size-14+ (56px+) — profile headers and user-detail pages"
+  ],
+  "when_not_to_use": [
+    "Custom fractional sizes outside the Tailwind scale — use arbitrary values like size-[44px]",
+    "Tiny sizes below 20px — status dots and initials become illegible",
+    "Large sizes above 96px — Radix Avatar is not optimised for hero-profile layouts"
+  ],
+  "accessibility_notes": "AvatarImage's alt text is the primary accessible name. At small sizes (24px and below), ensure the alt text is short to avoid truncation in screen-reader announcements.",
+  "customization_guide": "Override the default size-10 via className. Adjust AvatarFallback's font size in tandem — text-sm for size-12, text-base for size-14+. AvatarStatus can stay 8px at any size.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": [
+    "avatar",
+    "size",
+    "scale",
+    "responsive",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "density"
+  ],
+  "similar_components": [
+    "sean0205/avatar",
+    "sean0205/avatar/fallback",
+    "sean0205/avatar/group",
+    "sean0205/avatar/status"
+  ]
+}

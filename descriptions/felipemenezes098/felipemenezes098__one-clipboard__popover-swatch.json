@@ -1,0 +1,61 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-clipboard/popover-swatch",
+  "name": "one-clipboard",
+  "slug": "one-clipboard",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-clipboard/popover-swatch.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-clipboard/popover-swatch",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/preview.1780057333827.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/video.1780057333827.mp4",
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2026-05-29T12:23:07.268272",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'popover-swatch' variant of the one-clipboard registry family — likely a dropdown menu exposing a color picker via swatches. However, the actual source code is identical to the base one-clipboard.tsx: a complete shadcn DropdownMenu primitive family built on @radix-ui/react-dropdown-menu. No swatches or color cells are composed; consumers must insert colored square children inside DropdownMenuItem themselves.",
+  "design_language": "Standard shadcn/ui dropdown-menu aesthetic: small rounded-md popover panels with bg-popover tokens, hairline border, shadow-md/lg, and px-2 py-1.5 menu items with focus:bg-accent. The intended popover-swatch treatment would render a row of small colored squares as color picker cells, but the source does not include it.",
+  "aesthetic": "Shadcn design-system dropdown menu — flat, monochrome, keyboard-friendly popover with slide-in animations.",
+  "components_breakdown": [
+    "DropdownMenu — re-export of Radix Root",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuSubTrigger / SubContent / Content / Item / CheckboxItem / RadioItem / Label / Separator / Shortcut — forwardRef'd styled wrappers"
+  ],
+  "key_features": [
+    "Full shadcn DropdownMenu primitive family (15 exports)",
+    "Built on @radix-ui/react-dropdown-menu for keyboard and focus management",
+    "DropdownMenuItem supports arbitrary children including colored swatch spans",
+    "Variant filename implies a popover color-swatch demo, but source is the base primitive file",
+    "Direction-aware slide-in animations via data-[side] selectors"
+  ],
+  "interactions": [
+    "Click trigger — opens the dropdown",
+    "Hover / arrow-key — focus:bg-accent item navigation",
+    "Enter/Space — activates item",
+    "Esc / outside click — closes menu"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a popover color-swatch demo",
+    "When you need the underlying DropdownMenu primitives to compose your own color picker"
+  ],
+  "when_not_to_use": [
+    "When you actually need a clipboard utility — the registry name is misleading; the source is a dropdown menu primitive",
+    "When you need a full color picker — compose it yourself with swatch spans inside DropdownMenuItem"
+  ],
+  "accessibility_notes": "Radix provides ARIA roles, keyboard navigation, and focus trap. If you add color swatches, give each item an accessible name (e.g. 'Red') since color alone is not descriptive for screen-reader users.",
+  "customization_guide": "Compose a popover-swatch demo by inserting a <span className='h-4 w-4 rounded-sm' style={{ background: color }} /> before each DropdownMenuItem label, with the color name as the label text.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 199,
+  "tags": ["dropdown-menu", "radix-ui", "shadcn", "color-swatch", "popover", "menu", "primitive", "ui", "design-system", "color-picker"],
+  "similar_components": ["felipemenezes098/one-clipboard", "shadcn/ui/dropdown-menu"]
+}

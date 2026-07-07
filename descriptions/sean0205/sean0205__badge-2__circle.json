@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/circle",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/circle.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/circle",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 highlighting `shape='circle'`. The CVA primitive applies rounded-full to the badge surface, turning any variant into a pill (when sized to content) or a circular count badge (when paired with min-w-* sizing). All seven variants, four appearances, and four sizes are compatible — the shape override simply swaps the radius from rounded-md/sm to rounded-full.",
+  "design_language": "Pill / circular SaaS badge — softened corners for friendlier status indicators. Often used for avatar-overlay count badges (notifications, unread messages), pill-style tags in marketing contexts, and circular status dots that need a label.",
+  "aesthetic": "Soft SaaS pill badge — friendlier than rounded-md, still semantic.",
+  "components_breakdown": [
+    "Badge — CVA primitive showcased with shape='circle' (rounded-full)",
+    "BadgeButton — dismiss icon (right-aligned via -me-0.5)",
+    "BadgeDot — status dot (centered alongside label)",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "shape='circle' applies rounded-full to any variant",
+    "Pairs naturally with min-w-* sizing for circular count badges",
+    "Works with all sizes (lg/md/sm/xs) for pill-shaped labeled badges",
+    "Inherits focus:ring-2 styles and disabled handling",
+    "Available with all four appearances"
+  ],
+  "interactions": [
+    "Hover — variant-specific (BadgeButton opacity lifts)",
+    "Focus — focus:ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 50% opacity"
+  ],
+  "when_to_use": [
+    "Avatar-overlay notification count badges",
+    "Pill-style status indicators in user profiles",
+    "Marketing callout chips (e.g., 'New', 'Beta')",
+    "Circular brand-colored tags in onboarding flows"
+  ],
+  "when_not_to_use": [
+    "Dense data tables — rounded-md badges pack more densely",
+    "Long labels — pills look odd with multi-word text",
+    "Filter chip rows — square corners read as more functional"
+  ],
+  "accessibility_notes": "The rounded-full radius does not affect focus-ring rendering. Inherited semantics from the parent Badge — consumers should still add aria-label for standalone status.",
+  "customization_guide": "Combine shape='circle' with size='sm' or 'xs' for compact pill badges, or with min-w-* utilities for circular count badges. The rounded-full class is in the shape variant map.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "circle",
+    "pill",
+    "rounded-full",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "count-badge",
+    "notification"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/square",
+    "sean0205/badge-2/with-dot",
+    "sean0205/badge-2/size"
+  ]
+}

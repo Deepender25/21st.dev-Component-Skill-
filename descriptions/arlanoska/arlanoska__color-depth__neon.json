@@ -1,0 +1,57 @@
+{
+  "uid": "arlanoska/components/arlanoska/color-depth/neon",
+  "name": "color-depth",
+  "slug": "color-depth",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/color-depth/neon.tsx",
+  "url": "https://21st.dev/@arlanoska/components/color-depth/neon",
+  "preview_url": "https://cdn.21st.dev/larsen66/color-depth/neon/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/color-depth/neon/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Buttons that feel like real objects: glossy glass, brushed metal, holographic foil, soft satin. Ten materials, one markup.",
+  "what_it_does": "Renders DepthButton with the 'neon' variant — a dark pill with a double-ring neon glow (an outer diffuse halo and an inner crisp ring) around the label, so the text appears to sit inside a lit tube. The glow is built entirely from layered box-shadows and text-shadow. The file also ships the other nine materials.",
+  "design_language": "Neon-tube material UI — dark fill with layered box-shadows forming an outer diffuse halo plus an inner crisp ring, and a matching text-shadow glow on the label. The look is cyberpunk signage in pill form.",
+  "aesthetic": "neon-tube pill, cyberpunk signage button, lit-from-outside glow",
+  "components_breakdown": [
+    "DepthButton — the pill (neon variant previewed here)",
+    "DepthIconButton — square silhouette with the same material",
+    "DepthToggle — material track with a sliding knob",
+    "GlassFilter — SVG displacement filter for the glass variant",
+    "useDepthStyles — mounts the shared stylesheet"
+  ],
+  "key_features": [
+    "Double-ring neon glow via layered box-shadows",
+    "Matching text-shadow glow on the label",
+    "Dark fill so the neon reads clearly",
+    "Ten materials in one file, shared base stylesheet"
+  ],
+  "interactions": [
+    "Hover intensifies the neon glow",
+    "Press inherits the material's active treatment"
+  ],
+  "when_to_use": [
+    "Dark-mode CTAs wanting a cyberpunk signage vibe",
+    "Hero sections where the button glows as a focal point"
+  ],
+  "when_not_to_use": [
+    "Light-mode designs where the neon glow is invisible",
+    "Apps needing flat, low-saturation buttons"
+  ],
+  "accessibility_notes": "Real <button> element so keyboard-accessible. The dark fill with bright neon label maintains strong contrast; the glow is decorative.",
+  "customization_guide": "Pass `variant=\"neon\"` to DepthButton/DepthIconButton/DepthToggle. Edit the .depth-neon CSS rule to retune the box-shadow layers, text-shadow, and fill colour.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 819,
+  "tags": ["button", "material", "neon", "glow", "cyberpunk", "signage", "tactile", "pill", "dark-mode", "box-shadow"],
+  "similar_components": ["arlanoska/color-depth", "arlanoska/color-depth__glow", "arlanoska/color-depth__duotone"]
+}

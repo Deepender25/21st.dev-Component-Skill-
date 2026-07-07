@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/as-child",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/as-child.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/as-child",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 demonstrating `asChild` slot composition via Radix Slot. The Badge and BadgeButton both accept asChild — when true, they merge their className onto the immediate child element instead of rendering their own <span>. This lets consumers render a badge as an <a>, Next.js Link, or any custom element while keeping the badge styling.",
+  "design_language": "Same flat SaaS badge system as the parent. The asChild pattern is invisible to the user — it simply changes the underlying DOM element. Used to make badge-style navigation links, clickable category tags, or router-aware status pills.",
+  "aesthetic": "Same SaaS badge aesthetic — the asChild prop is purely structural.",
+  "components_breakdown": [
+    "Badge — CVA primitive showcased with asChild (renders as Slot)",
+    "BadgeButton — also supports asChild for custom dismiss elements",
+    "BadgeDot — plain span (no asChild needed)",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "asChild prop swaps the underlying <span> for Radix Slot",
+    "Consumers can render Badge as <a>, Next.js Link, router Link, or any element",
+    "Class merging is handled by cn() so consumer className is preserved",
+    "Available across all variants, appearances, sizes, and shapes",
+    "Same asChild support on BadgeButton for custom dismiss elements"
+  ],
+  "interactions": [
+    "Hover — inherited from the underlying element (e.g., anchor underline)",
+    "Focus — focus:ring-2 ring-ring with offset (from base classes)",
+    "Click — handled by the consumer's element (e.g., Link navigation)"
+  ],
+  "when_to_use": [
+    "Badge-style navigation links (e.g., 'Settings' pill in a settings nav)",
+    "Clickable category tags that route to a filter page",
+    "Router-aware status pills (e.g., clicking a 'Pending' badge opens the queue)",
+    "Badge as a Link for SEO-friendly internal navigation"
+  ],
+  "when_not_to_use": [
+    "Plain status badges — the default <span> is simpler and lighter",
+    "Dismissible chips where the dismiss action is the only interaction",
+    "Anywhere you need multiple children (Slot requires a single child element)"
+  ],
+  "accessibility_notes": "When asChild renders as <a>, ensure href and accessible name are set. When rendered as <button>, ensure type='button' is explicit. Slot preserves the child's native semantics.",
+  "customization_guide": "Pass a single React element as the child when asChild is true. The element's own className will be merged with the badge classes via cn(). Avoid passing multiple children — Slot requires exactly one.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "as-child",
+    "radix-slot",
+    "polymorphic",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "navigation",
+    "link-badge",
+    "router-link"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/remove-button",
+    "sean0205/badge-2/with-icon",
+    "sean0205/badge-2/circle"
+  ]
+}

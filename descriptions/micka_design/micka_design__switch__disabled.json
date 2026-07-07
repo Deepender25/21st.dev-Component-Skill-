@@ -1,0 +1,75 @@
+{
+  "uid": "micka_design/components/micka_design/switch/disabled",
+  "name": "Switch",
+  "slug": "switch",
+  "author": "micka_design",
+  "source_path": "components/micka_design/switch/disabled.tsx",
+  "url": "https://21st.dev/@micka_design/components/switch",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "A toggle switch variant showcased in the disabled state — the row is rendered at 50% opacity with pointer-events disabled, preventing click or drag interactions. Underlying component supports click-to-toggle and pointer-drag with dead-zone, hover pill-morph, and press shrink-morph. Built on Radix UI Switch with Framer Motion.",
+  "design_language": "Pill-shaped minimal switch with a 34x20 track, 16px white thumb, and #6B97FF blue when checked. When disabled, the entire row drops to opacity-50 and ignores pointer events. Hover and press morphs are unreachable in this state.",
+  "aesthetic": "Refined SaaS toggle in disabled state.",
+  "components_breakdown": [
+    "Switch — main forwardRef component with label, checked, onToggle, disabled props",
+    "SwitchPrimitive.Root — Radix switch track with focus-visible ring",
+    "SwitchPrimitive.Thumb — Radix thumb rendered as a motion.span"
+  ],
+  "key_features": [
+    "Disabled state at opacity-50 with pointer-events-none",
+    "Click-to-toggle and drag-to-toggle with 2px dead-zone (when enabled)",
+    "useMotionValue-driven thumb position with spring snapping",
+    "Hover pill-morph and press shrink-morph (when enabled)",
+    "Focus-visible ring with #6B97FF accent"
+  ],
+  "interactions": [
+    "When disabled, no interactions are processed",
+    "When enabled: click toggles, drag commits based on midpoint, hover/press morph thumb"
+  ],
+  "when_to_use": [
+    "Settings panels where a toggle is conditionally unavailable",
+    "Forms with locked-in preferences until prerequisite toggles are set",
+    "Premium SaaS UIs needing a clear disabled visual state",
+    "Demo pages showcasing all switch states"
+  ],
+  "when_not_to_use": [
+    "When the toggle should be interactable",
+    "Forms requiring native checkbox semantics for autofill",
+    "Apps without Framer Motion or Radix UI available"
+  ],
+  "accessibility_notes": "Built on Radix UI Switch which provides role=switch, aria-checked. The disabled prop is passed to Radix which sets aria-disabled. The opacity-50 visual cue complements the disabled attribute.",
+  "customization_guide": "Pass disabled={true} to disable the switch. Adjust TRACK_WIDTH, TRACK_HEIGHT, THUMB_SIZE constants for geometry. The `springs.moderate` object controls snap timing. The disabled opacity can be changed via the cn() className logic.",
+  "dependencies": {
+    "runtime": ["framer-motion", "@radix-ui/react-switch", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 167,
+  "tags": [
+    "switch",
+    "toggle",
+    "disabled-state",
+    "drag-and-drop",
+    "spring-animation",
+    "radix-ui",
+    "framer-motion",
+    "minimalist",
+    "saas",
+    "form-control",
+    "keyboard-nav",
+    "accessibility"
+  ],
+  "similar_components": []
+}

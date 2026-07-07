@@ -1,0 +1,65 @@
+{
+  "uid": "iamsatish4564/components/iamsatish4564/portfolio-and-image-gallery/image-gallery",
+  "name": "portfolio-and-image-gallery",
+  "slug": "portfolio-and-image-gallery",
+  "author": "iamsatish4564",
+  "source_path": "components/iamsatish4564/portfolio-and-image-gallery/image-gallery.tsx",
+  "url": "https://21st.dev/@iamsatish4564/components/portfolio-and-image-gallery",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Subpath variant of the RadialScrollGallery — the source is byte-identical to the parent portfolio-and-image-gallery.tsx. It pins a large wheel of items to the viewport and rotates it as the user scrolls, with items positioned around a partially-hidden circle via trigonometry. Hovering an item scales it up, lifts it, and blurs/desaturates the others. Respects prefers-reduced-motion by skipping the GSAP rotation tween.",
+  "design_language": "Editorial carousel aesthetic — items on a giant circle whose bottom half is buried by a CSS mask-image gradient, giving the impression the wheel emerges from the floor. Spotlight hover uses scale-125 + -translate-y-8 lift plus blur+grayscale on siblings.",
+  "aesthetic": "scroll-pinned radial image wheel with spotlight hover",
+  "components_breakdown": [
+    "RadialScrollGallery: forwardRef component accepting a children render function (hoveredIndex) => ReactNode[] plus scroll/radius/disabled config",
+    "useMergeRefs: utility to merge an external ref with the internal pinRef",
+    "useResponsiveValue: utility that swaps baseRadius for mobileRadius below 768px"
+  ],
+  "key_features": [
+    "GSAP ScrollTrigger with pin + scrub drives a 360-degree rotation over `scrollDuration` pixels",
+    "Items positioned on a circle via cos/sin with per-item rotation aligned to the wheel",
+    "visiblePercentage prop controls how much of the wheel sits above the fold",
+    "mask-image gradient fades the bottom of the wheel into the page",
+    "Hover spotlight: hovered item scales to 1.25 and lifts; siblings blur + grayscale",
+    "Responsive radius (baseRadius for desktop, mobileRadius for <768px)",
+    "LTR / RTL direction toggle",
+    "Disabled mode applies opacity-50 + pointer-events-none + grayscale",
+    "Respects prefers-reduced-motion",
+    "ResizeObserver on the first child re-measures layout and refreshes ScrollTrigger"
+  ],
+  "interactions": [
+    "Scroll the page to rotate the wheel",
+    "Hover an item to lift and spotlight it",
+    "Focus an item to trigger the same spotlight (keyboard accessible)",
+    "Click an item or press Enter/Space to fire onItemSelect"
+  ],
+  "when_to_use": [
+    "Portfolio pieces where each project deserves a focal moment",
+    "Image galleries that want a tactile, scroll-driven layout",
+    "Marketing pages that need a hero showpiece with scroll storytelling"
+  ],
+  "when_not_to_use": [
+    "Performance-constrained pages (GSAP ScrollTrigger + pin can be heavy)",
+    "Sites where pinning conflicts with other sticky elements",
+    "Mobile-first contexts where the wheel radius may be cramped"
+  ],
+  "accessibility_notes": "Each item is wrapped in a div with role='button', tabIndex managed by disabled, and onKeyDown for Enter/Space. Focus-visible:ring-2 ring-blue-500 is provided. Consider an off-screen flat list as a screen-reader fallback.",
+  "customization_guide": "Pass a children render function that takes hoveredIndex and returns an array of ReactNodes. Tune scrollDuration, visiblePercentage, baseRadius / mobileRadius, startTrigger, and direction. Set disabled to gracefully disable interaction.",
+  "dependencies": { "runtime": ["gsap", "@gsap/react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 337,
+  "tags": ["gallery", "scroll-animation", "gsap", "scrolltrigger", "carousel", "radial", "pin", "portfolio", "interactive", "variant"],
+  "similar_components": ["iamsatish4564/portfolio-and-image-gallery"]
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/popover-1/popover-positioning",
+  "name": "popover-1",
+  "slug": "popover-1/popover-positioning",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/popover-1/popover-positioning.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/popover-1/popover-positioning",
+  "preview_url": "https://cdn.21st.dev/larsen66/popover-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Popover component",
+  "what_it_does": "Variant registry entry for the jollyshopland popover primitive library. The popover-positioning variant highlights the placement prop on Popover and the placement-aware slide-in animations (data-[placement=bottom]:slide-in-from-top-2, etc.) baked into the className. The file is byte-identical to popover-1.tsx and ships the same Popover, PopoverTrigger, PopoverDialog exports.",
+  "design_language": "shadcn-style popover with placement-aware entering animations — slide-in-from-{direction} matched to the resolved placement (top, bottom, left, right) for a natural directional reveal.",
+  "aesthetic": "Enterprise SaaS popover with directional placement.",
+  "components_breakdown": [
+    "Popover: aria popover wrapper with placement-aware slide-in animations",
+    "PopoverTrigger: re-export of AriaDialogTrigger",
+    "PopoverDialog: padded inner dialog wrapper"
+  ],
+  "key_features": [
+    "Placement-aware slide-in animations via data-[placement] Tailwind variants",
+    "Built on react-aria-components Popover for full positioning semantics",
+    "Default offset of 4px (configurable)",
+    "Supports top, bottom, left, right placements"
+  ],
+  "interactions": [
+    "Popover slides in from its resolved placement direction",
+    "Click outside or Escape closes the popover",
+    "Keyboard focus moves into the popover content"
+  ],
+  "when_to_use": [
+    "Dropdowns that need to flip placement based on viewport",
+    "Tooltips with interactive content positioned around a trigger",
+    "Anywhere directional placement matters"
+  ],
+  "when_not_to_use": [
+    "Always-centered popovers (placement doesn't matter)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Popover, so placement flips automatically for viewport bounds and is announced to assistive tech.",
+  "customization_guide": "Pass placement=\"top|bottom|left|right\" to Popover (react-aria). The slide-in animation matches automatically via data-[placement] utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 42,
+  "tags": [
+    "popover",
+    "dropdown",
+    "positioning",
+    "placement",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "floating-panel"
+  ],
+  "similar_components": [
+    "jollyshopland/popover-1",
+    "shadcn/popover"
+  ]
+}

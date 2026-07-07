@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/banner-with-description",
+  "name": "Banner",
+  "slug": "banner",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/banner-with-description.tsx",
+  "url": "https://21st.dev/@serafim/components/banner/banner-with-description",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/banner/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 269,
+  "likes": 7,
+  "bookmarks": 30,
+  "created_at": "2025-01-21T10:13:10.377863",
+  "original_prompt": "Banner alert inspired by shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Banner primitive for a headline + supporting description composition. The forwardRef div carries cva variants (default, muted dark, border-bottom), three sizes (sm/default/lg), a rounded toggle, an isClosable flag with onClose, and a layout prop ('row' | 'center' | 'complex'). The complex layout is the natural fit: it stacks an icon against the children (title + description) and reserves room for a trailing CTA + close button — children render with flex-col on mobile and md:flex-row on larger screens.",
+  "design_language": "Shadcn flat design with relative w-full surface. The complex layout gives the banner a card-like two-tier hierarchy: an icon column on the left, a stacked title + description block in the middle, and a right-aligned action cluster — collapsing gracefully to a vertical stack on mobile.",
+  "aesthetic": "Editorial banner with title + body, design-system grade.",
+  "components_breakdown": [
+    "Banner — forwardRef container with cva variants and row/center/complex layouts",
+    "Close button — shadcn Button (ghost) with lucide X icon",
+    "Inner layout — complex variant stacks icon + children + action cluster",
+    "bannerVariants — exported cva function"
+  ],
+  "key_features": [
+    "Complex layout stacks icon + children + actions, switches to row on md+",
+    "Three CVA variants (default, muted dark, border-bottom)",
+    "Three sizes and a rounded toggle",
+    "Optional isClosable close button"
+  ],
+  "interactions": [
+    "Close (X) button fires onClose when isClosable is set",
+    "Action slot hosts a 'Learn more' / 'Upgrade' CTA"
+  ],
+  "when_to_use": [
+    "Site-wide announcements with a headline + a one-line description",
+    "Marketing strips above the navbar with a CTA",
+    "Policy update notices with a short summary"
+  ],
+  "when_not_to_use": [
+    "Single-line notices (use the row layout instead)",
+    "Toast-style notifications (use Alert with isNotification)"
+  ],
+  "accessibility_notes": "The banner has no role; consider role='region' with aria-label='Announcement' for screen readers. The close button has an accessible aria-label.",
+  "customization_guide": "Pass title + description markup as children inside the complex layout, pair with an icon, and a CTA via the action prop. Edit bannerVariants to add new variants.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": ["banner", "description", "shadcn", "cva", "design-system", "announcement", "strip", "content-hierarchy", "closable", "primitive"],
+  "similar_components": ["serafimcloud/banner", "serafimcloud/banner-with-link", "serafimcloud/new-feature-banner"]
+}

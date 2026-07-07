@@ -1,0 +1,55 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/calendar-1/calendar-range",
+  "name": "Calendar Range",
+  "slug": "calendar-1",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/calendar-1/calendar-range.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/calendar-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe calendar-1 component intended for date-range selection. The same `@subframe/core` Calendar wrapper ships with styled range states — `.range-start` and `.range-end` get an indigo-50 fill with rounded outer corners, `.range-middle` days get a flat indigo-50 fill, and the rounded corners are conditionally applied to maintain a pill-shaped range.",
+  "design_language": "Identical to base calendar-1 — Subframe zinc neutrals with indigo accents. The range styling creates a continuous indigo-50 band across the selected range with rounded ends.",
+  "aesthetic": "SaaS date-range picker with continuous indigo band.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): SubframeCore.Calendar wrapper with range-aware Tailwind classNames (same source as base calendar-1)"
+  ],
+  "key_features": [
+    "Range-start, range-middle, range-end class hooks all styled",
+    "Rounded-l-lg / rounded-r-lg on range endpoints for pill shape",
+    "Indigo-50 fill across middle days, indigo-600 single-select fill still available",
+    "Outside-month days still rendered with zinc-400"
+  ],
+  "interactions": [
+    "Click first day: sets range start",
+    "Click second day: sets range end (mode='range' assumed from consumer)",
+    "Hover intermediate days: SubframeCore handles hover-range preview"
+  ],
+  "when_to_use": [
+    "Hotel/flight booking date range pickers",
+    "Report date-range filters in dashboards",
+    "Event scheduling with start+end"
+  ],
+  "when_not_to_use": [
+    "Single-date selection (use base calendar-1 with mode='single')",
+    "Projects not using @subframe/core"
+  ],
+  "accessibility_notes": "Delegates ARIA and keyboard nav to SubframeCore.Calendar; range endpoints are announced per the underlying primitive.",
+  "customization_guide": "Pass `mode=\"range\" selected={range} onSelect={setRange}` through `otherProps`. Swap indigo for your brand by editing the range_start/range_middle/range_end and day_button classNames.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": ["calendar", "date-picker", "date-range", "saas", "subframe", "indigo", "ui", "forms", "booking", "variant"],
+  "similar_components": ["SubframeApp/calendar-1", "SubframeApp/calendar-1__calendar-multiple-months"]
+}

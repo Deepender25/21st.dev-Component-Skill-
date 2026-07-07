@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-drawer/controlled-state",
+  "name": "heroui-drawer",
+  "slug": "heroui-drawer",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-drawer/controlled-state.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-drawer/controlled-state",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-drawer/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-drawer/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 Drawer — slide-out panel with placements, backdrop variants, non-dismissable, scrollable content, controlled state, forms and a navigation drawer.",
+  "what_it_does": "Re-exports HeroUI v3's Drawer primitive along with the useOverlayState hook, wired for a controlled-state usage where open/close is driven by React state. The slide-out panel renders with a backdrop overlay and animates in from a configurable placement side. This file is a thin client-component wrapper that pulls in the HeroUI styles and the local drawer utility CSS, then surfaces Drawer and useOverlayState as named exports.",
+  "design_language": "HeroUI v3 system design — clean, token-driven surfaces with subtle elevation, consistent radii, and an overlay scrim. The drawer relies on the framework's theming layer rather than hand-rolled Tailwind classes, so the visual treatment inherits whatever HeroUI theme tokens the host app provides.",
+  "aesthetic": "modern saas ui kit, flat and tidy",
+  "components_breakdown": [
+    "Drawer — HeroUI slide-out overlay panel primitive",
+    "useOverlayState — hook managing open/close state for overlays"
+  ],
+  "key_features": [
+    "Re-exports the official HeroUI v3 Drawer primitive",
+    "Includes useOverlayState hook for controlled-state usage",
+    "Bundles HeroUI base styles plus local drawer utility CSS",
+    "Client component ('use client' directive)"
+  ],
+  "interactions": [
+    "Open/close driven by React state via useOverlayState",
+    "Backdrop click and Escape dismiss via the underlying HeroUI primitive"
+  ],
+  "when_to_use": [
+    "When wiring HeroUI v3 Drawer into a controlled-state pattern",
+    "Apps already standardized on the HeroUI v3 component system",
+    "Slide-over panels for filters, settings, or detail views"
+  ],
+  "when_not_to_use": [
+    "Projects not using @heroui/react as their UI runtime",
+    "Cases needing a fully custom drawer implementation"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the underlying HeroUI Drawer primitive, which provides focus trapping, ARIA dialog semantics, and Escape handling. This wrapper adds no additional a11y behavior.",
+  "customization_guide": "Visual customization happens at the HeroUI theme-token level (radii, shadows, colors) and via the props passed to Drawer at the call site. This file itself only swaps imports and re-exports, so structural changes require editing the upstream @heroui/react package.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["drawer", "overlay", "slide-out-panel", "heroui", "controlled-state", "react-hook", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-modal", "hero_ui/heroui-popover"]
+}

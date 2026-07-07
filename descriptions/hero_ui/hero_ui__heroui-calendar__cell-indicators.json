@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/cell-indicators",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/cell-indicators.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/cell-indicators",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The cell-indicators variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase renders a calendar where individual date cells carry small indicator dots/badges (e.g., to flag events, availability, or status) using HeroUI v3's cell-rendering hooks. The underlying Calendar handles all interaction, navigation, and selection.",
+  "design_language": "Standard HeroUI v3 design system with small status dots layered onto date cells. Indicators typically sit at the bottom edge of a cell and use HeroUI's color tokens so they remain legible against selection/hover backgrounds.",
+  "aesthetic": "HeroUI v3 design-system calendar with event-availability indicators.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts custom cell render hooks"
+  ],
+  "key_features": [
+    "Per-cell indicator rendering via HeroUI v3's custom cell hooks",
+    "Year picker, controlled state, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Multiple-month layout",
+    "Custom styles via HeroUI v3 slot system"
+  ],
+  "interactions": [
+    "Click a date cell to select it",
+    "Hover a cell to see the indicator alongside the selection highlight",
+    "Use navigation arrows to move between months"
+  ],
+  "when_to_use": [
+    "Event calendars where each date may have associated events",
+    "Booking flows showing availability per day",
+    "Analytics dashboards highlighting days with activity"
+  ],
+  "when_not_to_use": [
+    "Plain date pickers where indicators would distract from selection",
+    "Mobile-only flows where small indicator dots are hard to tap"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; if indicators convey meaning, ensure they have an accessible label or text alternative.",
+  "customization_guide": "Indicators are supplied via HeroUI v3's cell render props; the wrapper itself adds nothing. Theme indicator colors via HeroUI tokens.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "cell-indicators", "event-calendar", "heroui", "design-system", "scheduling", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__custom-styles"]
+}

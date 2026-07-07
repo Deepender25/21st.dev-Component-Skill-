@@ -1,0 +1,57 @@
+{
+  "uid": "shugar/components/shugar/note/disabled",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/note/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates the `disabled` prop. When set, the note's text/icon colors are muted to gray-700, the --geist-link-color is set to gray-700, and a `note-disabled` class is applied (presumably to disable any inner link styling). The type-specific colors are overridden entirely.",
+  "design_language": "Geist/Vercel Note shifted to disabled state — type colors overridden to gray-700 for text, fill, and link. The note-disabled class disables link hover/active states. Border switches to gray-alpha-200.",
+  "aesthetic": "Muted / locked callout state.",
+  "components_breakdown": [
+    "Note — root; disabled prop overrides type colors via the disabled clsx branch",
+    "DefaultIcon / type icons — same icons, muted to gray-700 fill",
+    "note-disabled CSS class — applied to disable link styling"
+  ],
+  "key_features": [
+    "Disabled prop mutes text/icon to gray-700 regardless of type",
+    "Link color CSS variable set to gray-700",
+    "Border switches to gray-alpha-200",
+    "note-disabled class disables inner link interactions",
+    "All base Note features (sizes, label, action slot) preserved structurally"
+  ],
+  "interactions": [
+    "Action slot still renders — interactivity depends on what you pass",
+    "Inner links (if any) are visually muted via the note-disabled class"
+  ],
+  "when_to_use": [
+    "Notes that are contextually irrelevant given the current state (e.g. a feature-gated tip)",
+    "Locked or read-only callouts that should not invite action",
+    "Disabled-form contexts where the note mirrors the field's disabled state"
+  ],
+  "when_not_to_use": [
+    "When the note should still draw attention — disabled mutes everything",
+    "When you want a type-specific color but a non-interactive feel — use a custom action slot instead"
+  ],
+  "accessibility_notes": "Disabled styling is visual only; no aria-disabled is set. If the note contains interactive elements, mark them aria-disabled separately.",
+  "customization_guide": "Pass `disabled` to enable. The muted color tokens (gray-700, gray-alpha-200) are in the clsx conditionals — swap to retheme. The note-disabled class hooks into your global CSS for link styling overrides.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "disabled-state", "muted", "geist", "vercel-style", "tailwind", "feedback", "read-only"],
+  "similar_components": ["shugar/note", "shugar/note/secondary", "shugar/textarea/disabled"]
+}

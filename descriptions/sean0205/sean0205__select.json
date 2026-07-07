@@ -1,0 +1,77 @@
+{
+  "uid": "sean0205/components/sean0205/select",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select.tsx",
+  "url": "https://21st.dev/@reui/components/select",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "A complete Radix-UI select primitive set re-exported with shadcn-style Tailwind classes and a few notable extensions: the Select root accepts indicatorPosition ('left'|'right'), indicatorVisibility, and a custom indicator ReactNode that propagates via SelectContext so every SelectItem renders the selected-state indicator consistently. SelectTrigger uses cva with three sizes (sm/md/lg) and includes focus-visible ring, aria-invalid, and data-invalid styling. SelectContent is portal-rendered with side-aware slide-in animations and popper positioning, plus built-in scroll-up/down buttons. SelectItem shows a lucide Check by default but accepts any custom indicator.",
+  "design_language": "shadcn/Radix select with hairline borders (border-input), shadow-xs/black-5 elevation on the trigger, bg-popover content with shadow-md/black-5, rounded-md corners, text-sm density. Open/close animations use fade + zoom-95 + directional slide-in based on data-side. Three size variants (sm h-7 / md h-8.5 / lg h-10) with proportional gap and padding.",
+  "aesthetic": "Enterprise SaaS select primitive — animated, accessible, theme-aware.",
+  "components_breakdown": [
+    "Select: Root context provider accepting indicatorPosition/indicatorVisibility/indicator plus all Radix Root props",
+    "SelectTrigger: trigger with ChevronDown icon and three size variants via cva",
+    "SelectValue: value display slot",
+    "SelectContent: portal-rendered animated content with scroll-up/down buttons",
+    "SelectItem: option with optional custom indicator (defaults to lucide Check) positioned left or right via context",
+    "SelectIndicator: standalone ItemIndicator wrapper for custom indicator placement",
+    "SelectGroup: semantic grouping container",
+    "SelectLabel: muted text-xs group label",
+    "SelectSeparator: h-px bg-border divider",
+    "SelectScrollUpButton / SelectScrollDownButton: ChevronUp/ChevronDown scroll affordances"
+  ],
+  "key_features": [
+    "Custom indicator system via SelectContext (position + visibility + custom ReactNode)",
+    "Three trigger sizes (sm/md/lg) via cva with proportional padding/gap",
+    "Focus-visible ring-3 ring-ring/30 with border-ring highlight",
+    "aria-invalid and data-invalid styling (destructive border + ring)",
+    "Portal-rendered content with side-aware slide-in animations",
+    "Built-in scroll-up/down buttons with lucide chevron icons",
+    "popper position by default (with item-aligned option)",
+    "Full keyboard navigation via Radix primitives"
+  ],
+  "interactions": [
+    "Click trigger opens the select",
+    "Click item selects and closes the select",
+    "Hover/focus highlights items via hover:bg-accent / focus:bg-accent",
+    "Arrow keys navigate items",
+    "Type-ahead filter via Radix built-in",
+    "Esc closes the select",
+    "Scroll-up/down buttons appear when content overflows"
+  ],
+  "when_to_use": [
+    "Form select fields with single-choice values (country, language, status)",
+    "Settings pickers (page size, theme, density)",
+    "Filter selectors in dashboards (sort by, group by)",
+    "Any UI needing a styled, accessible single-select dropdown"
+  ],
+  "when_not_to_use": [
+    "Multi-select chips (use a MultiSelect/Combobox)",
+    "Searchable comboboxes with free-text input (use Combobox)",
+    "Long lists where virtualization is critical (use a virtualized list)"
+  ],
+  "accessibility_notes": "Built on Radix UI Select, so the trigger exposes role='combobox' with aria-expanded/aria-controls, items expose role='option' with aria-selected, and full keyboard navigation (arrow keys, type-ahead, Esc, Enter) is supported out of the box. The custom indicator system preserves the ItemIndicator semantics for screen readers.",
+  "customization_guide": "Drive size via the size prop on SelectTrigger. Set indicatorPosition='right' on the Select root to flip the check to the right side. Pass a custom indicator ReactNode (e.g. a RadioGroup dot) via the indicator prop on Select root. Override per-element styling via className through cn(). Use the position='item-aligned' prop on SelectContent for inline alignment instead of popper.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "radix-ui", "shadcn", "cva", "form", "navigation", "design-system", "tailwind", "animated", "accessibility", "size-variants"],
+  "similar_components": ["sean0205/select/custom-indicator", "sean0205/select/size", "sean0205/dropdown-menu"]
+}

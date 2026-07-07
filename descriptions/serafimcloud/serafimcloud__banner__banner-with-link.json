@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/banner-with-link",
+  "name": "Banner",
+  "slug": "banner",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/banner-with-link.tsx",
+  "url": "https://21st.dev/@serafim/components/banner/banner-with-link",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/banner/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 269,
+  "likes": 7,
+  "bookmarks": 28,
+  "created_at": "2025-01-21T10:13:10.377863",
+  "original_prompt": "Banner alert inspired by shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Banner primitive configured for a 'banner with link' use case. The forwardRef div carries cva variants (default, muted dark, border-bottom), three sizes (sm/default/lg), a rounded toggle (none/default), an isClosable flag with onClose callback, and a layout prop ('row' | 'center' | 'complex'). The action slot is intended for a link/anchor CTA — rendered as a shrink-0 trailing element with optional close (X) button from shadcn Button + lucide X.",
+  "design_language": "Shadcn flat design with relative w-full surface. The default variant uses bg-background + border-border for a hairline card; muted inverts to dark bg-muted for an emphasized strip; border is a bottom-rule banner. The action+close cluster uses gap-3 spacing and the X icon transitions opacity on hover for a subtle affordance.",
+  "aesthetic": "Marketing strip with link CTA, design-system grade.",
+  "components_breakdown": [
+    "Banner — forwardRef container with cva variants, icon/action slots, isClosable + onClose",
+    "Close button — shadcn Button (ghost) with lucide X icon, aria-label='Close banner'",
+    "Inner layout — flex containers switch between row, center and complex arrangements",
+    "bannerVariants — exported cva function (variant, size, rounded)"
+  ],
+  "key_features": [
+    "Three CVA variants: default (card), muted (dark strip), border (bottom-rule)",
+    "Three sizes (sm, default, lg) and a rounded toggle",
+    "Optional isClosable close button wired to onClose callback",
+    "Three layouts: row (default), center (justified), complex (stacked on mobile, row on md+)"
+  ],
+  "interactions": [
+    "Click the close (X) button — only rendered when isClosable is set — to fire onClose",
+    "Action slot accepts any ReactNode (typically a Next/link or anchor) for the CTA"
+  ],
+  "when_to_use": [
+    "Site-wide announcement strips with a 'Read more' link",
+    "Promotional banners above the navbar with a click-through CTA",
+    "Policy-update notices ('We updated our terms — View')"
+  ],
+  "when_not_to_use": [
+    "Inline form errors (use the Alert primitive)",
+    "Toast-style notifications (use Alert with isNotification)"
+  ],
+  "accessibility_notes": "The close button has aria-label='Close banner' and the X icon is aria-hidden, which is correct. The banner itself has no role — consider adding role='region' with an aria-label for screen readers when used for site-wide announcements.",
+  "customization_guide": "Pass a link element via the action prop; toggle isClosable to add the close button. The dark muted variant is great for inverted emphasis. Edit bannerVariants to add new variants or sizes.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": ["banner", "link", "cta", "shadcn", "cva", "design-system", "announcement", "strip", "closable", "primitive"],
+  "similar_components": ["serafimcloud/banner", "serafimcloud/banner-with-link-and-close-button", "serafimcloud/centered-banner-with-button"]
+}

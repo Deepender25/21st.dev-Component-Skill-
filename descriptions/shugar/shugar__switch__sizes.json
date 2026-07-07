@@ -1,0 +1,76 @@
+{
+  "uid": "shugar/components/shugar/switch/sizes",
+  "name": "switch",
+  "slug": "switch",
+  "author": "shugar",
+  "source_path": "components/shugar/switch/sizes.tsx",
+  "url": "https://21st.dev/@shugar/components/switch/sizes",
+  "preview_url": "https://cdn.21st.dev/shugar/switch/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 132,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A segmented switch / radio group component for selecting one option from a small set.",
+  "what_it_does": "Same Switch component as the default, demonstrated across all three sizes — small (h-8 rounded-md), medium (h-10 rounded-md), and large (h-12 rounded-lg). Each size scales the container height, text size (text-sm for small/medium, text-base for large), and padding. Icons get scale-125 only at large size.",
+  "design_language": "Vercel/Geist segmented control in three size tiers — same flat container with hairline border, but heights step from 32px (small) → 40px (medium) → 48px (large). Text stays text-sm for small and medium, bumps to text-base for large. Corner radius is rounded-md for small/medium and rounded-lg for large.",
+  "aesthetic": "SaaS segmented switch set with three size variants, Vercel Geist style.",
+  "components_breakdown": [
+    "Switch — exported parent component, sizes variant demo",
+    "sizes — internal map of three height/radius/text-size presets"
+  ],
+  "key_features": [
+    "Three sizes: small (h-8), medium (h-10), large (h-12)",
+    "Corner radius: rounded-md (small/medium) → rounded-lg (large)",
+    "Text size: text-sm (small/medium) → text-base (large)",
+    "Icon scale: 1x (small/medium) → 1.25x (large)",
+    "Size is set on the parent and cloned to all children"
+  ],
+  "interactions": [
+    "Same click/hover/selected behavior across sizes",
+    "Touch targets scale with size (small may be too small for mobile)"
+  ],
+  "when_to_use": [
+    "small: dense admin tables and inline filters",
+    "medium: default dashboard toolbars",
+    "large: marketing pages and mobile-first layouts (larger touch target)"
+  ],
+  "when_not_to_use": [
+    "small on mobile-only apps — touch target too small (Apple HIG recommends 44pt minimum)",
+    "large in dense tables — takes too much vertical space"
+  ],
+  "accessibility_notes": "All sizes use real hidden radio inputs, so keyboard accessibility is preserved. Small size (h-8 = 32px) is below the WCAG 44px minimum touch target — pair with a larger clickable area for mobile.",
+  "customization_guide": "Pass `size=\"small\" | \"medium\" | \"large\"` on the Switch parent. The lookup tables at the top of the file are the single source of truth for height/radius/text-size — extend or modify there.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 99,
+  "tags": [
+    "switch",
+    "segmented-control",
+    "sizes",
+    "small",
+    "medium",
+    "large",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/switch",
+    "shugar/button-1/types",
+    "shugar/badge-1/sizes"
+  ]
+}

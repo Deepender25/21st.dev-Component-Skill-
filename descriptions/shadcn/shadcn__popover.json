@@ -1,0 +1,64 @@
+{
+  "uid": "shadcn/components/shadcn/popover",
+  "name": "Popover",
+  "slug": "popover",
+  "author": "shadcn",
+  "source_path": "components/shadcn/popover.tsx",
+  "url": "https://21st.dev/@shadcn/components/popover",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "A three-piece popover primitive wrapping Radix PopoverPrimitive. The Root holds open state, Trigger wraps the click target, and Content is a portal-rendered panel with a default 72-pixel width, 4px side offset, center alignment, and zoom+fade+slide animations.",
+  "design_language": "Flat shadcn popover — rounded-md surface with hairline border, shadow-md, bg-popover, and p-4 padding. Animations include 95% zoom, fade, and side-aware slide-in (reversed on close).",
+  "aesthetic": "SaaS app popover, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Popover — Radix Root re-export (controlled via open/onOpenChange)",
+    "PopoverTrigger — Radix Trigger re-export",
+    "PopoverContent — portal-rendered panel with align/sideOffset props and animations"
+  ],
+  "key_features": [
+    "Built on Radix PopoverPrimitive for accessible click/hover behavior",
+    "Default align=\"center\" and sideOffset=4",
+    "Default w-72 width, override via className",
+    "Side-aware slide-in animations and zoom+fade on open/close",
+    "Portal-rendered to escape parent stacking contexts"
+  ],
+  "interactions": [
+    "Click trigger toggles the popover",
+    "Click outside or Esc closes",
+    "Content repositions if it would overflow the viewport",
+    "Keyboard: Tab navigates within content, Esc closes"
+  ],
+  "when_to_use": [
+    "Inline configuration panels (filters, settings)",
+    "User card previews on hover/click",
+    "Quick forms that don't warrant a full Dialog",
+    "Custom select-with-search dropdowns"
+  ],
+  "when_not_to_use": [
+    "Modal confirmations — use Dialog",
+    "Tooltips — use Tooltip",
+    "Mobile drawers — use Sheet"
+  ],
+  "accessibility_notes": "Radix PopoverPrimitive handles aria-haspopup, aria-expanded, and focus management. Click-outside and Esc dismissal are built in. Ensure interactive content inside the popover is keyboard-reachable.",
+  "customization_guide": "Override width, padding, or alignment via className and props on PopoverContent. Use align=\"start\"/\"end\" and side=\"top\"/\"bottom\"/\"left\"/\"right\" for positioning. The p-4 padding makes the popover roomy — reduce to p-2 for tighter menus.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-popover"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 32,
+  "tags": ["popover", "shadcn", "primitive", "radix", "tailwind", "ui-primitive", "minimalist", "accessibility", "overlay", "panel"],
+  "similar_components": ["shadcn/components/shadcn/tooltip", "shadcn/components/shadcn/popover/select-with-search", "shadcn/components/shadcn/popover/with-user-card"]
+}

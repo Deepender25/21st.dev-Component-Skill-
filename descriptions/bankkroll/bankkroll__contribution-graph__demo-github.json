@@ -1,0 +1,62 @@
+{
+  "uid": "bankkroll/components/bankkroll/contribution-graph/demo-github",
+  "name": "contribution-graph",
+  "slug": "contribution-graph",
+  "author": "bankkroll",
+  "source_path": "components/bankkroll/contribution-graph/demo-github.tsx",
+  "url": "https://21st.dev/@bankkroll/components/contribution-graph",
+  "preview_url": "https://cdn.21st.dev/bankkroll/contribution-graph/default/preview.1748670550794.png",
+  "video_url": "https://cdn.21st.dev/bankkroll/contribution-graph/default/video.1748670550794.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-05-31T05:49:11.779079",
+  "original_prompt": "Contribution Graph",
+  "what_it_does": "Demo variant of the bankkroll ContributionGraph that ships the exact same source as the main contribution-graph.tsx, intended for GitHub-style profile pages. The default colors are tuned to mimic GitHub's green contribution palette via the --contribution-empty and --contribution-level-1..4 CSS variables.",
+  "design_language": "Identical to the main contribution-graph.tsx: GitHub-style heatmap with five color levels via CSS variables, rounded square cells, tiny muted labels, and a hover tooltip. Set the CSS variables to GitHub's green palette (#ebedde, #9be9a8, #40c463, #30a14e, #216e39) for the authentic GitHub look.",
+  "aesthetic": "GitHub-style contribution heatmap demo with classic green palette.",
+  "components_breakdown": [
+    "ContributionGraph - context provider that builds the weeks matrix",
+    "ContributionGraphGrid - heatmap grid with month/day labels",
+    "ContributionGraphTooltip - hover tooltip with formatted count + date",
+    "ContributionGraphLegend - Less -> More color legend",
+    "useContributionGraph - context hook for child components"
+  ],
+  "key_features": [
+    "Same five-color heatmap as the main contribution-graph.tsx",
+    "Drop-in for GitHub-style profile pages with the classic green palette",
+    "Configurable colorEmpty/colorLevel1..4 for palette overrides",
+    "Configurable cellSize, cellRadius and gap",
+    "Horizontal scroll for long date ranges",
+    "Hover tooltip with absolute positioning"
+  ],
+  "interactions": [
+    "Hover a cell to show the tooltip",
+    "Mouse leave hides the tooltip"
+  ],
+  "when_to_use": [
+    "Developer profile pages mimicking GitHub's contribution graph",
+    "Open-source portfolio sites showing commit activity",
+    "OSS project dashboards with contribution heatmaps",
+    "Any UI wanting the recognizable GitHub green palette"
+  ],
+  "when_not_to_use": [
+    "Use the main contribution-graph.tsx instead if you don't need a separate copy",
+    "Mobile-only contexts where horizontal scroll is awkward",
+    "Apps without the contribution CSS variables defined"
+  ],
+  "accessibility_notes": "Cells are divs without role or tabindex, so they are not keyboard-accessible. The tooltip is decorative and not announced by screen readers. Consumers should add aria-labels or a tabular alternative.",
+  "customization_guide": "Define the --contribution-empty and --contribution-level-1..4 CSS variables in your stylesheet using GitHub's green palette. This file duplicates the main module; prefer importing from contribution-graph.tsx unless you need a separate copy.",
+  "dependencies": { "runtime": ["clsx", "tailwind-merge"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 584,
+  "tags": ["heatmap", "contribution-graph", "github", "data-viz", "calendar", "demo", "green-palette", "tooltip", "legend", "dark-mode", "profile", "activity"],
+  "similar_components": ["bankkroll/contribution-graph", "bankkroll/contribution-graph/demo-custom-tooltip"]
+}

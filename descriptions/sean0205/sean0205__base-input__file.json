@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/base-input/file",
+  "name": "base-input",
+  "slug": "base-input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-input/file.tsx",
+  "url": "https://21st.dev/@reui/components/base-input/file",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the file-input variant of the base-input registry entry. The actual code is the full composable input system built on Base UI's Input primitive. File-type inputs are styled via Tailwind file: pseudo-element utilities that render a transparent background, hairline right border, and proportional padding for the file button across the three sizes.",
+  "design_language": "Tailwind-driven design system with hairline borders, subtle shadows, focus rings, and consistent rounded-md shapes. File inputs get a separated 'browse' button area via file:border-e.",
+  "aesthetic": "Minimal SaaS form controls with adaptive group composition.",
+  "components_breakdown": [
+    "Input — bare input with size variants and file/readonly/aria-invalid support",
+    "InputAddon — non-interactive side element",
+    "InputGroup — auto-collapsing border container via :has() selectors",
+    "InputWrapper — border + focus-ring wrapper"
+  ],
+  "key_features": [
+    "File input styling via file: pseudo-element utilities (transparent bg, hairline border-e)",
+    "Three sizes (sm, md, lg) with proportional file-button padding",
+    "aria-invalid state with destructive tokens",
+    "Auto-collapsing borders in InputGroup",
+    "Readonly state with muted background"
+  ],
+  "interactions": [
+    "Focus-visible triggers 3px ring + border color change",
+    "Disabled state dims and blocks interaction",
+    "File button hover inherits native browser behavior"
+  ],
+  "when_to_use": [
+    "Upload forms with a styled file picker",
+    "Document submission flows",
+    "Avatar or image upload fields"
+  ],
+  "when_not_to_use": [
+    "Drag-and-drop upload zones (use a dedicated dropzone component)",
+    "Single-line text fields where file styling is irrelevant"
+  ],
+  "accessibility_notes": "Uses native file input semantics; label association must be wired by the consumer.",
+  "customization_guide": "File-button styling is fully token-driven via Tailwind file: utilities. Size variants are configurable through the variant prop.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["input", "form", "file-upload", "design-system", "tailwind", "base-ui", "cva", "addon", "group", "dark-mode", "saas", "minimal"],
+  "similar_components": ["shadcn/input", "reui/input"]
+}

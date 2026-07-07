@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-scroll-shadow/with-card",
+  "name": "heroui-scroll-shadow",
+  "slug": "heroui-scroll-shadow",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-scroll-shadow/with-card.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-scroll-shadow/with-card",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-scroll-shadow/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-scroll-shadow/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ScrollShadow — scroll container that fades overflowing edges with configurable orientation, size, visibility, and hidden scrollbar.",
+  "what_it_does": "Re-exports HeroUI v3's ScrollShadow primitive and ScrollShadowVisibility type in the with-card variant, which demonstrates wrapping card content in a ScrollShadow so the fade indicators appear inside a card-shaped container. This is a thin client wrapper that imports HeroUI styles and re-exports the primitive and its visibility type.",
+  "design_language": "HeroUI v3 token-driven styling with gradient fade shadows inside a card container. Card styling (border, radius, shadow, padding) is governed by HeroUI theme tokens, and the fade blends with the card's surface color.",
+  "aesthetic": "minimalist scrollable card with fade",
+  "components_breakdown": [
+    "ScrollShadow — HeroUI scroll container placed inside a card",
+    "ScrollShadowVisibility — type controlling when shadows are visible"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ScrollShadow for use inside cards",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Fade shadows blend with the card surface"
+  ],
+  "interactions": [
+    "Scrolling within the card reveals fade indicators",
+    "Card-level hover/elevation behaviour independent of scroll"
+  ],
+  "when_to_use": [
+    "Cards with long content (notifications, activity feeds)",
+    "Dialog or panel content that needs overflow indication",
+    "HeroUI v3 apps wanting polished scrollable cards"
+  ],
+  "when_not_to_use": [
+    "Plain full-page scroll areas (no card wrapper needed)",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI ScrollShadow primitive. Ensure the card content is reachable via keyboard and the fade is visible against the card surface.",
+  "customization_guide": "Card styling and ScrollShadow props are configured at the call site; theme tokens control the rest. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["scroll-shadow", "scroll-container", "card", "heroui", "client-component", "ui-primitive", "re-export", "fade-shadow"],
+  "similar_components": ["hero_ui/heroui-scroll-shadow", "hero_ui/heroui-drawer__scrollable-content"]
+}

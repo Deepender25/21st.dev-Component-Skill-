@@ -1,0 +1,371 @@
+{
+  "distribution": {
+    "complex": 1179,
+    "advanced": 278,
+    "moderate": 1943,
+    "simple": 2428,
+    "trivial": 1735
+  },
+  "samples_per_tier": {
+    "complex": [
+      {
+        "uid": "0xUrvish/components/0xUrvish/animated-collection",
+        "name": "Animated Collection",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/animated-collection",
+        "lines_of_code": 300
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/bento-card",
+        "name": "Bento Card",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/bento-card",
+        "lines_of_code": 480
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/bottom-menu",
+        "name": "Bottom Menu",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/bottom-menu",
+        "lines_of_code": 313
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/day-picker",
+        "name": "day-picker",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/day-picker",
+        "lines_of_code": 225
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/expandable-gallery",
+        "name": "Expandable Gallery",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/expandable-gallery",
+        "lines_of_code": 245
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/feature-carousel",
+        "name": "feature-carousel",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/feature-carousel",
+        "lines_of_code": 294
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/fluid-expanding-grid",
+        "name": "fluid-expanding-grid",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/fluid-expanding-grid",
+        "lines_of_code": 209
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/magnified-bento",
+        "name": "Magnified Bento",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/magnified-bento",
+        "lines_of_code": 238
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/pricing-card",
+        "name": "Pricing Card",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/pricing-card",
+        "lines_of_code": 281
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/smooth-dropdown",
+        "name": "Smooth Dropdown",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/smooth-dropdown",
+        "lines_of_code": 216
+      }
+    ],
+    "advanced": [
+      {
+        "uid": "0xUrvish/components/0xUrvish/bucket",
+        "name": "bucket",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/bucket",
+        "lines_of_code": 948
+      },
+      {
+        "uid": "21stdev/21stdev/question-tool",
+        "name": "QuestionTool",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/question-tool",
+        "lines_of_code": 584
+      },
+      {
+        "uid": "21stdev/21stdev/question-tool/multiple-choice",
+        "name": "QuestionTool",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/question-tool/multiple-choice",
+        "lines_of_code": 584
+      },
+      {
+        "uid": "21stdev/21stdev/question-tool/text-answer",
+        "name": "QuestionTool",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/question-tool/text-answer",
+        "lines_of_code": 584
+      },
+      {
+        "uid": "40973894/components/40973894/siri-wave",
+        "name": "siri-wave",
+        "author": "40973894",
+        "url": "https://21st.dev/@40973894/components/siri-wave",
+        "lines_of_code": 363
+      },
+      {
+        "uid": "40973894/components/40973894/siri-wave/fluid-dots",
+        "name": "siri-wave",
+        "author": "40973894",
+        "url": "https://21st.dev/@40973894/components/siri-wave/fluid-dots",
+        "lines_of_code": 363
+      },
+      {
+        "uid": "ElevenLabs/components/ElevenLabs/orb",
+        "name": "orb",
+        "author": "ElevenLabs",
+        "url": "https://21st.dev/@ElevenLabs/components/orb",
+        "lines_of_code": 499
+      },
+      {
+        "uid": "ElevenLabs/components/ElevenLabs/waveform",
+        "name": "waveform",
+        "author": "ElevenLabs",
+        "url": "https://21st.dev/@ElevenLabs/components/waveform",
+        "lines_of_code": 1632
+      },
+      {
+        "uid": "aayush-duhan/components/aayush-duhan/halftone-trail",
+        "name": "Halftone Trail",
+        "author": "aayush-duhan",
+        "url": "https://21st.dev/@aayush-duhan/components/halftone-trail",
+        "lines_of_code": 455
+      },
+      {
+        "uid": "aayush-duhan/components/aayush-duhan/liquid-gradient",
+        "name": "Liquid Gradient",
+        "author": "aayush-duhan",
+        "url": "https://21st.dev/@aayush-duhan/components/liquid-gradient",
+        "lines_of_code": 899
+      }
+    ],
+    "moderate": [
+      {
+        "uid": "0xUrvish/components/0xUrvish/delete-button",
+        "name": "delete-button",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/delete-button",
+        "lines_of_code": 198
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/discover-button",
+        "name": "discover-button",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/discover-button",
+        "lines_of_code": 190
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/discrete-tab",
+        "name": "discrete-tab",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/discrete-tab",
+        "lines_of_code": 204
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/dynamic-toolbar",
+        "name": "dynamic-toolbar",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/dynamic-toolbar",
+        "lines_of_code": 191
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/folder-interaction",
+        "name": "folder-interaction",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/folder-interaction",
+        "lines_of_code": 158
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/list-item",
+        "name": "list-item",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/list-item",
+        "lines_of_code": 184
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/morphing-input",
+        "name": "Morphing Input",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/morphing-input",
+        "lines_of_code": 153
+      },
+      {
+        "uid": "0xUrvish/components/0xUrvish/vertical-tabs",
+        "name": "Vertical Tabs",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/vertical-tabs",
+        "lines_of_code": 240
+      },
+      {
+        "uid": "21stdev/21stdev/file-attachment",
+        "name": "FileAttachment",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/file-attachment",
+        "lines_of_code": 167
+      },
+      {
+        "uid": "21stdev/21stdev/file-attachment/image-only",
+        "name": "FileAttachment",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/file-attachment/image-only",
+        "lines_of_code": 167
+      }
+    ],
+    "simple": [
+      {
+        "uid": "0xUrvish/components/0xUrvish/inline-edit",
+        "name": "Inline Edit",
+        "author": "0xUrvish",
+        "url": "https://21st.dev/@0xUrvish/components/inline-edit",
+        "lines_of_code": 84
+      },
+      {
+        "uid": "21stdev/21stdev/attachment-button",
+        "name": "AttachmentButton",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/attachment-button",
+        "lines_of_code": 53
+      },
+      {
+        "uid": "21stdev/21stdev/attachment-button/paperclip",
+        "name": "AttachmentButton",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/attachment-button/paperclip",
+        "lines_of_code": 53
+      },
+      {
+        "uid": "21stdev/21stdev/attachment-button/without-handler",
+        "name": "AttachmentButton",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/attachment-button/without-handler",
+        "lines_of_code": 53
+      },
+      {
+        "uid": "21stdev/21stdev/generic-tool",
+        "name": "GenericTool",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/generic-tool",
+        "lines_of_code": 97
+      },
+      {
+        "uid": "21stdev/21stdev/generic-tool/compatibility-flag",
+        "name": "GenericTool",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/generic-tool/compatibility-flag",
+        "lines_of_code": 97
+      },
+      {
+        "uid": "21stdev/21stdev/generic-tool/pending",
+        "name": "GenericTool",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/generic-tool/pending",
+        "lines_of_code": 97
+      },
+      {
+        "uid": "21stdev/21stdev/send-button",
+        "name": "send-button",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/send-button",
+        "lines_of_code": 47
+      },
+      {
+        "uid": "21stdev/21stdev/send-button/streaming",
+        "name": "send-button",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/send-button/streaming",
+        "lines_of_code": 47
+      },
+      {
+        "uid": "21stdev/21stdev/send-button/typing",
+        "name": "send-button",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/send-button/typing",
+        "lines_of_code": 47
+      }
+    ],
+    "trivial": [
+      {
+        "uid": "21stdev/21stdev/error-message",
+        "name": "ErrorMessage",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/error-message",
+        "lines_of_code": 34
+      },
+      {
+        "uid": "21stdev/21stdev/error-message/network",
+        "name": "ErrorMessage",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/error-message/network",
+        "lines_of_code": 34
+      },
+      {
+        "uid": "21stdev/21stdev/error-message/rate-limit",
+        "name": "ErrorMessage",
+        "author": "21stdev",
+        "url": "https://21st.dev/@21st.dev/components/error-message/rate-limit",
+        "lines_of_code": 34
+      },
+      {
+        "uid": "Alwurts/components/Alwurts/use-textarea-resize",
+        "name": "useTextareaResize",
+        "author": "Alwurts",
+        "url": "https://21st.dev/@Alwurts/components/use-textarea-resize",
+        "lines_of_code": 38
+      },
+      {
+        "uid": "Astryxdesign/components/Astryxdesign/astryx-aspect-ratio",
+        "name": "astryx-aspect-ratio",
+        "author": "Astryxdesign",
+        "url": "https://21st.dev/@Astryxdesign/components/astryx-aspect-ratio",
+        "lines_of_code": 18
+      },
+      {
+        "uid": "Astryxdesign/components/Astryxdesign/astryx-aspect-ratio/circle-image",
+        "name": "astryx-aspect-ratio",
+        "author": "Astryxdesign",
+        "url": "https://21st.dev/@Astryxdesign/components/astryx-aspect-ratio/circle-image",
+        "lines_of_code": 18
+      },
+      {
+        "uid": "Astryxdesign/components/Astryxdesign/astryx-aspect-ratio/image-gallery",
+        "name": "astryx-aspect-ratio",
+        "author": "Astryxdesign",
+        "url": "https://21st.dev/@Astryxdesign/components/astryx-aspect-ratio/image-gallery",
+        "lines_of_code": 18
+      },
+      {
+        "uid": "Astryxdesign/components/Astryxdesign/astryx-aspect-ratio/square-image",
+        "name": "astryx-aspect-ratio",
+        "author": "Astryxdesign",
+        "url": "https://21st.dev/@Astryxdesign/components/astryx-aspect-ratio/square-image",
+        "lines_of_code": 18
+      },
+      {
+        "uid": "Astryxdesign/components/Astryxdesign/astryx-aspect-ratio/widescreen",
+        "name": "astryx-aspect-ratio",
+        "author": "Astryxdesign",
+        "url": "https://21st.dev/@Astryxdesign/components/astryx-aspect-ratio/widescreen",
+        "lines_of_code": 18
+      },
+      {
+        "uid": "Astryxdesign/components/Astryxdesign/astryx-aspect-ratio/with-skeleton",
+        "name": "astryx-aspect-ratio",
+        "author": "Astryxdesign",
+        "url": "https://21st.dev/@Astryxdesign/components/astryx-aspect-ratio/with-skeleton",
+        "lines_of_code": 18
+      }
+    ]
+  }
+}

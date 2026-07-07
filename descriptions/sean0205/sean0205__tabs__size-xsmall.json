@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/size-xsmall",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/size-xsmall.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/size-xsmall",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs highlighting `size='xs'`. The CVA primitive uses minimal padding (py-1 to py-1.5 px-2 depending on variant), gap-1, text-xs, and [&_svg]:size-3.5 for icons. Used in the most space-constrained contexts: inline table-row tabs, code-block switchers, and dense admin panels.",
+  "design_language": "Ultra-compact SaaS tab bar — minimal padding, smallest font, tightest grouping. The xs size is two steps below the default md, designed for contexts where every pixel matters. Default variant uses rounded-md; button variant uses rounded-md for tight visual rhythm.",
+  "aesthetic": "Ultra-compact SaaS tab bar — maximum density, inline-friendly.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — list container with size='xs' (gap-1, minimal padding)",
+    "TabsTrigger — minimal trigger (py-1 to py-1.5, text-xs, [&_svg]:size-3.5)",
+    "TabsContent — panel content"
+  ],
+  "key_features": [
+    "xs size: gap-1 between triggers",
+    "Default variant xs: py-1 px-2 rounded-sm",
+    "Button variant xs: py-1.5 px-2 rounded-md",
+    "Line variant xs: py-1.5 (no horizontal padding), gap-4",
+    "Icons: [&_svg]:size-3.5 (14px)",
+    "Text: text-xs"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Tab — move between tablist and active panel"
+  ],
+  "when_to_use": [
+    "Inline table-row tabs (e.g., switching view modes per row)",
+    "Code-block switchers (Preview / Code / Usage) above snippets",
+    "Dense admin panels with many tab groups",
+    "Anywhere every pixel matters and tabs are tertiary navigation"
+  ],
+  "when_not_to_use": [
+    "Primary navigation — xs is too small to scan quickly",
+    "Mobile — touch targets fall far below the 44px guideline",
+    "Anywhere readability matters more than density"
+  ],
+  "accessibility_notes": "xs size fails the 44px touch-target guideline for mobile and may be hard to read for users with low vision. Use only for desktop mouse-driven UIs where density is critical.",
+  "customization_guide": "Pass size='xs' to TabsList. Combine with shape='pill' for ultra-compact pill tabs, or variant='line' for inline text-style tabs.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "size",
+    "xsmall",
+    "xs",
+    "ultra-compact",
+    "dense",
+    "inline",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas"
+  ],
+  "similar_components": [
+    "sean0205/tabs/size-small",
+    "sean0205/tabs/size-medium",
+    "sean0205/tabs/size-large",
+    "sean0205/tabs"
+  ]
+}

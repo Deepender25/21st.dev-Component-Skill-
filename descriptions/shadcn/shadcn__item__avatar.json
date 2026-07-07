@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/item/avatar",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item/avatar.tsx",
+  "url": "https://21st.dev/@shadcn/components/item/avatar",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Variant of the shadcn Item primitive intended for compositions where ItemMedia contains a circular avatar (typically using the shadcn Avatar primitive). The shipped source is identical to the base item module — it exports ItemGroup, ItemSeparator, Item, ItemMedia, ItemContent, ItemTitle, ItemDescription, ItemActions, ItemHeader, and ItemFooter. The avatar variant is composed by rendering an Avatar inside ItemMedia, which by default renders the image variant styling (size-10 rounded-sm) — consumers override with rounded-full to make it circular.",
+  "design_language": "shadcn/ui minimal flat. ItemMedia variant=image renders as size-10 rounded-sm overflow-hidden with [&_img]:size-full [&_img]:object-cover. For avatar compositions, consumers override rounded-sm with rounded-full. Item uses flex items-center with rounded-md, border, transition-colors. When an ItemDescription is present, ItemMedia self-starts and translates down 0.5 to align with the title's first line.",
+  "aesthetic": "Editorial SaaS list item with avatar, dark-mode ready.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container",
+    "ItemSeparator — horizontal divider",
+    "Item — flex container with variant/size/asChild",
+    "ItemMedia — media slot holding an Avatar (override to rounded-full)",
+    "ItemContent — flex-1 inner wrapper for title + description",
+    "ItemTitle — small font-medium title (typically user name)",
+    "ItemDescription — muted line-clamp-2 description (typically username or role)",
+    "ItemActions — actions slot",
+    "ItemHeader — basis-full header row",
+    "ItemFooter — basis-full footer row"
+  ],
+  "key_features": [
+    "ItemMedia holds an Avatar (shadcn Avatar primitive)",
+    "Override rounded-sm with rounded-full for circular avatar",
+    "ItemMedia self-starts when ItemDescription is present",
+    "Item supports variant (default/outline/muted) and size (default/sm)",
+    "Item supports asChild via Radix Slot for user-profile link rendering",
+    "Anchor children get hover:bg-accent/50 transition"
+  ],
+  "interactions": [
+    "Hover on anchor-wrapped Item triggers bg-accent/50",
+    "Focus-visible on Item triggers border-ring and ring-[3px]",
+    "Click on the item navigates to user profile (when wired via asChild + Link)"
+  ],
+  "when_to_use": [
+    "Notification lists with actor avatars (mention, follow, like)",
+    "Comment lists with author avatars and usernames",
+    "User-search result lists with avatars",
+    "Mention suggestions in a rich-text editor"
+  ],
+  "when_not_to_use": [
+    "Items with rectangular thumbnails (use the image variant)",
+    "Items with icon tiles (use the icon variant)",
+    "Items where the avatar would be redundant with the title (skip ItemMedia)"
+  ],
+  "accessibility_notes": "ItemGroup uses role=list. Avatars should have alt text or aria-label describing the user (e.g., \"Jane Doe's avatar\"). When the entire Item is a link to a user profile, the avatar img can be aria-hidden if the link text conveys the same info.",
+  "customization_guide": "Place a shadcn Avatar inside ItemMedia and override rounded-sm with rounded-full on ItemMedia to make the avatar circular. Item asChild + Link wrapping renders the whole item as a profile link. Override size-10 with size-8 or size-12 to adjust avatar size.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "avatar",
+    "user",
+    "list-item",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "notification-list",
+    "social"
+  ],
+  "similar_components": [
+    "shadcn/item",
+    "shadcn/avatar",
+    "shadcn/item/image"
+  ]
+}

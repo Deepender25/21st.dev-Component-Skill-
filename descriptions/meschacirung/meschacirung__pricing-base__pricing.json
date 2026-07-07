@@ -1,0 +1,80 @@
+{
+  "uid": "meschacirung/components/meschacirung/pricing-base/pricing",
+  "name": "pricing-base",
+  "slug": "pricing-base",
+  "author": "meschacirung",
+  "source_path": "components/meschacirung/pricing-base/pricing.tsx",
+  "url": "https://21st.dev/@tailark/components/pricing-base/pricing",
+  "preview_url": "https://cdn.21st.dev/larsen66/pricing-base/default/preview.1753823025318.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 153,
+  "likes": 0,
+  "bookmarks": 12,
+  "created_at": "2025-07-29T21:04:01.504048",
+  "original_prompt": "Here is Pricing compoenent",
+  "what_it_does": "Renders a 3-tier pricing section (Free $0, Pro $19, Startup $29) with the Pro plan marked as 'Popular' via a gradient pill badge. Each plan card lists features (with Check icons) and a Get Started button. Pro plan has a longer feature list (10 items) than Free and Startup (3 items each).",
+  "design_language": "Clean SaaS pricing grid with the popular plan highlighted by a gradient purple-to-amber pill badge. Cards use dashed hr separators, Check icons for features, and full-width outline/solid buttons.",
+  "aesthetic": "SaaS 3-tier pricing grid with gradient popular badge.",
+  "components_breakdown": [
+    "Pricing — default export composing the header and 3-card pricing grid",
+    "Card / CardHeader / CardTitle / CardDescription / CardContent / CardFooter (shadcn) — presentational primitives per plan"
+  ],
+  "key_features": [
+    "3-tier pricing grid (Free, Pro popular, Startup) responsive 1/3-column",
+    "Gradient purple-to-amber 'Popular' pill badge on the Pro plan",
+    "Per-plan feature lists with Check icons",
+    "Dashed hr separators between price and features",
+    "Full-width Get Started buttons (outline for Free/Startup, solid for Pro)"
+  ],
+  "interactions": [
+    "Hover: buttons rely on shadcn Button defaults"
+  ],
+  "when_to_use": [
+    "SaaS pricing pages with a 3-tier model and a popular plan",
+    "Marketing pages wanting a clean pricing comparison grid",
+    "Sections needing a highlighted popular plan"
+  ],
+  "when_not_to_use": [
+    "Pages needing monthly/yearly billing toggle (not implemented)",
+    "Contexts with more than 3 plans (the grid is hardcoded to 3)",
+    "Pricing tables requiring detailed feature comparison matrices"
+  ],
+  "accessibility_notes": "Cards use semantic headings (h1 for the section title, CardTitle for plan names). Check icons are decorative. The Popular badge is visual only — consider adding aria-label='Popular plan' to the Pro card.",
+  "customization_guide": "Edit the plan names, prices, descriptions and feature lists per card. The Popular badge gradient is tuned via from-purple-400 to-amber-300 classes. To add a 4th plan, extend the md:grid-cols-3 grid.",
+  "dependencies": {
+    "runtime": [
+      "lucide-react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 116,
+  "tags": [
+    "pricing",
+    "marketing",
+    "saas",
+    "card-grid",
+    "shadcn",
+    "lucide-icons",
+    "dark-mode",
+    "responsive",
+    "popular-badge",
+    "gradient",
+    "tiered-plans"
+  ],
+  "similar_components": [
+    "meschacirung/features-4",
+    "meschacirung/features-2",
+    "meschacirung/testimonials"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/row-selection-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/row-selection-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/row-selection-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on row selection. The grid prepends a DataGridTableRowSelect cell with a Checkbox to each row, plus a DataGridTableRowSelectAll checkbox in the header to toggle all rows on the current page. TanStack's rowSelection state tracks which row IDs are selected, enabling bulk-action flows.",
+  "design_language": "Enterprise SaaS data grid with shadcn Checkbox-based row selection — first column hosts a checkbox cell, header has a select-all checkbox, selected rows get a subtle background tint.",
+  "aesthetic": "Linear/Notion-style admin grid — selectable rows.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableRowSelect: per-row Checkbox cell synced to TanStack rowSelection",
+    "DataGridTableRowSelectAll: header Checkbox with indeterminate state for partial selection",
+    "DataGridTableBody / Row / Cell: chrome slots with selected-row tint",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Per-row Checkbox via TanStack rowSelection state",
+    "Header select-all Checkbox with indeterminate state",
+    "Selected rows get a subtle background tint",
+    "Row selection persists across pagination when configured",
+    "All TanStack features remain available"
+  ],
+  "interactions": [
+    "Click row Checkbox to toggle selection",
+    "Click header Checkbox to select/deselect all rows on the page",
+    "Indeterminate state when partial rows are selected",
+    "Click row body (non-checkbox) to trigger onRowClick"
+  ],
+  "when_to_use": [
+    "Bulk-action admin tables (select rows then apply bulk delete/archive/assign)",
+    "Export flows where users pick which rows to export",
+    "Permission editors where users pick which rows to grant a role",
+    "Mass-update workflows in CRM"
+  ],
+  "when_not_to_use": [
+    "Read-only display tables where selection adds noise",
+    "Tables where each row is its own action (use onRowClick instead)"
+  ],
+  "accessibility_notes": "Built on shadcn Checkbox which exposes proper role='checkbox' and aria-checked. The select-all checkbox supports indeterminate state with proper aria-checked='mixed'. Row selection doesn't trigger navigation, so keyboard users can toggle without losing context.",
+  "customization_guide": "Drive selection via TanStack's rowSelection state and setRowSelection. The selected-row tint class can be overridden via tableClassNames.bodyRow. To persist selection across pagination, use getRowId on the TanStack table to give each row a stable ID.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "row-selection", "checkbox", "bulk-actions", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering"],
+  "similar_components": ["sean0205/data-grid-table/expandable-row-table", "sean0205/data-grid-table", "sean0205/data-grid-table/draggable-rows-table"]
+}

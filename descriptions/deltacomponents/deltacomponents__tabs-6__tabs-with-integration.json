@@ -1,0 +1,65 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/tabs-6/tabs-with-integration",
+  "name": "tabs-6",
+  "slug": "tabs-6",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/tabs-6/tabs-with-integration.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/tabs-6/tabs-with-integration",
+  "preview_url": "https://cdn.21st.dev/larsen66/tabs-6/default/preview.1756867366316.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Tabs Component",
+  "what_it_does": "Integration demo of the tabs-6 component. The source file is a byte-identical copy of the base tabs-6.tsx — the same composable Tabs/TabsList/TabsTrigger/TabsContent system. Consumers integrate the tabs with external state via the controlled value and onValueChange props on Tabs, which fire whenever the active tab changes.",
+  "design_language": "Same shadcn-style tokens and indicator transitions as the base variant. Controlled usage lets parents drive the active tab from external state (e.g. URL params, store).",
+  "aesthetic": "SaaS tabs component wired to external state for URL-synced or store-driven navigation.",
+  "components_breakdown": [
+    "Tabs — root component supporting controlled value + onValueChange for external state integration",
+    "TabsList — tab container with variants, sizes, indicators, and scroll-to-center",
+    "TabsTrigger — single tab trigger",
+    "TabsContent — panel that renders only when its value matches activeValue",
+    "XScrollable (inline helper) — horizontal scroll container"
+  ],
+  "key_features": [
+    "Controlled mode via value + onValueChange props",
+    "Uncontrolled mode via defaultValue",
+    "Three variants (default, pills, underlined) and three sizes (sm, md, lg)",
+    "Sliding hover indicator and auto-scroll-to-center",
+    "ARIA tab semantics with roving tabindex"
+  ],
+  "interactions": [
+    "Click a tab to fire onValueChange with the new value",
+    "Hover slides the hover indicator",
+    "Drag or wheel inside the list scrolls horizontally",
+    "Parent state changes update the active tab"
+  ],
+  "when_to_use": [
+    "URL-synced tabs (e.g. ?tab=settings)",
+    "Store-driven tab navigation",
+    "Anywhere the active tab must be controlled externally"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Projects without Tailwind + shadcn tokens",
+    "Simple uncontrolled tab sections where the default variant would suffice"
+  ],
+  "accessibility_notes": "Implements role='tablist', role='tab' with aria-selected, aria-controls, aria-disabled, and roving tabindex. TabsContent sets role='tabpanel' with aria-labelledby.",
+  "customization_guide": "Compose Tabs value={activeTab} onValueChange={setActiveTab} > TabsList > TabsTrigger + TabsContent. Drive activeTab from your external state (URL, store, etc.).",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 543,
+  "tags": ["tabs", "controlled", "integration", "shadcn", "variants", "accessibility", "scroll-to-center", "hover-indicator", "saas", "context-api"],
+  "similar_components": ["deltacomponents/tabs-6", "deltacomponents/tabs-6/tabs-pills-variant"]
+}

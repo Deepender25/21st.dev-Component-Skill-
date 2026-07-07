@@ -1,0 +1,89 @@
+{
+  "uid": "sean0205/components/sean0205/alert-1",
+  "name": "alert-1",
+  "slug": "alert-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/alert-1.tsx",
+  "url": "https://21st.dev/@reui/components/alert-1",
+  "preview_url": "https://cdn.21st.dev/sean0205/alert-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "A composable Alert primitive built on CVA with seven semantic variants (secondary, primary, destructive, success, info, mono, warning), four appearances (solid, outline, light, stroke), three sizes (sm/md/lg), and an optional close button. Ships six subcomponents: Alert (the surface), AlertIcon (slot for semantic icons), AlertTitle, AlertDescription, AlertContent (groups title + description), and AlertToolbar (slot for action buttons). The close button uses sean0205/button-1 with mode='icon' and the Lucide X icon.",
+  "design_language": "Token-driven semantic alert system — colors reference CSS custom properties (--color-success, --color-warning-soft, --color-info-foreground, etc.) with hardcoded Tailwind fallbacks (green-500, yellow-50, violet-600). Solid appearance uses bold colored fills with white text; outline appearance uses bordered backgrounds with semantic text colors; light appearance uses soft tinted backgrounds with darker accent text and matching borders. Mono variant uses pure black/white for editorial contexts.",
+  "aesthetic": "Enterprise SaaS alert system — semantic, dismissible, contextual.",
+  "components_breakdown": [
+    "Alert — main surface with role='alert' (any variant, appearance, size)",
+    "AlertIcon — slot for semantic Lucide icons (shrink-0)",
+    "AlertTitle — div with grow tracking-tight (no native heading)",
+    "AlertDescription — div text-sm with [&_p]:leading-relaxed [&_p]:mb-2",
+    "AlertContent — div space-y-2 grouping title + description",
+    "AlertToolbar — slot for action buttons",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Seven semantic variants × four appearances × three sizes via CVA compound variants",
+    "Optional close button using sean0205/button-1 with X icon and aria-label='Dismiss'",
+    "Solid appearance: bold colored fills with white text",
+    "Outline appearance: bordered backgrounds with semantic text",
+    "Light appearance: soft tinted fills with darker accent text and matching borders",
+    "Mono variant: pure black/white (zinc-950 / zinc-300) with optional icon colors",
+    "Stroke appearance: text-foreground only (no fill or border)",
+    "Pairs with --width CSS variable inside toaster containers via group-[.toaster]:w-(--width)",
+    "Dark-mode aware throughout"
+  ],
+  "interactions": [
+    "Close button hover — X icon opacity lifts from 60% to 100%",
+    "Close button click — calls the consumer-provided onClose handler",
+    "Alert itself — no built-in hover state (consumer adds via className)"
+  ],
+  "when_to_use": [
+    "Form validation errors and success messages",
+    "System status notifications (info, warning, destructive)",
+    "Banner-style announcements at the top of pages",
+    "Toast notifications inside a toaster container"
+  ],
+  "when_not_to_use": [
+    "Modal dialogs — use a dedicated Modal component instead",
+    "Inline form-field errors — use field-level error text instead",
+    "Marketing callouts — the semantic colors imply system status, not promotion"
+  ],
+  "accessibility_notes": "Alert uses role='alert' which triggers screen readers to announce the content. The close button has aria-label='Dismiss' but no keyboard handler — consumers should ensure Enter/Space work natively (the underlying Button is a real <button>, so they do).",
+  "customization_guide": "Tweak colors via CSS custom property tokens (--color-success, --color-warning-soft, etc.) or override the alertVariants CVA config. The close button can be removed by omitting the close prop. The AlertToolbar slot accepts any action buttons.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 263,
+  "tags": [
+    "alert",
+    "primitive",
+    "cva",
+    "shadcn",
+    "lucide",
+    "tailwind",
+    "design-system",
+    "saas",
+    "semantic-colors",
+    "dismissible",
+    "toast",
+    "dark-mode"
+  ],
+  "similar_components": [
+    "sean0205/card",
+    "sean0205/badge-2",
+    "sean0205/button-1",
+    "sean0205/tabs"
+  ]
+}

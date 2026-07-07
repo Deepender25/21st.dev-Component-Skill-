@@ -1,0 +1,75 @@
+{
+  "uid": "shadcn/components/shadcn/multiple-months-range",
+  "name": "multiple-months-range",
+  "slug": "multiple-months-range",
+  "author": "shadcn",
+  "source_path": "components/shadcn/multiple-months-range.tsx",
+  "url": "https://21st.dev/@shadcn/components/multiple-months-range",
+  "preview_url": "https://cdn.21st.dev/larsen66/multiple-months-range/default/preview.1749427817075.png",
+  "video_url": "https://cdn.21st.dev/larsen66/multiple-months-range/default/video.1749427817075.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 51,
+  "likes": 0,
+  "bookmarks": 23,
+  "created_at": "2025-06-09T00:10:22.702247",
+  "original_prompt": "Here is shadcn multiple months with range selection",
+  "what_it_does": "Intended to render a shadcn Calendar displaying multiple months side by side with range selection (start + end date) across the month boundary. The preview image and original prompt confirm a multi-month range calendar. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar dependency.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual calendar visual in the preview follows shadcn Calendar aesthetic — bg-background, rounded-md, two months side by side, primary-tinted range highlight between selected dates.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn dual-month range calendar.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual calendar implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a multi-month range-selection shadcn Calendar"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended calendar: click start date then end date to select a range across months"
+  ],
+  "when_to_use": [
+    "Hotel and flight booking with multi-night stays",
+    "Vacation rental search where ranges span month boundaries",
+    "Reporting date-range pickers for quarterly views",
+    "Event scheduling that benefits from seeing two months at once"
+  ],
+  "when_not_to_use": [
+    "Single-date pickers (use the base shadcn Calendar)",
+    "Compact forms where two months side by side won't fit",
+    "Cases where the source file's placeholder counter is the only thing needed"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended calendar (built on react-day-picker) provides keyboard navigation across the visible months and aria-labels for each date.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real calendar, import Calendar from @/components/ui/calendar, set mode=\"range\", and pass numberOfMonths={2}. Style the range highlight by overriding the rd-day-range_middle utilities.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "range-selection",
+    "multiple-months",
+    "booking",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "date-picker",
+    "date-range",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/dual-calendar",
+    "shadcn/range-selection-calendar",
+    "shadcn/calendar-with-range-selection"
+  ]
+}

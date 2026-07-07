@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/error-alert",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/error-alert.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/error-alert",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 13,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Alert primitive configured for the error severity. The forwardRef div carries role='alert' and a CVA variant map with five severities; selecting variant='error' applies border-red-500/50 and text-red-600 for the familiar destructive look. The component also exposes two sizes (sm/lg), an isNotification floating mode (z-[100], max-w-[400px], shadow), a row/complex layout prop, and icon/action slots — pass a red error icon to complete the visual.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders. The error variant uses a 50%-opacity red border plus red-600 text — strong enough to communicate failure without flooding the surface with color. The complex layout vertically stacks the icon against the children for a heavier visual anchor.",
+  "aesthetic": "Destructive inline alert, design-system grade, restrained red.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container; use variant='error'",
+    "AlertTitle — h5 text-sm font-medium for the error headline",
+    "AlertDescription — muted-foreground supporting text",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function (variant, size, isNotification)"
+  ],
+  "key_features": [
+    "variant='error' applies border-red-500/50 + text-red-600",
+    "Two sizes (sm, lg), isNotification floating mode, row/complex layouts",
+    "Icon and action slots for pairing with a destructive icon and a retry CTA",
+    "role='alert' ensures assertive announcement for error conditions"
+  ],
+  "interactions": [
+    "Pass a 'Retry' or 'Try again' button into the action slot to give the user a recovery path"
+  ],
+  "when_to_use": [
+    "Form submission failures and field-level validation errors",
+    "API request errors shown inline above a form or list",
+    "Destructive-action confirmations that warn of irreversible consequences"
+  ],
+  "when_not_to_use": [
+    "Success or info states (use the success/info variants instead)",
+    "Critical system errors that block all interaction (use a modal dialog)"
+  ],
+  "accessibility_notes": "role='alert' is appropriate for errors because they are assertive announcements. Ensure the red-600 text meets WCAG contrast against your background — the default shadcn palette should, but verify after retheming.",
+  "customization_guide": "Select variant='error' and pair with a destructive icon (e.g. lucide AlertCircle). To retheme, swap the red-500/50 + red-600 tokens inside alertVariants to your theme's destructive color.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "error", "destructive", "shadcn", "cva", "design-system", "notification", "semantic-colors", "forwardref", "primitive", "red"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/warning-alert", "serafimcloud/success-alert"]
+}

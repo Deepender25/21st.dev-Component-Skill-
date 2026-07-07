@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/checkbox-1/checkbox-with-value",
+  "name": "checkbox-1",
+  "slug": "checkbox-1/checkbox-with-value",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/checkbox-1/checkbox-with-value.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/checkbox-1/checkbox-with-value",
+  "preview_url": "https://cdn.21st.dev/larsen66/checkbox-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Checkbox component",
+  "what_it_does": "Variant registry entry for the jollyshopland checkbox primitive library. The checkbox-with-value variant highlights react-aria-components' value prop on Checkbox, which lets each checkbox in a CheckboxGroup carry a distinct value (rather than a boolean). The file is byte-identical to checkbox-1.tsx and ships the same Checkbox, CheckboxGroup, JollyCheckboxGroup exports.",
+  "design_language": "shadcn-style checkbox used in value-driven CheckboxGroup mode — each Checkbox carries a value, and react-aria manages the selected-values array on the group.",
+  "aesthetic": "Enterprise SaaS form checkbox group with value-based selection.",
+  "components_breakdown": [
+    "CheckboxGroup: re-export of AriaCheckboxGroup (value/onChange passed by consumer)",
+    "Checkbox: aria checkbox accepting a value prop",
+    "JollyCheckboxGroup: composed component passing group value through"
+  ],
+  "key_features": [
+    "value prop on Checkbox for value-driven (not boolean) selection",
+    "Built on react-aria-components for full multi-value selection semantics",
+    "Compatible with label, description, error slots",
+    "Selected state still rendered with Check icon"
+  ],
+  "interactions": [
+    "Click checkbox toggles its value in the group's selected-values array",
+    "Keyboard Space/Enter toggles via react-aria",
+    "Selected checkbox swaps to primary fill"
+  ],
+  "when_to_use": [
+    "Forms where each checkbox represents a distinct value (e.g., preferences, roles)",
+    "Filter panels with multi-select options tied to IDs",
+    "Anywhere value-based (not boolean) selection is needed"
+  ],
+  "when_not_to_use": [
+    "Boolean checkboxes (omit the value prop)",
+    "Single-choice options (use a RadioGroup)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components CheckboxGroup, so the selected-values array is properly announced to screen readers as the group's state.",
+  "customization_guide": "Pass value={...} to each Checkbox and value/onChange to CheckboxGroup. The primitives handle the rest via react-aria.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": [
+    "checkbox",
+    "value-based",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "input",
+    "multi-select"
+  ],
+  "similar_components": [
+    "jollyshopland/checkbox-1",
+    "shadcn/checkbox"
+  ]
+}

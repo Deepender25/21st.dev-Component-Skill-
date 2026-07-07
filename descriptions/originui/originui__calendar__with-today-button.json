@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/with-today-button",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/with-today-button.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/with-today-button",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended to be paired with a Today shortcut button — a styled wrapper around react-day-picker's DayPicker. The default theme styles the calendar grid; callers compose it with an external button that, when clicked, jumps the selection to today's date. The today indicator is a tiny 3px dot anchored to the bottom of the day cell. The shipped source is the generic Calendar; the listing preview shows it next to a Today button.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. The today indicator dot uses the primary colour and adapts to selected/disabled states.",
+  "aesthetic": "Quiet, professional SaaS date picker augmented with a quick-jump Today button.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — supports single, multiple, range modes via props",
+    "Today indicator dot adapts color for selected/disabled states",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Outside days shown by default, week number column supported"
+  ],
+  "interactions": [
+    "Click the Today button (composed by consumer) to jump selection to today",
+    "Click a day cell to select it (delegated to DayPicker mode)",
+    "Hover a day cell to lift background to accent colour",
+    "Click previous/next chevron buttons to navigate months"
+  ],
+  "when_to_use": [
+    "Forms where users often need to select today (time tracking, quick logs)",
+    "Filters where the default selection is the current date",
+    "Booking tools that benefit from a fast jump back to today"
+  ],
+  "when_not_to_use": [
+    "Future-only pickers where today is not a valid selection",
+    "Inline date entry where a text input is faster",
+    "Mobile-only contexts where a native date picker is more ergonomic"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles and keyboard navigation; ensure the Today button is keyboard-focusable and clearly labelled (e.g. aria-label=\"Select today\").",
+  "customization_guide": "Compose this Calendar inside a Popover alongside a Button that calls `setSelected(new Date())`. Pass `classNames` to override individual calendar slots — they are merged via cn(). The today-dot style lives in the `today` slot and can be retuned for size or colour.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-picker", "react-day-picker", "shadcn", "radix", "tailwind", "form-input", "today-button", "saas", "minimal"],
+  "similar_components": ["originui/calendar", "originui/calendar/with-button", "originui/calendar/date-picker", "shadcn/calendar"]
+}

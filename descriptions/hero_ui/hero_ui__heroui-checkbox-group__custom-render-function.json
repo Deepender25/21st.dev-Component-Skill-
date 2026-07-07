@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-checkbox-group/custom-render-function",
+  "name": "heroui-checkbox-group",
+  "slug": "heroui-checkbox-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-checkbox-group/custom-render-function.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-checkbox-group/custom-render-function",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-checkbox-group/default/preview.1782930743867.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 CheckboxGroup manages a set of related checkboxes as a single form field with a shared label, description and validation.",
+  "what_it_does": "The custom-render-function variant of the hero_ui CheckboxGroup wrapper. The wrapper re-exports `CheckboxGroup` from `@heroui/react`; this showcase supplies a custom render function as a prop so each row in the group is rendered by consumer-supplied JSX instead of the default layout — useful for card-style rows, custom indicators, or non-standard visual hierarchies. All interaction and form semantics are provided by HeroUI v3.",
+  "design_language": "HeroUI v3 design system with the default row layout replaced by consumer-supplied JSX. The render function receives context (selected state, value, etc.) so custom rows stay in sync with the group state.",
+  "aesthetic": "HeroUI v3 design-system checkbox group with bespoke row rendering.",
+  "components_breakdown": [
+    "CheckboxGroup — re-exported from @heroui/react, accepts a render-function prop for custom rows"
+  ],
+  "key_features": [
+    "Custom render function for full control of each row",
+    "Shared label, description, and validation across the group",
+    "Controlled selection and indeterminate select-all parent",
+    "Custom check indicators",
+    "Surface variant for elevated card layout"
+  ],
+  "interactions": [
+    "Click a custom row to toggle the corresponding checkbox",
+    "Keyboard Space toggles the focused row",
+    "Disabled rows ignore input"
+  ],
+  "when_to_use": [
+    "Highly custom row layouts (cards with images, multi-line descriptions, side actions)",
+    "Branded checkbox lists that don't fit HeroUI v3's default row template",
+    "Forms where each row needs a unique visual treatment"
+  ],
+  "when_not_to_use": [
+    "Standard checkbox lists where the default row layout is sufficient",
+    "Forms where the render function adds maintenance burden without payoff"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; when supplying a custom render function, ensure the clickable element remains keyboard-accessible and properly labelled.",
+  "customization_guide": "The render-function prop on `CheckboxGroup` exposes context (selected state, value) for each row; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["checkbox-group", "custom-render", "render-prop", "heroui", "design-system", "form-input", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-checkbox-group", "hero_ui/heroui-checkbox-group__features-and-add-ons", "hero_ui/heroui-checkbox-group__with-custom-indicator"]
+}

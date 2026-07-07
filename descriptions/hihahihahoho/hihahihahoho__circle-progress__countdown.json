@@ -1,0 +1,55 @@
+{
+  "uid": "hihahihahoho/components/hihahihahoho/circle-progress/countdown",
+  "name": "CircleProgress",
+  "slug": "circle-progress",
+  "author": "hihahihahoho",
+  "source_path": "components/hihahihahoho/circle-progress/countdown.tsx",
+  "url": "https://21st.dev/@hihahihahoho/components/circle-progress",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Countdown-named variant of the CircleProgress component — the source is byte-identical to the parent circle-progress.tsx. It renders an animated SVG ring that fills based on value/maxValue with easeOutQuad easing, supports a default traffic-light colour scale, a custom getColor function, or a multi-stop gradient, and fires onColorChange / onValueChange callbacks during the animation. Despite the filename hinting at countdown use, there is no built-in timer logic; the consumer drives the value.",
+  "design_language": "Flat Tailwind utility colour palette (emerald → amber → red) signalling status, optional multi-stop SVG linearGradient for decorative rings, round line caps for a modern feel.",
+  "aesthetic": "minimal animated SVG ring intended for countdown-style usage",
+  "components_breakdown": [
+    "CircleProgress: animated SVG ring with progressbar ARIA role, gradient support, direction toggle, and animation callbacks"
+  ],
+  "key_features": [
+    "requestAnimationFrame animation with easeOutQuad easing",
+    "Default traffic-light colour scale, custom getColor function, or multi-stop gradient",
+    "Counter-clockwise fill direction toggle",
+    "onColorChange / onValueChange callbacks during animation",
+    "Descriptive aria-valuetext fallback for screen readers"
+  ],
+  "interactions": [
+    "Changing the value prop triggers a smooth eased re-fill from the previous value",
+    "Setting disableAnimation snaps the value instantly"
+  ],
+  "when_to_use": [
+    "Timer/countdown displays where the parent updates value each tick",
+    "Quiz or session-remaining-time rings",
+    "Any context the parent CircleProgress fits but you want a separate variant import path"
+  ],
+  "when_not_to_use": [
+    "Indeterminate loading (requires a numeric value)",
+    "When you actually want built-in countdown timer logic (you must drive value yourself)"
+  ],
+  "accessibility_notes": "Root div has role=\"progressbar\" with aria-valuenow/min/max and a descriptive aria-valuetext fallback that includes the percentage complete.",
+  "customization_guide": "Switch colour modes via useGradient, getColor, or the default scale. Adjust size, strokeWidth, and animationDuration via props. The traffic-light thresholds (<0.7, <0.9) live inside defaultGetColor — replace it with your own getColor to change them.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 214,
+  "tags": ["progress", "circular-progress", "svg", "animation", "countdown", "timer", "gradient", "shadcn", "indicator", "variant"],
+  "similar_components": ["hihahihahoho/circle-progress"]
+}

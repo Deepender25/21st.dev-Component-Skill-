@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/draggable-rows-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/draggable-rows-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/draggable-rows-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on draggable-row reordering. Setting tableLayout.rowsDraggable = true wraps the table body in a SortableContext with verticalListSortingStrategy and renders a GripVertical drag handle on each row so users can drag rows to reorder them. The grid uses restrictToVerticalAxis to constrain movement to up/down only.",
+  "design_language": "Enterprise SaaS data grid with dnd-kit-driven row drag-and-drop — GripVertical handle on each row, cursor-grab/grabbing, restrictToVerticalAxis modifier.",
+  "aesthetic": "Linear/Notion-style admin grid — draggable rows.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableDnd: DnD-enabled table variant wrapping the table in DndContext",
+    "DataGridTableDndRows: SortableContext wrapper around rows",
+    "DataGridTableDndRowHandle: GripVertical drag handle rendered as the first cell",
+    "DataGridTableBodyRow: row chrome with sortable transform applied"
+  ],
+  "key_features": [
+    "Row reordering via @dnd-kit vertical sortable strategy",
+    "GripVertical drag handle per row",
+    "restrictToVerticalAxis modifier keeps drag on the y-axis",
+    "Mouse/Touch/Keyboard sensors for cross-device drag",
+    "Optional onRowClick still works alongside drag"
+  ],
+  "interactions": [
+    "Drag GripVertical handle to reorder rows",
+    "Drop row to finalize order",
+    "Click row (non-handle area) to trigger onRowClick",
+    "Keyboard: Space to grab, up/down arrows to move, Enter to drop"
+  ],
+  "when_to_use": [
+    "Priority/backlog lists where users reorder rows to rank items",
+    "Pipeline/kanban-style row lists with manual ordering",
+    "Playlist/queue tables where users reorder entries",
+    "Workflow stage editors with ordered steps"
+  ],
+  "when_not_to_use": [
+    "Read-only historical records (no need for reordering)",
+    "Tables sorted by server-side data (drag conflicts with sort)"
+  ],
+  "accessibility_notes": "Keyboard sensor enables Space-to-grab and arrow-key navigation for row reordering. The GripVertical handle needs an aria-label like 'Drag row' for screen readers.",
+  "customization_guide": "Toggle via tableLayout.rowsDraggable. Sync row order back to your data source via the onDragEnd callback or via TanStack's row model. Combine with row selection and expandable rows — but be careful about handle placement vs. checkbox placement in the first cell.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "drag-rows", "dnd-kit", "sortable", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "drag-and-drop", "keyboard-accessible"],
+  "similar_components": ["sean0205/data-grid-table/draggable-columns-table", "sean0205/data-grid-table/expandable-row-table", "sean0205/data-grid-table/row-selection-table"]
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "intentui/components/intentui/file-trigger-13/multiple-file-trigger",
+  "name": "file-trigger-13",
+  "slug": "file-trigger-13",
+  "author": "intentui",
+  "source_path": "components/intentui/file-trigger-13/multiple-file-trigger.tsx",
+  "url": "https://21st.dev/@intentui/components/file-trigger-13/multiple-file-trigger",
+  "preview_url": "https://cdn.21st.dev/larsen66/file-trigger-13/default/preview.1756779282114.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 20,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:15:06.282524",
+  "original_prompt": "Here is File Trigger component",
+  "what_it_does": "Ships the IntentUI FileTrigger component intended to be demonstrated in multi-select mode. The source wraps react-aria-components FileTriggerPrimitive in an inlined IntentUI Button that adapts its default label based on the allowsMultiple prop ('Browse a files' when true, 'Browse a file' otherwise) and swaps its leading icon (paperclip by default, camera/folder when those props are set). The multi-select variant is triggered by passing allowsMultiple to the composed component.",
+  "design_language": "IntentUI design-system file trigger that composes the FileTriggerPrimitive with an inlined Button. The multi-select variant enables the native multiple attribute on the underlying input and updates the default label to the plural 'Browse a files' so the affordance reads correctly.",
+  "aesthetic": "Design-system file trigger / react-aria accessible multi-file input button (multiple variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: inlined tailwind-variants tv() definition matching the IntentUI Button",
+    "Button: inlined internal Button component wrapping ButtonPrimitive (not exported)",
+    "FileTriggerProps: extends FileTriggerPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "FileTrigger: wraps FileTriggerPrimitive, picks intent/size/isCircle, and renders icon+label or Loader+label"
+  ],
+  "key_features": [
+    "Built on react-aria FileTriggerPrimitive so it inherits accessible file-input semantics",
+    "allowsMultiple enables native multi-file selection",
+    "Adaptive default label: 'Browse a files' when allowsMultiple, 'Browse a file' otherwise",
+    "Auto-switches leading icon: camera for defaultCamera, folder for acceptDirectory, paperclip otherwise",
+    "Swaps icon for a Loader while isPending is true",
+    "Inherits the full IntentUI Button variant system"
+  ],
+  "interactions": [
+    "Click opens the native multi-select file picker (when allowsMultiple is set)",
+    "Pending state replaces the icon with a Loader and dims the button to 50% opacity",
+    "Disabled state renders the button inert at 50% opacity"
+  ],
+  "when_to_use": [
+    "Attachment pickers where users should select several files at once",
+    "Showcasing the multi-select mode of the IntentUI FileTrigger",
+    "Bulk upload flows in email, chat, or media library UIs"
+  ],
+  "when_not_to_use": [
+    "Single-file uploads (use the default file-trigger-13 variant)",
+    "Apps not using react-aria-components or tailwind-variants",
+    "Directory uploads (use the folder variant instead)"
+  ],
+  "accessibility_notes": "Built on react-aria FileTriggerPrimitive so the underlying input gets proper labeling and keyboard support. Provide an aria-label or visible label so screen-reader users understand multi-selection is allowed.",
+  "customization_guide": "Pass allowsMultiple to enable multi-file selection, plus intent/size/isCircle to style. The 'Browse a files' label is automatic; override via children if you need different copy.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants", "@intentui/icons"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 183,
+  "tags": [
+    "file-trigger",
+    "multi-file",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "button",
+    "icon-swap",
+    "loader",
+    "attachments",
+    "form-input"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "sean0205/components/sean0205/tabs",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs.tsx",
+  "url": "https://21st.dev/@reui/components/tabs",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "A composable Tabs primitive built on Radix Tabs with three list variants (default inset, button, line), two shapes (default and pill), and four sizes (xs/sm/md/lg). A TabsContext propagates the chosen variant and size from TabsList down to TabsTrigger so consumers don't have to repeat props. The active tab visually shifts via data-[state=active] selectors — shadow-xs lift for default, bg-accent fill for button, primary border-bottom for line.",
+  "design_language": "Standard SaaS tab system — default variant uses bg-accent inset list with rounded-md triggers and a shadow-xs active lift; button variant uses bare list with rounded-lg triggers that fill with bg-accent on active; line variant uses a border-b list with primary-colored bottom-border on the active trigger. Size ramp scales padding and font; pill shape applies rounded-full to list and triggers.",
+  "aesthetic": "Calm SaaS tab bar — three variants, four sizes, fully accessible.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root wrapper",
+    "TabsList — list container with variant/shape/size props, provides TabsContext",
+    "TabsTrigger — individual tab; reads variant and size from context",
+    "TabsContent — panel content with focus-visible ring"
+  ],
+  "key_features": [
+    "Three list variants: default (inset bg-accent), button (bare), line (border-b)",
+    "Two shapes: default and pill (rounded-full)",
+    "Four sizes: xs, sm, md (default), lg — each with tuned padding, gap, font-size, and SVG sizing",
+    "TabsContext propagates variant + size from TabsList to TabsTrigger automatically",
+    "Active state via data-[state=active] selectors (shadow-xs lift, bg-accent fill, or primary border)",
+    "Disabled state: pointer-events-none, 50% opacity",
+    "Inherits full Radix Tabs keyboard nav and ARIA semantics",
+    "SVG children auto-sized via [&_svg]:size-* per size variant"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab (Radix handles state)",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Tab — move between the tablist and the active panel"
+  ],
+  "when_to_use": [
+    "Section switching in dashboards and detail panels",
+    "Settings pages with grouped preferences",
+    "Product detail pages (Overview, Specs, Reviews)",
+    "Code/documentation viewers (Preview, Code, Usage)"
+  ],
+  "when_not_to_use": [
+    "Wizard flows — use a Stepper instead (tabs imply random access)",
+    "Single-section content — a tab list of one is meaningless",
+    "Marketing pages — tabs hide content from scannability"
+  ],
+  "accessibility_notes": "Inherits Radix Tabs' full WAI-ARIA tablist semantics: role='tablist' on the list, role='tab' on each trigger with aria-selected, role='tabpanel' on each content. Excellent keyboard support (arrows, Home, End).",
+  "customization_guide": "Choose variant via the variant prop on TabsList (default/button/line). Choose shape via shape='pill'. Choose size via size='xs'|'sm'|'md'|'lg'. Override individual tab styling via className on TabsTrigger.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "primitive",
+    "radix",
+    "cva",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wai-aria",
+    "keyboard-nav",
+    "section-switcher",
+    "dark-mode"
+  ],
+  "similar_components": [
+    "sean0205/tabs/button",
+    "sean0205/tabs/line",
+    "sean0205/tabs/pill",
+    "sean0205/tabs/size-medium"
+  ]
+}

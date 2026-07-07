@@ -1,0 +1,77 @@
+{
+  "uid": "shadcn/components/shadcn/spinner/spinner-customization",
+  "name": "spinner",
+  "slug": "spinner",
+  "author": "shadcn",
+  "source_path": "components/shadcn/spinner/spinner-customization.tsx",
+  "url": "https://21st.dev/@shadcn/components/spinner/spinner-customization",
+  "preview_url": "https://cdn.21st.dev/larsen66/spinner/default/preview.1760079695249.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 55,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T07:02:04.690527",
+  "original_prompt": "Here is Spinner component",
+  "what_it_does": "Variant of the shadcn Spinner that demonstrates customization options (size, color, animation speed). The shipped source is identical to the base spinner module — it renders lucide-react's Loader2Icon at size-4 with animate-spin, role=status, and aria-label=Loading. The spinner-customization variant is composed by passing various className overrides to demonstrate how to customize size (size-3 to size-8), color (text-primary, text-blue-500), and animation speed (via custom animate utilities).",
+  "design_language": "shadcn/ui minimal — 16px lucide icon with continuous rotation. The Spinner's flexibility comes from className overrides since the base component is just Loader2Icon with cn() class merging. Size, color, and animation are all CSS-driven via Tailwind utilities.",
+  "aesthetic": "Minimal SaaS loading indicator, customizable, dark-mode ready.",
+  "components_breakdown": [
+    "Spinner — Loader2Icon with animate-spin, role=status, aria-label=Loading; all visual properties overridable via className"
+  ],
+  "key_features": [
+    "Built on lucide-react Loader2Icon",
+    "Default size-4 (16px) — override with size-3, size-6, size-8, etc.",
+    "animate-spin Tailwind utility — override with custom keyframes for different speeds",
+    "role=status and aria-label=Loading for screen readers",
+    "Color follows currentColor — override with text-primary, text-blue-500, etc.",
+    "Accepts all native SVG props via spread"
+  ],
+  "interactions": [
+    "Continuous CSS rotation (animate-spin)",
+    "No direct user interaction"
+  ],
+  "when_to_use": [
+    "Showcase or documentation pages demonstrating spinner options",
+    "Design system pages with size/color/speed variants side by side",
+    "Cases where the team needs to compare customization options before settling on one"
+  ],
+  "when_not_to_use": [
+    "Production loading states (pick a single size/color and use the base Spinner)",
+    "Loading states that need a specific brand color (use color-spinner variant)",
+    "Cases where multiple sizes are confusing rather than helpful"
+  ],
+  "accessibility_notes": "Spinner sets role=status and aria-label=Loading so screen readers announce the loading state. When animating with custom speeds, ensure motion is not jarring — consider prefers-reduced-motion media query to disable rotation for users sensitive to motion.",
+  "customization_guide": "Size: pass size-3 (compact) to size-8 (prominent). Color: pass text-primary, text-blue-500, or any Tailwind text-* class. Speed: override animate-spin with a custom keyframe like [animation-duration:1.5s]. To swap to a different spinner icon, replace Loader2Icon with another lucide loader (LoaderIcon, LoaderCircleIcon, etc.).",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": [
+    "spinner",
+    "customization",
+    "loader",
+    "loading",
+    "lucide",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "design-system",
+    "variants"
+  ],
+  "similar_components": [
+    "shadcn/spinner",
+    "shadcn/spinner/color-spinner",
+    "shadcn/spinner/spinner-size"
+  ]
+}

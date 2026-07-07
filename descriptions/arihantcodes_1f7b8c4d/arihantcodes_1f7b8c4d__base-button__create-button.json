@@ -1,0 +1,78 @@
+{
+  "uid": "arihantcodes_1f7b8c4d/components/arihantcodes_1f7b8c4d/base-button/create-button",
+  "name": "create-button",
+  "slug": "base-button",
+  "author": "arihantcodes_1f7b8c4d",
+  "source_path": "components/arihantcodes_1f7b8c4d/base-button/create-button.tsx",
+  "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/base-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-12-30T16:13:09.972281",
+  "original_prompt": null,
+  "what_it_does": "Exports the canonical shadcn/ui Button primitive: a forwardRef Button with asChild polymorphism via Radix Slot, cva variants (default, destructive, outline, secondary, ghost, link), and sizes (default, sm, lg, icon). Uses cn() for className composition, ring-offset-background focus-visible ring, and disabled:pointer-events-none + opacity-50 styling. Note: the variant filenames (arrows, avatar, create-button, delete-button, like-button, notification-button, etc.) suggest demos, but all files contain the same generic Button primitive.",
+  "design_language": "Standard shadcn/ui Button \u2014 rounded-md, text-sm font-medium, transition-colors, ring-offset-background focus-visible ring. The cva variants follow shadcn conventions (primary, destructive, outline, secondary, ghost, link) with hover bg shifts (e.g. primary/90, accent).",
+  "aesthetic": "Minimal shadcn Button primitive (variant filenames mislabeled).",
+  "components_breakdown": [
+    "Button \u2014 forwardRef button with asChild + variant + size props",
+    "buttonVariants \u2014 exported cva function for variant and size composition"
+  ],
+  "key_features": [
+    "asChild polymorphism via Radix Slot (renders as child element e.g. Link)",
+    "6 variants: default, destructive, outline, secondary, ghost, link",
+    "4 sizes: default (h-10), sm (h-9), lg (h-11), icon (h-10 w-10)",
+    "Standard shadcn focus-visible ring with ring-offset",
+    "disabled:pointer-events-none + opacity-50 styling",
+    "whitespace-nowrap to prevent text wrapping"
+  ],
+  "interactions": [
+    "Hover: variant-specific bg color shift (e.g. primary/90, accent, secondary/80)",
+    "Focus-visible: 2px ring with ring-offset",
+    "Disabled: pointer-events none + 50% opacity",
+    "asChild: clones child element with merged className"
+  ],
+  "when_to_use": [
+    "Any clickable action in a shadcn-based design system",
+    "Polymorphic buttons that need to render as Link or other elements (asChild)",
+    "Foundation for variant-styled buttons (loading-button, notification-button, etc.)"
+  ],
+  "when_not_to_use": [
+    "Apps expecting the specific variant shown in the filename (like-button, notification-button, etc.) \u2014 these files all contain the same generic primitive",
+    "Custom button designs requiring different variants \u2014 extend buttonVariants cva instead"
+  ],
+  "accessibility_notes": "Renders as a native <button> element by default, ensuring keyboard support and screen reader semantics. Focus-visible ring provides clear keyboard focus indication. asChild mode preserves child element semantics (e.g. Link).",
+  "customization_guide": "Pass `variant` and `size` props to choose style. Use `asChild` to render as Link or custom element. Extend buttonVariants cva to add new variants. Override styles via className prop (merged via cn()).",
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-slot",
+      "class-variance-authority"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 56,
+  "tags": [
+    "button",
+    "primitive",
+    "shadcn",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "forward-ref",
+    "polymorphic",
+    "mislabeled"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/checkbox-1/checkbox-disabled",
+  "name": "checkbox-1",
+  "slug": "checkbox-1/checkbox-disabled",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/checkbox-1/checkbox-disabled.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/checkbox-1/checkbox-disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/checkbox-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Checkbox component",
+  "what_it_does": "Variant registry entry for the jollyshopland checkbox primitive library. The checkbox-disabled variant showcases the group-data-[disabled]/checkbox styling: not-allowed cursor and opacity-50 on the box, with react-aria-components blocking interaction. The file is byte-identical to checkbox-1.tsx and ships the same Checkbox, CheckboxGroup, JollyCheckboxGroup exports.",
+  "design_language": "shadcn-style checkbox with explicit disabled affordance — 50% opacity and not-allowed cursor on the size-4 box, preserving the border-primary and Check icon visual language.",
+  "aesthetic": "Enterprise SaaS form checkbox, disabled state.",
+  "components_breakdown": [
+    "CheckboxGroup: re-export of AriaCheckboxGroup (isDisabled passed by consumer)",
+    "Checkbox: aria checkbox with group-data-[disabled] opacity-50 and cursor-not-allowed",
+    "JollyCheckboxGroup: composed component passing isDisabled through"
+  ],
+  "key_features": [
+    "Disabled styling via group-data-[disabled]/checkbox Tailwind variants",
+    "Built on react-aria-components for proper disabled semantics",
+    "Visual dimming via opacity-50 and cursor-not-allowed",
+    "Selected/disabled state still renders but dimmed"
+  ],
+  "interactions": [
+    "Disabled checkbox is non-interactive on click",
+    "Keyboard activation is blocked by react-aria when isDisabled is true",
+    "Hover/selected visuals still render but dimmed"
+  ],
+  "when_to_use": [
+    "Forms where the checkbox is visible but gated by another control",
+    "Read-only views that show stored checkbox values without allowing edits",
+    "Conditional form states where some checkboxes are locked"
+  ],
+  "when_not_to_use": [
+    "Editable checkboxes (use the base checkbox-1 component)",
+    "Hidden controls (use conditional rendering instead)"
+  ],
+  "accessibility_notes": "Disabled checkboxes inherit react-aria's isDisabled semantics, exposing aria-disabled and preventing keyboard activation while remaining visible to assistive tech.",
+  "customization_guide": "Pass isDisabled to Checkbox, CheckboxGroup, or JollyCheckboxGroup to activate the disabled styling. Adjust dimming via the group-data-[disabled] utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": [
+    "checkbox",
+    "disabled",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "readonly",
+    "input"
+  ],
+  "similar_components": [
+    "jollyshopland/checkbox-1",
+    "shadcn/checkbox"
+  ]
+}

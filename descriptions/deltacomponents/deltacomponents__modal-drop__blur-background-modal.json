@@ -1,0 +1,62 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/modal-drop/blur-background-modal",
+  "name": "modal-drop",
+  "slug": "modal-drop",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/modal-drop/blur-background-modal.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/modal-drop/blur-background-modal",
+  "preview_url": "https://cdn.21st.dev/larsen66/modal-drop/default/preview.1756840409389.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 26,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Modal component",
+  "what_it_does": "Blur-background variant of the modal-drop component. The source file is a byte-identical copy of the base modal-drop.tsx — consumers enable the blur backdrop by passing type='blur' to the Modal, which applies bg-background/60 backdrop-blur-[2px] to the overlay. The component still supports drop/scale animations, ESC + backdrop-click close, body scroll lock, and an optional title/subtitle header.",
+  "design_language": "Same shadcn-style tokens and spring physics as the base variant. The blur backdrop softens the page behind the modal for a focused-workflow feel.",
+  "aesthetic": "Glassmorphism-style modal with a blurred backdrop for SaaS dialogs.",
+  "components_breakdown": [
+    "Modal (default export) — portal-rendered modal with backdrop, header, close button, ESC + backdrop-click close, scroll lock, and configurable animation"
+  ],
+  "key_features": [
+    "type='blur' backdrop: bg-background/60 backdrop-blur-[2px]",
+    "Two animation types: drop and scale",
+    "allowEasyClose gates ESC and backdrop-click closing",
+    "Body scroll lock with scrollbar-width padding compensation",
+    "Optional title + subtitle header with border-b and ESC key hint",
+    "SSR-safe via createPortal"
+  ],
+  "interactions": [
+    "Press Escape to close (when allowEasyClose is true)",
+    "Click backdrop to close (when allowEasyClose is true)",
+    "Click close button to close",
+    "Body scroll locked while open"
+  ],
+  "when_to_use": [
+    "Focused workflows where the page behind should be softened",
+    "Forms that need a glassmorphism backdrop",
+    "Anywhere a blur-background modal adds polish"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Performance-sensitive pages where backdrop-blur is costly",
+    "Critical alerts that need a strong overlay contrast (use type='overlay' instead)"
+  ],
+  "accessibility_notes": "Close button has aria-label='Close modal'. No explicit focus trap or focus restore — add these for full WCAG dialog compliance.",
+  "customization_guide": "Pass isOpen, onClose, type='blur', children, title, subtitle, animationType, allowEasyClose, and other props. The blur intensity is hardcoded at backdrop-blur-[2px] — fork the source for stronger blur.",
+  "dependencies": {
+    "runtime": ["motion", "@phosphor-icons/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 292,
+  "tags": ["modal", "dialog", "blur-background", "glassmorphism", "shadcn", "motion", "spring-physics", "accessibility", "scroll-lock", "saas"],
+  "similar_components": ["deltacomponents/modal-drop", "deltacomponents/modal-drop/minimal-modal"]
+}

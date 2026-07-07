@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/disabled",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/disabled.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'disabled' variant of the the-input registry family, but the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. The disabled state is not applied; consumers would need to pass the disabled prop themselves to realize the dimmed, non-interactive styling.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended disabled treatment applies reduced opacity and disabled cursor via the shadcn Input primitive's disabled prop, but the source does not pass it.",
+  "aesthetic": "Placeholder example file for a disabled shadcn input.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no disabled state applied)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies disabled state, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Disabled appearance requires manually passing the disabled prop to Input"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no disabled state applied)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a disabled input demo",
+    "When you want the basic Input01 example under a 'disabled' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need to demonstrate a disabled input — pass disabled to the Input primitive yourself",
+    "When you need a custom disabled treatment beyond shadcn defaults"
+  ],
+  "accessibility_notes": "The source does not set a disabled state. When disabled, the shadcn Input primitive sets aria-disabled and prevents focus, which is the correct accessible behavior for non-editable fields.",
+  "customization_guide": "Pass the disabled prop directly to <Input> in this file to realize the variant. The shadcn primitive handles the disabled visual styling and aria-disabled attribute automatically.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "disabled", "demo", "variant", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

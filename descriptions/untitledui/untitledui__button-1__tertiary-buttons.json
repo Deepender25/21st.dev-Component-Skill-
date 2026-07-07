@@ -1,0 +1,74 @@
+{
+  "uid": "untitledui/components/untitledui/button-1/tertiary-buttons",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1/tertiary-buttons.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1/tertiary-buttons",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI Button primitive — this entry showcases the `tertiary` color variant. A ghost-style button with no background, no border, and no shadow: transparent at rest with `text-tertiary` foreground. On hover, it picks up a subtle `bg-primary_hover` background fill and `text-tertiary_hover` foreground. Icons use `text-fg-quaternary` and shift to `text-fg-quaternary_hover` on hover.",
+  "design_language": "Untitled UI design system. The tertiary variant is the lightest button in the hierarchy — no fill, no ring, no shadow. It exists for low-emphasis actions like 'Cancel' or 'Skip' and pairs visually with a primary or secondary button in a button group.",
+  "aesthetic": "Enterprise SaaS design-system primitive — minimal, ghost-style tertiary action.",
+  "components_breakdown": [
+    "Button: polymorphic component with tertiary as one of nine color variants",
+    "styles: nested object with common, sizes, and nine color variants (including tertiary)",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces"
+  ],
+  "key_features": [
+    "tertiary variant: transparent background, text-tertiary foreground, hover background fill",
+    "No shadow, no ring, no inner border highlight (lightest variant)",
+    "Nine color variants total; four sizes (sm/md/lg/xl)",
+    "Loading state with inline SVG spinner",
+    "Icon-leading/trailing support with fg-quaternary color",
+    "Polymorphic — renders AriaButton or AriaLink based on href"
+  ],
+  "interactions": [
+    "Hover: bg-primary_hover background fill; text shifts to text-tertiary_hover",
+    "Focus-visible: 2px outline in brand color",
+    "Loading: pointer-events-none, spinner, background fill stays",
+    "Disabled: text mutes to text-fg-disabled, no background"
+  ],
+  "when_to_use": [
+    "Cancel buttons paired with primary CTAs in dialogs",
+    "Low-emphasis actions like 'Skip', 'Maybe later', 'Not now'",
+    "Toolbar overflow menus where filled buttons would be visually noisy"
+  ],
+  "when_not_to_use": [
+    "For the primary action — tertiary reads as low-emphasis",
+    "On backgrounds with poor contrast against text-tertiary",
+    "Outside an Untitled UI Tailwind theme"
+  ],
+  "accessibility_notes": "Built on react-aria-components. No background at rest means the focus outline is the primary visual cue for keyboard users — keep it visible. Text contrast relies on text-tertiary token meeting WCAG AA.",
+  "customization_guide": "Pass `color=\"tertiary\"` to use this variant. Override the hover background by editing `styles.colors.tertiary.root` or remap the `bg-primary_hover` token. To add a subtle border, append to the same class string.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "design-system", "untitledui", "tailwind", "react-aria",
+    "tertiary-button", "ghost-button", "polymorphic", "saas",
+    "primitive", "minimal"
+  ],
+  "similar_components": [
+    "untitledui/button-1",
+    "untitledui/button-1__secondary-buttons",
+    "untitledui/button-1__link-color-buttons"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "shadcn/components/shadcn/input-group/dropdown",
+  "name": "input-group",
+  "slug": "input-group",
+  "author": "shadcn",
+  "source_path": "components/shadcn/input-group/dropdown.tsx",
+  "url": "https://21st.dev/@shadcn/components/input-group/dropdown",
+  "preview_url": "https://cdn.21st.dev/larsen66/input-group/default/preview.1760074177742.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 79,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-10T05:30:02.730893",
+  "original_prompt": "Here is Input Group component ",
+  "what_it_does": "Variant of the shadcn InputGroup primitive intended for compositions that embed a dropdown-style button or select inside the group. The shipped source is identical to the base input-group module and exports InputGroup, InputGroupAddon, InputGroupButton, InputGroupText, InputGroupInput, and InputGroupTextarea. InputGroupButton ships ghost styling in xs/sm/icon-xs/icon-sm sizes specifically suited to nested dropdown triggers.",
+  "design_language": "shadcn/ui minimal flat with hairline borders and shadow-xs; ghost buttons sit flush against the input with negative margins (-0.45rem) so their rounded corners align with the input container. CVA variant prop drives addon alignment; muted-foreground keeps secondary actions quiet.",
+  "aesthetic": "Swiss-minimal SaaS form control, dark-mode ready.",
+  "components_breakdown": [
+    "InputGroup — container with focus/error state propagation",
+    "InputGroupAddon — alignment-aware addon slot",
+    "InputGroupButton — ghost button in xs/sm/icon-xs/icon-sm sizes for dropdown triggers",
+    "InputGroupText — muted text/icon span",
+    "InputGroupInput — borderless Input control",
+    "InputGroupTextarea — borderless resize-none Textarea control"
+  ],
+  "key_features": [
+    "Ghost InputGroupButton with negative margins to sit flush in addon",
+    "Button sizes (xs, sm, icon-xs, icon-sm) via inputGroupButtonVariants CVA",
+    "Container-driven focus ring and error ring",
+    "Click on addon (non-button) focuses the input",
+    "Disabled state propagated to children via group-data-[disabled=true]",
+    "Dark mode classes baked in"
+  ],
+  "interactions": [
+    "Click on addon outside button focuses the input",
+    "Click on nested button does not steal focus (early return in handler)",
+    "Focus-visible on control applies ring-[3px] to the group"
+  ],
+  "when_to_use": [
+    "Inputs with a unit dropdown (e.g., currency selector on a price field)",
+    "Search inputs with a category dropdown prefix",
+    "Date inputs with a calendar picker dropdown trigger",
+    "Phone inputs with a country code dropdown"
+  ],
+  "when_not_to_use": [
+    "Standalone selects without a text input (use Select directly)",
+    "Dropdown menus that need to overlap content rather than sit inline",
+    "Mobile forms where the dropdown trigger width consumes too much input space"
+  ],
+  "accessibility_notes": "Container uses role=\"group\". The dropdown button itself must be keyboard accessible; the InputGroup wrapper only manages visual focus and error states. Label association is delegated to the Field primitive.",
+  "customization_guide": "InputGroupButton variant defaults to ghost; pass variant=\"outline\" or any shadcn Button variant via props. Button size is overridden through the inputGroupButtonVariants CVA. Adjust the negative margin values (has-[>button]:ml-[-0.45rem]) on the addon to fine-tune button flushness.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 171,
+  "tags": [
+    "input-group",
+    "dropdown",
+    "form",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "select-input",
+    "unit-selector",
+    "currency-input"
+  ],
+  "similar_components": [
+    "shadcn/input-group",
+    "shadcn/button-group",
+    "shadcn/field-1/select"
+  ]
+}

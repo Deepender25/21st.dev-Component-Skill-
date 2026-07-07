@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/disabled",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/disabled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The disabled variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase sets `isDisabled` so the entire calendar is non-interactive — date cells, navigation arrows, and the year picker all refuse input. The visual treatment is the standard HeroUI v3 disabled style.",
+  "design_language": "Standard HeroUI v3 design system with the disabled style applied. Cells and navigation arrows are dimmed (typically to 50% opacity) and the cursor changes to `not-allowed`.",
+  "aesthetic": "HeroUI v3 design-system calendar in dimmed non-interactive state.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts isDisabled"
+  ],
+  "key_features": [
+    "Disabled state via isDisabled on the whole calendar",
+    "Year picker, controlled state, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "All clicks and keyboard input are ignored when disabled",
+    "Hover states are typically suppressed"
+  ],
+  "when_to_use": [
+    "Forms where the calendar should be visible but inactive until prerequisites are met",
+    "Read-only summary panels showing a date range",
+    "Wizard steps gated by earlier input"
+  ],
+  "when_not_to_use": [
+    "Active date pickers — leave isDisabled off so users can interact",
+    "Read-only date display where a plain label would be clearer"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the disabled state typically propagates `aria-disabled` to interactive cells.",
+  "customization_guide": "The `isDisabled` prop on `Calendar` toggles the disabled style; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "disabled-state", "heroui", "design-system", "scheduling", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__read-only"]
+}

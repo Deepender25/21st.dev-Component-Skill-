@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/sliding-number/clock",
+  "name": "SlidingNumber",
+  "slug": "sliding-number",
+  "author": "ibelick",
+  "source_path": "components/ibelick/sliding-number/clock.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/sliding-number/clock",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the SlidingNumber primitive, identical source to the base component. Intended to demo driving SlidingNumber from a real-time clock value so each digit (hours, minutes, seconds) slides vertically as time advances. Per-digit spring animation handles the rolling update.",
+  "design_language": "Same motion primitive as the base — tabular-nums, 1ch-wide columns, overflow-y-clip, ten absolutely-positioned Number spans per digit, spring config (stiffness 280, damping 18, mass 0.3).",
+  "aesthetic": "Rolling-number clock, premium time display.",
+  "components_breakdown": [
+    "SlidingNumber: top-level that splits value into per-place digits and animates each via spring",
+    "Digit: per-place column",
+    "Number: single numeral that slides via useTransform"
+  ],
+  "key_features": [
+    "Per-digit spring-driven sliding animation",
+    "Shortest-path direction",
+    "Handles padStart for leading zeros (clock-friendly)",
+    "tabular-nums for consistent widths",
+    "useId for unique layoutId"
+  ],
+  "interactions": [
+    "Updates animate automatically when value changes",
+    "Intended to be driven by a clock tick"
+  ],
+  "when_to_use": [
+    "Hero clocks and countdown timers",
+    "Dashboard time displays",
+    "Event landing pages with live time"
+  ],
+  "when_not_to_use": [
+    "Static time displays — use plain text",
+    "Tiny spaces where 1ch-wide columns don't fit"
+  ],
+  "accessibility_notes": "Renders real digits; animation is purely visual.",
+  "customization_guide": "Bind value to a clock state updated every second. Use padStart to keep two-digit hours/minutes/seconds. Tune spring via the TRANSITION constant.",
+  "dependencies": {
+    "runtime": ["motion", "react-use-measure"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["number", "counter", "rolling", "clock", "time", "motion-primitive", "framer-motion", "tabular-nums", "spring", "animation"],
+  "similar_components": ["ibelick/sliding-number", "ibelick/sliding-number/slider", "ibelick/animated-number"]
+}

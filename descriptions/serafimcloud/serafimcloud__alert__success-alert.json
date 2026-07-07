@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/success-alert",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/success-alert.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/success-alert",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 23,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Alert primitive configured for the success severity. The forwardRef div carries role='alert' and a CVA variant map with five severities; selecting variant='success' applies border-emerald-500/50 (no explicit text color, inheriting from the surrounding text). The component also exposes two sizes (sm/lg), an isNotification floating mode (z-[100], max-w-[400px], shadow), a row/complex layout prop, and icon/action slots — pair with a check-circle icon for the canonical success look.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders. The success variant uses a 50%-opacity emerald border to communicate a positive outcome without overwhelming the surface with green. The complex layout vertically stacks the icon against the children for a balanced composition.",
+  "aesthetic": "Success inline alert, design-system grade, calm emerald.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container; use variant='success'",
+    "AlertTitle — h5 text-sm font-medium for the success headline",
+    "AlertDescription — muted-foreground supporting text",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "variant='success' applies border-emerald-500/50",
+    "Two sizes (sm, lg), isNotification floating mode, row/complex layouts",
+    "Icon and action slots for a check icon and a 'View'/'Continue' CTA",
+    "Forwarded refs on every subcomponent"
+  ],
+  "interactions": [
+    "Action slot is suitable for a 'View receipt' or 'Continue' link after a successful action"
+  ],
+  "when_to_use": [
+    "Successful form submissions ('Your profile was saved')",
+    "Completed async operations ('Export ready — Download')",
+    "Positive confirmation messages above a list or dashboard"
+  ],
+  "when_not_to_use": [
+    "Failure or warning states (use error/warning variants)",
+    "Critical system errors (use a modal)"
+  ],
+  "accessibility_notes": "Consider switching role='alert' to role='status' for success messages — they are polite rather than urgent. The emerald border alone may not convey success to color-blind users; always pair with an icon and text.",
+  "customization_guide": "Select variant='success' and pair with a green check icon (e.g. lucide CheckCircle2). To retheme, swap the emerald-500/50 token inside alertVariants to your theme's success color.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "success", "shadcn", "cva", "design-system", "notification", "semantic-colors", "emerald", "forwardref", "primitive", "confirmation"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/info-alert", "serafimcloud/error-alert"]
+}

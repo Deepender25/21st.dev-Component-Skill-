@@ -1,0 +1,54 @@
+{
+  "uid": "shugar/components/shugar/combobox/custom-width-input",
+  "name": "combobox",
+  "slug": "combobox",
+  "author": "shugar",
+  "source_path": "components/shugar/combobox/custom-width-input.tsx",
+  "url": "https://21st.dev/@shugar/components/combobox/custom-width-input",
+  "preview_url": "https://cdn.21st.dev/shugar/combobox/default/preview.1752568679204.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-07-15T08:38:17.281849",
+  "original_prompt": "Filters large lists to selectable options based on the matching query.",
+  "what_it_does": "Same Combobox component as the base entry; the variant preview demonstrates the `width` prop on the root Combobox, which sets an explicit pixel width on the outer wrapper div via inline style. The Input fills the wrapper (w-full), and the dropdown panel follows.",
+  "design_language": "Identical Geist/Vercel combobox — only the outer wrapper width is constrained. Input remains w-full inside, dropdown follows the wrapper width.",
+  "aesthetic": "Fixed-width combobox.",
+  "components_breakdown": [
+    "Combobox — root provider; width prop applied via inline style on the outer wrapper div",
+    "Combobox.Input / .List / .Option — same compound subcomponents as base"
+  ],
+  "key_features": [
+    "width prop sets an explicit pixel width on the outer wrapper",
+    "Input fills the wrapper (w-full)",
+    "Dropdown panel aligns to the wrapper width unless maxWidth on List overrides",
+    "All base Combobox features (filter, smart-position, clear-X, sizes) preserved"
+  ],
+  "interactions": [
+    "Width is static per-render",
+    "All interactions (focus, type, select, clear) work the same regardless of width"
+  ],
+  "when_to_use": [
+    "Compact filter bars where the combobox should match sibling input widths",
+    "Sidebars and rail layouts where 100% width would overflow",
+    "Inline pickers in tables or grid cells"
+  ],
+  "when_not_to_use": [
+    "When the combobox should fill its parent — omit width and use the default w-full"
+  ],
+  "accessibility_notes": "Same as base — List and Options lack role=\"option\"/aria-selected. Constraining width doesn't affect a11y but ensure the dropdown doesn't clip on narrow widths.",
+  "customization_guide": "Pass a number (px) as width to the root Combobox. The wrapper uses inline style so it overrides any className-based width utilities.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 339,
+  "tags": ["combobox", "autocomplete", "search", "custom-width", "form-control", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/combobox", "shugar/combobox/custom-width-list", "shugar/select-1"]
+}

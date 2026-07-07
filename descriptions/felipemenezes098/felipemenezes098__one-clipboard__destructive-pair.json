@@ -1,0 +1,61 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-clipboard/destructive-pair",
+  "name": "one-clipboard",
+  "slug": "one-clipboard",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-clipboard/destructive-pair.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-clipboard/destructive-pair",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/preview.1780057333827.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/video.1780057333827.mp4",
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-05-29T12:23:07.268272",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'destructive-pair' variant of the one-clipboard registry family — a dropdown menu pairing a normal action with a destructive (e.g. delete) action. However, the actual source code is identical to the base one-clipboard.tsx: a complete shadcn DropdownMenu primitive family built on @radix-ui/react-dropdown-menu. No destructive styling is applied; consumers must compose their own pair using DropdownMenuItem with text-destructive overrides.",
+  "design_language": "Standard shadcn/ui dropdown-menu aesthetic: small rounded-md popover panels with bg-popover tokens, hairline border, shadow-md/lg, and px-2 py-1.5 menu items with focus:bg-accent. The intended destructive-pair treatment would tint one item with text-destructive and add a separator between them, but the source does not include it.",
+  "aesthetic": "Shadcn design-system dropdown menu — flat, monochrome, keyboard-friendly popover with slide-in animations.",
+  "components_breakdown": [
+    "DropdownMenu — re-export of Radix Root",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuSubTrigger / SubContent / Content / Item / CheckboxItem / RadioItem / Label / Separator / Shortcut — forwardRef'd styled wrappers"
+  ],
+  "key_features": [
+    "Full shadcn DropdownMenu primitive family (15 exports)",
+    "Built on @radix-ui/react-dropdown-menu for keyboard and focus management",
+    "Direction-aware slide-in animations via data-[side] selectors",
+    "Variant filename implies a destructive pair demo, but source is the base primitive file",
+    "DropdownMenuSeparator available to divide destructive from normal actions"
+  ],
+  "interactions": [
+    "Click trigger — opens the dropdown",
+    "Hover / arrow-key — focus:bg-accent item navigation",
+    "Enter/Space — activates item",
+    "Esc / outside click — closes menu"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a destructive-pair demo",
+    "When you need the underlying DropdownMenu primitives to compose your own destructive actions"
+  ],
+  "when_not_to_use": [
+    "When you actually need a clipboard utility — the registry name is misleading; the source is a dropdown menu primitive",
+    "When you need a pre-composed destructive action — apply text-destructive to a DropdownMenuItem yourself"
+  ],
+  "accessibility_notes": "Radix provides ARIA roles, keyboard navigation, and focus trap. If completing the destructive-pair demo, add a confirmation step before destructive actions to prevent accidental triggers.",
+  "customization_guide": "Compose a destructive-pair demo by rendering a normal DropdownMenuItem, then a DropdownMenuSeparator, then a DropdownMenuItem with className='text-destructive focus:bg-destructive/10' to visually mark the destructive action.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 199,
+  "tags": ["dropdown-menu", "radix-ui", "shadcn", "destructive", "menu", "popover", "primitive", "keyboard-navigation", "ui", "design-system"],
+  "similar_components": ["felipemenezes098/one-clipboard", "shadcn/ui/dropdown-menu"]
+}

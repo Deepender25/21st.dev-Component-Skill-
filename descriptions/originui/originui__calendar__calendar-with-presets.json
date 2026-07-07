@@ -1,0 +1,81 @@
+{
+  "uid": "originui/originui/calendar/calendar-with-presets",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/calendar-with-presets.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/calendar-with-presets",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 10,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "A 'use client' Calendar component that wraps react-day-picker's <DayPicker> with originui styling: rounded-lg day buttons, ghost-variant prev/next chevrons (lucide-react ChevronLeft/Right), a primary fill for selected days, a small dot indicator for today, and range-start/middle/end modifiers for range selection. Classnames are merged via a reducer so consumers can override any slot. Catalog variant pairing the calendar with a side panel of preset ranges (e.g. 'Last 7 days', 'This month', 'Last 30 days') that select a range when clicked. The source file ships only the styled DayPicker wrapper; the presets UI is composed alongside.",
+  "design_language": "Minimalist shadcn-family calendar: 9x9 day cells with rounded-lg hover:bg-accent, primary fill on selected days, line-through + 30% opacity for disabled days, and a 3px primary dot under 'today'. Range selection styles produce pill-shaped start/end cells with a flat middle. Caption is centered between absolutely-positioned prev/next chevrons.",
+  "aesthetic": "Calm SaaS date-picker, themeable, range-aware.",
+  "components_breakdown": [
+    "Calendar — wraps react-day-picker's <DayPicker>, merging default classNames and a lucide Chevron component",
+    "defaultClassNames — object literal covering months, month, month_caption, nav, button_previous/next, weekday, day_button, day, range_start/middle/end, today, outside, hidden, week_number",
+    "Chevron — inline component returning ChevronLeft or ChevronRight from lucide-react based on orientation"
+  ],
+  "key_features": [
+    "Wraps react-day-picker <DayPicker> so all DayPicker props (mode, selected, onSelect, disabled, modifiers) pass through",
+    "Range selection visual styles (range-start / range-middle / range-end) built in",
+    "Today indicator: a 3px primary dot under the current day",
+    "Disabled days rendered with line-through and 30% opacity",
+    "Outside-month days dimmed to 30% foreground (and re-tinted when selected)",
+    "Custom Chevron component override (lucide-react) with aria-hidden",
+    "Consumer classNames and components are deep-merged with the defaults via cn()"
+  ],
+  "interactions": [
+    "Click a day to select it (single, multiple, or range mode depending on DayPicker props)",
+    "Click prev/next chevrons to navigate months",
+    "Hover a day to preview the bg-accent highlight",
+    "Keyboard navigation and focus rings inherit from DayPicker"
+  ],
+  "when_to_use": [
+    "Analytics dashboards with common date-range presets",
+    "Reporting tools where users frequently pick 'last week' or 'last month'",
+    "SaaS filters that benefit from quick range shortcuts"
+  ],
+  "when_not_to_use": [
+    "Single-date pickers — presets don't apply",
+    "Highly custom date math that presets can't capture"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles, keyboard arrow navigation, and focus management. The custom Chevron icons are marked aria-hidden='true' so they don't double-announce; consumers should still provide a labelled wrapper when the calendar is used inside a popover.",
+  "customization_guide": "Pass a classNames prop to override any slot (months, day_button, today, range_*, etc.) — they are merged with cn() on top of the defaults. Pass a components prop to swap the Chevron (or other DayPicker sub-components). All other DayPicker props (mode, selected, disabled, modifiers, numberOfMonths) flow through untouched.",
+  "dependencies": {
+    "runtime": [
+      "lucide-react",
+      "react-day-picker"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 85,
+  "tags": [
+    "calendar",
+    "date-picker",
+    "presets",
+    "date-range",
+    "analytics",
+    "shadcn",
+    "tailwind",
+    "minimalist",
+    "saas",
+    "reporting"
+  ],
+  "similar_components": []
+}

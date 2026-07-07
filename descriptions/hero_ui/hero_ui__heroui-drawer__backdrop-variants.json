@@ -1,0 +1,60 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-drawer/backdrop-variants",
+  "name": "heroui-drawer",
+  "slug": "heroui-drawer",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-drawer/backdrop-variants.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-drawer/backdrop-variants",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-drawer/default/preview.1782324890364.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Drawer — slide-out panel with placements, backdrop variants, non-dismissable, scrollable content, controlled state, forms and a navigation drawer.",
+  "what_it_does": "The backdrop-variants variant of the hero_ui Drawer wrapper. The wrapper re-exports `Drawer` and `useOverlayState` from `@heroui/react`; this showcase renders drawers with different backdrop treatments — opaque, blur, transparent — so consumers can compare. All placement, animation, focus-trapping, and dismiss behavior is provided by HeroUI v3.",
+  "design_language": "HeroUI v3 design system rendered with different backdrop treatments. The opaque backdrop uses a solid dark fill, the blur backdrop uses `backdrop-filter: blur()` over a translucent fill, and the transparent backdrop drops the fill entirely so the underlying content remains visible.",
+  "aesthetic": "HeroUI v3 design-system drawer with backdrop treatment comparison.",
+  "components_breakdown": [
+    "Drawer — re-exported from @heroui/react, accepts backdrop variant prop",
+    "useOverlayState — re-exported hook for managing open/close state"
+  ],
+  "key_features": [
+    "Multiple backdrop variants (opaque, blur, transparent)",
+    "Configurable placements (left/right/top/bottom)",
+    "Non-dismissable mode, scrollable content, controlled state",
+    "Form support with built-in focus trapping",
+    "Navigation drawer layout"
+  ],
+  "interactions": [
+    "Click the trigger to open the drawer",
+    "Click the backdrop (or press Escape) to dismiss — unless non-dismissable",
+    "The blur backdrop preserves a hint of the underlying content"
+  ],
+  "when_to_use": [
+    "Modal-heavy apps where the backdrop treatment reinforces hierarchy",
+    "Marketing flows where a blur backdrop keeps context visible",
+    "Designer reference pages comparing backdrop options"
+  ],
+  "when_not_to_use": [
+    "Production dismissals where a single backdrop choice is enough",
+    "Mobile-only flows where blur may hurt performance on low-end devices"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the backdrop variant does not affect ARIA semantics. Verify that the transparent backdrop still provides enough visual contrast for the drawer's content.",
+  "customization_guide": "Backdrop variants are controlled via HeroUI v3 props on `Drawer`; the wrapper itself adds nothing. Theme via HeroUI tokens.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["drawer", "backdrop-variants", "blur", "heroui", "design-system", "overlay", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-drawer"]
+}

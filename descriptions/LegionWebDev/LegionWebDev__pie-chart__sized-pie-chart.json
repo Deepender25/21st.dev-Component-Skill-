@@ -1,0 +1,74 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/pie-chart/sized-pie-chart",
+  "name": "pie-chart",
+  "slug": "pie-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/pie-chart/sized-pie-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/pie-chart/sized-pie-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual Recharts `<PieChart>` whose slice radius is proportional to a value (via `<Pie outerRadius={...} />` or per-cell radius callbacks) on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; slice colors are supplied via ChartConfig. Per-theme CSS variables for slice colors, muted-foreground axis ticks, softened polar grid lines, sector strokes set to transparent, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — sized-slice pie chart variant (slice radius encodes a second dimension).",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for slice colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts polar grid, sector strokes, and tooltip cursors",
+    "Designed to be composed with a Recharts `<PieChart>` whose `<Pie>` uses a per-cell `outerRadius` callback"
+  ],
+  "interactions": [
+    "Hover a slice to trigger the shadcn-styled tooltip",
+    "Slice radius encodes a second value dimension (e.g. severity, recency)"
+  ],
+  "when_to_use": [
+    "Composition charts where each slice needs to convey two dimensions (share + magnitude)",
+    "Impact / severity dashboards (slice angle = count, radius = severity)",
+    "Marketing reports emphasizing top contributors via larger radii"
+  ],
+  "when_not_to_use": [
+    "Standard share-of-whole pie charts where a single dimension suffices",
+    "Apps that don't use Recharts",
+    "Accessibility-critical contexts — radius-encoded values are hard to read"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Encoding a second dimension via slice radius is hard to perceive for many users; pair with a data table that shows both values explicitly.",
+  "customization_guide": "Pass a `config` prop mapping each slice key to its label and color. Compose with a Recharts `<PieChart>` and a `<Pie>` whose `outerRadius` is a callback `(entry) => radiusFromValue(entry.value)`. Override className to change sizing.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "pie-chart",
+    "sized-slice",
+    "multi-dimensional",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "tooltip",
+    "composition"
+  ],
+  "similar_components": ["LegionWebDev/pie-chart", "LegionWebDev/pie-chart/radial-chart"]
+}

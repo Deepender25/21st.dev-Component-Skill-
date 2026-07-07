@@ -1,0 +1,66 @@
+{
+  "uid": "sean0205/components/sean0205/progress-1",
+  "name": "progress-1",
+  "slug": "progress-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/progress-1.tsx",
+  "url": "https://21st.dev/@reui/components/progress-1",
+  "preview_url": "https://cdn.21st.dev/sean0205/progress-1/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "A trio of progress indicators built on Radix UI's Progress primitive: a horizontal bar Progress (translateX-driven indicator with rounded-full track and bg-primary fill), a circular ProgressCircle (SVG with two circles, the indicator using strokeDasharray/strokeDashoffset and an optional center content slot), and a semicircular ProgressRadial (SVG arc paths from startAngle to endAngle with optional percentage label). All three accept value (0–100), size, strokeWidth, and per-element className overrides (trackClassName, indicatorClassName).",
+  "design_language": "Radix + Tailwind progress family with shadcn tokens — bg-secondary track, bg-primary indicator, rounded-full bar, rounded line-cap strokes, smooth transition-all duration-300 ease-in-out on indicator changes. Radial variant supports custom start/end angles for semicircle, three-quarter, or full-circle layouts.",
+  "aesthetic": "Enterprise SaaS progress primitive — bar, circle, and radial.",
+  "components_breakdown": [
+    "Progress: linear bar using Radix ProgressPrimitive.Root with translateX indicator",
+    "ProgressCircle: full-circle SVG with two <circle> elements and a content slot in the center",
+    "ProgressRadial: SVG arc variant with configurable startAngle/endAngle and showLabel"
+  ],
+  "key_features": [
+    "Three progress shapes: linear bar, full circle, partial arc",
+    "Radix UI Progress primitive for the linear bar",
+    "SVG strokeDasharray/strokeDashoffset animation on circle/radial",
+    "Configurable size, strokeWidth, startAngle/endAngle",
+    "Optional center content (children) for ProgressCircle",
+    "Optional percentage label for ProgressRadial (showLabel)",
+    "transition-all duration-300 ease-in-out on indicator changes",
+    "Per-element className overrides (trackClassName, indicatorClassName)"
+  ],
+  "interactions": [
+    "Value prop change animates the indicator smoothly over 300ms",
+    "ProgressRadial showLabel renders the percentage in the center",
+    "ProgressCircle children render in the center"
+  ],
+  "when_to_use": [
+    "Linear Progress for upload/download progress bars at the top of cards",
+    "ProgressCircle for compact dashboard KPI rings with a percentage in the center",
+    "ProgressRadial for semicircular gauges (e.g. battery, capacity, score)",
+    "Anywhere you need a clean shadcn-themed progress family"
+  ],
+  "when_not_to_use": [
+    "Animated step indicators (use a Stepper)",
+    "Indeterminate loading (use Spinner)",
+    "Multi-segment progress (use a stacked bar)"
+  ],
+  "accessibility_notes": "Built on Radix UI Progress which exposes role='progressbar' with aria-valuenow/min/max. The SVG-based Circle and Radial variants are decorative — add role='progressbar' and aria-valuenow manually for screen-reader support.",
+  "customization_guide": "Drive the indicator with the value prop (0–100). Override track color via trackClassName and indicator color via indicatorClassName (both use currentColor, so set text-primary / text-success etc. to recolor). Adjust size and strokeWidth numerically. For ProgressRadial, set startAngle/endAngle in degrees (-90 = top, 0 = right, 90 = bottom, 180 = left).",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 224,
+  "tags": ["progress", "linear-bar", "circular-progress", "radial-progress", "radix-ui", "shadcn", "svg", "design-system", "tailwind", "indicator", "feedback", "animation"],
+  "similar_components": ["sean0205/progress-1/circle", "sean0205/progress-1/radial", "sean0205/progress", "sean0205/progress/spinner"]
+}

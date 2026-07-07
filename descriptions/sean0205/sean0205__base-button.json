@@ -1,0 +1,71 @@
+{
+  "uid": "sean0205/components/sean0205/base-button",
+  "name": "base-button",
+  "slug": "base-button",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-button.tsx",
+  "url": "https://21st.dev/@reui/components/base-button",
+  "preview_url": "https://cdn.21st.dev/sean0205/base-button/default/preview.1758790671324.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 38,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-09-25T08:58:31.987703",
+  "original_prompt": "Renders a clickable button or an element styled as a button",
+  "what_it_does": "A polymorphic button built on @base-ui-components/react useRender + mergeProps with an extensive cva configuration covering 10 variants (primary, mono, destructive, secondary, outline, dashed, ghost, dim, foreground, inverse), 4 sizes (sm/md/lg/icon), 5 modes (default/icon/link/input + ghost appearance), shape (default/circle), autoHeight, underline (solid/dashed), underlined, and placeholder. Supports asChild rendering, a selected state via data-state=open, and a ButtonArrow subcomponent for trailing chevrons.",
+  "design_language": "Token-driven shadcn aesthetic with shadow-xs shadow-black/5 on solid variants, focus-visible:ring-2 ring-ring ring-offset-2 for keyboard focus, hover:bg-{variant}/90 transitions, and per-mode icon opacity rules ([&_svg:not([role=img]):not([class*=text-]):not([class*=opacity-])]:opacity-60). Link mode supports solid or dashed underlines with hover:underline-offset-4. Mono variant inverts between light and dark mode (zinc-950 / zinc-300).",
+  "aesthetic": "Polymorphic enterprise button system with extensive variant matrix.",
+  "components_breakdown": [
+    "Button — main polymorphic button using useRender + mergeProps, supports asChild",
+    "ButtonArrow — trailing icon slot (defaults to ChevronDown) with ms-auto -me-1",
+    "buttonVariants — cva with variants, compoundVariants, and defaultVariants",
+    "ButtonProps — extends useRender.ComponentProps<'button'> and VariantProps"
+  ],
+  "key_features": [
+    "10 variant × 4 size × 5 mode matrix via cva compoundVariants",
+    "Polymorphic via asChild + useRender (render any element as a button)",
+    "selected prop sets data-state=open for menu-trigger styling",
+    "Link mode with solid or dashed underline (hover or always-on via underlined)",
+    "Input mode styles the button like a form input (border, ring, aria-invalid, placeholder)",
+    "autoHeight removes fixed height while keeping min-h",
+    "Circle shape via rounded-full",
+    "Per-mode icon opacity rules for ghost/outline/dashed/secondary variants",
+    "Shadow on solid variants (primary, mono, secondary, outline, dashed, destructive)",
+    "ButtonArrow for trailing chevron in dropdown/menu triggers"
+  ],
+  "interactions": [
+    "Hover to apply bg-{variant}/90 (or bg-accent for outline/ghost/dashed)",
+    "Focus to show ring-2 ring-ring ring-offset-2",
+    "Disabled buttons get pointer-events-none opacity-60",
+    "data-state=open applies the same hover bg (for active menu triggers)",
+    "Link mode underlines on hover (or always if underlined=true)"
+  ],
+  "when_to_use": [
+    "Enterprise apps needing a single button system covering many use cases",
+    "Dropdown/menu triggers (use ButtonArrow)",
+    "Form submit buttons, link-styled actions, input-styled select triggers",
+    "Anywhere you want asChild polymorphism with a rich variant API"
+  ],
+  "when_not_to_use": [
+    "Simple one-off buttons (the variant matrix is overkill)",
+    "Projects not already using @base-ui-components/react",
+    "Icon-only buttons without label (ensure aria-label)"
+  ],
+  "accessibility_notes": "Uses native <button> by default; asChild preserves semantics of the child element. Focus ring is visible on focus-visible. Disabled state uses native disabled + pointer-events-none. Always provide aria-label for icon-only buttons.",
+  "customization_guide": "Pass variant, size, mode, shape, appearance, autoHeight, underline, underlined, placeholder as needed. Use asChild to render as a link or other element. Use selected to mark menu triggers as open. Use ButtonArrow inside Button for trailing chevrons. Extend buttonVariants cva to add new variants.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 432,
+  "tags": ["button", "polymorphic", "base-ui", "shadcn", "tailwind", "cva", "ui-primitive", "variant", "form", "accessibility"],
+  "similar_components": ["sean0205/base-button/disabled", "sean0205/base-button/dashed", "sean0205/base-button/outline"]
+}

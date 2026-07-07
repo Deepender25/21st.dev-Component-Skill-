@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/avatar/group",
+  "name": "avatar",
+  "slug": "avatar",
+  "author": "sean0205",
+  "source_path": "components/sean0205/avatar/group.tsx",
+  "url": "https://21st.dev/@reui/components/avatar/group",
+  "preview_url": "https://cdn.21st.dev/sean0205/avatar/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/avatar demonstrating the avatar-group (stacked) pattern. The underlying Avatar primitive itself does not ship a dedicated Group subcomponent — consumers compose a stack by wrapping multiple Avatar elements in a flex container with -space-x-2 (or similar negative margin) and ring-2 ring-background on each child. This entry previews that composed stacked look.",
+  "design_language": "Standard SaaS avatar-stack pattern — overlapping circular avatars with a background-colored ring on each child so the front avatar's edge punches cleanly through the back avatar. The negative margin (typically -space-x-2 or -space-x-3) controls the overlap depth; ring-2 ring-background keeps each avatar visually separated.",
+  "aesthetic": "SaaS avatar stack — compact, presence-aware, scannable at a glance.",
+  "components_breakdown": [
+    "Avatar — root container (multiple composed in a flex stack)",
+    "AvatarImage / AvatarFallback — per-avatar content",
+    "AvatarStatus — optional presence dot per avatar",
+    "avatarStatusVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Composable stacked pattern (no dedicated Group component needed)",
+    "Negative margin (-space-x-*) controls overlap depth",
+    "ring-2 ring-background on each child for clean edge separation",
+    "Pairs naturally with AvatarStatus dots for per-user presence",
+    "Consumer can add a '+N more' trailing element to indicate overflow"
+  ],
+  "interactions": [
+    "Hover (consumer-added) — lift avatar forward via z-index",
+    "Focus (consumer-added) — ring-2 ring-ring for keyboard users",
+    "Image load fails — Radix switches to AvatarFallback per avatar"
+  ],
+  "when_to_use": [
+    "Comment threads showing multiple participants",
+    "Team member lists in cards and dashboards",
+    "Assignee stacks in project-management tools (Jira, Linear, Asana)",
+    "Event attendee previews in calendar and meeting UIs"
+  ],
+  "when_not_to_use": [
+    "Single-author contexts — a stack of one is just an avatar",
+    "Long lists of 10+ avatars — switch to a count + 'View all' affordance",
+    "Anywhere the avatars need to be tapped individually on mobile — stacking hurts tap targets"
+  ],
+  "accessibility_notes": "Avatar stacks can be hard to scan for screen-reader users — provide an aria-label on the container summarising the members (e.g., 'Team: Alice, Bob, and 3 others').",
+  "customization_guide": "Adjust the overlap depth by changing the -space-x-* utility. Use ring-2 ring-background (matching your page background) for clean edge separation. Add a trailing +N counter for overflow.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": [
+    "avatar",
+    "group",
+    "stack",
+    "overlapping",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "team",
+    "assignees"
+  ],
+  "similar_components": [
+    "sean0205/avatar",
+    "sean0205/avatar/status",
+    "sean0205/avatar/users",
+    "sean0205/avatar/size"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-tooltip/delay",
+  "name": "heroui-tooltip",
+  "slug": "heroui-tooltip",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-tooltip/delay.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-tooltip/delay",
+  "preview_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/preview.1782315701961.png",
+  "video_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/video.1782315701961.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-04T22:59:33.102116",
+  "original_prompt": "Accessible tooltip built on React Aria, from HeroUI v3. Shows informative text when users hover over or focus an element. Supports an optional arrow indicator, four placements (top/bottom/left/right), custom open/close delays, controlled offset, a disabled state, custom non-button triggers (avatars, chips, icons), custom-styled content, and a render-prop escape hatch. Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow, with delay, closeDelay, trigger, isDisabled, showArrow, offset and placement props.",
+  "what_it_does": "Same style-bundling re-export as the base Tooltip wrapper — the delay variant configures `delay` and `closeDelay` props on the underlying Tooltip at the call site. The file pulls `@heroui/styles/css` plus a co-located `index.css`, then re-exports Tooltip, Button, Avatar, and Chip from `@heroui/react`. Custom delays let callers slow or speed up how long the trigger must be hovered/focused before the tooltip appears, and how long it lingers after leaving.",
+  "design_language": "Pure HeroUI v3 BEM-CSS tooltip look with the bundled `index.css` carrying the accent override. The wrapper adds no styling of its own — the delay variant is purely a behavioral tuning, appearance comes from the library.",
+  "aesthetic": "HeroUI-native tooltip with tuned open/close timing, light/dark aware.",
+  "components_breakdown": [
+    "Tooltip — re-exported HeroUI primitive, invoked with delay/closeDelay props",
+    "Button / Avatar / Chip — re-exported, available as trigger building blocks",
+    "Bundled @heroui/styles/css + heroui-tooltip-utils/index.css — supplies BEM classes and accent"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper around @heroui/react Tooltip",
+    "Demonstrates custom open delay (`delay`) and close delay (`closeDelay`) props",
+    "Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow",
+    "Light and dark mode out of the box"
+  ],
+  "interactions": [
+    "Tooltip opens after the configured `delay` once the trigger is hovered/focused",
+    "Tooltip closes after the configured `closeDelay` once the trigger loses hover/focus",
+    "Keyboard focus open behavior is preserved"
+  ],
+  "when_to_use": [
+    "Dense UIs where a short open delay prevents flicker while moving the pointer",
+    "Helpful tooltips that should linger briefly (`closeDelay`) so users can read them",
+    "Performance-sensitive grids where immediate tooltips cause too much churn"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI — the wrapper adds nothing without the library",
+    "Default-delay cases — the out-of-the-box timing is usually fine",
+    "Critical info that must always be visible (tooltips hide by default)"
+  ],
+  "accessibility_notes": "Accessibility is delegated to HeroUI/React Aria — delays affect both mouse and keyboard focus open behavior, so screen-reader users experience the same timing.",
+  "customization_guide": "Tune the accent color in the bundled `heroui-tooltip-utils/index.css`. Open/close timing is controlled at the call site via `delay` and `closeDelay` props (in milliseconds) on Tooltip; placement, offset, and arrow visibility remain prop-driven.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 14,
+  "tags": [
+    "tooltip",
+    "heroui",
+    "react-aria",
+    "wrapper",
+    "ui-primitive",
+    "delay",
+    "timing",
+    "compound-api",
+    "client-component",
+    "react",
+    "bem-css",
+    "accessibility"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-tooltip",
+    "hero_ui/heroui-tooltip/disabled",
+    "hero_ui/heroui-tooltip/placement",
+    "shadcn/tooltip"
+  ]
+}

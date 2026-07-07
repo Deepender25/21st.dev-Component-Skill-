@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/glow-effect/card-with-glow",
+  "name": "GlowEffect",
+  "slug": "glow-effect",
+  "author": "ibelick",
+  "source_path": "components/ibelick/glow-effect/card-with-glow.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/glow-effect/card-with-glow",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the GlowEffect primitive, identical source to the base component. Intended to demo a GlowEffect positioned behind a card to produce an animated colored halo around the card's edges. Supports six animation modes (rotate, pulse, breathe, colorShift, flowHorizontal, static) and configurable colors, blur, scale, and duration.",
+  "design_language": "Pure visual-effect primitive — absolute inset-0 motion.div with a blurred animated gradient. The card-with-glow variant wraps it inside an overflow-hidden rounded card so the glow reads as a soft halo bleeding from the card edges.",
+  "aesthetic": "Neon halo card, premium glassmorphic accent.",
+  "components_breakdown": [
+    "GlowEffect: animated colored halo overlay (rotating conic, pulsing radial, breathing, color-shift, horizontal flow, or static gradient)"
+  ],
+  "key_features": [
+    "Six animation modes: rotate, pulse, breathe, colorShift, flowHorizontal, static",
+    "Configurable colors array (default red/green/blue/yellow)",
+    "Named blur presets from softest to strongest plus numeric override",
+    "Scale and duration props",
+    "GPU-accelerated via transform-gpu and willChange"
+  ],
+  "interactions": [
+    "Continuously animates by default",
+    "No direct user interaction (paired with card hover in the demo)"
+  ],
+  "when_to_use": [
+    "Premium card highlights in marketing",
+    "CTA cards that should draw the eye",
+    "Pricing or feature cards needing a halo",
+    "Hero callouts with brand-colored glow"
+  ],
+  "when_not_to_use": [
+    "Dense dashboards where many glows would compete",
+    "Accessibility-strict contexts where animated color is distracting",
+    "Print/static exports where motion is meaningless"
+  ],
+  "accessibility_notes": "Purely decorative pointer-events-none overlay; no a11y concerns directly, but bright animated color near text could affect readability for some users.",
+  "customization_guide": "Pick a mode, pass a colors array, choose a blur preset, and tune scale/duration. Wrap inside an overflow-hidden container so the glow feathers at the card edge rather than bleeding outward.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 151,
+  "tags": ["glow", "halo", "neon", "gradient", "conic-gradient", "motion-primitive", "tailwind", "visual-effect", "card", "animation"],
+  "similar_components": ["ibelick/glow-effect", "ibelick/spotlight", "magicui/border-beam", "ibelick/border-trail"]
+}

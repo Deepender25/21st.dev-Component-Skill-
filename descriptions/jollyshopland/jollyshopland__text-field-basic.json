@@ -1,0 +1,85 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/text-field-basic",
+  "name": "text-field-basic",
+  "slug": "text-field-basic",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/text-field-basic.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/text-field-basic",
+  "preview_url": "https://cdn.21st.dev/larsen66/text-field-basic/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TextField component",
+  "what_it_does": "A primitives library that wraps react-aria-components' TextField family into shadcn-styled form controls. It exports Label, FormDescription, FieldError, FieldGroup (default and ghost variants), TextField, Input, TextArea and a composed JollyTextField that bundles label, description, error message and an optional textArea toggle. Inputs get a h-10 bordered rounded-md treatment with focus ring, disabled dimming, and file-input styling resets.",
+  "design_language": "shadcn-style form fields — h-10 rounded-md border border-input, focus-within ring offset, muted-foreground placeholder, file-input transparent background, and destructive-toned FieldError. FieldGroup supports a default bordered variant and an unstyled ghost variant.",
+  "aesthetic": "Enterprise SaaS form input, minimal shadcn aesthetic.",
+  "components_breakdown": [
+    "Label: aria label with disabled/invalid styling via labelVariants",
+    "FormDescription: aria Text slot=description with muted-foreground",
+    "FieldError: aria FieldError with destructive text",
+    "FieldGroup: aria Group with default/ghost variants and focus-within ring",
+    "TextField: re-export of AriaTextField",
+    "Input: aria input with h-10 border, focus ring, disabled, file-input resets",
+    "TextArea: aria textarea with min-h-80px and same focus/disabled styling",
+    "JollyTextField: composed label + Input/TextArea + description + error"
+  ],
+  "key_features": [
+    "Built on react-aria-components TextField for full form semantics",
+    "FieldGroup cva with default and ghost variants",
+    "JollyTextField composes label, description, error, and optional textArea toggle",
+    "File-input styling resets for clean file upload UX",
+    "Tailwind data-attribute variants for disabled/focused/focus-within/invalid"
+  ],
+  "interactions": [
+    "Focus input shows ring-2 ring-ring ring-offset-2",
+    "Disabled input dims opacity and shows not-allowed cursor",
+    "Invalid group turns label text destructive",
+    "TextArea expands with min-h-80px",
+    "Keyboard and screen reader navigation via react-aria"
+  ],
+  "when_to_use": [
+    "Form fields requiring accessible label/description/error wiring",
+    "SaaS settings panels and admin forms",
+    "Design systems built on react-aria-components",
+    "Anywhere multi-line text input is needed via the textArea toggle"
+  ],
+  "when_not_to_use": [
+    "Native HTML inputs are sufficient and styling is not critical",
+    "Apps not already using react-aria-components",
+    "Highly custom visual inputs that diverge from shadcn aesthetic"
+  ],
+  "accessibility_notes": "Built on react-aria-components, so Label/Description/FieldError wire proper aria-labelledby/describedby/invalid associations. Focus-within ring on FieldGroup supports keyboard users.",
+  "customization_guide": "Use JollyTextField for fast label/description/error wiring, or drop down to TextField + Label + Input/TextArea + FieldError for finer control. Extend fieldGroupVariants cva to add new group variants. Override any className on each primitive.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 194,
+  "tags": [
+    "text-field",
+    "input",
+    "textarea",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "validation",
+    "minimalist",
+    "enterprise",
+    "tailwind"
+  ],
+  "similar_components": [
+    "shadcn/input",
+    "shadcn/textarea"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "intentui/components/intentui/button7/button-size",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7/button-size.tsx",
+  "url": "https://21st.dev/@intentui/components/button7/button-size",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Ships the IntentUI Button primitive intended to demonstrate its size variants. The source defines an accessible Button on react-aria-components ButtonPrimitive with intent, eight sizes (xs/sm/md/lg plus square sq-xs/sq-sm/sq-md/sq-lg), isCircle, isDisabled, and isPending variants, plus dedicated icon and loader slot styling. Each linear size has its own min-height, padding, font size, and responsive sm: breakpoint adjustments.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, focus-visible ring, and dedicated icon and loader slot styling. Sizes follow the IntentUI spacing scale with sm: breakpoint refinements (smaller heights and paddings on mobile) and dedicated square sizes for icon-only buttons with touch-hitbox padding.",
+  "aesthetic": "Design-system button / react-aria accessible primitive (size variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "Responsive sm: breakpoint adjustments for mobile sizing",
+    "Square sizes include touch-hitbox padding for accessible tap targets",
+    "Dedicated icon and loader slot styling via data-slot=icon / data-slot=loader",
+    "Children can be a render prop receiving react-aria button values"
+  ],
+  "interactions": [
+    "Hover swaps to the --btn-overlay background",
+    "Pressed state darkens via pressed:bg-(--btn-overlay)",
+    "Focus-visible shows outline + 2px ring with offset",
+    "Size change affects height, padding, font size, and icon dimensions"
+  ],
+  "when_to_use": [
+    "Showcasing the size scale of the IntentUI Button (xs through lg)",
+    "Icon-only action buttons using the sq-* sizes with touch-hitbox padding",
+    "Dense UIs needing compact xs/sm buttons or hero CTAs needing lg"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Cases needing a fully bespoke size outside the IntentUI scale",
+    "Showing the intent/disabled/pending variants (use other button7 variants)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so it inherits native button semantics. The square sizes use touch-hitbox padding to ensure accessible tap targets on mobile even when the visual button is small.",
+  "customization_guide": "Pass size='xs'|'sm'|'md'|'lg' for linear buttons or size='sq-xs'|'sq-sm'|'sq-md'|'sq-lg' for square icon-only buttons. Combine with any intent/isCircle combination; the chosen size drives height, padding, font size, and icon/loader dimensions.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "size-variant",
+    "responsive",
+    "touch-hitbox",
+    "variants",
+    "intent",
+    "icon-slot"
+  ],
+  "similar_components": []
+}

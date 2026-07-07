@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/ghost",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/ghost.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/ghost",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 highlighting `variant='ghost'`. The underlying CVA primitive renders a transparent-background button with accent-foreground text that fills with bg-accent on hover or when data-state='open'. A compound rule dims child icons to 60% opacity in default mode for quieter hierarchy.",
+  "design_language": "Minimalist SaaS ghost button — no border, no fill, just hover feedback. Used heavily inside toolbars, dropdown menus, and list rows where solid buttons would create visual noise. The compound icon-dimming keeps secondary affordances receding until hovered.",
+  "aesthetic": "Quiet SaaS toolbar button — appears on demand, never competes.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with variant='ghost'",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Transparent background with accent-foreground text by default",
+    "bg-accent fill on hover and data-state='open'",
+    "Compound rule dims icons to 60% opacity in default mode",
+    "Available in all sizes and the icon mode (where text becomes muted-foreground)",
+    "Pairs with appearance='ghost' for primary/destructive accent ghosting"
+  ],
+  "interactions": [
+    "Hover — fills with bg-accent, text shifts to accent-foreground",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Open/selected — same as hover via data-state='open'"
+  ],
+  "when_to_use": [
+    "Toolbar and icon-button clusters",
+    "Dropdown menu item triggers",
+    "Card header action buttons (e.g., 'Edit', 'More')",
+    "Secondary inline actions where solid borders feel heavy"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs — ghost has the lowest visual weight",
+    "Standalone marketing buttons — they look like plain text without context",
+    "Destructive actions without an explicit destructive variant"
+  ],
+  "accessibility_notes": "Ghost buttons rely on hover/focus fill for affordance, so keyboard users still get the ring offset. Ensure aria-label is provided for icon-only ghost buttons.",
+  "customization_guide": "Override the accent color via Tailwind's --accent token. The icon-dimming rule can be opted out of by adding a text-* class to the child svg.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "ghost",
+    "transparent",
+    "toolbar",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "secondary-action",
+    "low-emphasis"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/dim",
+    "sean0205/button-1/outline",
+    "sean0205/button-1/dashed"
+  ]
+}

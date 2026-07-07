@@ -1,0 +1,76 @@
+{
+  "uid": "intentui/components/intentui/file-trigger-13/folder-file-trigger",
+  "name": "file-trigger-13",
+  "slug": "file-trigger-13",
+  "author": "intentui",
+  "source_path": "components/intentui/file-trigger-13/folder-file-trigger.tsx",
+  "url": "https://21st.dev/@intentui/components/file-trigger-13/folder-file-trigger",
+  "preview_url": "https://cdn.21st.dev/larsen66/file-trigger-13/default/preview.1756779282114.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 20,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-09-02T02:15:06.282524",
+  "original_prompt": "Here is File Trigger component",
+  "what_it_does": "Ships the IntentUI FileTrigger component intended to be demonstrated in directory-upload mode. The source wraps react-aria-components FileTriggerPrimitive in an inlined IntentUI Button that swaps its leading icon based on props (folder icon when acceptDirectory is set) and shows a Loader while pending. The directory variant is triggered by passing acceptDirectory to the composed component, which opens a folder picker rather than a file picker.",
+  "design_language": "IntentUI design-system file trigger that composes the FileTriggerPrimitive with an inlined Button. The directory variant uses the @intentui/icons IconFolder and adapts the default label to 'Browse' (rather than 'Browse a file') to reflect the folder-selection affordance.",
+  "aesthetic": "Design-system file trigger / react-aria accessible directory input button (folder variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: inlined tailwind-variants tv() definition matching the IntentUI Button",
+    "Button: inlined internal Button component wrapping ButtonPrimitive (not exported)",
+    "FileTriggerProps: extends FileTriggerPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "FileTrigger: wraps FileTriggerPrimitive, picks intent/size/isCircle, and renders icon+label or Loader+label"
+  ],
+  "key_features": [
+    "Built on react-aria FileTriggerPrimitive so it inherits accessible file-input semantics",
+    "Auto-switches leading icon: folder for acceptDirectory, camera for defaultCamera, paperclip otherwise",
+    "Adaptive default label: 'Browse' for acceptDirectory, 'Browse a file(s)' otherwise",
+    "Swaps icon for a Loader while isPending is true",
+    "Inherits the full IntentUI Button variant system (intent, size, isCircle, isDisabled, isPending)"
+  ],
+  "interactions": [
+    "Click opens the native directory picker (when acceptDirectory is set)",
+    "Pending state replaces the icon with a Loader and dims the button to 50% opacity",
+    "Disabled state renders the button inert at 50% opacity"
+  ],
+  "when_to_use": [
+    "Batch folder uploads (e.g. uploading an entire project directory)",
+    "Showcasing the directory-upload mode of the IntentUI FileTrigger",
+    "Code editors, gallery apps, or import flows where users select a folder"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Single-file uploads (use the default file-trigger-13 variant)",
+    "Browsers without directory-picker support"
+  ],
+  "accessibility_notes": "Built on react-aria FileTriggerPrimitive so the underlying input gets proper labeling and keyboard support. Provide an aria-label or visible label so screen-reader users understand they are picking a directory, not a single file.",
+  "customization_guide": "Pass acceptDirectory to enable folder selection mode, plus intent/size/isCircle to style. The folder icon and 'Browse' label are automatic; override the label via children.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants", "@intentui/icons"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 183,
+  "tags": [
+    "file-trigger",
+    "directory-upload",
+    "folder-picker",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "button",
+    "icon-swap",
+    "loader",
+    "form-input"
+  ],
+  "similar_components": []
+}

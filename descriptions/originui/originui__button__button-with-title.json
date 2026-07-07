@@ -1,0 +1,82 @@
+{
+  "uid": "originui/components/originui/button/button-with-title",
+  "name": "Button",
+  "slug": "button",
+  "author": "originui",
+  "source_path": "components/originui/button/button-with-title.tsx",
+  "url": "https://21st.dev/@originui/components/button/button-with-title",
+  "preview_url": "https://cdn.21st.dev/user_originui/button/default/preview.png?v=2",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 6716,
+  "likes": 57,
+  "bookmarks": 20,
+  "created_at": "2025-01-20T13:17:44.191302",
+  "original_prompt": "Enhanced shadcn/ui button",
+  "what_it_does": "A Button primitive composed with a title attribute or a visible title element, providing extra context or a longer descriptive label. The shipped source is the generic Button component; the title is added via the native title attribute or as a sibling label.",
+  "design_language": "Shadcn/ui flat design with CSS-variable theming, soft shadow-sm/black-5 elevation, rounded-lg corners, and semantic color tokens (primary, destructive, secondary, accent). Variants are defined declaratively via class-variance-authority for consistent visual hierarchy.",
+  "aesthetic": "Clean SaaS design-system primitive",
+  "components_breakdown": [
+    "Button (forwardRef) \u2014 polymorphic button with asChild Slot support and variant/size props",
+    "buttonVariants (CVA) \u2014 class function generating variant+size combinations"
+  ],
+  "key_features": [
+    "Six variants: default, destructive, outline, secondary, ghost, link",
+    "Four sizes: default (h-9), sm (h-8), lg (h-10), icon (h-9 w-9)",
+    "asChild polymorphism via Radix Slot for composition with Link/anchor",
+    "CSS-variable theming via Tailwind tokens (bg-primary, text-primary-foreground)",
+    "Disabled state uses pointer-events-none + opacity-50",
+    "Focus-visible 2px ring outline for keyboard users",
+    "SVG children auto-disabled for pointer events and shrink-0"
+  ],
+  "interactions": [
+    "Hover darkens/lightens background via /90 or /80 opacity modifiers",
+    "Focus-visible renders a 2px outline ring at offset-2",
+    "Disabled state blocks pointer events entirely"
+  ],
+  "when_to_use": [
+    "Icon-only buttons with a longer hover description",
+    "Buttons with a visible secondary label under the primary text",
+    "Toolbar buttons that benefit from an expanded title",
+    "Marketing buttons with a sub-headline"
+  ],
+  "when_not_to_use": [
+    "Standalone link navigation without button styling (use a Link directly)",
+    "Compound buttons that need internal loading or async state (extend the component)",
+    "Heavy 3D / motion-driven hero CTAs (this is a static primitive)"
+  ],
+  "accessibility_notes": "Renders a native <button> element with focus-visible ring outline; SVG children are marked pointer-events-none and shrink-0 so icons never intercept clicks or overflow. Disabled uses pointer-events-none plus opacity-50 rather than aria-disabled.",
+  "customization_guide": "Extend the buttonVariants CVA config to add new variants or sizes. Recolor by editing Tailwind class strings (e.g. bg-primary) or overriding the underlying CSS variables globally. Use asChild to render as a router Link or <a> while preserving button styling.",
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-slot",
+      "class-variance-authority"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 53,
+  "tags": [
+    "button",
+    "title",
+    "label",
+    "tooltip",
+    "shadcn",
+    "tailwind",
+    "design-system",
+    "accessibility"
+  ],
+  "similar_components": [
+    "shadcn/ui button",
+    "magicui button"
+  ]
+}

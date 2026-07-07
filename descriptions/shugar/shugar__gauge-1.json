@@ -1,0 +1,65 @@
+{
+  "uid": "shugar/components/shugar/gauge-1",
+  "name": "gauge-1",
+  "slug": "gauge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/gauge-1.tsx",
+  "url": "https://21st.dev/@shugar/components/gauge-1",
+  "preview_url": "https://cdn.21st.dev/shugar/gauge-1/default/preview.1751634980606.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-07-04T13:16:37.789708",
+  "original_prompt": "A circular visual for conveying a percentage.",
+  "what_it_does": "Renders a circular SVG gauge for displaying a percentage value. Two concentric arcs (primary and secondary) with rounded line-caps and a small gap; the primary arc length is proportional to the value (arcPriority='default') or split equally (arcPriority='equal'). Four sizes from tiny (20px) to large (128px), threshold-based color mapping (default red→amber→green), optional center value label, and an indeterminate mode with a heartbeat icon.",
+  "design_language": "Geist-style SVG circular gauge — hairline gray-alpha secondary track, saturated primary arc with rounded caps, centered value label sized per gauge size. Math is precise: stroke-dasharray formulas compute arc length from circumference, value, and gap percent. The default red/amber/green color scale evokes a health-check aesthetic.",
+  "aesthetic": "circular progress gauge, SaaS KPI dashboard metric",
+  "components_breakdown": [
+    "Gauge — main export taking size/value/colors/showValue/arcPriority/indeterminate",
+    "defaultColors — threshold map {0:'#e2162a', 34:'#ffae00', 68:'#00ac3a'}",
+    "rotate map — per-size, per-arcPriority rotation classes for both arcs",
+    "gapPercent map — per-size gap percentages between the two arcs"
+  ],
+  "key_features": [
+    "Four sizes: tiny (20px), small (32px), medium (64px), large (128px)",
+    "Two arcPriority modes: default (value-proportional) and equal (50/50 split)",
+    "Threshold-based color mapping with optional custom colors map",
+    "Optional secondary color for the track arc",
+    "Optional center value label (hidden for tiny size)",
+    "Indeterminate mode with heartbeat icon",
+    "role='progressbar' with aria-valuemin/max/now for accessibility"
+  ],
+  "interactions": [
+    "Value change → arc length and color update",
+    "Purely presentational — no user interaction"
+  ],
+  "when_to_use": [
+    "Health/completeness KPI tiles on dashboards",
+    "Build status, deployment status, quota usage",
+    "Anywhere a circular progress visual communicates better than a bar",
+    "Compact metrics where linear bars would be too wide"
+  ],
+  "when_not_to_use": [
+    "Linear progress (use Progress instead)",
+    "Where precise numeric reading is critical (the arc is approximate)",
+    "When you need real-time animated transitions (none built in)"
+  ],
+  "accessibility_notes": "Wrapper div has role='progressbar' with aria-valuemin=0, aria-valuemax=100, aria-valuenow=value. SVG and label are aria-hidden so screen readers get the value via aria-valuenow without duplication.",
+  "customization_guide": "Pass size (tiny/small/medium/large), value (0-100), and optionally a custom colors threshold map. Pass showValue=true to display the numeric value in the center. Pass indeterminate=true for an unknown-progress state with a heartbeat icon.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 157,
+  "tags": ["gauge", "circular-progress", "svg", "indicators", "tailwind", "vercel", "design-system", "ui", "kpi", "accessible", "dashboard", "health-check"],
+  "similar_components": ["shugar/gauge-1/arc-priority", "shugar/gauge-1/custom-secondary-color", "shugar/progress/dynamic-colors"]
+}

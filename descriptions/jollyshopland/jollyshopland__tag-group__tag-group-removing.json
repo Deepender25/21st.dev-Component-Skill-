@@ -1,0 +1,78 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/tag-group/tag-group-removing",
+  "name": "tag-group",
+  "slug": "tag-group/tag-group-removing",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/tag-group/tag-group-removing.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/tag-group/tag-group-removing",
+  "preview_url": "https://cdn.21st.dev/larsen66/tag-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11.44.559001",
+  "original_prompt": "Here is TagGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland tag-group primitive library. The tag-group-removing variant highlights the allowsRemoving flag on Tag and the auto-rendered X-icon remove button (slot=remove) wired to react-aria-components' onRemove handler. The file is byte-identical to tag-group.tsx and ships the same TagGroup, TagList, Tag, badgeVariants, JollyTagGroup exports.",
+  "design_language": "shadcn-style tag list with remove affordance — each tag pill gets a small XIcon (size-3) on the right when allowsRemoving is true, with opacity-70 hover-100 transition.",
+  "aesthetic": "Removable tag chips / input-style tag list.",
+  "components_breakdown": [
+    "TagGroup: re-export of AriaTagGroup (onRemove handler passed by consumer)",
+    "TagList: aria tag list with flex-wrap gap-2",
+    "Tag: aria tag with allowsRemoving flag and auto-rendered XIcon remove button",
+    "JollyTagGroup: composed component passing onRemove through"
+  ],
+  "key_features": [
+    "X-icon remove button auto-rendered when allowsRemoving is true",
+    "Remove button uses react-aria slot=remove for proper semantics",
+    "Built on react-aria-components for full keyboard-removable tag support",
+    "Compatible with all badgeVariants and selectionMode options"
+  ],
+  "interactions": [
+    "Click X icon removes the tag via onRemove handler",
+    "Keyboard Backspace/Delete removes focused tag (react-aria)",
+    "Remove button opacity transitions from 70 to 100 on hover",
+    "Tag pill narrows right padding to fit the X icon"
+  ],
+  "when_to_use": [
+    "User-entered keyword inputs (e.g., email recipients, tags)",
+    "Filter lists where users can dismiss active filters",
+    "Anywhere chips should be removable"
+  ],
+  "when_not_to_use": [
+    "Static tag displays (omit allowsRemoving)",
+    "Selectable tag filters (use the tag-group-selection variant)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "The remove button uses react-aria slot=remove, exposing proper aria-label and keyboard Backspace/Delete support for screen readers.",
+  "customization_guide": "Pass allowsRemoving to Tag and an onRemove handler to TagGroup. Style the X button via the inner AriaButton className.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 159,
+  "tags": [
+    "tag-group",
+    "chips",
+    "removable",
+    "input",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter"
+  ],
+  "similar_components": [
+    "jollyshopland/tag-group",
+    "shadcn/badge"
+  ]
+}

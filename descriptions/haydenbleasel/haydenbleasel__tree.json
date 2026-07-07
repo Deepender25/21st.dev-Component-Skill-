@@ -1,0 +1,77 @@
+{
+  "uid": "haydenbleasel/components/haydenbleasel/tree",
+  "name": "tree",
+  "slug": "tree",
+  "author": "haydenbleasel",
+  "source_path": "components/haydenbleasel/tree.tsx",
+  "url": "https://21st.dev/@haydenbleasel/components/tree",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "A composable file-tree component with expand/collapse, multi-select (Ctrl-click), animated expand via framer-motion, optional guide lines, and default lucide folder/file icons. TreeProvider manages expandedIds Set and selectedIds (controlled or uncontrolled); TreeNode tracks level, isLast, and parentPath for proper line drawing; TreeNodeTrigger, TreeExpander, TreeIcon, TreeLabel, TreeLines, and TreeNodeContent compose the visible structure.",
+  "design_language": "VS Code-style file tree — rounded-md hover:bg-accent/50 rows, bg-accent/80 selected state, vertical guide lines at border-border/40, horizontal connector to each node, chevron-right expander rotating 90deg when open, FolderOpen/Folder/File icons from lucide.",
+  "aesthetic": "IDE file-tree / file explorer",
+  "components_breakdown": [
+    "TreeProvider: Context with expandedIds Set, selectedIds, toggleExpanded, handleSelection, and config (showLines, showIcons, selectable, multiSelect, indent, animateExpand)",
+    "TreeView: Outer p-2 container",
+    "TreeNode: Builds parentPath for line drawing, provides TreeNodeContext with nodeId/level/isLast/parentPath",
+    "TreeNodeTrigger: Clickable row with paddingLeft = level×indent, hover/selected states, whileTap scale 0.98",
+    "TreeLines: Renders vertical guide lines per parent level + horizontal connector + last-item half-line",
+    "TreeNodeContent: AnimatePresence-wrapped expand/collapse with height and y animations",
+    "TreeExpander: ChevronRight that rotates 90deg when expanded, stops propagation",
+    "TreeIcon: FolderOpen/Folder/File default icons (or custom), whileHover scale 1.1",
+    "TreeLabel: Truncated text-sm span"
+  ],
+  "key_features": [
+    "Expand/collapse with animated height+opacity via framer-motion AnimatePresence",
+    "Multi-select with Ctrl/Cmd-click (toggle in selection)",
+    "Controlled (selectedIds + onSelectionChange) or uncontrolled selection",
+    "Optional guide lines (vertical per parent, horizontal connector, last-item half-line)",
+    "Optional icons (FolderOpen/Folder/File defaults, or custom)",
+    "Configurable indent (default 20px)",
+    "animateExpand toggle (set false for instant expand)",
+    "defaultExpandedIds for initial state",
+    "ChevronRight expander rotates 90deg when expanded",
+    "whileTap scale 0.98 on trigger, whileHover scale 1.1 on icon",
+    "Initial mount fade-up animation on TreeProvider"
+  ],
+  "interactions": [
+    "Click a node row toggles expand and selects (Ctrl/Cmd adds to selection)",
+    "Click expander chevron toggles expand only (stops propagation)",
+    "Hover row tints bg-accent/50",
+    "Selected row shows bg-accent/80",
+    "Hover icon scales 1.1",
+    "Tap row scales 0.98"
+  ],
+  "when_to_use": [
+    "File explorers and IDE-style trees",
+    "Hierarchical category navigation",
+    "Apps needing animated expand/collapse with multi-select"
+  ],
+  "when_not_to_use": [
+    "Apps without motion/react (framer-motion) installed",
+    "Simple flat lists — the tree machinery is overkill",
+    "Mobile-first — touch interactions need testing"
+  ],
+  "accessibility_notes": "Tree nodes are motion.div elements without role=treeitem or aria-expanded. Keyboard navigation is not implemented (no arrow-key handler). Screen readers won't announce hierarchy. Consider wrapping in role=tree and adding aria-expanded/selected for full accessibility.",
+  "customization_guide": "Wrap in <TreeProvider showLines showIcons selectable multiSelect indent animateExpand defaultExpandedIds selectedIds onSelectionChange>. Compose <TreeView><TreeNode nodeId level isLast parentPath><TreeNodeTrigger><TreeExpander hasChildren/><TreeIcon hasChildren/><TreeLabel/></TreeNodeTrigger><TreeNodeContent hasChildren>...</TreeNodeContent></TreeNode></TreeView>. Pass custom icon to TreeIcon to override defaults.",
+  "dependencies": {
+    "runtime": ["lucide-react", "motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 445,
+  "tags": ["tree", "file-tree", "framer-motion", "motion", "shadcn", "lucide", "expand-collapse", "multi-select", "controlled-component", "compound-component"],
+  "similar_components": []
+}

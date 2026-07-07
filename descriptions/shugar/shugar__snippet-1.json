@@ -1,0 +1,61 @@
+{
+  "uid": "shugar/components/shugar/snippet-1",
+  "name": "snippet-1",
+  "slug": "snippet-1",
+  "author": "shugar",
+  "source_path": "components/shugar/snippet-1.tsx",
+  "url": "https://21st.dev/@shugar/components/snippet-1",
+  "preview_url": "https://cdn.21st.dev/shugar/snippet-1/default/preview.1752151862320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 81,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2025-07-10T12:51:18.861907",
+  "original_prompt": "Display a snippet of copyable code for the command line.",
+  "what_it_does": "Renders a CLI-style code snippet with a leading \"$\" prompt and a copy-to-clipboard button on the right. Accepts a string or array of strings (rendered as multiple lines), supports an `inverted` dark variant and success/warning/error color types, and animates a check icon swap for ~2 seconds after copy. Optional `onCopy` callback fires after the clipboard write.",
+  "design_language": "Vercel/Geist docs code block aesthetic — monospaced 13px text inside a hairline-gray-alpha border, rounded-md, padded with px-3 py-2.5. A copy SVG sits absolutely on the right, swapping to a check SVG via animate-fade-out / animate-fade-in keyframe utilities on click.",
+  "aesthetic": "Terminal-style docs snippet, calm and clinical.",
+  "components_breakdown": [
+    "Snippet — root container with type/inverted variant resolution, click-to-copy icon swap, and onCopy callback",
+    "variant map — default/inverted/success/warning/error color tokens",
+    "Copy and Check SVGs — two stacked 16x16 icons that cross-fade on copy"
+  ],
+  "key_features": [
+    "Accepts string or string[] for single-line or multi-line snippets",
+    "Optional $ prompt prefix (toggle with `prompt` prop, default on)",
+    "Five color variants: default, inverted (dark), success, warning, error",
+    "Click-to-copy with a 2s icon swap animation (copy → check)",
+    "Optional onCopy callback after clipboard write",
+    "Custom width via the `width` prop"
+  ],
+  "interactions": [
+    "Click the copy icon writes joined text to clipboard",
+    "Copy icon fades out and check icon fades in for ~2 seconds",
+    "Subsequent clicks within the 2s window reset the timer"
+  ],
+  "when_to_use": [
+    "Docs pages showing install commands or CLI usage",
+    "Onboarding flows with one-line setup commands",
+    "Error pages surfacing a copyable diagnostic command",
+    "Anywhere a user needs to grab a shell snippet quickly"
+  ],
+  "when_not_to_use": [
+    "Multi-file code listings — use a full code block component instead",
+    "Editable code — this is read-only with copy",
+    "When clipboard permissions may be blocked — provide a fallback select-and-copy"
+  ],
+  "accessibility_notes": "The copy icon is an SVG with onClick but no role, label, or keyboard handler — it is not accessible to screen readers or keyboard users. Wrap it in a <button> with aria-label for production use.",
+  "customization_guide": "Colors live in the `variant` map — swap Tailwind tokens (bg-blue-100 / text-blue-900 etc.) to retheme. The prompt character is hardcoded in a before:content pseudo-element; change to a different sigil by editing the clsx string. The 2s animation duration is a magic number in the setTimeout call.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": ["snippet", "code-block", "copy-to-clipboard", "cli", "docs", "geist", "vercel-style", "tailwind", "terminal", "callout"],
+  "similar_components": ["shugar/note", "shugar/tooltip", "shugar/textarea"]
+}

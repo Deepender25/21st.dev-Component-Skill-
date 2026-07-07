@@ -1,0 +1,61 @@
+{
+  "uid": "originui/components/originui/tooltip/tooltip-with-arrow",
+  "name": "Tooltip",
+  "slug": "tooltip",
+  "author": "originui",
+  "source_path": "components/originui/tooltip/tooltip-with-arrow.tsx",
+  "url": "https://21st.dev/@originui/components/tooltip/tooltip-with-arrow",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Tooltip",
+  "what_it_does": "Ships the originui Tooltip primitive configured to render a directional arrow — a styled Radix Tooltip. The `showArrow` prop (default false) opt-in renders a Radix Tooltip.Arrow that inherits the popover fill colour and gets a 1px border-coloured drop-shadow so it visually attaches to the body. The shipped source is the generic Tooltip; the listing preview shows it with `showArrow={true}`.",
+  "design_language": "Swiss-minimal shadcn-derived design with a tight bordered popover (rounded-lg, border-border, bg-popover) and small text. The arrow uses popover fill with a hairline border-coloured drop-shadow that visually connects it to the body.",
+  "aesthetic": "Quiet, professional SaaS tooltip with a directional arrow connecting it to the trigger.",
+  "components_breakdown": [
+    "TooltipProvider: Radix tooltip provider — wraps the app to enable tooltips",
+    "Tooltip: Radix tooltip root — controlled/uncontrolled open state container",
+    "TooltipTrigger: the element that triggers the tooltip on hover/focus",
+    "TooltipContent: portaled, styled tooltip body with optional arrow, max-w-[280px], sideOffset=4 default"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tooltip — accessible hover/focus trigger, keyboard dismiss, collision aware",
+    "`showArrow` prop renders a Radix Tooltip.Arrow with popover fill and border drop-shadow",
+    "Arrow fill automatically matches the popover background for visual continuity",
+    "Direction-aware animation: slide-in-from-top/bottom/left/right based on the side the tooltip appears",
+    "Side offset defaults to 4px to keep the tooltip visually separated from the trigger"
+  ],
+  "interactions": [
+    "Hover the trigger to reveal the arrow-tipped tooltip after Radix's default delay",
+    "Focus the trigger via keyboard to reveal the tooltip",
+    "Press Escape or move focus away to dismiss",
+    "Tooltip repositions to avoid viewport edges (Radix collision detection); arrow flips accordingly"
+  ],
+  "when_to_use": [
+    "UIs where the tooltip's referent needs to be visually unambiguous",
+    "Dense control panels where multiple tooltips may appear and arrows disambiguate",
+    "Design systems that mandate arrow-tipped callouts for brand consistency"
+  ],
+  "when_not_to_use": [
+    "Minimalist UIs where arrows add visual clutter",
+    "Tooltips that appear inside tight clusters where the arrow could overlap neighbours",
+    "Mobile-only contexts where hover is unavailable"
+  ],
+  "accessibility_notes": "Built on Radix Tooltip which provides keyboard focus and hover triggers, escape-to-dismiss. The arrow is decorative (aria-hidden equivalent via fill colour) and does not affect screen-reader behaviour.",
+  "customization_guide": "Pass `showArrow={true}` to enable the arrow. The arrow fill uses `fill-popover` — update both the TooltipContent background and the arrow fill class together if you change colours. The `sideOffset` prop controls the gap (and thus arrow length perception) between trigger and tooltip.",
+  "dependencies": { "runtime": ["@radix-ui/react-tooltip"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 40,
+  "tags": ["tooltip", "arrow", "shadcn", "radix", "tailwind", "overlay", "hover", "focus", "saas", "minimal"],
+  "similar_components": ["originui/tooltip", "originui/tooltip/dark-tooltip", "originui/tooltip/tooltip-with-title", "shadcn/tooltip"]
+}

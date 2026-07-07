@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/note/cyan",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/cyan.tsx",
+  "url": "https://21st.dev/@shugar/components/note/cyan",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 12,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates the `type=\"cyan\"` style. Cyan notes use teal-900 text and fill, with a transparent or teal-200 filled background (depending on the `fill` prop) and the default info-style leading icon. The link color CSS variable is set to ds-teal-1000.",
+  "design_language": "Geist/Vercel cyan Note — teal-900 text and icon, hairline teal-400 border (or teal-100 border with teal-200 fill when fill=true). Default info icon (circle-i) in matching teal-900.",
+  "aesthetic": "Calm informational cyan callout.",
+  "components_breakdown": [
+    "Note — root; type=\"cyan\" selects teal color tokens",
+    "DefaultIcon — leading info icon (circle-i) used for cyan type",
+    "linkColor.cyan — sets --geist-link-color to var(--ds-teal-1000)"
+  ],
+  "key_features": [
+    "Cyan/teal color palette (text-teal-900, fill-teal-900)",
+    "Transparent or teal-200 filled background based on fill prop",
+    "Default info-style leading icon",
+    "All base Note features (sizes, label, action, disabled) preserved"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is user-controlled"
+  ],
+  "when_to_use": [
+    "Informational banners that should feel distinct from success (green-blue) or default (gray)",
+    "Brand-aligned callouts where teal is part of the palette",
+    "Secondary informational notices that shouldn't compete with primary content"
+  ],
+  "when_not_to_use": [
+    "Success/warning/error messaging — use the dedicated types for semantic clarity",
+    "When cyan/teal clashes with your brand palette"
+  ],
+  "accessibility_notes": "Color paired with icon and text — good practice. Teal-900 on light backgrounds meets WCAG AA contrast.",
+  "customization_guide": "Pass type=\"cyan\" to enable. Color tokens are in the clsx conditionals — swap teal-* tokens to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "cyan", "teal", "informational", "geist", "vercel-style", "tailwind", "feedback"],
+  "similar_components": ["shugar/note", "shugar/note/violet", "shugar/note/secondary"]
+}

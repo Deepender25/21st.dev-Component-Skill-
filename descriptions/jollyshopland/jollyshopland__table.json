@@ -1,0 +1,85 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/table",
+  "name": "table",
+  "slug": "table",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/table.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/table",
+  "preview_url": "https://cdn.21st.dev/larsen66/table/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Table component",
+  "what_it_does": "A primitives library that wraps react-aria-components' Table family (Table, TableHeader, Column, TableBody, Row, Cell) with shadcn-style Tailwind classes and an optional ResizableTableContainer. Columns expose an isResizable flag that mounts a draggable ColumnResizer, and sortable columns automatically render an ArrowUpDown indicator plus a hover-highlighted header group. Rows show hover/selected backgrounds and cells include focus-visible outlines.",
+  "design_language": "Standard shadcn-style table aesthetic — hairline border-b rows, h-12 muted-foreground header column labels, rounded-md interactive header groups, and ring-based focus-visible outlines. The resizable column handle is a thin muted bar that thickens and turns primary while dragging.",
+  "aesthetic": "SaaS dashboard data table, minimalist enterprise UI.",
+  "components_breakdown": [
+    "Table: full-width aria table wrapper with focus-visible outline ring",
+    "TableHeader: header group that draws a bottom border on its rows",
+    "Column: column cell with optional sorting indicator and isResizable resizer",
+    "TableBody: body group with empty-state centering and last-row border reset",
+    "Row: row with hover/selected muted backgrounds and transition-colors",
+    "Cell: padded cell that removes right padding when a checkbox is present",
+    "ResizableTableContainer: re-export of AriaResizableTableContainer"
+  ],
+  "key_features": [
+    "Built on react-aria-components for full keyboard + screen reader semantics",
+    "Optional per-column resizing via the isResizable prop on Column",
+    "Sort indicator and hover highlight automatically applied when allowsSorting is true",
+    "Hovered/selected row states via data attributes",
+    "Tailwind data-attribute variants (data-[hovered], data-[selected], data-[focus-visible], data-[empty])",
+    "Composable primitives — does not ship a demo, consumers wire it together"
+  ],
+  "interactions": [
+    "Hover row highlights background to muted/50",
+    "Selected rows fill with muted background",
+    "Sortable column header hover highlights the inner Group",
+    "Drag the ColumnResizer handle to resize a column width",
+    "Keyboard focus shows a ring outline on cells, headers, and resizer"
+  ],
+  "when_to_use": [
+    "Admin dashboards and CRUD tables needing sortable/resizable columns",
+    "Data-dense SaaS interfaces where react-aria semantics are required",
+    "Design systems that want a shadcn-flavored table primitive set",
+    "Anywhere you need accessible keyboard navigation between cells"
+  ],
+  "when_not_to_use": [
+    "Marketing pages where a simple HTML table is enough",
+    "Apps not already using react-aria-components (it adds a heavy peer dep)",
+    "Highly custom visual tables that diverge from shadcn's hairline aesthetic"
+  ],
+  "accessibility_notes": "Built on react-aria-components, so it inherits proper table roles, sortable-column announcements, and keyboard cell navigation. Focus-visible rings are wired on every primitive; the resizable handle exposes its own focus ring.",
+  "customization_guide": "Override any className via the className prop on each primitive (composed with composeRenderProps). Tweak the muted/primary token colors via Tailwind CSS variables; remove isResizable or allowsSorting to drop the corresponding affordance. Adding new variants (e.g., zebra rows) means editing the Row className only.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 138,
+  "tags": [
+    "table",
+    "data-table",
+    "react-aria",
+    "shadcn",
+    "resizable-columns",
+    "sortable-columns",
+    "form",
+    "dashboard",
+    "enterprise",
+    "minimalist",
+    "tailwind"
+  ],
+  "similar_components": [
+    "shadcn/table",
+    "magicui/table"
+  ]
+}

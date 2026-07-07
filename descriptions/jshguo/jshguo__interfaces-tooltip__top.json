@@ -1,0 +1,61 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-tooltip",
+  "name": "Tooltip",
+  "slug": "Tooltip",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-tooltip/top.tsx",
+  "url": "https://21st.dev/@jshguo/components/Tooltip",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Shadcn-style Tooltip primitive wrapping @radix-ui/react-tooltip. Exports TooltipProvider (default delayDuration=0), Tooltip (Root wrapped in a provider with optional delayDuration), TooltipTrigger, and TooltipContent (portal-rendered, sideOffset=0, with an arrow). Content uses bg-foreground text-background (inverted), rounded-md, px-4 py-2, sm font-normal, text-balance, fade/zoom/slide animations, and includes a small rotated-arrow element at the bottom.",
+  "design_language": "Standard shadcn tooltip — inverted bg-foreground text-background pill with a small arrow, rounded-md, text-balance for clean wrapping. Animations come from Tailwind data-state utilities (fade, zoom, slide-from-side).",
+  "aesthetic": "Quiet shadcn tooltip primitive with inverted colors and a directional arrow.",
+  "components_breakdown": [
+    "TooltipProvider — Provider with default delayDuration=0",
+    "Tooltip — Root wrapped in a Provider with optional delayDuration prop",
+    "TooltipTrigger — Radix Trigger passthrough",
+    "TooltipContent — portal-rendered content with arrow, sideOffset=0, animations"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tooltip",
+    "Default delayDuration=0 (immediate) on TooltipProvider",
+    "Tooltip accepts a delayDuration prop that overrides the provider's",
+    "Inverted bg-foreground text-background palette",
+    "Includes a small rotated TooltipPrimitive.Arrow",
+    "Animated open/close via Tailwind data-state utilities (fade, zoom, slide)",
+    "CSS-variable-driven transform origin for placement-aware scaling"
+  ],
+  "interactions": [
+    "Hover or focus trigger to open tooltip",
+    "Move pointer away (or blur) to close",
+    "Default side is top (overridable via side prop on TooltipContent)"
+  ],
+  "when_to_use": [
+    "Short hints on icon buttons, truncated text, or toolbar controls",
+    "Anywhere you need a shadcn-style tooltip with arrow",
+    "When you want immediate (no-delay) tooltips by default"
+  ],
+  "when_not_to_use": [
+    "Rich content previews — use HoverCard instead",
+    "Critical information that should always be visible — use a label"
+  ],
+  "accessibility_notes": "Inherits Radix's tooltip semantics: aria-describedby on trigger, proper role=tooltip on content, and dismiss on Escape. delayDuration=0 means tooltips appear instantly, which can be jarring for keyboard users — consider a small delay.",
+  "customization_guide": "Pass side=\"top|bottom|left|right\" and sideOffset on TooltipContent to control placement. The inverted palette is hard-coded via bg-foreground text-background — override via className. The arrow is rendered inside TooltipContent and inherits the foreground fill.",
+  "dependencies": { "runtime": ["@radix-ui/react-tooltip"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 64,
+  "tags": ["tooltip", "popover", "shadcn", "radix", "primitive", "tailwind", "ui-primitive", "accessible", "hint"],
+  "similar_components": ["jshguo/interfaces-tooltip"]
+}

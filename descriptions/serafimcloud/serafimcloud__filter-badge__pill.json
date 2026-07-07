@@ -1,0 +1,59 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/filter-badge/pill",
+  "name": "FilterBadge",
+  "slug": "filter-badge",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/filter-badge/pill.tsx",
+  "url": "https://21st.dev/@serafim/components/filter-badge/pill",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/filter-badge/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 91,
+  "likes": 4,
+  "bookmarks": 31,
+  "created_at": "2025-01-22T20:18:19.927053",
+  "original_prompt": "Filter Badge inspired by Tremor",
+  "what_it_does": "A Tremor-inspired FilterBadge component that renders a small removable chip representing an active filter. The component supports three cva variants (default rectangular, pill fully-rounded, avatar) — this entry showcases variant='pill', which renders a label + divider + value structure inside a fully-rounded chip with a removable close button using Remix RiCloseFill. The avatar variant is also available for filter chips that need an avatar image instead of a label/value pair.",
+  "design_language": "Tremor-style filter chip using tailwind-tremor tokens (text-tremor-label, rounded-tremor-full). The pill variant uses rounded-tremor-full for a capsule shape; the value text is font-medium text-foreground (darker than the muted label) and is separated from the label by a 1px vertical divider. The remove button is a size-5 circle that switches to rounded-tremor-full on the pill variant and highlights on hover.",
+  "aesthetic": "Pill-shaped filter chip, Tremor-inspired, restrained.",
+  "components_breakdown": [
+    "FilterBadge — main span component with cva variant map (default/pill/avatar)",
+    "Label/value pair — label, divider (h-4 w-px bg-border), value (font-medium text-foreground)",
+    "Remove button — size-5 ghost button with Remix RiCloseFill, aria-label='Remove', onClick=onRemove",
+    "filterBadgeVariants — exported cva function"
+  ],
+  "key_features": [
+    "variant='pill' renders a fully-rounded chip with label + divider + value",
+    "Three variants: default (rounded-tremor-small), pill (rounded-tremor-full), avatar",
+    "Removable via onRemove callback — remove button rounds differently per variant",
+    "Label/value text hierarchy via muted-foreground label + foreground value"
+  ],
+  "interactions": [
+    "Click the remove button (when onRemove is provided) to dismiss the filter"
+  ],
+  "when_to_use": [
+    "Active-filter chips above a data table ('Status: Open [x]', 'Date: Today [x]')",
+    "Search refinement bars showing the current filter set",
+    "Faceted search UIs where each chip represents a selected facet"
+  ],
+  "when_not_to_use": [
+    "Static status badges that aren't removable (use a plain Badge)",
+    "Filter chips needing avatars (use variant='avatar')"
+  ],
+  "accessibility_notes": "The remove button has aria-label='Remove' and the icon is aria-hidden, which is correct. Ensure the label and value text together convey the filter meaning — e.g. 'Status: Open' rather than just 'Open'.",
+  "customization_guide": "Pass variant='pill', supply label and value strings as props, and provide onRemove to enable the dismiss button. The 1px divider and font-medium value styling can be overridden via className.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "@remixicon/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 89,
+  "tags": ["badge", "filter", "pill", "chip", "tremor", "cva", "design-system", "removable", "remixicon", "primitive", "filter-bar"],
+  "similar_components": ["serafimcloud/filter-badge", "serafimcloud/filter-badge-avatar", "serafimcloud/status-badge"]
+}

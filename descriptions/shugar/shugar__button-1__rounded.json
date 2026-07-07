@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/button-1/rounded",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "shugar",
+  "source_path": "components/shugar/button-1/rounded.tsx",
+  "url": "https://21st.dev/@shugar/components/button-1/rounded",
+  "preview_url": "https://cdn.21st.dev/shugar/button-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 355,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Trigger an action or event, such as submitting a form or displaying a dialog.",
+  "what_it_does": "Same Button component as the default, demonstrated with the `shape=\"rounded\"` prop which applies `rounded-[100px]` to produce a fully-pill-shaped button across all sizes. Useful for softer marketing-style CTAs while keeping the Vercel Geist color system intact.",
+  "design_language": "Vercel/Geist monochrome with a pill radius (rounded-[100px]) — the only deviation from the default square shape, giving the same primary gray-1000 fill a friendlier silhouette.",
+  "aesthetic": "SaaS / marketing CTA button with soft pill corners, Vercel Geist style.",
+  "components_breakdown": [
+    "Button — polymorphic button, rounded-shape variant demo",
+    "shapes — map containing square / circle / rounded corner-radius options"
+  ],
+  "key_features": [
+    "Pill shape via rounded-[100px] applied uniformly across all sizes",
+    "All other props (size, type, prefix/suffix, loading, disabled) still work",
+    "Pairs with svgOnly + circle for fully circular icon buttons"
+  ],
+  "interactions": [
+    "Identical hover/focus/disabled behavior to the default Button",
+    "Shape change is purely visual; no layout shift"
+  ],
+  "when_to_use": [
+    "Marketing CTAs where a softer pill reads friendlier than a sharp rectangle",
+    "Onboarding / signup buttons paired with rounded inputs",
+    "Pricing-page action buttons"
+  ],
+  "when_not_to_use": [
+    "Dense admin tables where sharp corners save horizontal space",
+    "Toolbar icon buttons (prefer svgOnly + circle)"
+  ],
+  "accessibility_notes": "Identical to the default Button — native <button>, tabIndex 0, focus-ring shadow. Radius change has no a11y impact.",
+  "customization_guide": "The rounded value (100px) is set in the shapes lookup; tweak there to make it more or less pronounced. The same lookup lets you add new shape presets without touching the render logic.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": [
+    "button",
+    "pill-shape",
+    "rounded",
+    "ui-primitive",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "marketing",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/button-1",
+    "shadcn/button",
+    "shugar/badge-1"
+  ]
+}

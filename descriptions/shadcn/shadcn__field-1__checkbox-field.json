@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/field-1/checkbox-field",
+  "name": "field-1",
+  "slug": "field-1",
+  "author": "shadcn",
+  "source_path": "components/shadcn/field-1/checkbox-field.tsx",
+  "url": "https://21st.dev/@shadcn/components/field-1/checkbox-field",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-1/default/preview.1760071813040.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 64,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T04:50:48.909417",
+  "original_prompt": "Here is Field component",
+  "what_it_does": "Variant of the shadcn Field-1 primitive intended for checkbox compositions (Field + FieldLabel + FieldDescription + Checkbox). The shipped source is identical to the base field-1 module and exports FieldSet, FieldLegend, FieldGroup, Field, FieldContent, FieldLabel, FieldTitle, FieldDescription, FieldSeparator, and FieldError. FieldSet auto-collapses gap to 3 when it contains a checkbox-group. FieldLabel becomes a choice-card surface — its has-data-[state=checked]:bg-primary/5 highlights the entire label when the wrapped checkbox is checked.",
+  "design_language": "shadcn/ui minimal flat with checkbox-card affordances. FieldLabel uses has-[>[data-slot=field]]:rounded-md border so each checkbox option becomes a bordered card. Checked state surfaces via has-data-[state=checked]:bg-primary/5 border-primary dark:bg-primary/10.",
+  "aesthetic": "Editorial SaaS checkbox cards, dark-mode ready.",
+  "components_breakdown": [
+    "FieldSet — semantic fieldset, auto-collapses gap to 3 for checkbox-group",
+    "FieldLegend — legend with variant=legend or label",
+    "FieldGroup — flex-col @container with responsive breakpoint",
+    "Field — flex container with orientation variants",
+    "FieldContent — inner content wrapper",
+    "FieldLabel — Label that becomes a bordered checkbox card; highlights when wrapped checkbox is checked",
+    "FieldTitle — non-form-label title",
+    "FieldDescription — muted helper text",
+    "FieldSeparator — hairline divider",
+    "FieldError — role=alert error renderer"
+  ],
+  "key_features": [
+    "FieldSet auto-collapses gap to 3 for checkbox-group children",
+    "FieldLabel becomes a bordered checkbox card when wrapping a checkbox",
+    "Checked checkbox highlights the entire label card via has-data-[state=checked]",
+    "Three Field orientations via CVA",
+    "FieldError accepts errors array",
+    "Disabled state propagated via group-data-[disabled=true]/field:opacity-50"
+  ],
+  "interactions": [
+    "Click on FieldLabel toggles the wrapped checkbox",
+    "Checked checkbox visually highlights the entire label card",
+    "Disabled field dims children to opacity-50"
+  ],
+  "when_to_use": [
+    "Multi-select preference cards (topics, tags, channels)",
+    "Onboarding opt-in checkboxes with descriptions per option",
+    "Notification settings (email, push, SMS) with rich descriptions",
+    "Feature selection cards where multiple options can be chosen"
+  ],
+  "when_not_to_use": [
+    "Single-choice questions (use the radio variant instead)",
+    "Plain checkbox lists without card chrome (use Checkbox directly)",
+    "Inline checkboxes in a sentence (use a plain Checkbox)"
+  ],
+  "accessibility_notes": "FieldLabel wraps the shadcn Label primitive, which associates with the checkbox via htmlFor. Native checkbox semantics come from the underlying Radix Checkbox. Disabled state must also be set on the actual checkbox input.",
+  "customization_guide": "Checkbox-card styling lives on FieldLabel — override has-data-[state=checked] rules to recolor. To change card padding, adjust [&>*]:data-[slot=field]:p-4. Field orientation can be set to horizontal for inline checkbox layouts.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 244,
+  "tags": [
+    "field",
+    "checkbox",
+    "checkbox-card",
+    "form",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "choice-card",
+    "multi-select"
+  ],
+  "similar_components": [
+    "shadcn/field-1/choice-card",
+    "shadcn/checkbox",
+    "shadcn/field-1/radio"
+  ]
+}

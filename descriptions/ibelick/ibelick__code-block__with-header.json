@@ -1,0 +1,59 @@
+{
+  "uid": "ibelick/components/ibelick/code-block/with-header",
+  "name": "CodeBlock",
+  "slug": "code-block",
+  "author": "ibelick",
+  "source_path": "components/ibelick/code-block/with-header.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/code-block/with-header",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the CodeBlock compound component, identical source to the base. Intended to demo composing CodeBlockGroup (header row) above CodeBlockCode to show a filename, language badge, or copy button before the highlighted code. Syntax highlighting uses shiki server-side via codeToHtml.",
+  "design_language": "Same shadcn-style compound component — rounded-xl border with bg-card/text-card-foreground, overflow-clip, 13px font size, 4px pre padding. Header row uses flex justify-between for filename + controls. Default theme is github-light.",
+  "aesthetic": "Editorial code block, shadcn design system.",
+  "components_breakdown": [
+    "CodeBlock: outer container with border + rounded-xl",
+    "CodeBlockCode: shiki-highlighted code renderer with SSR fallback",
+    "CodeBlockGroup: header row (filename + controls) using flex justify-between"
+  ],
+  "key_features": [
+    "shiki-based async syntax highlighting",
+    "SSR fallback: renders plain code before hydration",
+    "Configurable language (default tsx) and theme (default github-light)",
+    "Header row composable via CodeBlockGroup",
+    "Overflow-x-auto for long lines"
+  ],
+  "interactions": [
+    "No direct interaction in this variant (header typically holds a copy button)"
+  ],
+  "when_to_use": [
+    "Documentation pages with code samples + filenames",
+    "Tutorial blocks where language matters",
+    "Marketing/dev pages with copy-to-clipboard code"
+  ],
+  "when_not_to_use": [
+    "Static code without syntax highlighting — overkill",
+    "Apps without shiki installed"
+  ],
+  "accessibility_notes": "Code is rendered as semantic <pre><code> via shiki; ensure the header has accessible names for any controls.",
+  "customization_guide": "Place CodeBlockGroup with filename/controls as the first child of CodeBlock, then CodeBlockCode. Pass language and theme props to CodeBlockCode. Override styling via className on any subcomponent.",
+  "dependencies": {
+    "runtime": ["shiki"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 94,
+  "tags": ["code-block", "syntax-highlighting", "shiki", "shadcn", "compound-component", "tailwind", "documentation", "header", "developer", "marketing"],
+  "similar_components": ["ibelick/code-block", "shadcn/code-block"]
+}

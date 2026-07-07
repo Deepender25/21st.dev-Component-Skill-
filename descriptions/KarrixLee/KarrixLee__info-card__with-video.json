@@ -1,0 +1,78 @@
+{
+  "uid": "KarrixLee/components/KarrixLee/info-card/with-video",
+  "name": "info-card",
+  "slug": "info-card",
+  "author": "KarrixLee",
+  "source_path": "components/KarrixLee/info-card/with-video.tsx",
+  "url": "https://21st.dev/@KarrixLee/components/info-card/with-video",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Same dismissible InfoCard system as the other variants, with InfoCardMedia configured to showcase video media items. Up to three muted, playsInline `<video>` elements stack and fan out on hover with the same spring-driven rotation/translate/scale as the image variant. Videos preload metadata only and fire onLoadedData to signal the card-reveal gate.",
+  "design_language": "Shadcn-style info card with stacked video thumbnails that fan out on hover. Same spring-animated fan and bottom gradient overlay as the image variant, but each media element is a muted video with object-cover, border, and shadow-lg.",
+  "aesthetic": "Dismissible info card with hover-revealed video stack that fans out — media-rich notification card.",
+  "components_breakdown": [
+    "InfoCard — root component with hover, dismiss, and media-loaded state",
+    "InfoCardTitle / InfoCardDescription / InfoCardContent / InfoCardFooter / InfoCardDismiss / InfoCardAction — same as other variants",
+    "InfoCardMedia — renders up to 3 video (or image) items, fans them out on hover, tracks onLoadedData for each video"
+  ],
+  "key_features": [
+    "Up to 3 stacked video items with per-index rotateZ, translateX/Y, and scale on hover",
+    "Videos rendered with muted, playsInline, preload='metadata' for mobile-friendly autoplay-safe previews",
+    "Spring-based height animation between shrinkHeight (75) and expandHeight (150)",
+    "Per-video onLoadedData tracking gates the card's reveal animation",
+    "Bottom transparent-to-white gradient overlay hides the lower portion when collapsed",
+    "Overflow becomes visible 100ms after hover to allow the fan to extend beyond the card",
+    "Same dismiss semantics ('once' / 'forever' + localStorage) as the simple variant",
+    "Mixed media support — InfoCardMedia accepts both image and video items in the same array"
+  ],
+  "interactions": [
+    "Hover the card to expand media height and fan out the videos",
+    "Videos scale and rotate based on their position (0, 1, 2)",
+    "Leave hover to collapse back to the stacked peek with gradient fade",
+    "Click the dismiss control to remove the card"
+  ],
+  "when_to_use": [
+    "Notification cards that preview attached videos (e.g. shared clips, recordings)",
+    "Activity feed items where a stack of video thumbnails should fan out on hover",
+    "Marketing announcement cards with short looping video previews",
+    "Product update cards showing feature demos"
+  ],
+  "when_not_to_use": [
+    "Single-video cards (the fan logic is overkill — use a regular <video> instead)",
+    "Touch-only contexts (no hover to trigger the fan)",
+    "Bandwidth-sensitive contexts (multiple videos preload metadata)"
+  ],
+  "accessibility_notes": "Videos are muted and playsInline, so they won't autoplay with sound. The hover fan is decorative and mouse-only. The card waits for video metadata to load before revealing — authors should ensure videos have poster frames or fallback content. The dismiss control is a div with onClick — add proper button semantics for keyboard users.",
+  "customization_guide": "Pass an array of media items with `type: 'video'` to InfoCardMedia. Tune `shrinkHeight` and `expandHeight` for collapsed and expanded heights. Edit the per-index rotation / translate / scale functions (getRotation, getTranslateX, getTranslateY, getScale) inside InfoCardMedia to change the fan shape. Mix image and video items in the same media array if desired.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 435,
+  "tags": [
+    "card",
+    "info-card",
+    "video",
+    "stack",
+    "fan",
+    "hover-animation",
+    "dismissible",
+    "shadcn",
+    "motion",
+    "notification"
+  ],
+  "similar_components": ["KarrixLee/info-card/simple", "KarrixLee/info-card/with-images", "KarrixLee/unsave-popup"]
+}

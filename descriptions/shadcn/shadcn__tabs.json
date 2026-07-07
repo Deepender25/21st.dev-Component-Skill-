@@ -1,0 +1,64 @@
+{
+  "uid": "shadcn/components/shadcn/tabs",
+  "name": "Tabs",
+  "slug": "tabs",
+  "author": "shadcn",
+  "source_path": "components/shadcn/tabs.tsx",
+  "url": "https://21st.dev/@shadcn/components/tabs",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "A four-piece tabs primitive wrapping Radix TabsPrimitive. The Root holds the active value, List is a 40px rounded-md muted-bg container, Trigger is a rounded-sm pill that turns to bg-background with shadow-sm when active, and Content renders the active panel.",
+  "design_language": "Flat shadcn tabs — pill-style segmented control with muted-background track and active-tab background fill. Triggers use whitespace-nowrap to prevent label wrap and transition-all for smooth state changes. Content has mt-2 spacing and a focus-visible ring.",
+  "aesthetic": "SaaS dashboard tabs, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Tabs — Radix Root re-export (controlled via value/onValueChange or defaultValue)",
+    "TabsList — inline-flex h-10 rounded-md bg-muted p-1 container",
+    "TabsTrigger — pill with data-state=active styling (bg-background, text-foreground, shadow-sm)",
+    "TabsContent — panel with focus-visible ring and mt-2 spacing"
+  ],
+  "key_features": [
+    "Built on Radix TabsPrimitive for accessible tablist semantics",
+    "Active tab gets bg-background, text-foreground, and shadow-sm",
+    "Triggers use whitespace-nowrap to prevent label wrapping",
+    "Disabled state disables pointer events and dims opacity",
+    "Forwarded refs on List, Trigger, and Content"
+  ],
+  "interactions": [
+    "Click a trigger to switch panels",
+    "ArrowLeft/ArrowRight navigates between triggers",
+    "Tab key moves focus into the active panel content",
+    "Active trigger gets bg-background fill + shadow-sm"
+  ],
+  "when_to_use": [
+    "Dashboard sections with categorical content (Overview/Activity/Settings)",
+    "Settings panels with grouped preferences",
+    "Product detail pages (Description/Reviews/FAQ)",
+    "Onboarding step indicators"
+  ],
+  "when_not_to_use": [
+    "Disclosure that needs to show multiple panels at once — use Accordion",
+    "Wizard flows with sequential steps — use a custom stepper"
+  ],
+  "accessibility_notes": "Radix TabsPrimitive provides role=\"tablist\", role=\"tab\", role=\"tabpanel\", aria-selected, and arrow-key navigation. Each TabsTrigger should have a unique value and a text label for screen reader announcement.",
+  "customization_guide": "Override the track style via className on TabsList (e.g. grid grid-cols-3 for equal-width tabs). Customize active-tab visuals via data-[state=active] classes. TabsContent accepts any children including forms, charts, or nested tabs.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-tabs"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 56,
+  "tags": ["tabs", "shadcn", "primitive", "radix", "tablist", "tailwind", "ui-primitive", "minimalist", "accessibility", "navigation"],
+  "similar_components": ["shadcn/components/shadcn/tabs/with-card", "shadcn/components/shadcn/accordion", "shadcn/components/shadcn/navigation-menu"]
+}

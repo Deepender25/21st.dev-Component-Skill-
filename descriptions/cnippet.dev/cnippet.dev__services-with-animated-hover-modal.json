@@ -1,0 +1,55 @@
+{
+  "uid": "cnippet.dev/components/cnippet.dev/services-with-animated-hover-modal",
+  "name": "services-with-animated-hover-modal",
+  "slug": "services-with-animated-hover-modal",
+  "author": "cnippet.dev",
+  "source_path": "components/cnippet.dev/services-with-animated-hover-modal.tsx",
+  "url": "https://21st.dev/@cnippet_dev/components/services-with-animated-hover-modal",
+  "preview_url": "https://cdn.21st.dev/cnippet.dev/services-with-animated-hover-modal/default/preview.1774625573593.png",
+  "video_url": "https://cdn.21st.dev/cnippet.dev/services-with-animated-hover-modal/default/video.1774625573593.mp4",
+  "license": "",
+  "registry": "blocks",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 332,
+  "created_at": "2026-03-27T15:32:58.592804",
+  "original_prompt": "A responsive services component that displays a list of offerings. On hover, a modal follows the cursor, revealing project images with smooth scaling and transition effects. Built with GSAP for cursor‑following animations and Framer Motion for scale transitions.",
+  "what_it_does": "Renders a minimal placeholder counter component — a centered column with a 'Component Example' heading, the current count, and two buttons (+/-) that increment or decrement the count. Despite the slug and original prompt describing a services list with a cursor-following hover modal, the source contains no services markup, no GSAP, and no Framer Motion; it appears to be a template stub rather than the intended component.",
+  "design_language": "Bare-bones Tailwind utility layout — flex-col items-center, gap-4, p-4, rounded-lg. No styling beyond the default browser button appearance and standard font weights. No theme, no animation, no decoration.",
+  "aesthetic": "Generic counter stub — does not match the promised services-with-hover-modal aesthetic.",
+  "components_breakdown": [
+    "Component — single named export, renders heading + count + two buttons"
+  ],
+  "key_features": [
+    "useState counter (increment / decrement)",
+    "cn() class merge utility usage",
+    "Tailwind flex-col layout"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a placeholder or starter template for a real services block",
+    "Testing that a component pipeline renders"
+  ],
+  "when_not_to_use": [
+    "Any production services section — this is not a services block",
+    "Pages needing the cursor-following hover modal described in the prompt"
+  ],
+  "accessibility_notes": "The buttons have no aria-label or visible text beyond '+/-', which screen readers may announce poorly. The heading hierarchy (h1 then h2) is reasonable.",
+  "customization_guide": "Replace the entire component body with the intended services markup. The cn import from @/lib/utils and React useState are already in place. To match the original prompt, you would need to add GSAP and Framer Motion imports and implement a cursor-following hover modal.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["services", "placeholder", "counter", "stub", "template", "minimal", "cnippet", "tailwind"],
+  "similar_components": ["cnippet.dev/vercep-feature-1", "cnippet.dev/hero"]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/with-search-button",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/with-search-button.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/with-search-button",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'with-search-button' variant of the the-input registry family — a search Input paired with a trailing Search button. However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No search button, no Search icon, no inline-flex layout is composed; consumers would need to add a shadcn Button next to the Input themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended with-search-button treatment typically renders the Input alongside a shadcn Button (with a Search lucide-react icon) in an inline-flex group sharing a single rounded border, but the source does not include it.",
+  "aesthetic": "Placeholder example file for a search input with a trailing search button.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no search button rendered)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies trailing search button, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Search button requires manually composing with a shadcn Button in an inline-flex group"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no search button rendered)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a search-button input demo",
+    "When you want the basic Input01 example under a 'with-search-button' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a search button — compose the Input with a shadcn Button (Search icon) in an inline-flex group yourself",
+    "When you need a simple input with leading search icon only (use the with-addon variant instead)"
+  ],
+  "accessibility_notes": "The search button should have type='submit' and an accessible label (e.g. aria-label='Search') if it contains only an icon. Wrap the group in a <form onSubmit> for keyboard Enter support.",
+  "customization_guide": "Compose a with-search-button demo by rendering an inline-flex group with the Input on the left and a shadcn Button (containing a Search lucide-react icon, type='submit') on the right, sharing a single rounded border via rounded-l-none / rounded-r-none utilities.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "search", "button", "demo", "variant", "placeholder", "minimal", "ui", "example"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

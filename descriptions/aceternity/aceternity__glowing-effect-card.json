@@ -1,0 +1,60 @@
+{
+  "uid": "aceternity/components/aceternity/glowing-effect-card",
+  "name": "glowing-effect-card",
+  "slug": "glowing-effect-card",
+  "author": "aceternity",
+  "source_path": "components/aceternity/glowing-effect-card.tsx",
+  "url": "https://21st.dev/@aceternity/components/glowing-effect-card",
+  "preview_url": "https://cdn.21st.dev/larsen66/glowing-effect-card/default/preview.1750553359052.png",
+  "video_url": "https://cdn.21st.dev/larsen66/glowing-effect-card/default/video.1750553359052.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 77,
+  "likes": 0,
+  "bookmarks": 98,
+  "created_at": "2025-06-22T00:49:23.403159",
+  "original_prompt": "Here is Glowing Effect Card component",
+  "what_it_does": "A reusable GlowingEffect overlay (memoized) that tracks the pointer across the document and rotates a conic-gradient border around any parent element. When the cursor is within the element's bounds (plus a proximity padding), it sets --active=1 and computes the angle from element center to cursor via atan2; the angle is animated smoothly with motion's animate(). An inactive zone near the center suppresses the glow.",
+  "design_language": "Aurora-border effect: a default variant uses four radial-gradient color stops (pink #dd7bbb, gold #d79f1e, green #5a922c, blue #4c7894) wrapped in a repeating-conic-gradient, masked to a thin border via mask-composite:intersect. The white variant simplifies to a black repeating-conic. CSS custom properties (--start, --active, --spread, --blur) drive the animation; the glow follows the cursor angle in real time.",
+  "aesthetic": "cursor-tracking gradient border, modern SaaS card accent",
+  "components_breakdown": [
+    "GlowingEffect — memoized main export; owns containerRef, lastPosition, animationFrameRef",
+    "handleMove (useCallback) — computes distance from center, inactiveRadius, atan2 angle, then animates --start",
+    "useEffect — registers window scroll + document.body pointermove listeners (passive)",
+    "Inner .glow div — uses ::after pseudo with conic-gradient mask to render only the border"
+  ],
+  "key_features": [
+    "Pointer-tracking angle via atan2, smoothed with motion.animate over movementDuration (default 2s)",
+    "Inactive zone (default 0.7) suppresses glow near element center",
+    "Proximity padding (default 0) extends the active bounding box",
+    "requestAnimationFrame-throttled move handler for performance",
+    "Default multi-color aurora gradient OR white-only variant",
+    "Configurable blur, spread, borderWidth, movementDuration"
+  ],
+  "interactions": [
+    "Pointer move (anywhere on body): angle and active state update for the bound element",
+    "Scroll: handleMove re-evaluates (in case the element moved under the cursor)",
+    "Outside inactive zone + within proximity: --active=1, gradient animates"
+  ],
+  "when_to_use": [
+    "SaaS feature cards that want a cursor-tracking gradient border accent",
+    "Pricing tiers or highlight cards on marketing pages",
+    "Bento grids where each card lights up as the cursor passes"
+  ],
+  "when_not_to_use": [
+    "Pages with many cards — body-level pointermove + atan2 per card adds up",
+    "Apps that must respect prefers-reduced-motion (no guard, continuous angle animation)"
+  ],
+  "accessibility_notes": "The glow is decorative and pointer-events-none, so it doesn't affect interaction. However, the body-level pointermove listener has no reduced-motion opt-out, and the conic-gradient may be visually noisy for some users.",
+  "customization_guide": "Tweak blur (default 0), spread (default 20), borderWidth (default 1), inactiveZone (default 0.7), proximity, and movementDuration (default 2) via props. The variant='white' switch collapses to a single-color gradient. The default color stops live in the inline style and can be re-colored.",
+  "dependencies": { "runtime": ["motion"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 191,
+  "tags": ["card", "glow", "gradient-border", "cursor-tracking", "conic-gradient", "framer-motion", "saas", "marketing", "bento", "aurora"],
+  "similar_components": ["aceternity/cover", "aceternity/glowing-background-stars-card", "aceternity/pointer-highlight"]
+}

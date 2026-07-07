@@ -1,0 +1,76 @@
+{
+  "uid": "intentui/components/intentui/button7/button-pending",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7/button-pending.tsx",
+  "url": "https://21st.dev/@intentui/components/button7/button-pending",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Ships the IntentUI Button primitive intended to be demonstrated in its pending (loading) state. The source defines an accessible Button on react-aria-components ButtonPrimitive with intent, size, isCircle, isDisabled, and isPending variants, plus dedicated icon and loader slot styling. The pending variant (isPending true) renders at opacity-50; consumers typically swap their data-slot='icon' child for a data-slot='loader' spinner.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, focus-visible ring, and dedicated icon and loader slot styling via *:data-[slot=icon] and *:data-[slot=loader]. The isPending variant dims the whole button to 50% opacity so the loader reads as a busy state.",
+  "aesthetic": "Design-system button / react-aria accessible primitive (pending variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "Dedicated loader slot styling via data-slot=loader",
+    "isPending visual state: opacity-50 dim of the whole button",
+    "Children can be a render prop receiving react-aria button values",
+    "Pairs naturally with the IntentUI Loader component"
+  ],
+  "interactions": [
+    "Pending buttons render at 50% opacity to signal a busy state",
+    "Loader data-slot child gets consistent sizing with icon slots",
+    "Hover/pressed styling still applies but is dimmed"
+  ],
+  "when_to_use": [
+    "Async submit buttons that should communicate an in-flight request",
+    "Showing the canonical pending appearance of the IntentUI Button",
+    "Anywhere a Loader spinner should sit inside the button affordance"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Cases where you need a fully bespoke loading overlay rather than an inline spinner",
+    "Showing the default/disabled/icon variants (use other button7 variants)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so the pending state can be paired with aria-busy or disabled to convey status to assistive tech. The Loader child should carry an aria-label or aria-hidden depending on whether the button text still conveys the action.",
+  "customization_guide": "Pass isPending and swap the icon child for a Loader with data-slot='loader' to render this variant. Combine with any intent/size/isCircle combination; the loader slot auto-sizes to match icon dimensions.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "pending-state",
+    "loading",
+    "loader-slot",
+    "variants",
+    "intent",
+    "icon-slot"
+  ],
+  "similar_components": []
+}

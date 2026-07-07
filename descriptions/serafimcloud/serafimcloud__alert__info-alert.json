@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/info-alert",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/info-alert.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/info-alert",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 13,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Alert primitive configured for the info severity. The forwardRef div carries role='alert' and a CVA variant map with five severities; selecting variant='info' applies border-blue-500/50 and text-blue-600 for the standard informational look. The component also exposes two sizes (sm/lg), an isNotification floating mode (z-[100], max-w-[400px], shadow), a row/complex layout prop, and icon/action slots — pair with a blue info icon to complete the visual.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders. The info variant uses a 50%-opacity blue border plus blue-600 text — restrained enough to read as 'for your information' rather than as an error. The complex layout vertically stacks the icon against the children.",
+  "aesthetic": "Informational inline alert, design-system grade, calm blue.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container; use variant='info'",
+    "AlertTitle — h5 text-sm font-medium for the info headline",
+    "AlertDescription — muted-foreground supporting text",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "variant='info' applies border-blue-500/50 + text-blue-600",
+    "Two sizes (sm, lg), isNotification floating mode, row/complex layouts",
+    "Icon and action slots for pairing with an info icon and a 'Learn more' link",
+    "Forwarded refs on every subcomponent"
+  ],
+  "interactions": [
+    "Action slot is suitable for a 'Learn more' link or 'Got it' dismiss button"
+  ],
+  "when_to_use": [
+    "System status notices ('Scheduled maintenance Friday 2-4am')",
+    "Contextual hints above forms ('Tip: use your work email')",
+    "Release notes or changelog pointers ('New feature available — See what's new')"
+  ],
+  "when_not_to_use": [
+    "Error or success states (use the error/success variants)",
+    "Critical warnings (use warning variant for stronger urgency)"
+  ],
+  "accessibility_notes": "Consider role='status' instead of role='alert' for non-urgent info — role='alert' is assertive and may interrupt screen reader users. The blue-600 text on white should pass WCAG AA, but verify after retheming.",
+  "customization_guide": "Select variant='info' and pair with a blue info icon (e.g. lucide Info). To retheme, swap the blue-500/50 + blue-600 tokens inside alertVariants to your theme's info color.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "info", "shadcn", "cva", "design-system", "notification", "semantic-colors", "blue", "forwardref", "primitive", "informational"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/success-alert", "serafimcloud/warning-alert"]
+}

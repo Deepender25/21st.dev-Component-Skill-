@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/feedback-dialog",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/feedback-dialog.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/feedback-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended to host a feedback form — a Radix Dialog with centered translate animation, scrollable content area (max-h-[calc(100%-4rem)]), built-in Cross2Icon close button, black/80 backdrop overlay, and the standard DialogHeader/Footer/Title/Description helpers. The shipped source is the generic Dialog; the listing preview composes it with a feedback form (rating, textarea, submit) inside.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. Enter/exit animations combine fade + zoom-in-95 + slide-from-center for a smooth, restrained motion.",
+  "aesthetic": "Quiet, professional SaaS modal suited to feedback collection.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with Cross2Icon close button, scrollable, animated",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically when content exceeds viewport",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Responsive footer stacks on mobile and goes row on sm+"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Tab cycles through focusable elements within the dialog",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Feedback forms that should command attention without leaving the page",
+    "Rating-and-comment prompts after a task completes",
+    "Quick surveys embedded in a product flow"
+  ],
+  "when_not_to_use": [
+    "Inline feedback widgets where a popover is less intrusive",
+    "Critical alerts where a non-dismissible AlertDialog is more appropriate",
+    "Long forms where a dedicated page is more usable"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label.",
+  "customization_guide": "Compose DialogHeader/Title/Description for the feedback prompt, drop a Textarea and rating control into the body, and place submit/cancel buttons in DialogFooter. Override DialogContent's max-width via className if the form needs more room.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "feedback", "shadcn", "radix", "tailwind", "overlay", "accessibility", "saas", "form"],
+  "similar_components": ["originui/dialog", "originui/dialog/rating-dialog", "originui/dialog/sign-in-dialog", "shadcn/dialog"]
+}

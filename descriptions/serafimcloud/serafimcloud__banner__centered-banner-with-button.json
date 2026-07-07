@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/centered-banner-with-button",
+  "name": "Banner",
+  "slug": "banner",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/centered-banner-with-button.tsx",
+  "url": "https://21st.dev/@serafim/components/banner/centered-banner-with-button",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/banner/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 269,
+  "likes": 7,
+  "bookmarks": 22,
+  "created_at": "2025-01-21T10:13:10.377863",
+  "original_prompt": "Banner alert inspired by shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Banner primitive configured for a centered-text + button composition. The forwardRef div carries cva variants (default, muted dark, border-bottom), three sizes (sm/default/lg), a rounded toggle, an isClosable flag with onClose, and a layout prop ('row' | 'center' | 'complex'). Selecting layout='center' applies justify-center to the inner flex container so the children + CTA sit on the banner's centerline — ideal for a short, single-line announcement with one button.",
+  "design_language": "Shadcn flat design with relative w-full surface. The center layout aligns everything on the centerline; the action+close cluster still docks to the trailing edge of the centered flex container, keeping the close button reachable. The muted dark variant is a common pick for a centered emphasis strip.",
+  "aesthetic": "Centered announcement strip, design-system grade, balanced.",
+  "components_breakdown": [
+    "Banner — forwardRef container with cva variants and layout='center' for centered content",
+    "Action slot — hosts the centered CTA button",
+    "Close button — shadcn Button (ghost) with lucide X icon (when isClosable is set)",
+    "bannerVariants — exported cva function"
+  ],
+  "key_features": [
+    "layout='center' applies justify-center to the inner flex container",
+    "Three CVA variants (default, muted dark, border-bottom)",
+    "Three sizes, rounded toggle, optional isClosable close",
+    "Row/center/complex layouts for different content shapes"
+  ],
+  "interactions": [
+    "Click the centered action button (passed via the action prop)",
+    "Close (X) button fires onClose when isClosable is set"
+  ],
+  "when_to_use": [
+    "Short single-CTA announcement strips ('Black Friday — Shop now')",
+    "Centered sitewide notice with one button",
+    "Mobile-first banners where a centered layout reads cleaner"
+  ],
+  "when_not_to_use": [
+    "Banners with a title + description + CTA (use the complex layout instead)",
+    "Multi-CTA compositions (centered cluster gets crowded)"
+  ],
+  "accessibility_notes": "The banner has no role; consider role='region' with aria-label='Announcement' for screen readers. The close button has aria-label='Close banner'.",
+  "customization_guide": "Set layout='center' and pass a single Button into the action prop. Toggle isClosable to add the close button. The muted variant gives a darker emphasis strip.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": ["banner", "centered", "button", "shadcn", "cva", "design-system", "announcement", "strip", "closable", "primitive"],
+  "similar_components": ["serafimcloud/banner", "serafimcloud/banner-with-link", "serafimcloud/new-feature-banner"]
+}

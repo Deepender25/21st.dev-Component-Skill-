@@ -1,0 +1,85 @@
+{
+  "uid": "originui/originui/slider/slider-with-ticks",
+  "name": "Slider",
+  "slug": "slider",
+  "author": "originui",
+  "source_path": "components/originui/slider/slider-with-ticks.tsx",
+  "url": "https://21st.dev/@originui/components/slider/slider-with-ticks",
+  "preview_url": "https://cdn.21st.dev/user_originui/slider/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 719,
+  "likes": 18,
+  "bookmarks": 51,
+  "created_at": "2025-01-20T17:46:15.747884",
+  "original_prompt": "Enhanced shadcn/ui slider",
+  "uses_client_directive": true,
+  "what_it_does": "A Radix UI primitive-based Slider component that renders a horizontal or vertical track with one or more draggable thumbs. It maintains an internal value array synced from `value` or `defaultValue` props, supports an optional tooltip that appears on pointer-down and disappears on pointer-up, and forwards every other prop (min, max, step, orientation, disabled) through to the underlying Radix root. This file ships the same reusable Slider primitive intended to be configured as a slider with ticks by the consumer.",
+  "design_language": "Flat Swiss-minimal: rounded-full track in `bg-secondary`, primary-coloured range fill, 20px circular thumbs with a 2px primary border. Focus is shown with a 3px translucent ring outline. Subtle transition-colors on the thumb and 50% opacity dim when disabled.",
+  "aesthetic": "shadcn/ui-style form primitive, calm and neutral, designed to blend into any Tailwind design system.",
+  "components_breakdown": [
+    "Slider (forwardRef) - main exported component wrapping SliderPrimitive.Root with optional tooltip behavior",
+    "Thumb renderer - internal helper that wraps each SliderPrimitive.Thumb in a Tooltip when `showTooltip` is enabled"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-slider for full keyboard and ARIA support",
+    "Optional tooltip that opens on pointer-down and closes on global pointer-up",
+    "Syncs internal value state from controlled `value` prop via useEffect",
+    "Supports multiple thumbs by mapping over the value array",
+    "Horizontal and vertical orientation handled with conditional Tailwind utilities",
+    "Tooltip placement auto-flips to the right when orientation is vertical"
+  ],
+  "interactions": [
+    "Drag a thumb to change the value (fires onValueChange)",
+    "Pointer-down on a thumb opens the tooltip; global pointer-up closes it",
+    "Keyboard arrows move the focused thumb by step",
+    "Disabled state dims the whole control to 50% opacity and sets not-allowed cursor"
+  ],
+  "when_to_use": [
+    "Selecting a numeric value from a bounded range in forms or settings panels",
+    "Volume, brightness, opacity, or any single-axis continuous control",
+    "Multi-thumb range pickers (e.g. min/max price filters)",
+    "Anywhere you need keyboard-accessible, ARIA-compliant range input",
+    "Discrete stepped values such as zoom levels, fan speeds, or quantised settings where tick marks communicate snap points"
+  ],
+  "when_not_to_use": [
+    "Discrete one-of-many selection (use a Select or RadioGroup)",
+    "Free-form numeric entry with precise typing (use NumberField)",
+    "Mobile-only layouts where native range inputs are preferred"
+  ],
+  "accessibility_notes": "Radix handles ARIA slider semantics, keyboard arrows, and focus management automatically. The tooltip is shown only on pointer interaction, so screen-reader users get the value through the slider's accessible name and current value rather than the tooltip.",
+  "customization_guide": "Theming is driven entirely by Tailwind CSS variables (`--primary`, `--secondary`, `--background`, `--ring`), so recolouring is a config change. Track height, thumb size, and tooltip placement are hardcoded in the className strings and easy to tweak. The `tooltipContent` render-prop lets you format the displayed value (e.g. as a percentage) without restructuring the component.",
+  "complexity": "simple",
+  "lines_of_code": 105,
+  "tags": [
+    "slider",
+    "range-input",
+    "radix-ui",
+    "shadcn",
+    "form-control",
+    "tooltip",
+    "tailwind",
+    "accessibility",
+    "slider-with-ticks",
+    "discrete-steps",
+    "tick-marks"
+  ],
+  "similar_components": [
+    "originui/slider",
+    "shadcn/ui/slider"
+  ],
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-slider"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false
+}

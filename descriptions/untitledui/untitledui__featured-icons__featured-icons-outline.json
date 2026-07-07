@@ -1,0 +1,69 @@
+{
+  "uid": "untitledui/components/untitledui/featured-icons/featured-icons-outline",
+  "name": "featured-icons",
+  "slug": "featured-icons",
+  "author": "untitledui",
+  "source_path": "components/untitledui/featured-icons/featured-icons-outline.tsx",
+  "url": "https://21st.dev/@untitledui/components/featured-icons/featured-icons-outline",
+  "preview_url": "https://cdn.21st.dev/larsen66/featured-icons/default/preview.1755268599093.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": "Here is Featured icons component",
+  "what_it_does": "FeaturedIcon primitive previewed in the outline theme — a transparent container with two concentric border rings (`before:` and `after:` pseudo-elements at decreasing opacity) around a colored line icon. Supports six themes (light/gradient/dark/modern/modern-neue/outline), four sizes (sm/md/lg/xl), and five semantic colors. The outline theme is the lightest, airiest variant.",
+  "design_language": "Untitled UI design-system primitive. The outline theme uses no fill — instead it draws two stacked border rings via pseudo-elements at 30% and 10% opacity of the foreground color, giving a soft halo around the icon. The container itself is sized like a data-point (`size-4`/`size-5`) with the rings (`before:size-6`/`after:size-8.5`) extending beyond it.",
+  "aesthetic": "Enterprise SaaS design-system primitive — minimal, airy, line-art feel.",
+  "components_breakdown": [
+    "FeaturedIcon: container that picks theme/size/color classes and centers the icon",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for the icon prop",
+    "styles: nested object with base, sizes, and color classes for each of six themes"
+  ],
+  "key_features": [
+    "Six themes: light, gradient, dark, modern, modern-neue, outline",
+    "Outline theme uses two concentric border rings at 30% and 10% opacity",
+    "Four sizes (sm/md/lg/xl) — outline theme sizes only the icon; rings grow proportionally",
+    "Five semantic colors (brand/gray/error/warning/success)",
+    "Accepts icon as function, forwardRef, class component, or ReactNode"
+  ],
+  "interactions": [
+    "Purely presentational — no hover, focus, or click state"
+  ],
+  "when_to_use": [
+    "When a subtle, low-visual-weight icon tile is needed (empty states, gentle hints)",
+    "Dashboards with dense content where solid fills would compete",
+    "Onboarding flows where the outline halo reads as 'informational' rather than 'status'"
+  ],
+  "when_not_to_use": [
+    "As a clickable element — it renders a div without semantics",
+    "Without the Untitled UI Tailwind theme tokens",
+    "Where strong color-coded emphasis is required (use the dark or gradient theme instead)"
+  ],
+  "accessibility_notes": "Plain div with `data-featured-icon` — no role, label, or focus. Wrap in semantic markup and supply an accessible name when used standalone. Low-opacity rings may fall below contrast minimums for the decorative outline.",
+  "customization_guide": "Pass `icon`, `size`, `color`, and `theme` props; override with `className`. For deeper restyling, edit the `styles` object or remap the Untitled UI Tailwind tokens to your palette.",
+  "dependencies": {
+    "runtime": ["tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 211,
+  "tags": [
+    "icon", "featured-icon", "badge", "design-system", "untitledui",
+    "tailwind", "outline", "minimal", "saas", "primitive",
+    "themable", "accessory"
+  ],
+  "similar_components": [
+    "untitledui/featured-icons",
+    "untitledui/featured-icons__featured-icons-dark",
+    "untitledui/featured-icons__featured-icons-gradient"
+  ]
+}

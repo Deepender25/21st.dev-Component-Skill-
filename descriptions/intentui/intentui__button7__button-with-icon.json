@@ -1,0 +1,77 @@
+{
+  "uid": "intentui/components/intentui/button7/button-with-icon",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7/button-with-icon.tsx",
+  "url": "https://21st.dev/@intentui/components/button7/button-with-icon",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Ships the IntentUI Button primitive intended to demonstrate embedding an icon alongside the label. The source defines an accessible Button on react-aria-components ButtonPrimitive with intent, size, isCircle, isDisabled, and isPending variants, plus dedicated icon slot styling via data-slot=icon. Icons are auto-sized to match the chosen button size, sit at -mx-0.5 horizontal inset, and shift color on hover/press/focus.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, focus-visible ring, and dedicated icon slot styling via *:data-[slot=icon]. Icon color uses --btn-icon (typically a 60% mix of fg over the bg) and transitions to --btn-icon-active on hover/press/focus for a subtle affordance.",
+  "aesthetic": "Design-system button / react-aria accessible primitive (icon-embed showcase)",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "Dedicated icon slot styling via *:data-[slot=icon] with per-size dimensions",
+    "Icon color transitions to --btn-icon-active on hover/press/focus",
+    "isDisabled and isPending visual states",
+    "Children can be a render prop receiving react-aria button values"
+  ],
+  "interactions": [
+    "Hover brightens the icon to --btn-icon-active/90",
+    "Pressed state switches the icon to --btn-icon-active",
+    "Focus-visible slightly dims the icon to --btn-icon-active/80",
+    "Forced-colors mode remaps the icon color to ButtonText"
+  ],
+  "when_to_use": [
+    "Buttons with leading/trailing icons (e.g. plus, trash, send)",
+    "Showcasing the canonical with-icon appearance of the IntentUI Button",
+    "Anywhere an icon should align cleanly with a button label"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Text-only buttons (use the default button7 variant)",
+    "Icon-only buttons (use a sq-* size with isCircle instead)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so it inherits native button semantics. Decorative icons should carry aria-hidden='true'; meaningful icons need an aria-label on the button or sr-only text alongside.",
+  "customization_guide": "Pass an icon with data-slot='icon' as a child (typically alongside the label) to render this variant. Combine with any intent/size/isCircle combination; the icon slot auto-sizes to match the chosen size.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "icon",
+    "icon-slot",
+    "variants",
+    "intent",
+    "forced-colors",
+    "focus-visible"
+  ],
+  "similar_components": []
+}

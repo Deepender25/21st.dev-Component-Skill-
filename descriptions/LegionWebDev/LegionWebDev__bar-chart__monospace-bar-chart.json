@@ -1,0 +1,72 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/bar-chart/monospace-bar-chart",
+  "name": "bar-chart",
+  "slug": "bar-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/bar-chart/monospace-bar-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/bar-chart/monospace-bar-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual `<BarChart>` with a monospace font family on axes and bars (and typically a `tabular-nums` style) for a terminal / code-editor aesthetic on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; the monospace aesthetic is supplied by the consumer via font-family overrides on Recharts text elements. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — monospace / terminal-styled bar chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, sectors)",
+    "Designed to be composed with a `<BarChart>` whose tick text uses font-mono / tabular-nums"
+  ],
+  "interactions": [
+    "Hover bars to trigger the shadcn-styled tooltip"
+  ],
+  "when_to_use": [
+    "Developer / DevOps dashboards with a terminal aesthetic",
+    "Logs / metrics viewers where monospace aligns with the surrounding code-style UI",
+    "Charts on technical documentation sites"
+  ],
+  "when_not_to_use": [
+    "Marketing / consumer-facing dashboards (monospace can feel technical)",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "Monospace fonts can improve readability for numeric data (tabular-nums). The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`.",
+  "customization_guide": "Pass a `config` prop for series labels. Compose with a Recharts `<BarChart>` and apply `font-mono` / `tabular-nums` classes via the `<XAxis tick={{ className: 'font-mono' }}>` and `<YAxis tick={{ className: 'font-mono' }}>` props. The container's base text-xs class can be overridden.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "bar-chart",
+    "monospace",
+    "terminal",
+    "developer",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "devops",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/bar-chart", "LegionWebDev/bar-chart/value-line-bar-chart"]
+}

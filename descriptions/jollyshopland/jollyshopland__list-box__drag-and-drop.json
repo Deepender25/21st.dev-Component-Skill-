@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/drag-and-drop",
+  "name": "list-box",
+  "slug": "list-box/drag-and-drop",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/drag-and-drop.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/drag-and-drop",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The drag-and-drop variant demonstrates using react-aria-components' drag-and-drop hooks on the ListBox primitive (consumers wire useDragAndDrop or equivalent react-aria APIs to enable reordering). The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style listbox extended with react-aria drag-and-drop affordances — same rounded-md border bg-popover panel, with consumers wiring drop-target and drag-preview visuals.",
+  "aesthetic": "Reorderable list panel with drag-and-drop.",
+  "components_breakdown": [
+    "ListBox: aria listbox ready for react-aria drag-and-drop wiring",
+    "ListBoxItem: aria item that can host drag handles and drop indicators",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "Compatible with react-aria-components drag-and-drop APIs",
+    "Built on react-aria for full keyboard + screen reader semantics during drag",
+    "All selection/hover/focus styling still applies",
+    "Items support drag handles, drop indicators, and reordering"
+  ],
+  "interactions": [
+    "Drag item to reorder within the list (consumer-wired)",
+    "Drop indicator shows target position (consumer-wired)",
+    "Keyboard drag support via react-aria (consumer-wired)"
+  ],
+  "when_to_use": [
+    "Reorderable lists (e.g., playlist, priority queue)",
+    "Kanban-style card lists within a single column",
+    "Anywhere users need to reorder items via drag"
+  ],
+  "when_not_to_use": [
+    "Static lists with no reordering",
+    "Cross-list drag (use the drag-between-lists variant)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "react-aria-components drag-and-drop provides keyboard-operable drag and screen reader announcements; consumers must wire the hooks to enable this.",
+  "customization_guide": "Wire react-aria's useDragAndDrop or equivalent on ListBox. Style drop indicators and drag previews via className overrides.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "drag-and-drop",
+    "reorderable",
+    "selection",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "kanban"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "jollyshopland/list-box__drag-between-lists"
+  ]
+}

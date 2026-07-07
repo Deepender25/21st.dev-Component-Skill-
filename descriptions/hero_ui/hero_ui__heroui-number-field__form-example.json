@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-number-field/form-example",
+  "name": "heroui-number-field",
+  "slug": "heroui-number-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-number-field/form-example.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-number-field/form-example",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-number-field/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-number-field/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 NumberField — numeric input with stepper, format options, validation, variants, controlled state, and form integration.",
+  "what_it_does": "Re-exports HeroUI v3's NumberField primitive in the form-example variant, which demonstrates using the NumberField inside a HeroUI Form context so its value flows through form submission and validation. This is a thin client wrapper that imports HeroUI styles and re-exports NumberField.",
+  "design_language": "HeroUI v3 token-driven form-field styling with bordered/filled variants and consistent focus rings. The form integration is purely a context convention; visual treatment matches the standard NumberField.",
+  "aesthetic": "minimalist numeric input in a form",
+  "components_breakdown": [
+    "NumberField — HeroUI accessible numeric input primitive, ready for Form context binding"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 NumberField for form integration",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Pairs with HeroUI Form for validation and submission"
+  ],
+  "interactions": [
+    "Value submitted with the parent Form",
+    "Validation errors surfaced via FieldError in the Form context"
+  ],
+  "when_to_use": [
+    "Checkout forms with quantity fields",
+    "Survey or settings forms with numeric inputs",
+    "HeroUI v3 apps wanting validated numeric entry"
+  ],
+  "when_not_to_use": [
+    "Standalone numeric inputs not bound to a form",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI NumberField primitive. When placed inside a Form, label and error association is handled by the Form context.",
+  "customization_guide": "Form binding, validation rules, and step/format options are configured at the call site; theme tokens control visual treatment. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["number-field", "numeric-input", "form", "validation", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-number-field", "hero_ui/heroui-form"]
+}

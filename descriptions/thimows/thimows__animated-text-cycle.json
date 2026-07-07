@@ -1,0 +1,79 @@
+{
+  "uid": "thimows/components/thimows/animated-text-cycle/animated-text-cycle",
+  "name": "AnimatedWordCycle",
+  "slug": "animated-text-cycle",
+  "author": "thimows",
+  "source_path": "components/thimows/animated-text-cycle/animated-text-cycle.tsx",
+  "url": "https://21st.dev/@thimows/components/animated-text-cycle",
+  "preview_url": "https://cdn.21st.dev/thimows/animated-text-cycle/default/preview.1776898197566.png",
+  "video_url": "https://cdn.21st.dev/thimows/animated-text-cycle/default/video.1776898197566.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-04-21T16:09:57.545683",
+  "original_prompt": null,
+  "what_it_does": "Cycles through an array of words at a configurable interval (default 5000ms), animating each transition with framer-motion's AnimatePresence. Each word enters from above with a blur+fade+y-offset and exits downward with the same effect. The container's width is measured from a hidden reference div containing all words, then animated with a spring transition so the layout adapts smoothly to different word lengths.",
+  "design_language": "Smooth, modern text-cycle animation with blur+slide transitions and a spring-animated width that adjusts to the current word's length. Hidden measurement div keeps the layout from jumping when words change.",
+  "aesthetic": "modern hero-section rotating word animation",
+  "components_breakdown": [
+    "AnimatedTextCycle — default export, takes words array, interval, and className props",
+    "measureRef div — hidden, aria-hidden, opacity-0, contains all words for width measurement",
+    "motion.span (outer) — animates container width via spring",
+    "motion.span (inner, per word) — AnimatePresence-driven enter/exit with blur+y offset",
+    "containerVariants — framer-motion variants for hidden/visible/exit states"
+  ],
+  "key_features": [
+    "Cycles through a words array at configurable interval (default 5000ms)",
+    "Blur + y-offset + opacity transitions on enter and exit",
+    "Spring-animated container width that adapts to current word length",
+    "Hidden measurement div with all words for accurate width calculation",
+    "10px buffer prevented via whiteSpace: nowrap on inner span",
+    "Uses framer-motion's AnimatePresence with mode='wait' for sequential transitions"
+  ],
+  "interactions": [
+    "Autoplay — words cycle on an interval, no user interaction",
+    "Interval cleared on unmount"
+  ],
+  "when_to_use": [
+    "Hero sections showcasing product features (e.g. 'Build / Ship / Scale')",
+    "Marketing pages highlighting rotating value propositions",
+    "Headlines that benefit from emphasizing multiple word choices"
+  ],
+  "when_not_to_use": [
+    "Apps that don't have framer-motion installed",
+    "Long word lists where rapid cycling becomes distracting",
+    "Static content where a single word would suffice"
+  ],
+  "accessibility_notes": "The measurement div is correctly marked aria-hidden='true' with opacity-0 and visibility:hidden. However, the rotating word is not in an aria-live region, so screen readers may not announce changes. Consider wrapping the visible span with aria-live='polite' for accessibility.",
+  "customization_guide": "Pass words as a string array prop. Adjust `interval` (default 5000ms) to control rotation speed. Pass `className` to style the word (font-bold is applied by default). Animation timing (0.4s enter, 0.3s exit) and spring physics (stiffness 150, damping 15, mass 1.2) are hardcoded in containerVariants and the outer motion.span animate prop.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 112,
+  "tags": [
+    "text",
+    "animation",
+    "cycle",
+    "rotating-words",
+    "hero",
+    "marketing",
+    "framer-motion",
+    "animate-presence",
+    "blur",
+    "spring",
+    "headline"
+  ],
+  "similar_components": [
+    "theutkarshmail/3d-button",
+    "theutkarshmail/slide-glow-button"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "coss.com/components/coss.com/input-otp/digits-only",
+  "name": "InputOTP",
+  "slug": "input-otp",
+  "author": "coss.com",
+  "source_path": "components/coss.com/input-otp/digits-only.tsx",
+  "url": "https://21st.dev/@coss.com/components/input-otp",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `InputOTP` system — four composable parts wrapping the `input-otp` library. No `pattern` or `inputMode=\"numeric\"` is hard-coded; the consumer restricts to digits by passing `pattern={/^[0-9]+$/}` (or `allowedChars`) on the InputOTP component, which the underlying primitive then enforces on input and paste.",
+  "design_language": "Same modern shadcn OTP styling as the base: rounded-lg bordered slots, 1px inset highlight shadows, focus ring on active slots, fake blinking caret, destructive styling under aria-invalid.",
+  "aesthetic": "Polished SaaS OTP input — digits-only restriction is consumer-side.",
+  "components_breakdown": [
+    "InputOTP: root OTPInput with spellCheck=false",
+    "InputOTPGroup: flex gap-2 grouping container with size=default|lg",
+    "InputOTPSlot: per-digit slot reading OTPInputContext for char/caret/active/invalid state",
+    "InputOTPSeparator: decorative separator",
+    "InputOTPPrimitive (OTPInput): re-exported underlying primitive"
+  ],
+  "key_features": [
+    "Per-digit slot rendering with active/fake-caret/invalid states",
+    "Two group sizes (default, lg) with responsive sm: breakpoints",
+    "Disabled state dims to 64% opacity",
+    "Digits-only restriction not hard-coded — consumer must pass pattern or allowedChars"
+  ],
+  "interactions": [
+    "Typing fills consecutive slots",
+    "Active slot shows ring and fake caret",
+    "Paste fills multiple slots (subject to pattern/allowedChars)",
+    "Pattern restriction enforced by the input-otp primitive"
+  ],
+  "when_to_use": [
+    "Numeric SMS OTP codes (4-8 digits)",
+    "Numeric PINs where letters should be rejected",
+    "Standard OTP entry needs"
+  ],
+  "when_not_to_use": [
+    "When you expect pre-built digits-only enforcement — only the primitive ships here",
+    "Alphanumeric codes (use a different pattern)"
+  ],
+  "accessibility_notes": "The input-otp primitive handles keyboard and paste. To improve mobile UX for digits-only, pass `inputMode=\"numeric\"` and `pattern={/^[0-9]+$/}` so mobile keyboards show a numeric pad.",
+  "customization_guide": "Pass `pattern={/^[0-9]+$/}` (and optionally `inputMode=\"numeric\"`) to InputOTP to enforce digits-only. The underlying input-otp primitive will reject non-matching characters on type and paste.",
+  "dependencies": {
+    "runtime": ["input-otp"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 105,
+  "tags": ["input-otp", "form-control", "digits-only", "input-otp-lib", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/input-otp"]
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "tom_ui/components/tom_ui/qr-code/colors",
+  "name": "QRCode",
+  "slug": "qr-code",
+  "author": "tom_ui",
+  "source_path": "components/tom_ui/qr-code/colors.tsx",
+  "url": "https://21st.dev/@tom_ui/components/qr-code",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-09T23:00:00",
+  "original_prompt": null,
+  "what_it_does": "Variant of the QRCode component showcasing custom color theming. Generates a stylized SVG QR code with circular data modules and rounded finder patterns, accepting `fgColor` and `bgColor` props (defaulting to `var(--foreground)` and `var(--background)` for theme adaptation). Identical source to the main qr-code.tsx, shipped as the colors example.",
+  "design_language": "Stylized QR code with circular data modules over a rounded background. The colors example demonstrates passing custom hex values or CSS variables for foreground and background — useful for brand-matched QR codes.",
+  "aesthetic": "stylized QR code, custom colors, branded",
+  "components_breakdown": [
+    "QRCode — main component (this file ships the colors example)",
+    "isInFinderPattern — helper for finder pattern detection"
+  ],
+  "key_features": [
+    "Configurable `fgColor` and `bgColor` (CSS variable aware)",
+    "Circular data modules for soft aesthetic",
+    "Nested rounded-rectangle finder patterns",
+    "Theme-adaptive defaults via CSS variables",
+    "Graceful null return on invalid input",
+    "Pure SVG output, scales crisply"
+  ],
+  "interactions": [
+    "Static — scans with any QR reader"
+  ],
+  "when_to_use": [
+    "Branded QR codes matching brand color palette",
+    "Dark-mode-aware QR codes that invert automatically",
+    "Marketing materials with custom background colors",
+    "Event passes with branded QR styling"
+  ],
+  "when_not_to_use": [
+    "Low-contrast color pairs that hurt scan reliability",
+    "High-density codes where circular modules are too small",
+    "Pages without the `qrcode` npm dependency"
+  ],
+  "accessibility_notes": "SVG has `aria-label` for screen readers. Ensure fg/bg color contrast is sufficient for both visual and scan reliability — test with real QR scanners.",
+  "customization_guide": "Pass `fgColor` and `bgColor` as hex strings or CSS variables. Defaults use `var(--foreground)`/`var(--background)` for theme adaptation. The circle radius and finder corner radii are hardcoded — edit source to change.",
+  "dependencies": { "runtime": ["qrcode"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": ["qr-code", "svg", "custom-colors", "qrcode", "stylized", "rounded", "branded", "tailwind", "css-variables", "variant", "theme-aware", "share"],
+  "similar_components": ["tom_ui/qr-code", "tom_ui/qr-code/error-levels"]
+}

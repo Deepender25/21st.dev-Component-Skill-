@@ -1,0 +1,58 @@
+{
+  "uid": "haydenbleasel/components/haydenbleasel/announcement/error",
+  "name": "Announcement",
+  "slug": "Announcement",
+  "author": "haydenbleasel",
+  "source_path": "components/haydenbleasel/announcement/error.tsx",
+  "url": "https://21st.dev/@haydenbleasel/components/Announcement",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Error variant of the Announcement badge component — identical source to the main announcement.tsx. Built on shadcn Badge with rounded-full styling, a BadgeContext exposing a 'themed' flag, and AnnouncementTag + AnnouncementTitle subcomponents for composable pill content with hover shadow growth.",
+  "design_language": "Shadcn announcement pill — outline badge with bg-background, gap-2, rounded-full, shadow-sm → hover:shadow-md. Themed variant uses border-foreground/5 and bg-background/60 tag for placement on colored backgrounds.",
+  "aesthetic": "Marketing announcement pill (error variant copy)",
+  "components_breakdown": [
+    "Announcement: Outer badge with BadgeContext.Provider",
+    "AnnouncementTag: Left chip with bg-foreground/5 (or bg-background/60 themed)",
+    "AnnouncementTitle: Right content with truncate"
+  ],
+  "key_features": [
+    "Composable tag + title subcomponents",
+    "themed prop adjusts for colored backgrounds",
+    "Hover grows shadow",
+    "Truncation on overflow",
+    "Same source as the parent announcement.tsx"
+  ],
+  "interactions": [
+    "Hover intensifies shadow",
+    "Tag/title truncate if they overflow"
+  ],
+  "when_to_use": [
+    "Error-flavored announcement pills",
+    "Marketing CTAs requiring a status-colored badge"
+  ],
+  "when_not_to_use": [
+    "Apps without shadcn Badge"
+  ],
+  "accessibility_notes": "Renders as a shadcn Badge <span>. No role or aria-label is added; wrap in link/button if interactive.",
+  "customization_guide": "Pass themed=true on colored backgrounds. Use <AnnouncementTag> + <AnnouncementTitle> children. Override variant (default 'outline') and className. Note: source is identical to announcement.tsx — error-specific styling would need to be applied via className or variant.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 78,
+  "tags": ["badge", "announcement", "error", "marketing", "shadcn", "pill", "compound-component"],
+  "similar_components": ["haydenbleasel/announcement"]
+}

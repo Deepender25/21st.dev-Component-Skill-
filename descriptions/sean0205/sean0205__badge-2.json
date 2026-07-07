@@ -1,0 +1,86 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "A polymorphic Badge primitive built on CVA with seven semantic variants (primary, secondary, success, warning, info, outline, destructive), four appearances (default solid, light tinted, outline bordered, ghost text-only), four sizes (lg/md/sm/xs), and circle/square shape options. Ships three subcomponents: Badge (the surface), BadgeButton (a small dismiss icon with role='button'), and BadgeDot (a 1.5-unit currentColor dot for status indicators).",
+  "design_language": "Token-driven semantic badge system — colors reference CSS custom properties (--color-success-accent, --color-warning-soft, etc.) with hardcoded Tailwind fallbacks (green-500, yellow-500, violet-500). Light appearance inverts to soft tinted backgrounds with darker text in light mode and inverted dark-mode counterparts. Outline appearance pairs soft fills with matching colored borders. Ghost appearance strips to text-only with px-0.",
+  "aesthetic": "Enterprise SaaS status badge — semantic, compact, accessible.",
+  "components_breakdown": [
+    "Badge — the main surface (renders as <span> by default, or Slot when asChild)",
+    "BadgeButton — small dismiss icon with role='button', opacity-60 hover-to-100, -me-0.5 inset",
+    "BadgeDot — 1.5-unit currentColor dot with 75% opacity for status indicators",
+    "badgeVariants — exported CVA function for targeting badge styling on other elements"
+  ],
+  "key_features": [
+    "Seven semantic variants × four appearances × four sizes via CVA compound variants",
+    "Light appearance uses CSS custom properties with Tailwind color fallbacks (green-50, yellow-100, violet-50)",
+    "Outline appearance pairs soft fills with matching alpha borders",
+    "Ghost appearance strips padding (px-0) for text-only inline status",
+    "Circle shape (rounded-full) for pill or dot-style badges",
+    "Disabled prop: opacity-50 pointer-events-none",
+    "asChild slot composition via Radix Slot for rendering as <a> or custom elements",
+    "BadgeButton with role='button' for dismissible tags",
+    "Dark-mode aware throughout"
+  ],
+  "interactions": [
+    "Hover (BadgeButton) — opacity lifts from 60% to 100%",
+    "Focus — focus:ring-2 ring-ring with offset (from the base CVA classes)",
+    "Disabled — pointer-events-none, 50% opacity"
+  ],
+  "when_to_use": [
+    "Status indicators (success, warning, info, destructive) in tables and cards",
+    "Dismissible filter chips (Badge + BadgeButton)",
+    "Category tags with brand color (primary variant)",
+    "Inline counts and labels needing semantic color coding"
+  ],
+  "when_not_to_use": [
+    "Buttons — Badge has no onClick handler; use Button or BadgeButton for actions",
+    "Toasts — use a dedicated Alert component instead",
+    "Long-form content — badges are intentionally compact (max h-7 for lg)"
+  ],
+  "accessibility_notes": "Badge renders as a <span> with no implicit role, so consumers should add aria-label when used standalone for status. BadgeButton correctly sets role='button' but lacks a keyboard handler — consumers should add onKeyDown for Enter/Space.",
+  "customization_guide": "Tweak colors via your CSS custom property tokens (--color-success-accent, --color-warning-soft, etc.) or override the badgeVariants CVA config. Adding a new variant requires extending both the variant map and the appearance-specific compound entries.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "primitive",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "status-indicator",
+    "semantic-colors",
+    "tag",
+    "chip",
+    "dark-mode"
+  ],
+  "similar_components": [
+    "sean0205/badge-2/disabled",
+    "sean0205/badge-2/light",
+    "sean0205/badge-2/with-dot",
+    "sean0205/badge-2/with-icon"
+  ]
+}

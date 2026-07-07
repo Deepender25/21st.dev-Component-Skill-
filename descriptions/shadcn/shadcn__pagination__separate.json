@@ -1,0 +1,66 @@
+{
+  "uid": "shadcn/components/shadcn/pagination/separate",
+  "name": "Pagination",
+  "slug": "pagination",
+  "author": "shadcn",
+  "source_path": "components/shadcn/pagination/separate.tsx",
+  "url": "https://21st.dev/@shadcn/components/pagination/separate",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/pagination.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Exports the same shadcn pagination primitive set (Pagination, PaginationContent, PaginationLink, PaginationItem, PaginationPrevious, PaginationNext, PaginationEllipsis) that powers the `separate` demo. `PaginationLink` uses shadcn `buttonVariants` and switches between ghost and outline looks based on `isActive`; Previous/Next include chevron icons with responsive labels; Ellipsis renders a MoreHorizontal icon with an sr-only label.",
+  "design_language": "Swiss-minimal pagination — `gap-1` flex row of `size-9` icon buttons with chevrons from lucide-react. Previous/Next labels hide on small screens so only chevrons remain on mobile. Active page uses the outline button variant.",
+  "aesthetic": "Clean SaaS list pagination control.",
+  "components_breakdown": [
+    "Pagination: `<nav role=\"navigation\" aria-label=\"pagination\">` wrapper",
+    "PaginationContent: `<ul>` flex row of items",
+    "PaginationItem: `<li>` wrapper",
+    "PaginationLink: `<a>` styled with buttonVariants, switches variant on isActive",
+    "PaginationPrevious: PaginationLink with ChevronLeftIcon + 'Previous' label",
+    "PaginationNext: PaginationLink with ChevronRightIcon + 'Next' label",
+    "PaginationEllipsis: `MoreHorizontalIcon` + sr-only 'More pages' label"
+  ],
+  "key_features": [
+    "Composable primitive set covering the full pagination UI",
+    "Active state uses `aria-current=\"page\"` and the outline button variant",
+    "Previous/Next text is responsive (`hidden sm:block`) so mobile shows only chevrons",
+    "Ellipsis includes an `sr-only` label for screen readers",
+    "All slots use `data-slot` attributes for downstream styling hooks",
+    "Built on shadcn `buttonVariants` for consistent button look-and-feel"
+  ],
+  "interactions": [
+    "Click a page link to navigate (consumer wires href/onClick)",
+    "Click Previous/Next to move one page",
+    "Ellipsis is non-interactive (aria-hidden)"
+  ],
+  "when_to_use": [
+    "List and table views with more pages than fit on screen",
+    "Search result pages",
+    "Admin list views with server-side pagination"
+  ],
+  "when_not_to_use": [
+    "Infinite scroll / load-more patterns",
+    "Very long lists where jump-to-page input beats numbered pages"
+  ],
+  "accessibility_notes": "The wrapper `<nav>` carries `aria-label=\"pagination\"`; active link sets `aria-current=\"page\"`; ellipsis is `aria-hidden` with an `sr-only` 'More pages' label.",
+  "customization_guide": "Button sizing/variants come from `buttonVariants` — change there to retint globally, or override per-link via `className`. Spacing between items is `gap-1` on PaginationContent.",
+  "dependencies": {
+    "runtime": ["lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 127,
+  "tags": ["pagination", "navigation", "shadcn", "tailwind", "ui-primitive", "admin", "list", "accessible", "responsive", "minimal"],
+  "similar_components": ["shadcn/pagination", "shadcn/pagination/basic"]
+}

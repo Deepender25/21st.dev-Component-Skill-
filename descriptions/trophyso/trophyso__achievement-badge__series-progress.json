@@ -1,0 +1,67 @@
+{
+  "uid": "trophyso/components/trophyso/achievement-badge/series-progress",
+  "name": "achievement-badge",
+  "slug": "achievement-badge",
+  "author": "trophyso",
+  "source_path": "components/trophyso/achievement-badge/series-progress.tsx",
+  "url": "https://21st.dev/@trophyso/components/achievement-badge/series-progress",
+  "preview_url": "https://cdn.21st.dev/larsen66/achievement-badge/default/preview.1779967238976.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 4,
+  "likes": 0,
+  "bookmarks": 10,
+  "created_at": "2026-05-28T11:20:57.425189",
+  "original_prompt": "This is achievement badge",
+  "what_it_does": "Variant of the AchievementBadge component emphasizing the progress-ring feature for series-progress achievements. Renders a single achievement badge with an SVG progress ring around it (only when unlocked and achievement.progress is provided), badge image or Trophy icon fallback, optional rarity percentage label, and the achievement name.",
+  "design_language": "Self-contained badge card with circular SVG progress ring drawn via strokeDasharray, centered badge image or Trophy icon, and bold label below. Progress ring only renders when the achievement is unlocked and has a numeric progress value. Locked state mutes the entire badge with opacity-50 and grayscale image filter.",
+  "aesthetic": "Trophy cabinet badge with progress visualization, gaming achievement icon.",
+  "components_breakdown": [
+    "AchievementBadge (forwardRef) — main badge renderer with progress ring",
+    "Progress ring — SVG circle with computed dashOffset based on achievement.progress (only when unlocked + numeric progress)",
+    "Badge image — img with grayscale filter when locked, or Trophy icon fallback",
+    "Rarity label — optional 'X% of users' text below badge",
+    "Achievement name — bold centered label"
+  ],
+  "key_features": [
+    "Four size variants (sm/default/lg/xl) for badge, icon, and progress ring (72/88/104/136 px)",
+    "SVG progress ring with rounded line caps, rotate(-90) origin, stroke-width 4",
+    "Progress only renders when isUnlocked && typeof progress === 'number'",
+    "Progress clamped to 0-100",
+    "Locked state via opacity-50 + grayscale image filter",
+    "Optional rarity percentage label (1-100 clamped)",
+    "Keyboard activation (Enter/Space) when onAchievementClick provided"
+  ],
+  "interactions": [
+    "Click badge → onAchievementClick callback (when provided)",
+    "Enter/Space on focused badge → onAchievementClick callback",
+    "Cursor pointer when clickable"
+  ],
+  "when_to_use": [
+    "Showcasing the progress-ring feature on partially-completed achievements",
+    "Series-progress achievements where users need to see how close they are to unlocking",
+    "Inside achievement grids or lists where each badge is a unit",
+    "Anywhere you need a clickable badge with optional progress and rarity"
+  ],
+  "when_not_to_use": [
+    "Achievements without progress data — the ring simply won't render",
+    "Multi-achievement layouts (use achievement-list or achievement-grid)",
+    "Detailed achievement views with description (use achievement-list or custom layout)"
+  ],
+  "accessibility_notes": "When clickable, switches role to button with aria-label='Name - Earned/Locked', tabIndex=0, and Enter/Space handlers. Decorative progress ring and Trophy icon are aria-hidden. Badge image alt text includes name and status.",
+  "customization_guide": "badgeSize prop drives all internal sizing (badge, icon, and ring dimensions). To change ring stroke color edit var(--primary). The ring's stroke-width (4) and radius math is hardcoded; changing ring thickness requires editing the JSX. Progress is read from achievement.progress and only displayed when unlocked.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 184,
+  "tags": ["achievement", "badge", "icon", "gamification", "progress-ring", "trophy", "series-progress", "trophyso", "variant", "locked-state"],
+  "similar_components": ["trophyso/achievement-badge", "trophyso/achievement-list", "trophyso/achievement-grid"]
+}

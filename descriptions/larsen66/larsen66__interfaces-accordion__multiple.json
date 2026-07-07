@@ -1,0 +1,63 @@
+{
+  "uid": "larsen66/components/larsen66/interfaces-accordion/multiple",
+  "name": "interfaces-accordion",
+  "slug": "interfaces-accordion",
+  "author": "larsen66",
+  "source_path": "components/larsen66/interfaces-accordion/multiple.tsx",
+  "url": "https://21st.dev/@reapollo/components/interfaces-accordion/multiple",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "The 'multiple' variant file contains the same shadcn-style Accordion primitive as the base: Accordion, AccordionItem, AccordionTrigger, AccordionContent built on `@radix-ui/react-accordion`. The 'multiple' filename indicates the variant is intended for use with `type='multiple'` mode so several items can be expanded simultaneously.",
+  "design_language": "Default shadcn/ui Accordion: bordered rounded-xl container, divided items, chevron-rotating trigger with hover bg-accent. Identical to the base shadcn Accordion primitive.",
+  "aesthetic": "Default shadcn/ui Accordion primitive for multi-open usage.",
+  "components_breakdown": [
+    "Accordion — Radix Root wrapper with bordered card styling",
+    "AccordionItem — Radix Item with bottom border (last removed)",
+    "AccordionTrigger — Radix Trigger with rotating ChevronDown",
+    "AccordionContent — Radix Content with accordion-down/up animations"
+  ],
+  "key_features": [
+    "Built on Radix UI Accordion primitive",
+    "data-slot attributes for theming hooks",
+    "Rotating ChevronDown via `[&[data-state=open]>svg]:rotate-180`",
+    "Built-in `animate-accordion-down`/`animate-accordion-up` keyframes",
+    "Disabled state with pointer-events-none and opacity-50",
+    "Max-w-xl default width for readability"
+  ],
+  "interactions": [
+    "Click a trigger to expand/collapse its content",
+    "Arrow-key navigation between triggers (Radix)",
+    "Multiple items can be open simultaneously when type='multiple' is passed"
+  ],
+  "when_to_use": [
+    "FAQ sections built on shadcn/ui where multiple items can stay open",
+    "Settings panels with collapsible groups",
+    "Anywhere you'd use the shadcn Accordion primitive in multi-open mode"
+  ],
+  "when_not_to_use": [
+    "Apps not using Radix UI or shadcn",
+    "Cases needing custom non-chevron indicators"
+  ],
+  "accessibility_notes": "Radix Accordion provides role='region', aria-expanded, aria-controls, and arrow-key navigation out of the box.",
+  "customization_guide": "Pass `type='multiple'` plus `defaultValue` (an array) via props on the Accordion. Override widths via className on the Root.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-accordion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 74,
+  "tags": ["accordion", "shadcn", "radix-ui", "primitive", "multiple", "faq", "form", "accessible", "minimal"],
+  "similar_components": ["larsen66/interfaces-accordion", "larsen66/interfaces-accordion/collapsible", "larsen66/interfaces-accordion/disabled"]
+}

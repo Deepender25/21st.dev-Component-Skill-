@@ -1,0 +1,61 @@
+{
+  "uid": "originui/components/originui/tooltip/tooltip-with-kbd",
+  "name": "Tooltip",
+  "slug": "tooltip",
+  "author": "originui",
+  "source_path": "components/originui/tooltip/tooltip-with-kbd.tsx",
+  "url": "https://21st.dev/@originui/components/tooltip/tooltip-with-kbd",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Tooltip",
+  "what_it_does": "Ships the originui Tooltip primitive intended to host a keyboard shortcut hint (e.g. a `<kbd>` element) inside the tooltip body — a styled Radix Tooltip with `showArrow` opt-in, max-w-[280px], rounded-lg bordered popover, fade+zoom+directional-slide animations. The shipped source is the generic Tooltip; the listing preview composes it with a `<kbd>` (or kbd-styled span) inside the TooltipContent.",
+  "design_language": "Swiss-minimal shadcn-derived design with a tight bordered popover (rounded-lg, border-border, bg-popover) and small text. The kbd hint is typically rendered with a slightly contrasting background and monospace font (layered by the consumer).",
+  "aesthetic": "Quiet, professional SaaS tooltip augmented with a keyboard-shortcut hint.",
+  "components_breakdown": [
+    "TooltipProvider: Radix tooltip provider — wraps the app to enable tooltips",
+    "Tooltip: Radix tooltip root — controlled/uncontrolled open state container",
+    "TooltipTrigger: the element that triggers the tooltip on hover/focus",
+    "TooltipContent: portaled, styled tooltip body with optional arrow, max-w-[280px], sideOffset=4 default"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tooltip — accessible hover/focus trigger, keyboard dismiss, collision aware",
+    "Optional `showArrow` prop renders a Radix Tooltip.Arrow with popover fill and border drop-shadow",
+    "Max-width 280px — sensible for shortcut hints",
+    "Direction-aware animation: slide-in-from-top/bottom/left/right based on the side the tooltip appears",
+    "Side offset defaults to 4px to keep the tooltip visually separated from the trigger"
+  ],
+  "interactions": [
+    "Hover the trigger to reveal the shortcut tooltip after Radix's default delay",
+    "Focus the trigger via keyboard to reveal the tooltip",
+    "Press the displayed keyboard shortcut to activate the trigger",
+    "Press Escape or move focus away to dismiss the tooltip"
+  ],
+  "when_to_use": [
+    "Toolbar buttons that have keyboard shortcuts (e.g. Cmd+B for bold)",
+    "Menu items that advertise their accelerator keys on hover",
+    "Productivity tools where keyboard hints accelerate onboarding"
+  ],
+  "when_not_to_use": [
+    "Tooltips for actions that have no keyboard shortcut",
+    "Mobile-only contexts where keyboard shortcuts are irrelevant",
+    "Critical information that must always be visible"
+  ],
+  "accessibility_notes": "Built on Radix Tooltip which provides keyboard focus and hover triggers, escape-to-dismiss. Ensure the kbd hint uses semantic `<kbd>` elements so screen readers can announce the keys, and that the underlying action is also keyboard-operable.",
+  "customization_guide": "Drop a `<kbd>` (or kbd-styled span) inside TooltipContent alongside the action label. Pass `showArrow` to render the directional arrow. Style the kbd with a slightly contrasting background (e.g. `bg-muted`) and monospace font for clarity.",
+  "dependencies": { "runtime": ["@radix-ui/react-tooltip"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 40,
+  "tags": ["tooltip", "kbd", "keyboard-shortcut", "shadcn", "radix", "tailwind", "overlay", "hover", "saas", "accessibility"],
+  "similar_components": ["originui/tooltip", "originui/tooltip/tooltip-with-title", "originui/tooltip/tooltip-with-stats", "shadcn/tooltip"]
+}

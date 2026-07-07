@@ -1,0 +1,65 @@
+{
+  "uid": "coss.com/components/coss.com/coss-breadcrumb/custom-separator",
+  "name": "Breadcrumb",
+  "slug": "coss-breadcrumb",
+  "author": "coss.com",
+  "source_path": "components/coss.com/coss-breadcrumb/custom-separator.tsx",
+  "url": "https://21st.dev/@coss.com/components/coss-breadcrumb",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `Breadcrumb` system. The custom-separator capability is built into the base component via the `BreadcrumbSeparator`'s children prop — when children are passed, they replace the default `ChevronRight` icon. The variant file itself does not include a custom-separator demo composition; the consumer enables the customization by passing any node as children to BreadcrumbSeparator.",
+  "design_language": "Same quiet shadcn-flavored breadcrumbs as the base: muted-foreground text-sm, flex-wrap with gap, current page in foreground, hover color transition on links. Default separator is ChevronRight, but children override it.",
+  "aesthetic": "Minimal SaaS breadcrumb — customizable separator support baked in.",
+  "components_breakdown": [
+    "Breadcrumb: nav element labelled aria-label=breadcrumb",
+    "BreadcrumbList: ordered list with flex-wrap and gap",
+    "BreadcrumbItem: list item with inline-flex gap-1.5",
+    "BreadcrumbLink: anchor with hover color transition, supports render prop for custom Link components",
+    "BreadcrumbPage: span with aria-current=page in foreground color",
+    "BreadcrumbSeparator: list item accepting custom children (defaults to ChevronRight)",
+    "BreadcrumbEllipsis: span with MoreHorizontal icon and sr-only More label"
+  ],
+  "key_features": [
+    "Separator children-prop allows any custom separator (icon, slash, arrow, text)",
+    "Default ChevronRight from lucide-react",
+    "Default MoreHorizontal ellipsis icon with sr-only 'More' label",
+    "BreadcrumbLink render-prop pattern for routing-library-aware links",
+    "Proper aria-label=breadcrumb on nav and aria-current=page on current page"
+  ],
+  "interactions": [
+    "Hover on BreadcrumbLink transitions text color",
+    "Click on BreadcrumbLink navigates via underlying anchor or render-prop element",
+    "Separator and ellipsis are decorative aria-hidden elements"
+  ],
+  "when_to_use": [
+    "Hierarchies where you want a non-default separator (slash, dot, custom icon)",
+    "Branding-aware breadcrumb styling (e.g. branded arrow icon)",
+    "Standard multi-level navigation needs"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made demo with a pre-set custom separator — only the primitive ships here",
+    "Single-level navigation"
+  ],
+  "accessibility_notes": "Properly labelled: nav aria-label=breadcrumb, current page aria-current=page, separators aria-hidden. When passing a custom icon as separator, ensure it is decorative (aria-hidden on the icon itself) since the BreadcrumbSeparator wrapper already handles that.",
+  "customization_guide": "Pass any node as children to BreadcrumbSeparator to swap the icon (e.g. `<Slash />`, `/`, `→`). The default ChevronRight only renders when children is undefined.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": ["breadcrumb", "navigation", "custom-separator", "lucide-react", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/coss-breadcrumb"]
+}

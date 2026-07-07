@@ -1,0 +1,55 @@
+{
+  "uid": "sean0205/components/sean0205/line-charts-8",
+  "name": "line-charts-8",
+  "slug": "line-charts-8",
+  "author": "sean0205",
+  "source_path": "components/sean0205/line-charts-8.tsx",
+  "url": "https://21st.dev/@reui/components/line-charts-8",
+  "preview_url": "https://cdn.21st.dev/sean0205/line-charts-8/default/preview.1753861821561.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 55,
+  "likes": 0,
+  "bookmarks": 94,
+  "created_at": "2025-07-30T07:50:26.12281",
+  "original_prompt": "Line charts designed to present key metrics and insights. Each chart features unique layouts, data visualizations, and styling options. Perfect for dashboards, admin panels, and analytics pages.",
+  "what_it_does": "The actual source file shipped for this entry is a minimal placeholder: a single named export Component that renders a 'Component Example' heading and a counter with + and - buttons. It does not implement a line chart; the live preview image presumably shows a different version.",
+  "design_language": "Plain Tailwind utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with no chart library, no axes, and no data visualization. Heading uses text-2xl font-bold, subheading text-xl font-semibold.",
+  "aesthetic": "Starter template / placeholder counter — not a real line chart.",
+  "components_breakdown": [
+    "Component — single named export rendering a counter with increment/decrement buttons"
+  ],
+  "key_features": [
+    "Local React useState for the counter",
+    "Tailwind classes for centering and padding",
+    "cn() utility merge on the root className"
+  ],
+  "interactions": [
+    "Click '+' to increment count",
+    "Click '-' to decrement count"
+  ],
+  "when_to_use": [
+    "Only as a stub for scaffolding a new component",
+    "Verifying that your toolchain renders a default export"
+  ],
+  "when_not_to_use": [
+    "Any production line chart (the file does not implement one)",
+    "Dashboards needing real data visualization"
+  ],
+  "accessibility_notes": "Buttons are plain <button> elements with text labels '+' and '-' and no aria-label, which is weak for screen readers. No semantic heading hierarchy beyond h1/h2.",
+  "customization_guide": "Replace the entire body with your actual line chart implementation (e.g. recharts, visx, or chart.js). The cn helper and useState pattern can be reused.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["placeholder", "counter", "starter", "tailwind", "minimal", "stub", "ui-primitive"],
+  "similar_components": ["sean0205/statistics-card-7"]
+}

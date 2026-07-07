@@ -1,0 +1,74 @@
+{
+  "uid": "untitledui/components/untitledui/button-1/primary-buttons-destructive",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1/primary-buttons-destructive.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1/primary-buttons-destructive",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI Button primitive — this entry showcases the `primary-destructive` color variant. A solid error-red button (`bg-error-solid text-white`) with the same skeuomorphic depth treatment as the primary brand button: `shadow-xs-skeumorphic`, inset ring, and a masked `before:` pseudo-element for the inner top-edge highlight. The focus outline is red (`outline-error`) so keyboard focus matches the destructive intent.",
+  "design_language": "Untitled UI design system. The destructive primary uses `bg-error-solid` (a solid error red), `text-white`, and `outline-error` for focus — mirroring the structure of the primary brand button but swapping the color tokens. The inner border highlight via masked `before:` element keeps the visual depth consistent with the rest of the system.",
+  "aesthetic": "Enterprise SaaS design-system primitive — clearly destructive, intentionally loud.",
+  "components_breakdown": [
+    "Button: polymorphic component with primary-destructive as one of nine color variants",
+    "styles: nested object with common, sizes, and nine color variants (including primary-destructive)",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces"
+  ],
+  "key_features": [
+    "primary-destructive variant: bg-error-solid text-white, red focus outline",
+    "Skeuomorphic depth: shadow-xs-skeumorphic + ring-1 ring-inset + masked inner border",
+    "Hover/data-loading backgrounds use brand solid hover tokens (note: shares `_hover` suffix pattern)",
+    "Disabled state mutes to bg-disabled with shadow-xs",
+    "Nine color variants total; four sizes; loading + icon support",
+    "Polymorphic — renders AriaButton or AriaLink based on href"
+  ],
+  "interactions": [
+    "Hover: brand-solid_hover background (per shared utility)",
+    "Focus-visible: 2px outline in error color (`outline-error`)",
+    "Loading: pointer-events-none, inline spinner, background darkens",
+    "Disabled: muted gray background, suppressed interactivity"
+  ],
+  "when_to_use": [
+    "Delete account, remove data, discard changes — irreversible destructive actions",
+    "Confirmation modals where the primary CTA is destructive",
+    "Anywhere the user must understand the action is high-stakes"
+  ],
+  "when_not_to_use": [
+    "For non-destructive actions (use primary brand instead)",
+    "When a secondary-destructive variant would suffice — primary-destructive is loud",
+    "Outside an Untitled UI Tailwind theme"
+  ],
+  "accessibility_notes": "Built on react-aria-components. The red outline on focus reinforces destructive intent for keyboard users. Color alone signals destructiveness — pair with explicit text like 'Delete' rather than relying on color.",
+  "customization_guide": "Pass `color=\"primary-destructive\"` to use this variant. Override the error color by remapping the `bg-error-solid` and `outline-error` Untitled UI tokens to your palette, or by editing the `styles.colors[\"primary-destructive\"].root` class string.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "design-system", "untitledui", "tailwind", "react-aria",
+    "destructive", "primary-button", "skeuomorphic", "polymorphic",
+    "error-state", "saas", "primitive"
+  ],
+  "similar_components": [
+    "untitledui/button-1",
+    "untitledui/button-1__disabled-buttons",
+    "untitledui/button-1__secondary-buttons"
+  ]
+}

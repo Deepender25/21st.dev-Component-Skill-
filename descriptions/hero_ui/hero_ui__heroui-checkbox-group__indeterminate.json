@@ -1,0 +1,60 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-checkbox-group/indeterminate",
+  "name": "heroui-checkbox-group",
+  "slug": "heroui-checkbox-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-checkbox-group/indeterminate.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-checkbox-group/indeterminate",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-checkbox-group/default/preview.1782930743867.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 CheckboxGroup manages a set of related checkboxes as a single form field with a shared label, description and validation.",
+  "what_it_does": "The indeterminate variant of the hero_ui CheckboxGroup wrapper. The wrapper re-exports `CheckboxGroup` from `@heroui/react`; this showcase pairs the group with a parent checkbox whose `isIndeterminate` flag reflects the partial-selection state of the children — checked when all are selected, indeterminate when some are selected, unchecked when none are selected. Clicking the parent toggles all children.",
+  "design_language": "Standard HeroUI v3 design system. The parent checkbox displays a horizontal dash (minus) indicator when indeterminate, distinguishing it from the standard check.",
+  "aesthetic": "HeroUI v3 design-system checkbox group with select-all parent.",
+  "components_breakdown": [
+    "CheckboxGroup — re-exported from @heroui/react",
+    "Parent Checkbox — typically rendered above the group with `isIndeterminate` and an onChange that toggles all children"
+  ],
+  "key_features": [
+    "Indeterminate select-all parent checkbox",
+    "Parent toggles all children between checked/unchecked",
+    "Shared label, description, and validation across child checkboxes",
+    "Controlled selection",
+    "Custom check indicators, custom render function"
+  ],
+  "interactions": [
+    "Click the parent to check/uncheck all children",
+    "Toggling individual children updates the parent's indeterminate state",
+    "Keyboard Space toggles the focused checkbox"
+  ],
+  "when_to_use": [
+    "Bulk-selection UIs like email inboxes or file managers",
+    "Forms with a long list of options and a select-all shortcut",
+    "Settings panels with grouped feature toggles"
+  ],
+  "when_not_to_use": [
+    "Short lists where the parent adds visual clutter without value",
+    "Forms where the user must select exactly one option — use RadioGroup instead"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the indeterminate state is exposed via `aria-checked=\"mixed\"` so screen readers announce it correctly.",
+  "customization_guide": "Indeterminate behavior is composed by the demo using `Checkbox`'s `isIndeterminate` prop alongside the `CheckboxGroup` value array; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["checkbox-group", "indeterminate", "select-all", "heroui", "design-system", "form-input", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-checkbox-group", "hero_ui/heroui-checkbox-group__controlled"]
+}

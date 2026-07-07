@@ -1,0 +1,54 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/pagination/pagination-with-next-n-previous-link",
+  "name": "Pagination With Next And Previous Link",
+  "slug": "pagination",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/pagination/pagination-with-next-n-previous-link.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/pagination",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe pagination component emphasizing the Previous/Next chevron links. Identical source to the base — desktop bar with arrow-icon Previous/Next flanking the numbered pages list, plus a mobile variant with bordered Previous/Next buttons and a current-page pill.",
+  "design_language": "Hyperui-style minimal pagination — gray-600 text, indigo accent for active/hover, inline SVG chevron arrows for Previous/Next, rounded-md pills.",
+  "aesthetic": "SaaS pagination with prominent prev/next chevron links.",
+  "components_breakdown": [
+    "Pagination (default export): desktop numbered pagination with chevron prev/next + mobile bordered variant"
+  ],
+  "key_features": [
+    "Previous/Next as flex-row links with SVG chevrons",
+    "Indigo active page state",
+    "Responsive mobile variant with bordered buttons",
+    "aria-current='page' on active link",
+    "Ellipsis support"
+  ],
+  "interactions": [
+    "Click page or chevron: no-op (javascript:void(0))",
+    "Hover: indigo tint on text and background"
+  ],
+  "when_to_use": [
+    "Paginated lists where prev/next affordance matters",
+    "Blog indexes and search results"
+  ],
+  "when_not_to_use": [
+    "Production apps needing real navigation",
+    "Keyboard-only contexts (javascript:void(0) hrefs are anti-pattern)"
+  ],
+  "accessibility_notes": "Has aria-label and aria-current, but chevron links use javascript:void(0) which breaks keyboard expectation. SVG arrows are not aria-hidden.",
+  "customization_guide": "Wire onClick handlers to update currentPage and trigger navigation. Replace pages array with computed pagination.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 74,
+  "tags": ["pagination", "navigation", "saas", "indigo", "responsive", "ui", "list", "chevron", "prev-next", "variant"],
+  "similar_components": ["SubframeApp/pagination", "SubframeApp/pagination__pagination-stacked", "SubframeApp/pagination__pagination-with-current-info"]
+}

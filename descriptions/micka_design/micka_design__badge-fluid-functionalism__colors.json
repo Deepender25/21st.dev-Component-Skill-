@@ -1,0 +1,77 @@
+{
+  "uid": "micka_design/components/micka_design/badge-fluid-functionalism/colors",
+  "name": "Badge",
+  "slug": "badge-fluid-functionalism",
+  "author": "micka_design",
+  "source_path": "components/micka_design/badge-fluid-functionalism/colors.tsx",
+  "url": "https://21st.dev/@micka_design/components/badge-fluid-functionalism",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "The Badge component (showcased across its 17 named colors). A pill-shaped badge with solid and dot variants in sm/md/lg sizes. Solid variant uses color-mix 15% tint from the chosen color into the background; dot variant renders a colored dot followed by the label. Colors span gray, red, orange, amber, yellow, lime, green, emerald, teal, cyan, blue, indigo, violet, purple, fuchsia, pink, and rose.",
+  "design_language": "Pill-shaped minimal badge with rounded-[20px] corners. Each color is a hex value mapped to a name; the solid variant tints the background via color-mix(in srgb, <color> 15%, background) for a soft look. Gray uses the --accent CSS variable. Dot variant uses border-border with a sized colored dot.",
+  "aesthetic": "Refined SaaS badge system showcasing its 17-color palette.",
+  "components_breakdown": [
+    "Badge — forwardRef component with variant, size, color props (rendered across all 17 colors)",
+    "badgeVariants — cva definition with solid/dot variants and sm/md/lg sizes",
+    "badgeColors — 17-color map from gray through rose with hex values",
+    "useShape — inline hook returning the pill shape (rounded-[20px])"
+  ],
+  "key_features": [
+    "Two variants: solid (tinted background) and dot (bordered with colored dot)",
+    "Three sizes: sm, md (default), lg",
+    "17 named colors: gray, red, orange, amber, yellow, lime, green, emerald, teal, cyan, blue, indigo, violet, purple, fuchsia, pink, rose",
+    "Gray color uses --accent CSS variable; others use color-mix 15% tint",
+    "Dot size scales with badge size",
+    "Forwards ref and accepts arbitrary span props"
+  ],
+  "interactions": [
+    "Static display element with no interaction handlers",
+    "Colors and tints are derived at render time via CSS color-mix"
+  ],
+  "when_to_use": [
+    "Status indicators with broad color semantics across product surfaces",
+    "Category tags needing a wide palette",
+    "Notification counts with priority coloring",
+    "Design systems demonstrating a color palette via badges"
+  ],
+  "when_not_to_use": [
+    "Interactive chips requiring click handlers",
+    "Apps without color-mix browser support",
+    "Apps where color-coding must be limited to a small palette for accessibility"
+  ],
+  "accessibility_notes": "Renders as a span with no semantic role. Color is the primary differentiator — pair with text labels. Some color combinations (e.g. yellow on light background) may have low contrast; verify against your theme.",
+  "customization_guide": "Pass color=\"gray\" | \"red\" | \"orange\" | ... | \"rose\". Add new colors by extending the badgeColors map. Gray uses the --accent CSS variable; others use color-mix. The shape (rounded-[20px]) is in shapeMap.pill.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 129,
+  "tags": [
+    "badge",
+    "pill",
+    "variants",
+    "color-palette",
+    "color-system",
+    "color-mix",
+    "cva",
+    "minimalist",
+    "saas",
+    "status-indicator",
+    "tag",
+    "dark-mode"
+  ],
+  "similar_components": []
+}

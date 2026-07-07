@@ -1,0 +1,80 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/select-1/select-disabled",
+  "name": "select-1",
+  "slug": "select-1/select-disabled",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/select-1/select-disabled.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/select-1/select-disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/select-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Select component",
+  "what_it_does": "Variant registry entry for the jollyshopland select primitive library. The disabled variant specifically showcases the SelectTrigger's data-[disabled] styling (cursor-not-allowed and 50% opacity) and the disabled-state handling baked into the underlying react-aria-components Select. The file is byte-identical to select-1.tsx and ships the same Select, SelectTrigger, SelectValue, SelectPopover, SelectListBox, SelectItem, SelectHeader, SelectSection, SelectCollection and JollySelect exports.",
+  "design_language": "shadcn-flavored form control with explicit disabled affordance — 50% opacity and not-allowed cursor — alongside the standard h-10 bordered trigger and focus-visible ring.",
+  "aesthetic": "Enterprise SaaS form control, disabled state.",
+  "components_breakdown": [
+    "Select: re-export of AriaSelect",
+    "SelectValue: single-line selected value display",
+    "SelectTrigger: bordered h-10 button with ChevronDown, disabled styles",
+    "SelectPopover: width-matched popover wrapper",
+    "SelectListBox: scrollable listbox",
+    "SelectItem/Header/Section/Collection: re-exports from list-box",
+    "JollySelect: composed label/description/error/items component"
+  ],
+  "key_features": [
+    "Disabled-state styling via data-[disabled] Tailwind variants",
+    "Built on react-aria-components for full disabled semantics",
+    "Popover auto-sized to trigger width",
+    "Composed JollySelect bundles label/description/error/items"
+  ],
+  "interactions": [
+    "Disabled trigger shows not-allowed cursor and dimmed opacity",
+    "Disabled trigger does not open the popover on click",
+    "Keyboard focus respects disabled state per react-aria conventions"
+  ],
+  "when_to_use": [
+    "Form fields where the select should be visible but not editable",
+    "Read-only views that hint at the available options",
+    "Conditional form states where the select is gated by another input"
+  ],
+  "when_not_to_use": [
+    "Editable selects — use the base select-1 component",
+    "Hidden controls (use conditional rendering instead)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Disabled selects inherit react-aria-components' disabled semantics, exposing aria-disabled and preventing keyboard interaction while remaining visible to assistive tech.",
+  "customization_guide": "Toggle disabled via the isDisabled prop on Select or JollySelect. Adjust the disabled visual via the data-[disabled] Tailwind classes in SelectTrigger.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 160,
+  "tags": [
+    "select",
+    "dropdown",
+    "disabled",
+    "form",
+    "react-aria",
+    "shadcn",
+    "popover",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/select-1",
+    "shadcn/select"
+  ]
+}

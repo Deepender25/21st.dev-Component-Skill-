@@ -1,0 +1,58 @@
+{
+  "uid": "tom_ui/components/tom_ui/kbd/key-symbols",
+  "name": "Kbd",
+  "slug": "kbd",
+  "author": "tom_ui",
+  "source_path": "components/tom_ui/kbd/key-symbols.tsx",
+  "url": "https://21st.dev/@tom_ui/components/kbd",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-09T23:00:00",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Kbd component showcasing the symbol mapping feature. Renders a skeuomorphic `<kbd>` keycap that translates key names (cmd, ctrl, alt, space, arrow keys) into Unicode symbols (⌘, ⌃, ⌥, ␣, ←↓↑→) for display. Identical source to the main kbd.tsx, shipped as the symbol-mapping example.",
+  "design_language": "Skeuomorphic keycap with multi-layered inset shadows. The symbol mapping (`keySymbolMap`) handles common modifier and arrow keys, falling back to uppercase for unmapped keys.",
+  "aesthetic": "skeuomorphic keycap, symbol mapping example",
+  "components_breakdown": [
+    "Kbd — main component (this file ships the symbol-mapping example)",
+    "keySymbolMap — maps key names to Unicode symbols",
+    "keyHotkeyMap — maps key names to react-hotkeys-hook hotkey strings"
+  ],
+  "key_features": [
+    "Unicode symbol mapping for modifier and arrow keys",
+    "Skeuomorphic keycap with multi-layered inset shadows",
+    "Optional keyboard listening via react-hotkeys-hook",
+    "Light and dark mode shadow variants",
+    "Manual `active` prop or auto-detect via keyboard listener"
+  ],
+  "interactions": [
+    "Press configured key combo (when `listenToKeyboard`): key depresses visually",
+    "Key up or window blur: key returns to raised state"
+  ],
+  "when_to_use": [
+    "Documentation showing keyboard shortcuts with proper symbols",
+    "Onboarding hints for Mac/Windows users (⌘ vs ⌃)",
+    "Tooltips for shortcut-enabled buttons",
+    "Help pages listing navigation keys"
+  ],
+  "when_not_to_use": [
+    "Pages without `react-hotkeys-hook` (for listening feature)",
+    "Contexts where literal key names are preferred over symbols"
+  ],
+  "accessibility_notes": "Uses semantic `<kbd>`. The displayed symbols may not announce clearly to all screen readers — consider providing an `aria-label` with the literal key name.",
+  "customization_guide": "Pass key names like `'cmd'`, `'ctrl'`, `'arrowup'`, etc. — they'll be auto-translated to symbols. Override `className` for sizing/color theming.",
+  "dependencies": { "runtime": ["react-hotkeys-hook"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 126,
+  "tags": ["kbd", "keyboard", "shortcut", "skeuomorphic", "symbol-mapping", "unicode", "react-hotkeys-hook", "tailwind", "variant", "documentation", "modifier-keys", "keycap"],
+  "similar_components": ["tom_ui/kbd", "tom_ui/kbd/keyboard-listener"]
+}

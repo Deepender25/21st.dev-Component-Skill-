@@ -1,0 +1,87 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/vertical-title",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/vertical-title.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/vertical-title",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper combining `orientation='vertical'` with the title-only layout. Each step stacks vertically (indicator + StepperTitle) with vertical separator lines (h-12 w-0.5) connecting them. Used in side-panel wizards where vertical space is ample and step labels are short and self-explanatory.",
+  "design_language": "Standard SaaS vertical stepper with title — stacked indicators with short labels, connected by vertical separator lines. The inline-flex gap-3 layout keeps the title tight against the indicator; the h-12 separator provides clear vertical rhythm between steps.",
+  "aesthetic": "SaaS vertical stepper — stacked indicators with short titles, sidebar-friendly.",
+  "components_breakdown": [
+    "Stepper — root with orientation='vertical'",
+    "StepperNav — flex-col container",
+    "StepperItem — flex-col wrapper",
+    "StepperTrigger — inline-flex gap-3 container (indicator + title)",
+    "StepperIndicator — circular indicator (size-6)",
+    "StepperTitle — h3 text-sm font-medium leading-none",
+    "StepperSeparator — vertical line (h-12 w-0.5)"
+  ],
+  "key_features": [
+    "Vertical orientation with title-only content",
+    "Stacked indicators with vertical separators (h-12 w-0.5)",
+    "StepperTitle: h3 text-sm font-medium leading-none",
+    "All keyboard nav and ARIA semantics preserved",
+    "Ideal for sidebar wizards with short step labels"
+  ],
+  "interactions": [
+    "Click trigger — advances active step",
+    "ArrowDown — focus next trigger",
+    "ArrowUp — focus previous trigger",
+    "Home / End — focus first / last trigger",
+    "Enter/Space — selects step"
+  ],
+  "when_to_use": [
+    "Side-panel wizards with short step labels (e.g., 'Account', 'Plan', 'Billing')",
+    "Multi-step settings forms in narrow sidebars",
+    "Onboarding flows where vertical stacking matches the content layout",
+    "Audit-log style progress displays with brief step names"
+  ],
+  "when_not_to_use": [
+    "Steps needing descriptions — use vertical-title-description variant",
+    "Horizontal layouts — use the horizontal title variant",
+    "Anywhere step titles are long enough to wrap"
+  ],
+  "accessibility_notes": "Vertical orientation sets aria-orientation='vertical'. The h3 title gives screen readers a clear label for each step.",
+  "customization_guide": "Adjust the separator height via className on StepperSeparator (default h-12). The title size can be bumped via className on StepperTitle.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "vertical",
+    "title-only",
+    "sidebar",
+    "stacked",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard"
+  ],
+  "similar_components": [
+    "sean0205/stepper/vertical",
+    "sean0205/stepper/vertical-title-description",
+    "sean0205/stepper/title",
+    "sean0205/stepper/vertical"
+  ]
+}

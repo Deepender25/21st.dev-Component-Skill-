@@ -1,0 +1,87 @@
+{
+  "uid": "sean0205/components/sean0205/button-1",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1.tsx",
+  "url": "https://21st.dev/@reui/components/button-1",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 7,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "A polymorphic Button primitive built on CVA with nine visual variants (primary, mono, destructive, secondary, outline, dashed, ghost, dim, foreground, inverse), four sizes (sm/md/lg/icon), and four behaviour modes (default/icon/link/input). It supports asChild slot composition via Radix Slot, a selected state that mirrors a dropdown-open look, autoHeight for wrapping content, circle shape, and a ButtonArrow helper that injects any Lucide icon as a trailing chevron.",
+  "design_language": "Refined shadcn-adjacent flat design with hairline borders, subtle shadow-xs black/5 lifts, and a token-driven color system (primary, destructive, secondary, accent, muted). Compound variants selectively dim icons via [&_svg:not(...)]:opacity-60 for ghost/outline/dashed/secondary surfaces, keeping the visual hierarchy quiet. Default shape is rounded-md with crisp 1px borders; circle option flips to rounded-full for pill or icon-only use.",
+  "aesthetic": "Enterprise SaaS design system primitive — calm, dense, accessibility-first.",
+  "components_breakdown": [
+    "Button — main button element with CVA variant resolver, asChild slot support, selected data-state mirroring",
+    "ButtonArrow — trailing icon helper accepting any LucideIcon (defaults to ChevronDown)",
+    "buttonVariants — exported CVA function so consumers can target button styling on other elements"
+  ],
+  "key_features": [
+    "Nine variants × four sizes × four modes via CVA compound variants",
+    "asChild slot composition for rendering as <a>, Next.js Link, or custom elements",
+    "selected prop syncs data-state='open' to reuse dropdown-open visual states",
+    "Link mode with solid/dashed underline decoration and underline-offset-4",
+    "Input mode for trigger buttons in dropdowns/selects with aria-invalid ring styles",
+    "Auto-height option for wrapping labels while preserving min-height",
+    "Circle shape (rounded-full) for pill or avatar-style icon buttons",
+    "Disabled state disables pointer events and dims to 60% opacity",
+    "Dark-mode aware via dark: variant prefixes throughout"
+  ],
+  "interactions": [
+    "Hover — background lightens to /90 alpha or accent fill depending on variant",
+    "Focus-visible — ring-2 ring-ring with offset for keyboard users",
+    "Disabled — pointer-events-none and 60% opacity",
+    "Open/selected — data-state='open' triggers same visual as hover"
+  ],
+  "when_to_use": [
+    "Primary CTAs in SaaS dashboards, forms, and marketing pages",
+    "Trigger buttons inside dropdowns, selects, popovers, and command palettes",
+    "Toolbar icon buttons (mode='icon', size='icon')",
+    "Inline text links that need button affordances (mode='link')",
+    "Anywhere a Radix-compatible, asChild-friendly button primitive is required"
+  ],
+  "when_not_to_use": [
+    "Marketing hero buttons that need bold gradients, glows, or motion — this primitive is intentionally restrained",
+    "Mobile-first apps where touch targets should be ≥44px (md size is 34px / 8.5 unit)",
+    "Projects not using Tailwind + CSS custom property color tokens"
+  ],
+  "accessibility_notes": "Uses focus-visible:ring-2 with ring-offset for keyboard focus, disabled state disables pointer events, and asChild preserves native semantics. Icon-only buttons still rely on the consumer to provide aria-label.",
+  "customization_guide": "Tweak variant colors via your Tailwind CSS variable tokens (--color-primary, --color-destructive, etc.) or override the buttonVariants CVA config. Adding a new variant requires extending the variants map and any related compound entries; circle and autoHeight flags are free additions.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "primitive",
+    "cva",
+    "variants",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "accessibility",
+    "as-child",
+    "icon-button",
+    "link-button"
+  ],
+  "similar_components": [
+    "sean0205/button-1/dashed",
+    "sean0205/button-1/ghost",
+    "sean0205/button-1/icon-only",
+    "sean0205/button-1/loading"
+  ]
+}

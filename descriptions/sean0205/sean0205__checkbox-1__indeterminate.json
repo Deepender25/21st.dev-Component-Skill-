@@ -1,0 +1,58 @@
+{
+  "uid": "sean0205/components/sean0205/checkbox-1/indeterminate",
+  "name": "checkbox-1",
+  "slug": "checkbox-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/checkbox-1/indeterminate.tsx",
+  "url": "https://21st.dev/@reui/components/checkbox-1/indeterminate",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the indeterminate variant of the checkbox-1 registry entry. The actual code is the full Radix Checkbox wrapper. When checked='indeterminate' is passed, the checkbox applies data-[state=indeterminate]:bg-primary, border-primary, and text-primary-foreground styling, and the indicator swaps icons: the Check icon is hidden via group-data-[state=indeterminate]:hidden while the Minus icon becomes visible via group-data-[state=indeterminate]:block (which is hidden by default).",
+  "design_language": "Tailwind-driven shadcn-style checkbox with Minus icon for indeterminate state. The icon swap uses group-data-[state=indeterminate] selectors on each icon.",
+  "aesthetic": "Clean SaaS checkbox in indeterminate state showing a Minus icon.",
+  "components_breakdown": [
+    "Checkbox — Radix Checkbox.Root with data-[state=indeterminate] styling",
+    "Indicator — Radix Checkbox.Indicator rendering Check (hidden) and Minus (shown) icons"
+  ],
+  "key_features": [
+    "Indeterminate state: bg-primary, border-primary, text-primary-foreground (same as checked)",
+    "Icon swap via group-data-[state=indeterminate]:hidden/block",
+    "Minus icon (Lucide) shown instead of Check",
+    "Three sizes: sm, md, lg"
+  ],
+  "interactions": [
+    "Click to transition out of indeterminate (typically to checked or unchecked)",
+    "Keyboard space to toggle"
+  ],
+  "when_to_use": [
+    "Bulk-selection 'select all' checkboxes where some but not all items are selected",
+    "Tree-view checkboxes with partial child selection",
+    "Permission matrices with mixed states"
+  ],
+  "when_not_to_use": [
+    "Pure binary checkboxes (omit the indeterminate state)",
+    "Radio-group style single-selection (use RadioGroup)"
+  ],
+  "accessibility_notes": "Radix Checkbox exposes aria-checked='mixed' in the indeterminate state, which screen readers announce appropriately.",
+  "customization_guide": "Set checked='indeterminate' on the Checkbox. The icon swap is automatic via the group-data-[state=indeterminate] utilities.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 47,
+  "tags": ["checkbox", "form", "indeterminate", "mixed-state", "radix", "design-system", "tailwind", "cva", "variants", "lucide", "saas", "minimal"],
+  "similar_components": ["shadcn/checkbox", "reui/checkbox"]
+}

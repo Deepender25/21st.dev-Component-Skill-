@@ -1,0 +1,75 @@
+{
+  "uid": "shugar/components/shugar/input/prefix-and-suffix",
+  "name": "input",
+  "slug": "input",
+  "author": "shugar",
+  "source_path": "components/shugar/input/prefix-and-suffix.tsx",
+  "url": "https://21st.dev/@shugar/components/input/prefix-and-suffix",
+  "preview_url": "https://cdn.21st.dev/shugar/input/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 156,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A text input component with prefix/suffix slots, label, error state, and disabled state.",
+  "what_it_does": "Same Input component as the default, demonstrated with both `prefix` and `suffix` slots populated. The prefix renders in a background-200 adorned slot with a right border (rounded-l-md/lg), and the suffix mirrors it on the right with a left border (rounded-r-md/lg). prefixStyling/suffixStyling can be toggled off for unstyled adornments or set to a custom class string.",
+  "design_language": "Vercel/Geist input with adorned slots — prefix/suffix use a slightly darker background-200 fill with a hairline gray-alpha-400 border separator, visually distinguishing them from the input field while staying within the same color family.",
+  "aesthetic": "SaaS form input with icon adornments, Vercel Geist style.",
+  "components_breakdown": [
+    "Input — exported labeled input component, prefix-and-suffix variant demo"
+  ],
+  "key_features": [
+    "prefix/suffix accept ReactNode or string (icons, currency symbols, units)",
+    "prefixStyling/suffixStyling = true (default): background-200 + border separator",
+    "prefixStyling/suffixStyling = false: unstyled pl-3/pr-3 padding only",
+    "prefixStyling/suffixStyling = string: treated as custom className appended to slot",
+    "Corner radius automatically matches the input size (rounded-l-md or rounded-l-lg)"
+  ],
+  "interactions": [
+    "Adornments are non-interactive (no separate handlers)",
+    "Click-to-focus on the wrapper still works"
+  ],
+  "when_to_use": [
+    "Search inputs with a leading magnifier icon prefix",
+    "Currency inputs with a $ prefix and .00 suffix",
+    "URL inputs with https:// prefix and .com suffix",
+    "Password inputs with a show/hide suffix toggle (pass a button as suffix)"
+  ],
+  "when_not_to_use": [
+    "Inputs that need fully interactive adornments — the slots are display-only",
+    "Apps where prefix/suffix should not have a separate background — set prefixStyling=false"
+  ],
+  "accessibility_notes": "Adornments are decorative by default; ensure icon-only adornments include an aria-label or are paired with a visible label. The input itself lacks an explicit label association.",
+  "customization_guide": "Pass `prefix={<SearchIcon />}` and `suffix={<button>...</button>}`. To remove the adorned background, pass `prefixStyling={false}`. To use a custom class instead, pass a string.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 120,
+  "tags": [
+    "input",
+    "form",
+    "prefix-suffix",
+    "adornment",
+    "icon",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/input",
+    "shugar/select-1",
+    "shadcn/input"
+  ]
+}

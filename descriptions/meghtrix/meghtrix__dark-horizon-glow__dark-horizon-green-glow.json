@@ -1,0 +1,78 @@
+{
+  "uid": "meghtrix/components/meghtrix/dark-horizon-glow/dark-horizon-green-glow",
+  "name": "dark-horizon-glow",
+  "slug": "dark-horizon-glow",
+  "author": "meghtrix",
+  "source_path": "components/meghtrix/dark-horizon-glow/dark-horizon-green-glow.tsx",
+  "url": "https://21st.dev/@meghtrix/components/dark-horizon-glow/dark-horizon-green-glow",
+  "preview_url": "https://cdn.21st.dev/larsen66/dark-horizon-glow/default/preview.1757784000747.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 28,
+  "likes": 0,
+  "bookmarks": 7,
+  "created_at": "2025-09-13T17:20:29.309613",
+  "original_prompt": "Here is Dark Horizon Glow component",
+  "what_it_does": "Renders a full-viewport dark backdrop built from one large radial gradient anchored at the bottom-center of the screen, blending from pure black at the bottom out to dark navy (#0d1a36) at the top edges. The gradient layer is absolutely positioned at z-0 inside a relative min-h-screen wrapper, so foreground content can sit on top. An unused useState counter (`count`) is declared but never read.",
+  "design_language": "Cinematic dark horizon \u2014 a deep black base that lifts into a subtle midnight-navy wash toward the top, evoking a night-sky / ocean-horizon mood. Restrained to two colors (black + #0d1a36), the look is dramatic but quiet, suited to premium or atmospheric UIs.",
+  "aesthetic": "Cinematic dark horizon with a black-to-midnight-navy radial wash.",
+  "components_breakdown": [
+    "Component \u2014 default export rendering a min-h-screen relative wrapper with an absolutely positioned radial-gradient div at z-0"
+  ],
+  "key_features": [
+    "Single large radial gradient anchored at bottom-center (50% 90%)",
+    "Two-color palette: pure black center to dark navy (#0d1a36) edges",
+    "z-0 background layer, foreground content ready on top",
+    "Pure CSS \u2014 no animation, no canvas, no extra deps",
+    "Designed for dark, cinematic UIs"
+  ],
+  "interactions": [
+    "None \u2014 purely static decorative background"
+  ],
+  "when_to_use": [
+    "As a cinematic hero backdrop for premium product or agency sites",
+    "Behind a dark-themed auth or pricing page",
+    "When you want a near-black surface with a subtle navy lift",
+    "As a neutral canvas for glowing or neon foreground elements"
+  ],
+  "when_not_to_use": [
+    "When the filename advertises a different horizon color (blue, green, purple, red) \u2014 the source code is always black-to-navy",
+    "On light-mode UIs \u2014 the base is intentionally near-black",
+    "When you need animated or multi-color gradients"
+  ],
+  "accessibility_notes": "Purely decorative background. The black-to-navy surface is dark enough that low-contrast grey text will fail WCAG; use white or sufficiently bright foreground content and verify contrast over the gradient edges.",
+  "customization_guide": "Swap `#0d1a36` in the inline `background` style for a different horizon color (e.g. green, blue, purple) to match the filename, or change `at 50% 90%` to reposition the dark center. The radial size `125% 125%` controls how far the colors spread. Each variant file in this family is byte-identical, so differentiating them requires hand-editing per file.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 19,
+  "tags": [
+    "background-effect",
+    "radial-gradient",
+    "dark-mode",
+    "cinematic",
+    "hero",
+    "premium",
+    "minimalist",
+    "night-sky",
+    "static",
+    "tailwind",
+    "monochrome"
+  ],
+  "similar_components": [
+    "meghtrix/radial-glow-background",
+    "meghtrix/gradient-backgrounds",
+    "meghtrix/dark-horizon-glow"
+  ]
+}

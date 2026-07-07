@@ -1,0 +1,57 @@
+{
+  "uid": "youcefbnm/components/youcefbnm/scroll-x-carousel/reversed",
+  "name": "scroll-x-carousel",
+  "slug": "scroll-x-carousel",
+  "author": "youcefbnm",
+  "source_path": "components/youcefbnm/scroll-x-carousel/reversed.tsx",
+  "url": "https://21st.dev/@YoucefBnm/components/scroll-x-carousel/reversed",
+  "preview_url": "https://cdn.21st.dev/youcefbnm/scroll-x-carousel/default/preview.1751413860542.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 133,
+  "likes": 0,
+  "bookmarks": 74,
+  "created_at": "2025-07-01T23:51:20.260638",
+  "original_prompt": "- Carousel transforms on x direction according to current scroll position.",
+  "what_it_does": "Identical source to scroll-x-carousel.tsx — same ScrollXCarousel context provider, ScrollXCarouselContainer sticky viewport, ScrollXCarouselWrap horizontal translate and ScrollXCarouselProgress bar. The 'reversed' filename suggests this is meant to be configured with an inverted xRange (e.g. ['-80%', '0%']) to scroll content from left to right, but the actual source mirrors the original with the same default -0% to -80% range.",
+  "design_language": "Same modern horizontal-pin carousel as the parent scroll-x-carousel.tsx — sticky viewport, thin progress bar, scroll-driven horizontal translate.",
+  "aesthetic": "horizontal-pin scroll carousel (reversed variant)",
+  "components_breakdown": [
+    "ScrollXCarousel — context provider owning scrollYProgress",
+    "ScrollXCarouselContainer — sticky full-width overflow-hidden viewport",
+    "ScrollXCarouselWrap — motion.div that translates X based on scrollYProgress (default -0% to -80%)",
+    "ScrollXCarouselProgress — motion.div that scales X (0 to 1) to indicate progress"
+  ],
+  "key_features": [
+    "Same architecture as scroll-x-carousel.tsx",
+    "Vertical scroll mapped to horizontal translate",
+    "Sticky viewport pins the carousel while scrolling",
+    "Progress bar with origin-left scaleX animation",
+    "Configurable xRagnge prop for horizontal travel"
+  ],
+  "interactions": [
+    "Scroll vertically to translate the carousel horizontally",
+    "Progress bar fills as you scroll"
+  ],
+  "when_to_use": [
+    "Reverse-direction companion to scroll-x-carousel for two-row galleries",
+    "Anywhere the same horizontal-pin pattern is needed in a different file"
+  ],
+  "when_not_to_use": [
+    "Use the parent scroll-x-carousel.tsx directly instead — this file is a duplicate",
+    "Mobile-only contexts — horizontal-pin is janky on touch"
+  ],
+  "accessibility_notes": "Pure layout/animation primitives. No prefers-reduced-motion fallback and no keyboard-accessible horizontal navigation.",
+  "customization_guide": "Pass an inverted xRagnge (e.g. ['-80%', '0%']) to ScrollXCarouselWrap to actually reverse the scroll direction. Otherwise identical to the parent scroll-x-carousel.tsx.",
+  "dependencies": { "runtime": ["motion"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 92,
+  "tags": ["carousel", "horizontal-pin", "scroll-animation", "motion", "marketing", "block", "editorial", "progress-bar", "sticky", "duplicate"],
+  "similar_components": ["youcefbnm/scroll-x-carousel"]
+}

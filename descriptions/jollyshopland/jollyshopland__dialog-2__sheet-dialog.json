@@ -1,0 +1,80 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/dialog-2/sheet-dialog",
+  "name": "dialog-2",
+  "slug": "dialog-2/sheet-dialog",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/dialog-2/sheet-dialog.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/dialog-2/sheet-dialog",
+  "preview_url": "https://cdn.21st.dev/larsen66/dialog-2/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Dialog component",
+  "what_it_does": "Variant registry entry for the jollyshopland dialog primitive library. The sheet-dialog variant highlights the sheetVariants cva config: passing side=\"top|bottom|left|right\" to DialogContent mounts a side-anchored sheet with slide-in/out-from-{side} animations and a max-w-sm width on left/right. The file is byte-identical to dialog-2.tsx and ships the same Dialog, DialogOverlay, DialogTrigger, DialogContent, DialogHeader, DialogFooter, DialogTitle, DialogDescription exports.",
+  "design_language": "shadcn-style side sheet — fixed z-50 panel anchored to one viewport edge, slide-in-from-{side} on entering (500ms) and slide-out-to-{side} on exiting (300ms). Left/right sheets cap at sm:max-w-sm; top/bottom sheets span full width.",
+  "aesthetic": "Mobile-style side sheet / drawer.",
+  "components_breakdown": [
+    "Dialog: re-export of AriaDialog",
+    "DialogOverlay: AriaModalOverlay with bg-black/80 backdrop",
+    "DialogContent: AriaModal that switches to sheetVariants when side prop is passed",
+    "sheetVariants: cva config with top/bottom/left/right side variants",
+    "DialogHeader/Footer/Title/Description: layout primitives"
+  ],
+  "key_features": [
+    "Four sheet placements via side prop: top, bottom, left, right",
+    "Slide-in/out animations direction-aware (slide-from-{side})",
+    "Left/right sheets cap at sm:max-w-sm",
+    "Built on react-aria-components for focus trap and keyboard semantics",
+    "Close X button auto-rendered"
+  ],
+  "interactions": [
+    "Sheet slides in from the chosen side on entering (500ms)",
+    "Sheet slides out to the chosen side on exiting (300ms)",
+    "Backdrop click or Escape closes the sheet",
+    "Keyboard focus is trapped inside the sheet"
+  ],
+  "when_to_use": [
+    "Mobile-style filter sheets",
+    "Side drawers for navigation or settings",
+    "Anywhere a slide-in panel is preferred over a centered modal"
+  ],
+  "when_not_to_use": [
+    "Centered modals (omit the side prop)",
+    "Inline popovers (use the popover-1 component)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Modal/Dialog with focus trapping, Escape-to-close, and proper role assignment. The close button has an sr-only label.",
+  "customization_guide": "Pass side=\"left|right|top|bottom\" to DialogContent to render a sheet. Adjust max-w-sm or animation duration via sheetVariants or className overrides.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": [
+    "dialog",
+    "sheet",
+    "drawer",
+    "modal",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "mobile",
+    "minimalist",
+    "tailwind"
+  ],
+  "similar_components": [
+    "jollyshopland/dialog-2",
+    "shadcn/sheet"
+  ]
+}

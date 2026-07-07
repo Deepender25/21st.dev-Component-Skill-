@@ -1,0 +1,73 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/bar-chart/glowing-bar-chart",
+  "name": "bar-chart",
+  "slug": "bar-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/bar-chart/glowing-bar-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/bar-chart/glowing-bar-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual `<BarChart>` whose `<Bar>` has a neon glow effect (via SVG `feGaussianBlur` filter or CSS `filter: drop-shadow`) on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; the glow effect is supplied by the consumer via SVG filters or CSS drop-shadows on each bar. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — glowing / neon bar chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, sectors)",
+    "Designed to be composed with a `<Bar>` that has a glow filter for a neon look"
+  ],
+  "interactions": [
+    "Hover bars to trigger the shadcn-styled tooltip"
+  ],
+  "when_to_use": [
+    "Dark-themed dashboards where neon bars draw focus to the key metric",
+    "Marketing / creative analytics with a cyberpunk aesthetic",
+    "Hero charts where the bars should feel alive"
+  ],
+  "when_not_to_use": [
+    "Print or light-themed reports where the glow loses contrast",
+    "Apps that don't use Recharts",
+    "Accessibility-critical contexts where the glow reduces bar clarity"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Heavy SVG filters can affect performance and contrast; ensure bar fills remain readable beneath the glow.",
+  "customization_guide": "Pass a `config` prop for series labels and colors. Compose with a Recharts `<BarChart>` and apply a glow effect to the `<Bar>` via either an SVG `<filter>` with `feGaussianBlur` or a CSS `filter: drop-shadow(...)` class. Tune the glow intensity by adjusting the blur stdDeviation.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "bar-chart",
+    "glow",
+    "neon",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dark-mode",
+    "marketing",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/bar-chart", "LegionWebDev/line-chart/glowing-line-chart"]
+}

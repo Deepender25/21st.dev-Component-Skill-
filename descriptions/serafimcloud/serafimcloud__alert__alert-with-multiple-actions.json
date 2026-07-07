@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-with-multiple-actions",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-with-multiple-actions.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/alert-with-multiple-actions",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 6,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Packages the shadcn-style Alert primitive for a multi-CTA scenario. The forwardRef div carries role='alert', cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification floating mode, and a layout prop ('row' or 'complex'). The single action slot is a shrink-0 trailing flex container — pass a Fragment or a div with multiple Buttons/links inside to render several side-by-side actions (Confirm + Cancel, Retry + Dismiss, etc.).",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders and 50%-opacity semantic color borders. The action slot's flex shrink-0 layout comfortably holds two or three buttons next to each other; the row layout keeps everything inline while the complex layout stacks icon + children and docks the action cluster to the right.",
+  "aesthetic": "Multi-action inline alert, design-system grade, restrained.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with action slot that wraps multiple buttons",
+    "AlertTitle — h5 text-sm font-medium",
+    "AlertDescription — muted-foreground supporting text",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Single action slot is a flex container that hosts any number of CTAs",
+    "Five semantic variants, two sizes, isNotification floating mode",
+    "Row and complex layouts accommodate multi-button clusters",
+    "Forwarded refs and role='alert' for screen readers"
+  ],
+  "interactions": [
+    "Pass multiple buttons/links into action (e.g. Confirm + Cancel) — they render with gap-3 in a shrink-0 cluster"
+  ],
+  "when_to_use": [
+    "Confirmation alerts where the user must choose between two paths ('Save draft' / 'Discard')",
+    "Permission prompts with Accept and Decline CTAs",
+    "Inline error messages offering Retry and View details"
+  ],
+  "when_not_to_use": [
+    "Single-action alerts (use alert-with-action instead)",
+    "Three or more CTAs — too crowded, switch to a modal"
+  ],
+  "accessibility_notes": "When multiple buttons share the alert, ensure focus order matches visual order. role='alert' will announce the entire alert including button labels on mount — keep labels short and distinct.",
+  "customization_guide": "Wrap multiple CTAs in a Fragment or div passed to the action prop; rely on the default gap-3 spacing or override with a className. Use the complex layout when button labels are long.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "multiple-actions", "shadcn", "cva", "design-system", "notification", "cta", "semantic-colors", "forwardref", "primitive"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-with-action", "serafimcloud/alert-with-link"]
+}

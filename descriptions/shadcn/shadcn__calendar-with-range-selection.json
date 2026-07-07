@@ -1,0 +1,75 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-with-range-selection",
+  "name": "calendar-with-range-selection",
+  "slug": "calendar-with-range-selection",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-with-range-selection.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-with-range-selection",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-with-range-selection/default/preview.1749428032650.png",
+  "video_url": "https://cdn.21st.dev/larsen66/calendar-with-range-selection/default/video.1749428032650.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 42,
+  "likes": 0,
+  "bookmarks": 19,
+  "created_at": "2025-06-09T00:13:58.116178",
+  "original_prompt": "Here is Range selection shadcn calendar with minimum and maximum days",
+  "what_it_does": "Intended to render a shadcn Calendar with range selection constrained to a minimum and maximum number of days. The preview image, video, and original prompt confirm a range-selection calendar with min/max day constraints. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar dependency.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual calendar visual in the preview follows shadcn Calendar aesthetic — bg-background, rounded-md, primary-tinted range highlight, with dates outside the min/max window disabled.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn constrained range calendar.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual calendar implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a range-selection shadcn Calendar with min/max day constraints"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended calendar: click start then end date; range constrained to min/max days"
+  ],
+  "when_to_use": [
+    "Hotel booking with minimum-stay and maximum-stay constraints",
+    "Vacation rental search with night-count limits",
+    "Car rental with min/max rental duration",
+    "Leave request forms with policy-based day limits"
+  ],
+  "when_not_to_use": [
+    "Unconstrained range pickers (use range-selection-calendar variant)",
+    "Single-date pickers (use base shadcn Calendar)",
+    "Cases where the source file's placeholder counter is the only thing needed"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended calendar (built on react-day-picker) provides keyboard navigation and aria-labels for dates, with disabled dates announced as such for screen readers.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real calendar, import Calendar from @/components/ui/calendar, set mode=\"range\", and pass min={minDays} max={maxDays} props. Style disabled dates via the rd-day_disabled utility.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "range-selection",
+    "min-max",
+    "booking",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "date-picker",
+    "date-range",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/range-selection-calendar",
+    "shadcn/multiple-months-range",
+    "shadcn/calendar-with-booked-days"
+  ]
+}

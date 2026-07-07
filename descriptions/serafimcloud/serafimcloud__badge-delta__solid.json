@@ -1,0 +1,59 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/badge-delta/solid",
+  "name": "BadgeDelta",
+  "slug": "badge-delta",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/badge-delta/solid.tsx",
+  "url": "https://21st.dev/@serafim/components/badge-delta/solid",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/badge-delta/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 119,
+  "likes": 10,
+  "bookmarks": 127,
+  "created_at": "2025-01-22T19:50:28.124798",
+  "original_prompt": "Badge component in shadcn/ui format inspired by Tremor",
+  "what_it_does": "A Tremor-inspired BadgeDelta component that shows a numeric or string value alongside an arrow icon. The file ships four cva variants (outline, solid, solidOutline, complex); the variant='solid' case this entry showcases fills the badge with a tinted background — emerald-100/emerald-800 for increase, red-100/red-800 for decrease, gray-200/gray-700 for neutral — paired with the matching Remix arrow icon (filled or line). Includes a dedicated complex-variant branch that renders a two-part value+icon-chip layout.",
+  "design_language": "Tremor-style metric badge using tailwind-tremor tokens (text-tremor-label, rounded-tremor-small). The solid variant fills the badge with a soft tinted background and a darker foreground text — emerald-100/800, red-100/800, gray-200/50/700 — with full dark-mode counterparts (emerald-400/20, red-400/20, gray-500/30). Reads as a colored pill rather than an outlined chip.",
+  "aesthetic": "Analytics dashboard delta badge, filled tint, Tremor-inspired.",
+  "components_breakdown": [
+    "BadgeDelta — main span component; this entry showcases variant='solid'",
+    "DeltaIcon — picks RiArrowUp/Down/Right Line or Fill based on deltaType + iconStyle",
+    "badgeDeltaVariants — exported cva function with compoundVariants for color",
+    "BadgeDeltaProps — value (string|number), variant, deltaType, iconStyle"
+  ],
+  "key_features": [
+    "variant='solid' fills the badge with a tinted bg + darker text color pair",
+    "Three deltaTypes (increase/decrease/neutral) with full dark-mode tints",
+    "Two icon styles (filled, line) — uses Remix icons (RiArrowUpSFill, etc.)",
+    "Compound CVA variants wire the color logic across variant × deltaType"
+  ],
+  "interactions": [
+    "Static display — interaction is purely visual unless the badge is wrapped in a button"
+  ],
+  "when_to_use": [
+    "KPI deltas where a filled tint reads stronger than an outline (high-contrast dashboards)",
+    "Marketing stat cards ('+24% MoM')",
+    "Anywhere a colored pill is preferred over a ringed chip"
+  ],
+  "when_not_to_use": [
+    "Outline-preferring design systems (use variant='outline' instead)",
+    "Generic status badges with no semantic direction"
+  ],
+  "accessibility_notes": "DeltaIcon is aria-hidden; ensure the value text alone communicates direction (e.g. include the +/- sign) so color-blind users aren't reliant on the tinted background. Test the emerald-100/emerald-800 pairing for WCAG AA contrast.",
+  "customization_guide": "Pick variant='solid', deltaType (increase/decrease/neutral), iconStyle (filled/line), and pass value. Retheme by editing the compoundVariants color classes — the emerald/red/gray tints can be swapped to your theme's positive/negative/neutral palette.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "@remixicon/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": ["badge", "delta", "solid", "tremor", "analytics", "cva", "design-system", "metric", "increase-decrease", "remixicon", "primitive"],
+  "similar_components": ["serafimcloud/badge-delta", "serafimcloud/badge-delta-complex", "serafimcloud/status-badge"]
+}

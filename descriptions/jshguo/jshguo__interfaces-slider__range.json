@@ -1,0 +1,52 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-slider/range",
+  "name": "interfaces-slider",
+  "slug": "interfaces-slider",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-slider/range.tsx",
+  "url": "https://21st.dev/@jshguo/components/interfaces-slider",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-slider.tsx: the shadcn Slider primitive wrapping @radix-ui/react-slider. Renders a rounded-full track with a primary-tinted range and one thumb per value, supporting horizontal/vertical orientation and multi-thumb arrays. The 'range' filename suggests a two-thumb min-max range slider demo, but the code itself ships only the primitive — consumers enable range mode by passing an array value (e.g. [25, 75]) at usage time.",
+  "design_language": "Standard shadcn slider — thin track, primary/75 range fill, white circular thumbs with ring on hover/focus. No variant-specific styling in the file.",
+  "aesthetic": "Plain shadcn Slider primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Slider — Radix Root with track, range, and thumbs array"
+  ],
+  "key_features": [
+    "Radix slider with multi-thumb support baked in",
+    "Horizontal or vertical orientation",
+    "Hover and focus-visible ring-4 on thumbs",
+    "Disabled state"
+  ],
+  "interactions": [
+    "Drag thumbs, keyboard arrows to adjust, hover/focus shows ring"
+  ],
+  "when_to_use": [
+    "Two-thumb range sliders (e.g. min/max price filters) where you'll pass an array value",
+    "Anywhere you need the shadcn Slider primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked two-thumb demo with sample values — this is just the primitive",
+    "Discrete step selectors — use Select or RadioGroup"
+  ],
+  "accessibility_notes": "Inherits Radix's slider semantics: role=slider, aria-valuenow/min/max, keyboard arrow adjustment.",
+  "customization_guide": "Pass value={[minVal, maxVal]} at the call site to enable range mode. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["@radix-ui/react-slider"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 63,
+  "tags": ["slider", "range", "shadcn", "radix", "primitive", "tailwind", "ui-primitive", "form", "accessible", "variant"],
+  "similar_components": ["jshguo/interfaces-slider"]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/weekly-numbers",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/weekly-numbers.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/weekly-numbers",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended to display ISO week numbers — a styled wrapper around react-day-picker's DayPicker. The default theme includes a dedicated `week_number` slot sized `size-9 p-0 text-xs font-medium text-muted-foreground/80` that aligns with the weekday header column. Callers enable the column by passing `showWeekNumber={true}` to DayPicker. The shipped source is the generic Calendar; the listing preview shows it with the week-number column visible.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. The week-number column uses the same muted-foreground treatment as weekday headers so it reads as metadata, not as selectable cells.",
+  "aesthetic": "Quiet, professional SaaS calendar with ISO week-number annotations.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — `showWeekNumber` prop reveals the week-number column",
+    "Week-number column styled to match weekday header treatment for visual consistency",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Outside days shown by default"
+  ],
+  "interactions": [
+    "Click a day cell to select it (delegated to DayPicker mode)",
+    "Hover a day cell to lift background to accent colour",
+    "Click previous/next chevron buttons to navigate months",
+    "Keyboard navigation and focus ring provided by DayPicker"
+  ],
+  "when_to_use": [
+    "Project-planning tools that organize work by ISO week numbers",
+    "Reporting dashboards where week-over-week comparison matters",
+    "Editorial calendars that publish on a weekly cadence"
+  ],
+  "when_not_to_use": [
+    "Consumer-facing date pickers where week numbers add noise",
+    "Inline date entry where a text input is faster",
+    "Mobile-only contexts where the extra column crowds the grid"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles and keyboard navigation; week numbers are rendered as non-interactive metadata cells so they do not steal focus from day cells.",
+  "customization_guide": "Pass `showWeekNumber={true}` to DayPicker to reveal the column. Override the `week_number` slot in `classNames` to retune its size, alignment or typography. The `weekday` slot can be tuned in parallel to keep header and week-number columns visually consistent.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-picker", "react-day-picker", "shadcn", "radix", "tailwind", "week-numbers", "form-input", "saas", "minimal"],
+  "similar_components": ["originui/calendar", "originui/calendar/date-picker", "originui/calendar/three-months-calendar", "shadcn/calendar"]
+}

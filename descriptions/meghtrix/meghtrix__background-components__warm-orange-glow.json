@@ -1,0 +1,75 @@
+{
+  "uid": "meghtrix/components/meghtrix/background-components/warm-orange-glow",
+  "name": "background-components",
+  "slug": "background-components",
+  "author": "meghtrix",
+  "source_path": "components/meghtrix/background-components/warm-orange-glow.tsx",
+  "url": "https://21st.dev/@meghtrix/components/background-components/warm-orange-glow",
+  "preview_url": "https://cdn.21st.dev/larsen66/background-components/default/preview.1758000384735.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 526,
+  "likes": 0,
+  "bookmarks": 22,
+  "created_at": "2025-09-16T05:29:09.579342",
+  "original_prompt": "Here is Background Components component",
+  "what_it_does": "Renders a full-viewport white container with a single absolutely positioned overlay that paints a soft yellow radial glow (#FFF991) emanating from the center and fading to transparent at 70% radius. The overlay runs at 0.6 opacity and uses mixBlendMode multiply so it tints the underlying white background rather than sitting on top of it. Despite the many variant filenames in the family, every variant ships the exact same source.",
+  "design_language": "Minimal flat background built from a single CSS radial-gradient layer — no images, no canvas, no animation. The multiply blend mode gives the glow a printed-poster feel rather than a neon look, and the white base keeps the palette airy and editorial. Typography and content are left entirely to the consumer.",
+  "aesthetic": "Soft pastel ambient backdrop suited to marketing heroes and gentle onboarding screens.",
+  "components_breakdown": [
+    "Component — top-level wrapper exporting a full-screen background panel"
+  ],
+  "key_features": [
+    "Single self-contained React component, no props",
+    "Pure CSS radial-gradient (no images, no canvas)",
+    "mixBlendMode multiply for natural color tinting",
+    "Full-viewport (min-h-screen w-full) responsive container",
+    "Absolute overlay keeps the glow behind z-0 content"
+  ],
+  "interactions": [
+    "Static — no hover, scroll, or click responses"
+  ],
+  "when_to_use": [
+    "Behind a marketing hero that needs a warm, soft focal glow",
+    "As a tinted backdrop for minimalist landing sections",
+    "Inside auth or onboarding screens where a calm ambient color helps",
+    "As a base layer you can stack cards and text on top of"
+  ],
+  "when_not_to_use": [
+    "When you need a true grid, dot matrix, or textured background — the filename variants suggest those but the code does not deliver them",
+    "On dark themes — the white base and multiply blend will look washed out",
+    "When you need animation, parallax, or pointer-reactive effects"
+  ],
+  "accessibility_notes": "The component renders purely decorative background layers with no semantic markup, no focusable elements, and no text. Color contrast is a non-issue since the layer carries no content; consumers must handle a11y for anything they place on top.",
+  "customization_guide": "Tweak the glow color by changing the #FFF991 hex in the inline style, or adjust opacity (0.6) and blend mode (multiply) for a stronger or subtler wash. Moving the radial origin away from center or layering multiple gradients would require editing the backgroundImage template string directly.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 23,
+  "tags": [
+    "background-effect",
+    "radial-gradient",
+    "soft-glow",
+    "ambient",
+    "pastel",
+    "multiply-blend",
+    "marketing",
+    "hero-backdrop",
+    "minimalist",
+    "static",
+    "css-only",
+    "meghtrix"
+  ],
+  "similar_components": []
+}

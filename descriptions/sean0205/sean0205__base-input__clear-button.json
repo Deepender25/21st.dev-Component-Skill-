@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/base-input/clear-button",
+  "name": "base-input",
+  "slug": "base-input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-input/clear-button.tsx",
+  "url": "https://21st.dev/@reui/components/base-input/clear-button",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the clear-button variant of the base-input registry entry. The actual code is the full composable input system built on Base UI's Input primitive. The clear-button pattern would compose an Input with an adjacent button inside an InputGroup, leveraging the group's auto-collapsing border rules so the button visually merges with the input as a suffix slot.",
+  "design_language": "Tailwind-driven design system with hairline borders, subtle shadows, and focus rings. The InputGroup uses :has() selectors to merge an Input and adjacent Button into a single rounded unit.",
+  "aesthetic": "Minimal SaaS form controls with adaptive group composition.",
+  "components_breakdown": [
+    "Input — bare input with size variants",
+    "InputAddon — non-interactive side element",
+    "InputGroup — auto-collapsing border container via :has() selectors (supports [data-slot=button] as a sibling)",
+    "InputWrapper — border + focus-ring wrapper"
+  ],
+  "key_features": [
+    "InputGroup explicitly supports adjacent Button slots via [data-slot=button] selectors",
+    "Auto-collapsing borders and rounded corners between Input and Button",
+    "Three input sizes (sm/md/lg)",
+    "aria-invalid state with destructive tokens"
+  ],
+  "interactions": [
+    "Button next to Input shares the focus ring state through group :has() selectors",
+    "Disabled state dims and blocks interaction",
+    "Click on the adjacent button triggers consumer-defined handler"
+  ],
+  "when_to_use": [
+    "Search fields with a clear (X) button on the right",
+    "Password fields with show/hide toggle button",
+    "Inputs with a 'Copy' or 'Send' action button"
+  ],
+  "when_not_to_use": [
+    "Inputs where the action button is on a separate row",
+    "Forms where the input and action are independent"
+  ],
+  "accessibility_notes": "The adjacent button must have its own aria-label; the InputGroup does not provide implicit labeling.",
+  "customization_guide": "Button styling is fully consumer-controlled — the InputGroup only manages border collapse. To add new adjacent slot types, extend the inputGroupVariants selectors.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["input", "form", "clear-button", "action-button", "design-system", "tailwind", "base-ui", "cva", "group", "dark-mode", "saas", "minimal"],
+  "similar_components": ["shadcn/input", "reui/input"]
+}

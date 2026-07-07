@@ -1,0 +1,55 @@
+{
+  "uid": "sean0205/components/sean0205/statistics-card-5",
+  "name": "statistics-card-5",
+  "slug": "statistics-card-5",
+  "author": "sean0205",
+  "source_path": "components/sean0205/statistics-card-5.tsx",
+  "url": "https://21st.dev/@reui/components/statistics-card-5",
+  "preview_url": "https://cdn.21st.dev/sean0205/statistics-card-5/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "A minimal stub component that renders a centered flex column with an 'h1 Component Example' heading, an 'h2' showing a numeric count, and two +/- buttons that increment or decrement the count. Despite the slug suggesting a statistics card, the actual source contains no card layout, no statistics visualization, and no design system integration — it is a basic React counter demo using useState.",
+  "design_language": "Plain Tailwind utility layout — flex flex-col items-center gap-4 p-4 rounded-lg. No card chrome, no KPI layout, no design tokens. Looks like a placeholder/scaffold file.",
+  "aesthetic": "Tutorial counter demo — bare utility classes, no visual identity.",
+  "components_breakdown": [
+    "Component: default export containing the counter demo (heading, count display, two buttons)"
+  ],
+  "key_features": [
+    "useState-driven count state",
+    "Increment and decrement buttons",
+    "Tailwind utility layout"
+  ],
+  "interactions": [
+    "Click '+' button increments count by 1",
+    "Click '-' button decrements count by 1"
+  ],
+  "when_to_use": [
+    "Reference scaffold for a beginner React tutorial",
+    "Placeholder when removing a real statistics card implementation"
+  ],
+  "when_not_to_use": [
+    "Any actual KPI/statistics display need (the file is not a statistics card)",
+    "Production UI (no accessibility, no styling polish, no semantic markup)"
+  ],
+  "accessibility_notes": "Buttons are plain <button> elements with text labels, so they are keyboard-accessible. The headings use h1/h2 tags but the document hierarchy is arbitrary. No aria-live region on the count, so screen-reader users won't hear updates.",
+  "customization_guide": "Everything is inline Tailwind classes — change gap, padding, font sizes by editing the className strings. Replace the counter logic with a real KPI card layout to turn this into the statistics card the slug promises.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "stub", "demo", "tailwind", "useState", "placeholder", "minimal", "not-a-statistics-card"],
+  "similar_components": ["sean0205/statistics-card-1", "sean0205/area-charts-1"]
+}

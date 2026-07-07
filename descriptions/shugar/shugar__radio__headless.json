@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/radio/headless",
+  "name": "radio",
+  "slug": "radio",
+  "author": "shugar",
+  "source_path": "components/shugar/radio/headless.tsx",
+  "url": "https://21st.dev/@shugar/components/radio/headless",
+  "preview_url": "https://cdn.21st.dev/shugar/radio/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a radio input for single-choice selection.",
+  "what_it_does": "Source file for the radio module shown in the 'headless' example — demonstrates the useRadio hook which returns a pre-wrapped RadioGroup.Item with the given props. Useful for headless-style integration where you want the radio's behavior and accessibility without committing to a specific layout. Same underlying implementation as the base radio module.",
+  "design_language": "Geist headless radio via useRadio hook — the hook returns { component: <RadioGroupItem {...props} /> } so you can drop the radio into any custom layout. Visual styling is identical to standard RadioGroup.Item; the headless aspect is the integration pattern, not the visuals.",
+  "aesthetic": "headless radio, custom-layout radio button, SaaS form",
+  "components_breakdown": [
+    "useRadio — hook returning { component: <RadioGroupItem {...props} /> }",
+    "RadioGroup — context provider (also exported)",
+    "RadioGroup.Item — context-aware item (used internally by useRadio)",
+    "Radio — standalone radio (also exported)"
+  ],
+  "key_features": [
+    "useRadio hook returns a pre-wrapped RadioGroup.Item",
+    "Headless-style integration for custom layouts",
+    "Inherits all RadioGroup.Item behavior (selected styling, hover, disabled)",
+    "Must be used inside a RadioGroup context to access value/onChange",
+    "Supports value and children props"
+  ],
+  "interactions": [
+    "Click → fires onChange on the parent RadioGroup's context",
+    "Selected state styling inherited from RadioGroup.Item"
+  ],
+  "when_to_use": [
+    "Custom radio layouts where RadioGroup.Item's default wrapping doesn't fit",
+    "Headless UI patterns where you want full control of the surrounding JSX",
+    "Reusable radio abstractions in a design system",
+    "Anywhere you want to decouple radio behavior from layout"
+  ],
+  "when_not_to_use": [
+    "Standard RadioGroup.Item usage (use RadioGroup.Item directly)",
+    "Standalone radios (use Radio component)",
+    "Where the hook's added indirection isn't worth it"
+  ],
+  "accessibility_notes": "The underlying RadioGroup.Item uses a hidden native <input type='radio'> so screen-reader accessibility is preserved. The hook is purely a composition pattern with no a11y implications of its own.",
+  "customization_guide": "Call useRadio({ value, children }) inside a RadioGroup context to get a { component } object you can render. The hook is simple — it just wraps RadioGroup.Item with the given props. To customize further, build your own wrapper around RadioGroup.Item directly.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 132,
+  "tags": ["radio", "headless", "hook", "form", "single-choice", "tailwind", "vercel", "design-system", "ui", "accessible", "custom-layout", "composable"],
+  "similar_components": ["shugar/radio", "shugar/radio/standalone", "shugar/choicebox/choicebox"]
+}

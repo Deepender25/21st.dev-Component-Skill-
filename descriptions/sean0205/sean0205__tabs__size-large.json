@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/size-large",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/size-large.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/size-large",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs highlighting `size='lg'`. The CVA primitive uses larger padding (py-2.5 to py-3 px-4 depending on variant), gap-2.5, text-sm, and [&_svg]:size-5 for icons. Used in marketing pages, mobile-first UIs, and anywhere the default md size feels too dense for the surrounding content.",
+  "design_language": "Spacious SaaS tab bar — comfortable touch-target padding, larger icons, breathing room between tabs. The lg size pairs naturally with shape='pill' for marketing pill tabs, or with variant='line' for editorial-style navigation. Default variant uses rounded-lg list and triggers; line variant uses larger py-3 vertical padding.",
+  "aesthetic": "Spacious SaaS tab bar — marketing-friendly, touch-target comfortable.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — list container with size='lg' (gap-2.5, larger padding)",
+    "TabsTrigger — larger trigger (py-2.5 to py-3, text-sm, [&_svg]:size-5)",
+    "TabsContent — panel content"
+  ],
+  "key_features": [
+    "lg size: gap-2.5 between triggers",
+    "Default variant lg: py-2.5 px-4 rounded-md",
+    "Button variant lg: py-3 px-4 rounded-lg",
+    "Line variant lg: py-3 (no horizontal padding)",
+    "Icons: [&_svg]:size-5 (20px)",
+    "Text: text-sm"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Tab — move between tablist and active panel"
+  ],
+  "when_to_use": [
+    "Marketing pages where tabs need to feel spacious",
+    "Mobile-first UIs requiring comfortable touch targets",
+    "Editorial layouts with line variant + lg size",
+    "Pricing pages with pill tabs + lg size"
+  ],
+  "when_not_to_use": [
+    "Dense SaaS dashboards — md or sm packs more tabs into the same width",
+    "Inline toolbars — lg is too large for compact action bars",
+    "Anywhere the larger size would push other content out of view"
+  ],
+  "accessibility_notes": "lg size meets the 44px touch-target guideline for mobile (py-3 = 24px + line-height ≈ 44px). Excellent for mobile-first accessibility.",
+  "customization_guide": "Pass size='lg' to TabsList. Combine with shape='pill' for marketing pill tabs, or variant='line' for editorial navigation.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "size",
+    "large",
+    "lg",
+    "spacious",
+    "marketing",
+    "mobile-first",
+    "touch-target",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system"
+  ],
+  "similar_components": [
+    "sean0205/tabs/size-medium",
+    "sean0205/tabs/size-small",
+    "sean0205/tabs/size-xsmall",
+    "sean0205/tabs"
+  ]
+}

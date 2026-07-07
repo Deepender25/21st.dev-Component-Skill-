@@ -1,0 +1,73 @@
+{
+  "uid": "sshahaider/components/sshahaider/dialog/color-picker",
+  "name": "dialog",
+  "slug": "dialog",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/dialog/color-picker.tsx",
+  "url": "https://21st.dev/@efferd/components/dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the shadcn Dialog primitive intended to host a color-picker. The source file ships the standard centered Radix Dialog with backdrop-blur overlay, zoom-in entrance and composable Header/Body/Footer/Title/Description subcomponents — consumers drop a color picker UI into the DialogBody slot.",
+  "design_language": "Standard shadcn dialog — muted header/footer bands, centered rounded-lg content, backdrop-blurred overlay and 200ms zoom transitions. Designed so the DialogBody slot can host swatches, hex inputs and preview chips.",
+  "aesthetic": "Crisp shadcn modal primitive for color selection.",
+  "components_breakdown": [
+    "Dialog — Radix Root wrapper",
+    "DialogTrigger / DialogClose — Radix trigger and close",
+    "DialogPortal / DialogOverlay — portal + backdrop-blur overlay",
+    "DialogContent — centered modal panel with zoom-in/out animation",
+    "DialogHeader / DialogBody / DialogFooter — composed layout slots",
+    "DialogTitle / DialogDescription — accessible title and description text"
+  ],
+  "key_features": [
+    "Full Radix Dialog accessibility (focus trap, ESC, scroll lock, aria-*)",
+    "Backdrop-blur overlay with fade animation",
+    "Centered zoom-in/out content (95% scale, 200ms)",
+    "Optional header close button (hideCloseButton prop)",
+    "Composable subcomponents ready to host a color picker"
+  ],
+  "interactions": [
+    "Click trigger to open",
+    "Click overlay or close button, or press ESC, to close",
+    "Zoom-in animation on open; zoom-out on close"
+  ],
+  "when_to_use": [
+    "Theme or brand color pickers inside a modal",
+    "Customizer or editor color selection flows",
+    "Anywhere a small centered picker dialog fits"
+  ],
+  "when_not_to_use": [
+    "Inline color pickers that should not block the page",
+    "Slide-over settings panels (use the Sheet primitive instead)"
+  ],
+  "accessibility_notes": "Built on Radix Dialog so it inherits focus trapping, ESC-to-close, scroll lock and proper aria-* roles. The actual color picker must provide its own keyboard navigation and aria-* for swatches.",
+  "customization_guide": "Compose Dialog, DialogTrigger, DialogContent, DialogHeader, DialogBody, DialogFooter, DialogTitle and DialogDescription. Drop your color picker UI inside DialogBody and wire selection state via DialogFooter's action buttons.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": [
+    "dialog",
+    "modal",
+    "color-picker",
+    "shadcn",
+    "radix-ui",
+    "ui-primitive",
+    "accessibility",
+    "zoom-animation"
+  ],
+  "similar_components": ["sshahaider/dialog"]
+}

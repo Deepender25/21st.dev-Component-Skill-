@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/field-1/choice-card",
+  "name": "field-1",
+  "slug": "field-1",
+  "author": "shadcn",
+  "source_path": "components/shadcn/field-1/choice-card.tsx",
+  "url": "https://21st.dev/@shadcn/components/field-1/choice-card",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-1/default/preview.1760071813040.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 64,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-10-10T04:50:48.909417",
+  "original_prompt": "Here is Field component",
+  "what_it_does": "Variant of the shadcn Field-1 primitive intended for choice-card layouts (clickable label wrapping a checkbox or radio). The shipped source is identical to the base field-1 module and exports FieldSet, FieldLegend, FieldGroup, Field, FieldContent, FieldLabel, FieldTitle, FieldDescription, FieldSeparator, and FieldError. The FieldLabel primitive specifically doubles as a choice-card surface — its has-data-[state=checked]:bg-primary/5 and border-primary rules highlight the entire label when the wrapped input is checked.",
+  "design_language": "shadcn/ui minimal flat with choice-card affordances. FieldLabel uses has-[>[data-slot=field]]:rounded-md and border so the label itself becomes a bordered card. CVA orientation variants drive Field layout (vertical, horizontal, responsive). Checked state surfaces via has-data-[state=checked]:bg-primary/5 dark:bg-primary/10.",
+  "aesthetic": "Editorial SaaS choice cards, dark-mode ready.",
+  "components_breakdown": [
+    "FieldSet — semantic fieldset for grouped choices",
+    "FieldLegend — legend with variant=legend or label",
+    "FieldGroup — flex-col container with @container/field-group for responsive layout",
+    "Field — flex container with orientation variants",
+    "FieldContent — inner content wrapper",
+    "FieldLabel — Label that becomes a bordered choice card; highlights when wrapped input is checked",
+    "FieldTitle — non-form-label title",
+    "FieldDescription — muted helper text",
+    "FieldSeparator — hairline divider with optional centered text",
+    "FieldError — role=alert error renderer"
+  ],
+  "key_features": [
+    "FieldLabel becomes a bordered card when wrapping a Field",
+    "Checked state on wrapped input highlights the label via has-data-[state=checked]",
+    "Three Field orientations via CVA (vertical, horizontal, responsive)",
+    "Responsive orientation switches at @md/field-group breakpoint",
+    "FieldError accepts errors array and renders single message or list",
+    "Disabled state propagated via group-data-[disabled=true]/field:opacity-50"
+  ],
+  "interactions": [
+    "Click anywhere on the FieldLabel toggles the wrapped checkbox/radio",
+    "Checked input visually highlights the entire label card",
+    "Disabled field dims children to opacity-50"
+  ],
+  "when_to_use": [
+    "Plan-selection cards (Free / Pro / Enterprise) using radio inputs",
+    "Onboarding preference selection (multi-checkbox choice cards)",
+    "Settings toggles that benefit from large click targets",
+    "Survey or quiz answer cards"
+  ],
+  "when_not_to_use": [
+    "Plain text inputs (use a regular Field + Input without the card wrapper)",
+    "Inline toggles where card chrome is overkill (use Switch directly)",
+    "Lists where each item needs independent navigation (use Item instead)"
+  ],
+  "accessibility_notes": "FieldLabel wraps the shadcn Label primitive, which associates with the input via htmlFor. Clicking the label naturally toggles the wrapped input — no custom JS needed. Disabled state must also be set on the actual input.",
+  "customization_guide": "Choice-card styling lives on FieldLabel — override has-data-[state=checked] rules to recolor (e.g., bg-primary/10 instead of /5). To make the card larger, adjust [&>*]:data-[slot=field]:p-4 padding. To add a leading icon, compose it inside FieldLabel before the input.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 244,
+  "tags": [
+    "field",
+    "choice-card",
+    "radio",
+    "checkbox",
+    "form",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "pricing-card"
+  ],
+  "similar_components": [
+    "shadcn/field-1",
+    "shadcn/radio-group",
+    "shadcn/checkbox"
+  ]
+}

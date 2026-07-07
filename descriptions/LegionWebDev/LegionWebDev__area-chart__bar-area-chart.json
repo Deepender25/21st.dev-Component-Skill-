@@ -1,0 +1,72 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/area-chart/bar-area-chart",
+  "name": "area-chart",
+  "slug": "area-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/area-chart/bar-area-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/area-chart/bar-area-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual Recharts `<ComposedChart>` overlaying a `<Bar>` series and an `<Area>` series (or `<Area>` + `<Bar>`) on the same x-axis on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; both the bar and area series colors are supplied via ChartConfig. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — combined bar + area combo chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark) — supports multiple series",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors)",
+    "Designed to be composed with a Recharts `<ComposedChart>` containing both `<Bar>` and `<Area>` series"
+  ],
+  "interactions": [
+    "Hover the chart to trigger the shadcn-styled tooltip showing both series at that x value"
+  ],
+  "when_to_use": [
+    "Visualizing a cumulative total (area) alongside per-period increments (bars)",
+    "Revenue (bars) vs. cumulative revenue (area) dashboards",
+    "Anywhere a per-period value and its running total should be compared"
+  ],
+  "when_not_to_use": [
+    "Use cases where a single chart type would suffice (cleaner with just bars or just area)",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Two overlaid series can be hard to read; pair with a data table showing both values per x.",
+  "customization_guide": "Pass a `config` prop mapping each series key (e.g. `monthly`, `cumulative`) to its label and color. Compose with a Recharts `<ComposedChart>` containing a `<Bar dataKey=\"monthly\">` and an `<Area dataKey=\"cumulative\">`. Use different colors (via ChartConfig) so the two series are distinguishable.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "area-chart",
+    "bar-chart",
+    "combo-chart",
+    "composed",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/area-chart", "LegionWebDev/bar-chart/value-line-bar-chart"]
+}

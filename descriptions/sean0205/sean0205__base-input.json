@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/base-input",
+  "name": "base-input",
+  "slug": "base-input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-input.tsx",
+  "url": "https://21st.dev/@reui/components/base-input",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "A composable text input system built on Base UI's Input primitive, exposing Input, InputAddon, InputGroup, and InputWrapper components. The Input uses class-variance-authority with three sizes (sm/md/lg) and supports file inputs, readonly state, and aria-invalid styling. InputGroup uses complex sibling-selector CSS to automatically collapse borders and roundings between adjacent inputs, addons, buttons, and datefields, while InputWrapper wraps a bare input to apply a unified border + focus ring.",
+  "design_language": "Tailwind-driven design system with hairline borders, subtle shadow-xs shadow-black/5, focus rings with 3px ring-ring/30, and consistent rounded-md shapes. Token-based colors (background, input, muted, destructive, ring) make theming trivial.",
+  "aesthetic": "Minimal SaaS form controls with adaptive group composition.",
+  "components_breakdown": [
+    "Input — bare input element with size variants and file/readonly/aria-invalid support",
+    "InputAddon — non-interactive side element (icon, prefix, suffix) with size and icon-mode variants",
+    "InputGroup — container that auto-collapses borders between adjacent inputs, addons, buttons, datefields via :has() selectors",
+    "InputWrapper — border + focus-ring wrapper that visually subsumes a bare Input for richer layouts"
+  ],
+  "key_features": [
+    "Three sizes (sm, md, lg) with proportional icon scaling",
+    "File input styling via file: pseudo-element utilities",
+    "Readonly state with muted background",
+    "aria-invalid state with destructive border + ring tokens",
+    "Auto-collapsing borders in InputGroup using :has() and adjacent-sibling selectors",
+    "Icon-mode addon that centers content with no horizontal padding"
+  ],
+  "interactions": [
+    "Focus-visible triggers 3px ring + border-ring color change",
+    "Disabled state dims opacity to 60% and sets not-allowed cursor",
+    "Readonly state shows muted background"
+  ],
+  "when_to_use": [
+    "Search bars with prefix icons",
+    "Form fields with unit suffixes (%, $, kg) via InputAddon",
+    "Password inputs with show/hide button via InputGroup",
+    "Date pickers composed with InputAddon triggers"
+  ],
+  "when_not_to_use": [
+    "Standalone single-line fields where group composition isn't needed (use a simpler input)",
+    "Mobile forms where the focus ring may feel heavy"
+  ],
+  "accessibility_notes": "Uses native input semantics with aria-invalid styling hooks, but label association must be wired by the consumer. Disabled state is handled natively.",
+  "customization_guide": "Size variants and color tokens are easily tweaked through Tailwind utilities; the InputGroup sibling rules are complex and would require careful edits when adding new slot types. The InputWrapper's nested :focus-visible selectors are tightly coupled to the design tokens.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["input", "form", "design-system", "tailwind", "base-ui", "cva", "variants", "size-variant", "addon", "group", "dark-mode", "saas"],
+  "similar_components": ["shadcn/input", "reui/input"]
+}

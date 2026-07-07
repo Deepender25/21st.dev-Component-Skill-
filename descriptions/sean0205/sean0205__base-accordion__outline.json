@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/base-accordion/outline",
+  "name": "base-accordion",
+  "slug": "base-accordion",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-accordion/outline.tsx",
+  "url": "https://21st.dev/@reui/components/base-accordion/outline",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the outline variant of the base-accordion registry entry. The actual code is the full Base UI accordion system with three variants (default, outline, solid) and three indicator types (arrow, plus, none). When the variant prop is set to 'outline', AccordionItem renders with a full hairline border (border border-border rounded-lg px-4) and AccordionRoot adds space-y-2 between items, producing visually detached card-like rows.",
+  "design_language": "Tailwind-driven design system with hairline borders, accent backgrounds for the solid variant, and smooth height transitions on the panel. The outline variant creates distinct bordered cards rather than the default continuous list.",
+  "aesthetic": "Minimal SaaS accordion with bordered card rows.",
+  "components_breakdown": [
+    "Accordion (AccordionRoot) — root context provider with variant and indicator props",
+    "AccordionItem — outline variant applies full border + rounded-lg + horizontal padding",
+    "AccordionHeader — flex container for the trigger",
+    "AccordionTrigger — clickable header with arrow/plus/none indicator",
+    "AccordionPanel — collapsible content area with height transition"
+  ],
+  "key_features": [
+    "Outline variant: full border border-border, rounded-lg, px-4 padding",
+    "Space-y-2 between items in outline variant for visual detachment",
+    "Three indicator types: arrow, plus, none",
+    "Animated panel height via --accordion-panel-height",
+    "Context-driven variant propagation"
+  ],
+  "interactions": [
+    "Click trigger to toggle panel expansion",
+    "Indicator icon animates (chevron rotates, plus fades)",
+    "Panel height animates from 0 to --accordion-panel-height"
+  ],
+  "when_to_use": [
+    "FAQ sections where each item is visually distinct",
+    "Settings panels with bordered card groups",
+    "Onboarding checklists with step-by-step reveals"
+  ],
+  "when_not_to_use": [
+    "Continuous list-style accordions (use the default variant instead)",
+    "Tight vertical layouts where space-y-2 is too much"
+  ],
+  "accessibility_notes": "Uses Base UI's Accordion primitive for full WAI-ARIA accordion semantics.",
+  "customization_guide": "Set the variant prop to 'outline' on the Accordion root. Border radius, padding, and gap are configured through the accordionItemVariants and accordionRootVariants CVA definitions.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 184,
+  "tags": ["accordion", "collapsible", "outline-variant", "card", "design-system", "tailwind", "base-ui", "cva", "variants", "lucide", "saas", "minimal"],
+  "similar_components": ["shadcn/accordion", "reui/accordion"]
+}

@@ -1,0 +1,65 @@
+{
+  "uid": "shugar/components/shugar/project-banner",
+  "name": "project-banner",
+  "slug": "project-banner",
+  "author": "shugar",
+  "source_path": "components/shugar/project-banner.tsx",
+  "url": "https://21st.dev/@shugar/components/project-banner",
+  "preview_url": "https://cdn.21st.dev/shugar/project-banner/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 31,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a project banner with a variant (success, warning, error) and optional call to action.",
+  "what_it_does": "Renders a full-width aside banner with three variants — success (blue), warning (amber), error (red) — each tinted with a 100-level background, 400-level border, and 900-level text/fill. Includes an icon slot, a label, and an optional call-to-action (link or button) that opens a URL or fires a callback. Responsive: stacks on mobile, row on md+.",
+  "design_language": "Geist-style alert banner — soft pastel background (blue-100/amber-100/red-100), saturated 400-level borders, dark 900-level text and icon fill. CTA links use 1000-level text with 400-level underline that darkens on hover. The banner sits as a full-width aside with py-2 padding and a -1px translate-y for tight visual integration with surrounding content.",
+  "aesthetic": "project status banner, SaaS deployment banner, marketing alert",
+  "components_breakdown": [
+    "ProjectBanner — main export taking variant/label/icon/callToAction",
+    "CTA section — renders either an <a> (if callToAction.href) or a clickable div (if callToAction.onClick)"
+  ],
+  "key_features": [
+    "Three variants: success (blue), warning (amber), error (red)",
+    "Icon slot on the left (16×16)",
+    "Optional call-to-action as a link (href) or button (onClick)",
+    "CTA has underline with offset-5px and hover-darken styling",
+    "Responsive: stacks on mobile, row on md+ screens",
+    "z-30 for layering above other content",
+    "Default variant is 'success'"
+  ],
+  "interactions": [
+    "Click CTA link → navigates to href",
+    "Click CTA button → fires onClick callback",
+    "Hover CTA → text color and underline darken"
+  ],
+  "when_to_use": [
+    "Project status banners (deployment success, build warning, runtime error)",
+    "Site-wide announcements with a CTA",
+    "Feature-flagged promotional messages",
+    "Anywhere a colored alert banner with an action fits"
+  ],
+  "when_not_to_use": [
+    "Toast notifications (use a Toast component)",
+    "Inline form errors (use an inline error component)",
+    "Modal dialogs (use a Modal)",
+    "Persistent global headers (use a Header component)"
+  ],
+  "accessibility_notes": "Renders as an <aside> which is appropriate for complementary content. CTA link uses <a> properly; CTA button uses a div with onClick which isn't keyboard-accessible — use a <button> instead. Consider role='alert' for error/warning variants to announce to screen readers.",
+  "customization_guide": "Pass variant ('success'|'warning'|'error'), label (React node), optional icon (React node), and optional callToAction ({ label, href } for link or { label, onClick } for button). Color palettes are hardcoded per variant in clsx branches — edit to retheme.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": ["banner", "alert", "project-banner", "success", "warning", "error", "tailwind", "vercel", "design-system", "ui", "call-to-action", "responsive"],
+  "similar_components": ["shugar/project-banner/error", "shugar/project-banner/warning", "shugar/status-dot"]
+}

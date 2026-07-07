@@ -1,0 +1,56 @@
+{
+  "uid": "arihantcodes_1f7b8c4d/components/arihantcodes_1f7b8c4d/skeleton",
+  "name": "Skeleton",
+  "slug": "skeleton",
+  "author": "arihantcodes_1f7b8c4d",
+  "source_path": "components/arihantcodes_1f7b8c4d/skeleton.tsx",
+  "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/skeleton",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-12-30T16:13:09.972281",
+  "original_prompt": null,
+  "what_it_does": "Exports a Skeleton placeholder component — a div with `animate-pulse rounded-md bg-muted` styling that accepts any className override. It is the canonical shadcn/ui Skeleton primitive used to render loading placeholders during async data fetches.",
+  "design_language": "Pure shadcn utility — flat muted-background div with a pulse animation and rounded-md corners. No additional decoration; intended to be sized via className by the consumer.",
+  "aesthetic": "Minimal shadcn loading skeleton.",
+  "components_breakdown": [
+    "Skeleton — div with animate-pulse rounded-md bg-muted, accepts className and HTML div props"
+  ],
+  "key_features": [
+    "Tailwind animate-pulse loading shimmer",
+    "Customizable via className for any size/shape",
+    "Forwards all div HTML attributes",
+    "Standard shadcn/ui Skeleton primitive"
+  ],
+  "interactions": [
+    "Purely decorative — no user interaction"
+  ],
+  "when_to_use": [
+    "Async content loading placeholders (cards, lists, text blocks)",
+    "Image placeholders while media loads",
+    "Dashboard widgets awaiting data"
+  ],
+  "when_not_to_use": [
+    "Interactive loading spinners (use a Spinner component)",
+    "Progress bars with deterministic progress (use Progress)"
+  ],
+  "accessibility_notes": "No aria-busy or role=status attributes — screen readers may not announce the loading state. Consumer should wrap with an aria-busy container or add sr-only 'Loading' text for accessibility.",
+  "customization_guide": "Pass width/height via className (e.g. 'h-4 w-32'). The bg-muted color comes from your Tailwind theme tokens; override via bg-* utilities. No props beyond standard div attributes.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 15,
+  "tags": ["skeleton", "loading", "placeholder", "shadcn", "tailwind", "animate-pulse", "primitive"],
+  "similar_components": ["arihantcodes_1f7b8c4d/skeleton/skeleton-card"]
+}

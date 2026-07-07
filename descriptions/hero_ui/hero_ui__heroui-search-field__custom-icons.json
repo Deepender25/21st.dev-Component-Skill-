@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-search-field/custom-icons",
+  "name": "heroui-search-field",
+  "slug": "heroui-search-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-search-field/custom-icons.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-search-field/custom-icons",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 SearchField — search input with built-in search icon, custom icons, controlled state, validation, variants, full-width, and disabled state.",
+  "what_it_does": "Re-exports HeroUI v3's SearchField primitive in the custom-icons variant, which demonstrates replacing the default search icon (and optional clear button icon) with custom ones. This is a thin client wrapper that imports HeroUI styles and re-exports SearchField.",
+  "design_language": "HeroUI v3 token-driven form-field styling with the leading search icon swapped for a custom icon at the call site. Container styling, focus rings, and variants are unchanged from the default SearchField.",
+  "aesthetic": "minimalist search input with custom icons",
+  "components_breakdown": [
+    "SearchField — HeroUI accessible search input primitive with custom icon slots"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 SearchField with custom icon support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Custom leading search icon and optional custom clear icon"
+  ],
+  "interactions": [
+    "Custom leading icon reflects the search semantic",
+    "Optional custom clear button resets the field"
+  ],
+  "when_to_use": [
+    "Branded search bars where the default magnifier doesn't fit",
+    "Domain-specific search (e.g., a barcode icon for product search)",
+    "HeroUI v3 apps wanting consistent search behaviour with custom icons"
+  ],
+  "when_not_to_use": [
+    "Standard search bars where the default icon is fine",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI SearchField primitive. Custom icons should still convey their meaning with an accessible label (e.g., aria-label on the clear button).",
+  "customization_guide": "Custom icons are supplied via the SearchField's icon slot props at the call site; theme tokens control the rest. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["search-field", "search-input", "custom-icons", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-search-field", "hero_ui/heroui-input"]
+}

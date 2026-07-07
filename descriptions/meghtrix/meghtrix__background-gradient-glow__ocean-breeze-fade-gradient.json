@@ -1,0 +1,79 @@
+{
+  "uid": "meghtrix/components/meghtrix/background-gradient-glow/ocean-breeze-fade-gradient",
+  "name": "background-gradient-glow",
+  "slug": "background-gradient-glow",
+  "author": "meghtrix",
+  "source_path": "components/meghtrix/background-gradient-glow/ocean-breeze-fade-gradient.tsx",
+  "url": "https://21st.dev/@meghtrix/components/background-gradient-glow/ocean-breeze-fade-gradient",
+  "preview_url": "https://cdn.21st.dev/larsen66/background-gradient-glow/default/preview.1757787288212.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 83,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-09-13T18:16:02.318206",
+  "original_prompt": "Here is Background Gradient Glow component",
+  "what_it_does": "Renders a full-viewport atmospheric backdrop built from four soft elliptical radial glows anchored in the corners \u2014 purple top-left, warm yellow upper-right, pink lower-left, sky-blue lower-right \u2014 all layered over a vertical lavender-to-pink base gradient. The layer is absolutely positioned at z-0 behind a relative min-h-screen wrapper, so foreground content can sit on top. An unused useState counter (`count`) is declared but never used.",
+  "design_language": "Dreamy aurora / pastel-glow aesthetic reminiscent of Soft-UI marketing pages and Webflow-style hero backdrops. Each corner uses a low-opacity (40\u201355%) translucent ellipse that fades to transparent at 60\u201362%, producing a diffused multi-color haze rather than hard shapes. The lavender-to-pink vertical base keeps the overall mood warm and feminine.",
+  "aesthetic": "Pastel aurora hero backdrop with dreamy multi-corner glow.",
+  "components_breakdown": [
+    "Component \u2014 default export rendering a min-h-screen relative wrapper with an absolutely positioned, multi-layer CSS background div at z-0"
+  ],
+  "key_features": [
+    "Four overlapping elliptical radial gradients in the corners",
+    "Vertical lavender-to-pink base linear-gradient underneath",
+    "Translucent color stops (alpha 0.40\u20130.55) for soft diffusion",
+    "z-0 background layer, ready for content above",
+    "Pure CSS background \u2014 no canvas, no animation libraries"
+  ],
+  "interactions": [
+    "None \u2014 purely static decorative background"
+  ],
+  "when_to_use": [
+    "Behind a creative-agency or lifestyle-product hero section",
+    "As a pastel dream backdrop for portfolios or wedding/event landing pages",
+    "When you want a soft, feminine, multi-color ambient wash without illustrations",
+    "As a calm placeholder background for marketing pages"
+  ],
+  "when_not_to_use": [
+    "Behind dense text-heavy dashboards where contrast matters",
+    "When the filename advertises a specific single color (mint, ocean, peach, rose-gold, sky, etc.) \u2014 the code is identical regardless",
+    "On dark-mode UIs or high-contrast brutalist layouts"
+  ],
+  "accessibility_notes": "Purely decorative background with no semantic content. Foreground text placed directly over the colored glows can fail WCAG contrast \u2014 place copy on a solid, blurred, or glassy card to ensure legibility.",
+  "customization_guide": "Each of the four corner glows is a single `radial-gradient(ellipse ... at X% Y%, rgba(...), transparent N%)` line in the inline `background` template string \u2014 tweak the rgba color and alpha to recolor any corner, or adjust the `at X% Y%` coordinates to move glows. The vertical base is the final `linear-gradient` line. Filenames suggest many color variants but the source is identical; you'd need to hand-edit each file's gradient stops to differentiate them.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 24,
+  "tags": [
+    "background-effect",
+    "aurora",
+    "gradient",
+    "radial-gradient",
+    "pastel",
+    "hero",
+    "marketing",
+    "decorative",
+    "soft-ui",
+    "static",
+    "tailwind",
+    "multi-color"
+  ],
+  "similar_components": [
+    "meghtrix/gradient-backgrounds",
+    "meghtrix/radial-glow-background",
+    "meghtrix/gradient-blur-bg"
+  ]
+}

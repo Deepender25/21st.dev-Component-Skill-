@@ -1,0 +1,54 @@
+{
+  "uid": "msasaadarsalan/components/msasaadarsalan/spinner",
+  "name": "Spinner",
+  "slug": "spinner",
+  "author": "msasaadarsalan",
+  "source_path": "components/msasaadarsalan/spinner.tsx",
+  "url": "https://21st.dev/@msasaadarsalan/components/spinner",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders a thin wrapper around lucide-react's Loader2Icon that adds Tailwind's animate-spin class and sets role='status' with aria-label='Loading' for assistive tech. All props (className, size, color, etc.) are forwarded to the underlying icon, making it a drop-in shadcn-style spinner primitive.",
+  "design_language": "Minimalist icon spinner — inherits Loader2's outline aesthetic, applies animate-spin, and lets consumers control size and color via className. No background, no container, no extra decoration.",
+  "aesthetic": "Default loading spinner for shadcn-style design systems.",
+  "components_breakdown": [
+    "Spinner — function component wrapping Loader2Icon with animate-spin + role=status + aria-label"
+  ],
+  "key_features": [
+    "Wraps lucide-react Loader2Icon",
+    "applies animate-spin by default",
+    "role='status' for screen readers",
+    "aria-label='Loading' default",
+    "Forwards all Loader2Icon props (className, size, strokeWidth, etc.)"
+  ],
+  "interactions": [
+    "Continuous CSS spin animation"
+  ],
+  "when_to_use": [
+    "Inline loading indicators in buttons or form actions",
+    "Page or section loading states",
+    "Anywhere a small unobtrusive spinner is needed"
+  ],
+  "when_not_to_use": [
+    "Loading states needing progress percentage (use a progress bar)",
+    "Skeleton loading (use skeleton components instead)"
+  ],
+  "accessibility_notes": "role='status' and aria-label='Loading' provide basic screen-reader announcement; consumers should pair with aria-live regions for dynamic content updates.",
+  "customization_guide": "Pass any className to control size/color (e.g. 'h-4 w-4 text-primary'); override aria-label via the props spread if a different label is needed.",
+  "dependencies": { "runtime": ["lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["spinner", "loader", "icon", "lucide-react", "loading", "primitive", "shadcn-style"],
+  "similar_components": ["msasaadarsalan/spinner/button", "msasaadarsalan/spinner/sizes", "mvp_Subha/loader"]
+}

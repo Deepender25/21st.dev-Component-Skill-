@@ -1,0 +1,70 @@
+{
+  "uid": "sean0205/components/sean0205/alert-1/mono",
+  "name": "alert-1",
+  "slug": "alert-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/alert-1/mono.tsx",
+  "url": "https://21st.dev/@reui/components/alert-1/mono",
+  "preview_url": "https://cdn.21st.dev/sean0205/alert-1/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 215,
+  "likes": 0,
+  "bookmarks": 33,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": "Displays a callout for user attention, such as a success message, warning, or error.",
+  "what_it_does": "A polymorphic alert/banner callout component built with class-variance-authority that supports seven semantic variants (secondary, primary, destructive, success, info, warning, mono) and four appearance modes (solid, outline, light, stroke). This file showcases the mono appearance: a high-contrast zinc-950 card with a white foreground that inverts in dark mode, plus icon-tinting compound variants so the icon keeps its semantic color inside a monochrome shell. The Alert accepts a dismiss button and is composed of AlertTitle, AlertIcon, AlertDescription, AlertContent, and AlertToolbar subcomponents.",
+  "design_language": "Swiss-flat shadcn/Radix design system extended with class-variance-authority — hairline borders, rounded-lg corners, muted backgrounds, and CSS custom properties (--color-success, --color-info, etc.) for theming. The mono variant evokes editorial print-style callouts with stark black/white inversion, while light variants use soft tinted backgrounds (red-50, blue-50) paired with semantic-colored icons.",
+  "aesthetic": "Enterprise SaaS design system — minimal, accessible, dark-mode-aware.",
+  "components_breakdown": [
+    "Alert: root container with role='alert', optional dismiss button, variant/size/appearance/icon props",
+    "AlertTitle: heading-styled slot using tracking-tight, grow behavior",
+    "AlertIcon: shrink-0 icon wrapper that receives semantic color via compound variants",
+    "AlertDescription: text-sm paragraph container with relaxed leading",
+    "AlertContent: spacing wrapper that bolds nested AlertTitle",
+    "AlertToolbar: actions slot rendered beside content",
+    "alertVariants: cva config combining variant x appearance x size x icon compound classes"
+  ],
+  "key_features": [
+    "Seven semantic variants (secondary, primary, destructive, success, info, mono, warning)",
+    "Four appearance modes (solid, outline, light, stroke)",
+    "Three sizes (lg, md, sm) with proportional icon and close-button sizing",
+    "Optional close button with hover opacity transition",
+    "CSS custom property theming with fallback palette",
+    "Full dark-mode support via dark: variant prefixes",
+    "Designed to slot inside a toaster via group-[.toaster]:w-(--width)"
+  ],
+  "interactions": [
+    "Click dismiss button triggers onClose callback",
+    "Hover on close button fades opacity from 60% to 100%",
+    "Icon color responds to variant+appearance compound rules"
+  ],
+  "when_to_use": [
+    "Success/warning/error toasts in an app shell",
+    "Form validation summaries at the top of long forms",
+    "Inline callouts in documentation or onboarding flows",
+    "System status banners inside a dashboard",
+    "Notification feed entries inside a Sonner-style toaster"
+  ],
+  "when_not_to_use": [
+    "Modal-style blocking dialogs (use Dialog instead)",
+    "Field-level inline validation (use FormMessage)",
+    "Long-form content blocks (use Card)"
+  ],
+  "accessibility_notes": "Alert root sets role='alert' so screen readers announce content. Dismiss button provides aria-label='Dismiss'. Title and description use div slots rather than semantic heading/paragraph tags, which is acceptable for inline alerts but suboptimal for hierarchical navigation.",
+  "customization_guide": "Override any compound variant className in the alertVariants config to swap palettes, or pass arbitrary className via the cn() merge to override per-instance. Custom semantic colors are driven by CSS variables (--color-success, --color-info, --color-warning) so a theme file change propagates everywhere. Adding a new variant requires adding entries to the variant map and corresponding compound classes.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 264,
+  "tags": ["alert", "callout", "banner", "shadcn", "cva", "toast", "notification", "status", "feedback", "design-system", "monochrome", "dark-mode"],
+  "similar_components": ["sean0205/sonner", "sean0205/alert-1/light", "sean0205/alert-1/outline"]
+}

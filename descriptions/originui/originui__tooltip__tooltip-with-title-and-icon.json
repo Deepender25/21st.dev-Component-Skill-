@@ -1,0 +1,61 @@
+{
+  "uid": "originui/components/originui/tooltip/tooltip-with-title-and-icon",
+  "name": "Tooltip",
+  "slug": "tooltip",
+  "author": "originui",
+  "source_path": "components/originui/tooltip/tooltip-with-title-and-icon.tsx",
+  "url": "https://21st.dev/@originui/components/tooltip/tooltip-with-title-and-icon",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Tooltip",
+  "what_it_does": "Ships the originui Tooltip primitive intended to host a title, icon, and description layout inside the tooltip body — a styled Radix Tooltip with `showArrow` opt-in, max-w-[280px], rounded-lg bordered popover, fade+zoom+directional-slide animations. The shipped source is the generic Tooltip; the listing preview composes it with a leading lucide icon, a bolded title, and a supporting description inside the TooltipContent.",
+  "design_language": "Swiss-minimal shadcn-derived design with a tight bordered popover (rounded-lg, border-border, bg-popover) and small text. The icon typically uses muted-foreground colour and the title a slightly heavier weight (layered by the consumer).",
+  "aesthetic": "Quiet, professional SaaS tooltip with an icon-anchored title and description layout.",
+  "components_breakdown": [
+    "TooltipProvider: Radix tooltip provider — wraps the app to enable tooltips",
+    "Tooltip: Radix tooltip root — controlled/uncontrolled open state container",
+    "TooltipTrigger: the element that triggers the tooltip on hover/focus",
+    "TooltipContent: portaled, styled tooltip body with optional arrow, max-w-[280px], sideOffset=4 default"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tooltip — accessible hover/focus trigger, keyboard dismiss, collision aware",
+    "Optional `showArrow` prop renders a Radix Tooltip.Arrow with popover fill and border drop-shadow",
+    "Max-width 280px — sensible for icon + title + description tooltips",
+    "Direction-aware animation: slide-in-from-top/bottom/left/right based on the side the tooltip appears",
+    "Side offset defaults to 4px to keep the tooltip visually separated from the trigger"
+  ],
+  "interactions": [
+    "Hover the trigger to reveal the icon-title-description tooltip after Radix's default delay",
+    "Focus the trigger via keyboard to reveal the tooltip",
+    "Press Escape or move focus away to dismiss",
+    "Tooltip repositions to avoid viewport edges (Radix collision detection)"
+  ],
+  "when_to_use": [
+    "Feature-highlight tooltips where an icon reinforces the title (e.g. warning icon for cautionary tips)",
+    "Onboarding hints where iconography aids recognition",
+    "Status tooltips where a coloured icon signals severity alongside the message"
+  ],
+  "when_not_to_use": [
+    "Plain text tooltips where an icon adds visual noise",
+    "Long-form content that exceeds the 280px max-width (use a Popover instead)",
+    "Mobile-only contexts where hover is unavailable"
+  ],
+  "accessibility_notes": "Built on Radix Tooltip which provides keyboard focus and hover triggers, escape-to-dismiss. Mark decorative icons `aria-hidden=\"true\"` and ensure the title and description convey the full message without relying on the icon.",
+  "customization_guide": "Drop a lucide icon (size 14-16), a title (font-medium), and a description (text-muted-foreground) into a small flex layout inside TooltipContent. Pass `showArrow` to render the directional arrow. Override max-width via className if the content needs more room.",
+  "dependencies": { "runtime": ["@radix-ui/react-tooltip"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 40,
+  "tags": ["tooltip", "title", "icon", "description", "shadcn", "radix", "tailwind", "overlay", "hover", "saas"],
+  "similar_components": ["originui/tooltip", "originui/tooltip/tooltip-with-title", "originui/tooltip/tooltip-with-stats", "shadcn/tooltip"]
+}

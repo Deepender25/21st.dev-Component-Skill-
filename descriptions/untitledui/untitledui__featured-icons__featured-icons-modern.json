@@ -1,0 +1,70 @@
+{
+  "uid": "untitledui/components/untitledui/featured-icons/featured-icons-modern",
+  "name": "featured-icons",
+  "slug": "featured-icons",
+  "author": "untitledui",
+  "source_path": "components/untitledui/featured-icons/featured-icons-modern.tsx",
+  "url": "https://21st.dev/@untitledui/components/featured-icons/featured-icons-modern",
+  "preview_url": "https://cdn.21st.dev/larsen66/featured-icons/default/preview.1755268599093.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": "Here is Featured icons component",
+  "what_it_does": "FeaturedIcon primitive previewed in the modern theme — a rounded-square container with a light primary background, an inset ring, and a subtle skeuomorphic shadow. The component supports six themes via `theme` (light/gradient/dark/modern/modern-neue/outline), four sizes (sm/md/lg/xl), and five semantic colors. The `modern-neue` theme adds an inner pill with a custom multi-layer shadow for extra depth.",
+  "design_language": "Untitled UI design-system primitive. The modern theme is flat-with-shadow: `bg-primary` with `ring-1 ring-inset` and `shadow-xs-skeumorphic`. The modern-neue theme goes further with a hand-tuned shadow stack (`0px_1px_2px_0px_rgba(0,0,0,0.1)...` and an inner ring) for a more crafted, neumorphic feel.",
+  "aesthetic": "Enterprise SaaS design-system primitive — flat modern with optional neumorphic depth.",
+  "components_breakdown": [
+    "FeaturedIcon: container that picks theme/size/color classes and centers the icon",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for the icon prop",
+    "styles: nested object with base, sizes, and color classes for each of six themes"
+  ],
+  "key_features": [
+    "Six themes: light, gradient, dark, modern, modern-neue, outline",
+    "Modern theme uses bg-primary + inset ring + xs skeuomorphic shadow",
+    "Modern-neue theme adds inner pill with hand-tuned multi-layer shadow stack",
+    "Four sizes (sm/md/lg/xl) with proportional icon scaling",
+    "Five semantic colors (brand/gray/error/warning/success)",
+    "Accepts icon as function, forwardRef, class component, or ReactNode"
+  ],
+  "interactions": [
+    "Purely presentational — no hover, focus, or click state"
+  ],
+  "when_to_use": [
+    "When a flat, modern UI needs restrained depth without solid color fills",
+    "Settings panels, sidebars, and toolbars where the modern theme blends into chrome",
+    "Where neumorphic detail (modern-neue) is desired for hero feature cards"
+  ],
+  "when_not_to_use": [
+    "As a clickable element — it renders a div without semantics",
+    "Without the Untitled UI Tailwind theme tokens",
+    "Where high-contrast color coding is required (modern theme is mostly neutral)"
+  ],
+  "accessibility_notes": "Plain div with `data-featured-icon` — no role, label, or focus. Wrap in semantic markup and supply an accessible name when used standalone.",
+  "customization_guide": "Pass `icon`, `size`, `color`, and `theme` props; override with `className`. For deeper restyling, edit the `styles` object or remap the Untitled UI Tailwind tokens to your palette.",
+  "dependencies": {
+    "runtime": ["tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 211,
+  "tags": [
+    "icon", "featured-icon", "badge", "design-system", "untitledui",
+    "tailwind", "modern", "skeuomorphic", "saas", "primitive",
+    "themable", "accessory"
+  ],
+  "similar_components": [
+    "untitledui/featured-icons",
+    "untitledui/featured-icons__featured-icons-dark",
+    "untitledui/featured-icons__featured-icons-gradient"
+  ]
+}

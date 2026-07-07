@@ -1,0 +1,78 @@
+{
+  "uid": "shadcn/components/shadcn/spinner/badge-spinner",
+  "name": "spinner",
+  "slug": "spinner",
+  "author": "shadcn",
+  "source_path": "components/shadcn/spinner/badge-spinner.tsx",
+  "url": "https://21st.dev/@shadcn/components/spinner/badge-spinner",
+  "preview_url": "https://cdn.21st.dev/larsen66/spinner/default/preview.1760079695249.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 55,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-10-10T07:02:04.690527",
+  "original_prompt": "Here is Spinner component",
+  "what_it_does": "Variant of the shadcn Spinner intended for embedding inside a Badge to indicate an in-progress status (e.g., \"Syncing…\", \"Uploading…\", \"Processing…\"). The shipped source is identical to the base spinner module — it renders lucide-react's Loader2Icon at size-4 with animate-spin, role=status, and aria-label=Loading. The badge-spinner variant is composed by passing the Spinner as a child of a shadcn Badge, typically alongside a text label.",
+  "design_language": "shadcn/ui minimal — 16px lucide icon with continuous rotation. Designed to inherit the Badge's currentColor so the spinner matches the badge text color (typically badge-foreground). The size-4 default sits comfortably inside a default-size Badge.",
+  "aesthetic": "Minimal SaaS in-badge loading indicator, monochrome.",
+  "components_breakdown": [
+    "Spinner — Loader2Icon with animate-spin, role=status, aria-label=Loading"
+  ],
+  "key_features": [
+    "Built on lucide-react Loader2Icon",
+    "Default size-4 (16px) fits comfortably inside a default Badge",
+    "animate-spin Tailwind utility for continuous rotation",
+    "role=status and aria-label=Loading for screen readers",
+    "Inherits currentColor from Badge context",
+    "Accepts all native SVG props via spread"
+  ],
+  "interactions": [
+    "Continuous CSS rotation (animate-spin)",
+    "No direct user interaction — purely decorative loading state"
+  ],
+  "when_to_use": [
+    "Status badges indicating in-progress sync, upload, or processing",
+    "Notification badges while a count is being fetched",
+    "Filter badges while a filter is being applied",
+    "Connection status badges during reconnection"
+  ],
+  "when_not_to_use": [
+    "Static status badges (use a static icon instead)",
+    "Loading states outside a Badge (use Spinner directly or another variant)",
+    "Cases where the spinner overwhelms the badge text"
+  ],
+  "accessibility_notes": "Spinner sets role=status and aria-label=Loading so screen readers announce the in-progress state. Pair with the Badge's text label so the meaning is clear (e.g., \"Syncing…\" rather than just a spinner).",
+  "customization_guide": "Size is overridden via className — use size-3 for compact badges. Color follows currentColor automatically. To swap to a different spinner icon, replace Loader2Icon with another lucide loader. Combine with text like \"Syncing…\" inside the Badge for clarity.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": [
+    "spinner",
+    "badge",
+    "loader",
+    "loading",
+    "lucide",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "status-badge",
+    "sync-indicator"
+  ],
+  "similar_components": [
+    "shadcn/spinner",
+    "shadcn/badge",
+    "shadcn/spinner/button-spinner"
+  ]
+}

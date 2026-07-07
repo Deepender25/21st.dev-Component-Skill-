@@ -1,0 +1,62 @@
+{
+  "uid": "preetsuthar17/components/preetsuthar17/card-1",
+  "name": "card-1",
+  "slug": "card-1",
+  "author": "preetsuthar17",
+  "source_path": "components/preetsuthar17/card-1.tsx",
+  "url": "https://21st.dev/@hextaui/components/card-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "A shadcn-style Card primitive suite with cva variants (default bordered / outline hover-border / ghost hover-bg) and four sizes (sm/default/lg/xl). Exports Card, CardHeader (flex-col space-y-2), CardTitle (h3 text-xl font-semibold), CardDescription (p text-sm muted), CardContent (space-y-4), CardFooter (flex justify-between).",
+  "design_language": "Shadcn-flavored: rounded-card bg-card text-card-foreground with transition-all duration-300 ease-out. Default variant has hairline border; outline has 2px border that tints primary on hover; ghost is borderless with accent hover bg. Sizes scale padding (4/6/8/10).",
+  "aesthetic": "Standard SaaS card primitive — clean, composable, calm.",
+  "components_breakdown": [
+    "Card — forwardRef div with cva variants",
+    "CardHeader — forwardRef div with flex-col space-y-2",
+    "CardTitle — forwardRef h3 with text-xl font-semibold leading-tight",
+    "CardDescription — forwardRef p with text-sm muted-foreground leading-relaxed",
+    "CardContent — forwardRef div with space-y-4",
+    "CardFooter — forwardRef div with flex items-center justify-between",
+    "cardVariants — cva variant map (default/outline/ghost × sm/default/lg/xl)"
+  ],
+  "key_features": [
+    "Three variants: default (bordered), outline (hover primary/30), ghost (hover accent)",
+    "Four sizes (sm p-4 / default p-6 / lg p-8 / xl p-10)",
+    "Smooth transition-all (300ms ease-out)",
+    "overflow-hidden by default (good for media cards)",
+    "Composable subcomponents (Header/Title/Description/Content/Footer)",
+    "CardFooter uses justify-between (action pair layout)"
+  ],
+  "interactions": [
+    "Hover outline variant — border tints primary/30",
+    "Hover ghost variant — accent bg appears",
+    "No built-in click handler — purely presentational"
+  ],
+  "when_to_use": [
+    "Any SaaS dashboard card",
+    "Pricing tier cards",
+    "Profile / settings cards",
+    "List item cards with header/content/footer"
+  ],
+  "when_not_to_use": [
+    "Interactive click targets — wrap in a button or add onClick",
+    "Forms needing fieldset/legend semantics",
+    "Heavy media layouts — overflow-hidden may clip"
+  ],
+  "accessibility_notes": "Purely structural divs with no role. CardTitle is an h3 (semantic heading). For interactive cards, consumers should add role/tabIndex/keyboard handlers. No focus-visible styling by default.",
+  "customization_guide": "Variants live in the cardVariants cva map — edit to add variants or sizes. The default padding values (4/6/8/10) and hover behaviors are inline. CardFooter's justify-between assumes two-action layouts — override className for different layouts.",
+  "dependencies": { "runtime": ["class-variance-authority"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true, "uses_tailwind": true, "uses_shadcn_ui": true,
+  "uses_framer_motion": false, "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 116,
+  "tags": ["card", "shadcn", "cva", "primitive", "container", "ui", "saas", "layout", "minimal", "form-control"],
+  "similar_components": []
+}

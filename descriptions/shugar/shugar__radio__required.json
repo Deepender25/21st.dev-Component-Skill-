@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/radio/required",
+  "name": "radio",
+  "slug": "radio",
+  "author": "shugar",
+  "source_path": "components/shugar/radio/required.tsx",
+  "url": "https://21st.dev/@shugar/components/radio/required",
+  "preview_url": "https://cdn.21st.dev/shugar/radio/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a radio input for single-choice selection.",
+  "what_it_does": "Source file for the radio component shown in the 'required' example — demonstrates passing required=true (either at RadioGroup level to mark all items required, or at standalone Radio level) so the native <input type='radio'> gets the required attribute, enabling native HTML form validation. Same underlying implementation as the base radio module.",
+  "design_language": "Geist radio with required attribute — visually identical to the standard radio, but the underlying input has required set so form submission will fail if no option is selected. The required state isn't visually indicated; rely on a visible form label or asterisk convention.",
+  "aesthetic": "required radio input, validated form, SaaS settings",
+  "components_breakdown": [
+    "RadioGroup — context provider (required flag cascades to all items)",
+    "RadioGroup.Item — context-aware item with required attribute on input",
+    "Radio — standalone radio with required prop",
+    "useRadio — hook for headless integration"
+  ],
+  "key_features": [
+    "Group-level required flag cascades to all items via context",
+    "Standalone Radio accepts required prop",
+    "Native required attribute on input enables HTML form validation",
+    "All items share name='radio-group' for proper radio semantics",
+    "Visual styling unchanged from standard radio"
+  ],
+  "interactions": [
+    "Click radio → fires onChange",
+    "Form submission with no radio selected → browser shows native validation error"
+  ],
+  "when_to_use": [
+    "Required single-choice form fields (e.g. choose a plan)",
+    "Survey questions where one answer is mandatory",
+    "Onboarding flows where a selection is needed to proceed",
+    "Anywhere native HTML form validation is preferred"
+  ],
+  "when_not_to_use": [
+    "Optional fields (omit required prop)",
+    "Where custom validation is preferred over native HTML5",
+    "When you need a visible '*' required indicator (not built in — add separately)"
+  ],
+  "accessibility_notes": "Native required attribute on the input means screen readers announce the field as required. Form submission triggers native browser validation messages. Consider adding a visible '*' or '(required)' text label for sighted users.",
+  "customization_guide": "Pass required=true at RadioGroup level to make all items required, or pass required to a standalone Radio. The native required attribute flows to the input element. Pair with a <form> wrapper to enable native validation on submit.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 132,
+  "tags": ["radio", "radio-group", "required", "form-validation", "form", "single-choice", "tailwind", "vercel", "design-system", "ui", "accessible", "settings"],
+  "similar_components": ["shugar/radio", "shugar/radio/disabled", "shugar/radio/standalone"]
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map/controlled",
+  "name": "Map",
+  "slug": "mapcn-map",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map/controlled.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map/default/preview.1755259780000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map/default/video.1755259780000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 167,
+  "likes": 0,
+  "bookmarks": 267,
+  "created_at": "2025-08-15T11:26:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the full mapcn maplibre library as a controlled variant. The Map component accepts viewport (center, zoom, bearing, pitch) and onViewportChange props so the parent owns the map state, with an internal update guard preventing feedback loops when the map fires move events.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded control buttons, theme-aware styles, default three-dot pulse loader. Controlled usage mirrors typical React form-control patterns.",
+  "aesthetic": "controlled-viewport maplibre wrapper variant",
+  "components_breakdown": [
+    "Map — forwardRef container with viewport + onViewportChange controlled mode, internal update guard, and theme detection",
+    "Plus full library: useMap, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapRoute, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "Controlled viewport via viewport prop (center, zoom, bearing, pitch)",
+    "onViewportChange callback fires on map move",
+    "Internal update guard (internalUpdateRef) prevents feedback loops when programmatically updating",
+    "jumpTo used for viewport updates without animation",
+    "forwardRef exposes the raw MapLibreGL.Map instance",
+    "Theme detection via document class + matchMedia"
+  ],
+  "interactions": [
+    "Pan/zoom the map to fire onViewportChange with the new viewport",
+    "Update the viewport prop to programmatically move the map",
+    "Combine with state management (Redux, Zustand, useState) for controlled behaviour"
+  ],
+  "when_to_use": [
+    "Apps where the map viewport must sync with URL state",
+    "Multi-component UIs where buttons outside the map control its view",
+    "Snap-to-feature interactions (click a list item, fly to the feature)",
+    "Persisting viewport across page navigation"
+  ],
+  "when_not_to_use": [
+    "Simple uncontrolled maps (omit viewport/onViewportChange)",
+    "Apps without maplibre-gl",
+    "Cases where the default internal state is sufficient"
+  ],
+  "accessibility_notes": "The controlled pattern doesn't change accessibility. Map keyboard navigation depends on MapLibreGL's built-in support. Control buttons retain aria-labels.",
+  "customization_guide": "Pass viewport={ { center: [lng, lat], zoom, bearing, pitch } } and onViewportChange to control the map. Update viewport in response to user actions or external state. Use forwardRef to access the raw map instance for imperative flyTo calls.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "controlled", "maplibre", "viewport", "geospatial", "interactive", "shadcn", "tailwind", "dark-mode"],
+  "similar_components": ["mapcn/mapcn-map", "mapcn/mapcn-map-controls", "mapcn/mapcn-map-marker"]
+}

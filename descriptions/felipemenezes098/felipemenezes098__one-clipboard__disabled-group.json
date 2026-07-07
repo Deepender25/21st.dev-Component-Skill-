@@ -1,0 +1,61 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-clipboard/disabled-group",
+  "name": "one-clipboard",
+  "slug": "one-clipboard",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-clipboard/disabled-group.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-clipboard/disabled-group",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/preview.1780057333827.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/video.1780057333827.mp4",
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-29T12:23:07.268272",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'disabled-group' variant of the one-clipboard registry family — a dropdown menu containing some disabled items. However, the actual source code is identical to the base one-clipboard.tsx: a complete shadcn DropdownMenu primitive family built on @radix-ui/react-dropdown-menu. No items are rendered disabled; consumers must pass the disabled prop on individual DropdownMenuItem instances to realize the disabled styling.",
+  "design_language": "Standard shadcn/ui dropdown-menu aesthetic: small rounded-md popover panels with bg-popover tokens, hairline border, shadow-md/lg, and px-2 py-1.5 menu items with focus:bg-accent. The DropdownMenuItem supports disabled via data-[disabled]:pointer-events-none data-[disabled]:opacity-50 selectors, but no items are rendered disabled in this file.",
+  "aesthetic": "Shadcn design-system dropdown menu — flat, monochrome, keyboard-friendly popover with slide-in animations.",
+  "components_breakdown": [
+    "DropdownMenu — re-export of Radix Root",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuSubTrigger / SubContent / Content / Item / CheckboxItem / RadioItem / Label / Separator / Shortcut — forwardRef'd styled wrappers"
+  ],
+  "key_features": [
+    "Full shadcn DropdownMenu primitive family (15 exports)",
+    "Built on @radix-ui/react-dropdown-menu for keyboard and focus management",
+    "DropdownMenuItem natively supports disabled prop with pointer-events-none and opacity-50 styling",
+    "Variant filename implies a disabled-group demo, but source is the base primitive file",
+    "Direction-aware slide-in animations via data-[side] selectors"
+  ],
+  "interactions": [
+    "Click trigger — opens the dropdown",
+    "Hover / arrow-key — focus:bg-accent item navigation",
+    "Enter/Space — activates item",
+    "Esc / outside click — closes menu"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a disabled-group demo",
+    "When you need the underlying DropdownMenu primitives to compose your own disabled-item demos"
+  ],
+  "when_not_to_use": [
+    "When you actually need a clipboard utility — the registry name is misleading; the source is a dropdown menu primitive",
+    "When you need a pre-composed disabled group — pass disabled to individual DropdownMenuItem instances yourself"
+  ],
+  "accessibility_notes": "Radix skips disabled items during keyboard navigation and sets aria-disabled. The disabled visual styling comes from data-[disabled] selectors built into the primitive.",
+  "customization_guide": "Compose a disabled-group demo by passing disabled to one or more DropdownMenuItem elements inside a DropdownMenuGroup. The primitive's existing data-[disabled] selectors handle the dimmed, non-interactive styling.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 199,
+  "tags": ["dropdown-menu", "radix-ui", "shadcn", "disabled", "menu", "popover", "primitive", "keyboard-navigation", "ui", "design-system"],
+  "similar_components": ["felipemenezes098/one-clipboard", "shadcn/ui/dropdown-menu"]
+}

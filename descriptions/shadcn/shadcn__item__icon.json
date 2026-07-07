@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/item/icon",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item/icon.tsx",
+  "url": "https://21st.dev/@shadcn/components/item/icon",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Variant of the shadcn Item primitive intended for compositions where ItemMedia uses variant=icon (a size-8 bordered bg-muted tile containing a lucide icon). The shipped source is identical to the base item module — it exports ItemGroup, ItemSeparator, Item, ItemMedia, ItemContent, ItemTitle, ItemDescription, ItemActions, ItemHeader, and ItemFooter. The icon variant is composed by passing variant=\"icon\" to ItemMedia and rendering a lucide icon as its child.",
+  "design_language": "shadcn/ui minimal flat. ItemMedia variant=icon renders as size-8 border rounded-sm bg-muted with [&_svg:not([class*='size-'])]:size-4 so any lucide icon scales consistently. Item uses flex items-center with rounded-md, border, transition-colors. When an ItemDescription is present, ItemMedia self-starts and translates down 0.5 to align with the title's first line.",
+  "aesthetic": "Editorial SaaS list item with icon tile, dark-mode ready.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container",
+    "ItemSeparator — horizontal divider",
+    "Item — flex container with variant/size/asChild",
+    "ItemMedia — media slot with variant=icon (size-8 border bg-muted tile)",
+    "ItemContent — flex-1 inner wrapper for title + description",
+    "ItemTitle — small font-medium title",
+    "ItemDescription — muted line-clamp-2 description",
+    "ItemActions — actions slot",
+    "ItemHeader — basis-full header row",
+    "ItemFooter — basis-full footer row"
+  ],
+  "key_features": [
+    "ItemMedia variant=icon renders as a bordered muted tile",
+    "Icons auto-scale via [&_svg:not([class*='size-'])]:size-4",
+    "ItemMedia self-starts when ItemDescription is present (aligns with title)",
+    "Item supports variant (default/outline/muted) and size (default/sm)",
+    "Item supports asChild via Radix Slot",
+    "Anchor children get hover:bg-accent/50 transition"
+  ],
+  "interactions": [
+    "Hover on anchor-wrapped Item triggers bg-accent/50",
+    "Focus-visible on Item triggers border-ring and ring-[3px]",
+    "Icon is decorative (pointer-events-none on inner svgs)"
+  ],
+  "when_to_use": [
+    "Notification lists with a per-type icon (mention, comment, like, follow)",
+    "Settings rows with a category icon (Account, Security, Billing)",
+    "Feature lists with a checkmark or category icon",
+    "Activity feed items with action-type icons"
+  ],
+  "when_not_to_use": [
+    "Items with avatar images (use the avatar variant instead)",
+    "Items with thumbnail images (use the image variant instead)",
+    "Items where no media is needed (omit ItemMedia entirely)"
+  ],
+  "accessibility_notes": "ItemGroup uses role=list. Decorative icons inside ItemMedia should have aria-hidden=true (handled by pointer-events-none on svgs). Meaningful icons should have aria-label or a visually-hidden text alternative.",
+  "customization_guide": "Set variant=\"icon\" on ItemMedia and pass a lucide icon as its child. The icon auto-sizes to size-4; override with a size-* class on the svg directly. To change the tile background, override bg-muted on ItemMedia via className.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "icon",
+    "list-item",
+    "media-tile",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "lucide",
+    "settings-list"
+  ],
+  "similar_components": [
+    "shadcn/item",
+    "shadcn/item/image",
+    "shadcn/item/avatar"
+  ]
+}

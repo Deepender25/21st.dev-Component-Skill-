@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/toast/multi-line",
+  "name": "toast",
+  "slug": "toast",
+  "author": "shugar",
+  "source_path": "components/shugar/toast/multi-line.tsx",
+  "url": "https://21st.dev/@shugar/components/toast/multi-line",
+  "preview_url": "https://cdn.21st.dev/shugar/toast/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Show transient toast notifications.",
+  "what_it_does": "Same Toast component as the default, demonstrated with a multi-line text payload. The Toast type accepts `text: string | ReactNode`, so passing a string with embedded newlines (or a JSX element with multiple block children) renders as a taller card. The 3D stack uses each toast's measured height (getBoundingClientRect) to compute correct stacking offsets, so multi-line toasts stack cleanly.",
+  "design_language": "Vercel/Geist multi-line toast — same 420px-wide card with shadow-menu elevation, but the body grows vertically to fit the longer text. The measuredHeight fallback (63px) handles initial render before measurement completes.",
+  "aesthetic": "SaaS multi-line notification, Vercel Geist style.",
+  "components_breakdown": [
+    "useToasts — exported hook (multi-line text demo)",
+    "ToastContainer — internal portal-mounted stack component",
+    "measureRef — measures each toast's actual height for correct 3D stacking"
+  ],
+  "key_features": [
+    "Accepts string or ReactNode as text",
+    "Newlines in strings render naturally as multi-line content",
+    "Per-toast measuredHeight drives correct 3D stack offsets",
+    "All other features (auto-dismiss, action, undo, preserve) work with multi-line"
+  ],
+  "interactions": [
+    "Same hover/click/auto-dismiss as the default",
+    "Hover spreads the stack using each toast's measured height"
+  ],
+  "when_to_use": [
+    "Error messages with a stack trace or detail line",
+    "Notifications that include a primary message plus a secondary detail",
+    "Multilingual content where translations vary in length"
+  ],
+  "when_not_to_use": [
+    "Single-line ephemeral messages — multi-line adds visual weight",
+    "Long-form content — use a side panel or modal instead"
+  ],
+  "accessibility_notes": "Same as default — no aria-live region. Multi-line content does not affect screen reader behavior, but ensure the text is concise.",
+  "customization_guide": "Pass a string with \\n newlines, or a JSX fragment with multiple children. The card auto-grows; no max-height is enforced, so very long content will eventually exceed the viewport.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 321,
+  "tags": [
+    "toast",
+    "notification",
+    "multi-line",
+    "snackbar",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/toast",
+    "shugar/toast/with-jsx",
+    "shadcn/sonner"
+  ]
+}

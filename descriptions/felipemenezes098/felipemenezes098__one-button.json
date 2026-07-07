@@ -1,0 +1,58 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Renders a single shadcn Button labeled 'Button' as the canonical entry point of the one-button registry family. The source file is a minimal example wrapper that delegates all visual styling to the imported Button primitive from @/components/ui/button. It serves as the base demo on top of which named variant files (disabled, hover-slide, icon-only, loading, etc.) are intended to layer different button configurations.",
+  "design_language": "Pure shadcn/ui minimalism: a single rounded-md button rendered with the default primary variant and default size, inheriting tokens like bg-primary and text-primary-foreground from the underlying cva-based Button. There is no custom decoration, animation, or layout in the source itself; everything is delegated to the design-system primitive.",
+  "aesthetic": "Reference example for a shadcn button — flat, monochrome, design-token-driven.",
+  "components_breakdown": [
+    "Button01 — named export that renders a default shadcn Button with the literal text 'Button'"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Inherits all shadcn Button variants via the underlying primitive",
+    "Zero local state, zero custom styling",
+    "Designed to be paired with sibling variant files (disabled, hover-slide, icon-only, loading, sizes, etc.)"
+  ],
+  "interactions": [
+    "Click — native button click behavior inherited from the shadcn primitive",
+    "Focus — visible focus ring inherited from the underlying Button"
+  ],
+  "when_to_use": [
+    "As a starting point when scaffolding a new button demo block in a shadcn-based project",
+    "When you need a canonical reference for the one-button registry family before applying variants",
+    "When teaching the basic anatomy of a shadcn button composition"
+  ],
+  "when_not_to_use": [
+    "When you need a button that actually demonstrates disabled, loading, icon-only, or size variants — use the corresponding sibling files instead",
+    "When you need a custom-styled button that diverges from the shadcn primitive",
+    "When you need iconography, avatars, or trailing/leading elements — this file renders plain text only"
+  ],
+  "accessibility_notes": "Accessibility is fully delegated to the underlying shadcn Button, which provides focus-visible ring styling and disabled pointer-events handling. This file adds no semantic structure of its own.",
+  "customization_guide": "Customize by passing props (variant, size, asChild, className) directly to the rendered Button, or by swapping the children for icons or rich content. Adding new variants requires editing the underlying Button cva configuration rather than this file.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "primitive", "minimal", "demo", "registry-entry", "ui", "example", "cva", "design-system"],
+  "similar_components": ["shadcn/ui/button", "magicui/button"]
+}

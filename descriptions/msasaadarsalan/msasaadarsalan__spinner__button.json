@@ -1,0 +1,53 @@
+{
+  "uid": "msasaadarsalan/components/msasaadarsalan/spinner/button",
+  "name": "Spinner",
+  "slug": "spinner",
+  "author": "msasaadarsalan",
+  "source_path": "components/msasaadarsalan/spinner/button.tsx",
+  "url": "https://21st.dev/@msasaadarsalan/components/spinner",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the same Spinner primitive (Loader2Icon + animate-spin + role=status) intended to be used inside a button to indicate an in-flight action. The demo file ships the same wrapper so consumers can drop it next to button text to create loading buttons.",
+  "design_language": "Minimalist icon spinner — same as the base spinner.tsx, designed to sit inline within a button's flex layout. Inherits size and color from the surrounding button context.",
+  "aesthetic": "In-button loading spinner for shadcn-style buttons.",
+  "components_breakdown": [
+    "Spinner — function component wrapping Loader2Icon with animate-spin, role=status, aria-label='Loading'"
+  ],
+  "key_features": [
+    "Wraps lucide-react Loader2Icon",
+    "animate-spin by default",
+    "role='status' + aria-label='Loading'",
+    "Forwards all props to Loader2Icon",
+    "Sized via className to match button text height"
+  ],
+  "interactions": [
+    "Continuous CSS spin animation"
+  ],
+  "when_to_use": [
+    "Inside submit buttons during async actions",
+    "Inline loading affordance next to button text",
+    "Anywhere a button needs a loading indicator"
+  ],
+  "when_not_to_use": [
+    "Full-page loading states (use a larger variant)"
+  ],
+  "accessibility_notes": "role='status' and aria-label='Loading' announce the busy state; pair with aria-busy on the parent button for full a11y.",
+  "customization_guide": "Pass className='h-4 w-4 mr-2' to size and position inside a button; override aria-label via props if needed.",
+  "dependencies": { "runtime": ["lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["spinner", "loader", "button", "loading", "lucide-react", "primitive"],
+  "similar_components": ["msasaadarsalan/spinner", "msasaadarsalan/spinner/sizes", "moumensoliman/native-button/loading"]
+}

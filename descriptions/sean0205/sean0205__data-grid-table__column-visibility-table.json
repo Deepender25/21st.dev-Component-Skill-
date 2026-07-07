@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/column-visibility-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/column-visibility-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/column-visibility-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on the column visibility feature. Setting tableLayout.columnsVisibility = true enables a dropdown (DataGridColumnVisibility) populated with DropdownMenuCheckboxItem toggles so users can show or hide any column at runtime, with TanStack's columnVisibility state synced through the table instance.",
+  "design_language": "Enterprise SaaS data grid with shadcn DropdownMenuCheckboxItem-based column visibility popover — text-sm density, hairline borders, Settings2 icon trigger.",
+  "aesthetic": "Linear/Notion-style admin grid — user-tunable columns.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTable and family: chrome slots",
+    "DataGridColumnVisibility: dropdown of CheckboxItem toggles synced to TanStack columnVisibility state",
+    "DataGridPagination: footer pagination",
+    "DataGridTableDnd family: drag-and-drop variants"
+  ],
+  "key_features": [
+    "Per-column show/hide toggles via TanStack columnVisibility state",
+    "DropdownMenuCheckboxItem-based UI with consistent shadcn styling",
+    "tableLayout.columnsVisibility flag toggles the UI",
+    "All TanStack features remain available",
+    "Drag-and-drop row/column reordering via @dnd-kit"
+  ],
+  "interactions": [
+    "Open the visibility dropdown",
+    "Click each CheckboxItem to toggle column show/hide",
+    "Click header to sort",
+    "Click pagination controls"
+  ],
+  "when_to_use": [
+    "Admin tables where each user wants to personalize which columns they see",
+    "Wide tables where hiding rarely-needed columns improves focus",
+    "Customizable report builders with persisted column preferences"
+  ],
+  "when_not_to_use": [
+    "Tables with a fixed, opinionated column set (skip the UI overhead)",
+    "Mobile tables where columns are already minimal"
+  ],
+  "accessibility_notes": "Built on TanStack Table + Radix DropdownMenuCheckboxItem, so the visibility menu is fully keyboard-navigable with role='menuitemcheckbox' semantics. Column state changes are reflected in the rendered table for screen readers.",
+  "customization_guide": "Toggle the UI via tableLayout.columnsVisibility. Drive the underlying state with TanStack's columnVisibility state and setColumnVisibility — persist to localStorage or a backend to remember user preferences. Override the trigger icon by replacing Settings2.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "column-visibility", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting", "customizable"],
+  "similar_components": ["sean0205/data-grid-table/column-controls", "sean0205/data-grid-table", "sean0205/data-grid-table/columns-icon-table"]
+}

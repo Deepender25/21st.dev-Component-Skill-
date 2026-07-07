@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/split-button/menu-alignment",
+  "name": "split-button",
+  "slug": "split-button",
+  "author": "shugar",
+  "source_path": "components/shugar/split-button/menu-alignment.tsx",
+  "url": "https://21st.dev/@shugar/components/split-button/menu-alignment",
+  "preview_url": "https://cdn.21st.dev/shugar/split-button/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "A split button with a primary action and a dropdown menu of secondary actions.",
+  "what_it_does": "Source file for the SplitButton component shown in the 'menu alignment' example — demonstrates the menuAlignment prop controlling where the dropdown appears relative to the button (top, bottom, left, right via TMenuPosition). Same underlying joined-button implementation as the base SplitButton.",
+  "design_language": "Geist split button with configurable dropdown position — the visual styling is identical to the base SplitButton, but this example highlights that the menu can open from any side depending on layout constraints (e.g. open upward when near the bottom of the viewport).",
+  "aesthetic": "SaaS action button with positioned dropdown, dev-tools UI",
+  "components_breakdown": [
+    "SplitButton — main export taking buttonProps/menuAlignment/menuButtonLabel/menuItems",
+    "SplitButtonMenuItem — sub-component for title + description menu items",
+    "ArrowBottom — inline 16×16 SVG chevron-down icon"
+  ],
+  "key_features": [
+    "Configurable dropdown alignment via menuAlignment (TMenuPosition)",
+    "Joined primary + menu-trigger button pair",
+    "Shared visual styling via buttonProps",
+    "Per-type divider color (gray-300 secondary, dark primary)",
+    "SplitButtonMenuItem renders title + description rows"
+  ],
+  "interactions": [
+    "Click primary button → fires buttonProps.onClick",
+    "Click menu button → opens dropdown at the configured alignment",
+    "Click a menu item → fires its onClick handler"
+  ],
+  "when_to_use": [
+    "Split buttons near screen edges (align menu away from the edge)",
+    "Split buttons in tight layouts where downward menus would overlap content",
+    "Anywhere the menu needs to open in a specific direction",
+    "Toolbar buttons in constrained panels"
+  ],
+  "when_not_to_use": [
+    "Default downward menus (omit menuAlignment)",
+    "Single-action buttons (use a plain Button)",
+    "Where the menu alignment doesn't matter visually"
+  ],
+  "accessibility_notes": "MenuButton has aria-label from menuButtonLabel. Keyboard navigation through the menu depends on the @/components/ui/menu implementation.",
+  "customization_guide": "Pass menuAlignment with one of the TMenuPosition values (top/bottom/left/right or start/end variants) to control dropdown position. All other props (buttonProps, menuItems, menuButtonLabel) work the same as the base SplitButton.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/button-1", "@/components/ui/menu"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 97,
+  "tags": ["split-button", "button", "dropdown", "menu", "menu-alignment", "tailwind", "vercel", "design-system", "ui", "shadcn", "action", "toolbar"],
+  "similar_components": ["shugar/split-button", "shugar/command-menu", "shugar/tabs-1"]
+}

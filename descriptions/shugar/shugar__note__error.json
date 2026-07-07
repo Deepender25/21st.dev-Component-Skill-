@@ -1,0 +1,57 @@
+{
+  "uid": "shugar/components/shugar/note/error",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/error.tsx",
+  "url": "https://21st.dev/@shugar/components/note/error",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 13,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates `type=\"error\"`. Error notes use red-900 text and fill, with a transparent or red-200 filled background (depending on the `fill` prop) and an octagon-shaped ErrorIcon as the leading icon. The link color CSS variable is set to ds-red-1000. Identical styling to `type=\"alert\"`.",
+  "design_language": "Geist/Vercel error Note — red-900 text and icon, hairline red-400 border (or red-100 border with red-200 fill when fill=true). Octagon-shaped exclamation icon in matching red-900 for clear destructive connotation.",
+  "aesthetic": "Destructive error callout.",
+  "components_breakdown": [
+    "Note — root; type=\"error\" selects red color tokens (also used for type=\"alert\")",
+    "ErrorIcon — leading octagon-shaped exclamation icon",
+    "linkColor.error — sets --geist-link-color to var(--ds-red-1000)"
+  ],
+  "key_features": [
+    "Red color palette (text-red-900, fill-red-900)",
+    "Transparent or red-200 filled background based on fill prop",
+    "Octagon-shaped ErrorIcon (exclamation in an octagon)",
+    "Identical to type=\"alert\" — both map to the same styling",
+    "All base Note features (sizes, label, action, disabled) preserved"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is user-controlled (e.g. a \"Retry\" button)"
+  ],
+  "when_to_use": [
+    "Form submission errors that need to be surfaced inline",
+    "Failure states with an optional retry action",
+    "Destructive action warnings before deletion"
+  ],
+  "when_not_to_use": [
+    "Success or info messaging — use the dedicated types",
+    "Critical blocking errors — use a Modal"
+  ],
+  "accessibility_notes": "Color paired with icon (octagon exclamation) and text — good practice. Consider role=\"alert\" on the wrapper so screen readers announce the error immediately.",
+  "customization_guide": "Pass type=\"error\" (or type=\"alert\" — same styling). Color tokens are in the clsx conditionals — swap red-* tokens to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "error", "destructive", "geist", "vercel-style", "tailwind", "feedback", "validation"],
+  "similar_components": ["shugar/note", "shugar/note/warning", "shugar/note/success"]
+}

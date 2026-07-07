@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/in-surface",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/in-surface.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/in-surface",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The same hero_ui DateField, here rendered inside the bundled `Surface` container — a 16px-radius elevated panel with a hairline border and a 10px 30px box-shadow — so the segmented date input reads as a card-level control rather than a bare inline field. Under the hood it is the same per-segment spinbutton input with granularity, controlled/uncontrolled modes, and accessible field-error wiring.",
+  "design_language": "Dark-mode-first design system with the input group nested inside an elevated `Surface` panel (`border-radius: 16px`, soft drop shadow, hairline border). The surface and input together produce a layered, card-like composition. Light theme overrides apply under `.light`/`[data-theme=\"light\"]` selectors.",
+  "aesthetic": "Modern SaaS dark UI with elevated card surface for primary inputs.",
+  "components_breakdown": [
+    "Surface — 16px-radius elevated container with border and shadow",
+    "DateField (DateFieldRoot) — context provider for value/state",
+    "DateField.Group / Input / Segment — input shell and per-segment spinbuttons",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Label / Description / FieldError — text slots",
+    "Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Elevated surface wrapper for prominent placement on dashboards or modals",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled (`value` + `onChange`) and uncontrolled (`defaultValue`) modes",
+    "Granularity prop (day/hour/minute/second) for time segments",
+    "Disabled, invalid, and required states with appropriate ARIA",
+    "Light and dark theme tokens"
+  ],
+  "interactions": [
+    "Click the input group or surface to focus the first editable segment",
+    "Type digits to fill the focused segment; auto-advances when the buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right navigate between segments",
+    "Backspace/Delete clear the value; hover/focus change the input-group background and ring"
+  ],
+  "when_to_use": [
+    "Hero-style date pickers on landing pages where the input needs visual elevation",
+    "Modal forms that need a prominent date entry",
+    "Dashboard panels where the date filter sits inside a card"
+  ],
+  "when_not_to_use": [
+    "Inline form rows where a flat input group fits better",
+    "Tables where vertical space is tight — the surface adds padding"
+  ],
+  "accessibility_notes": "Surface is a plain `<div>` with no semantic role; the field's own group role and per-segment spinbutton semantics drive accessibility. Field-error uses `role=\"alert\"`; required asterisk is rendered via `::after` on the label.",
+  "customization_guide": "The Surface style is wired through `data-slot=\"surface\"` and a small set of CSS variables (`--surface`, `--border`). To retheme the card, override those tokens or the selector; to drop the surface entirely, render `DateField` without the wrapper.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "surface", "elevated-card", "design-system", "heroui", "dark-mode", "form-input", "spinbutton", "keyboard-navigation"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__variants"]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/note/warning",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/warning.tsx",
+  "url": "https://21st.dev/@shugar/components/note/warning",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates `type=\"warning\"`. Warning notes use amber-900 text and fill, with a transparent or amber-200 filled background (depending on the `fill` prop) and a triangle-shaped WarningIcon as the leading icon. The link color CSS variable is set to ds-amber-1000.",
+  "design_language": "Geist/Vercel warning Note — amber-900 text and icon, hairline amber-400 border (or amber-100 border with amber-200 fill when fill=true). Triangle-shaped exclamation icon in matching amber-900 for clear caution connotation.",
+  "aesthetic": "Cautionary warning callout.",
+  "components_breakdown": [
+    "Note — root; type=\"warning\" selects amber color tokens",
+    "WarningIcon — leading triangle-shaped exclamation icon",
+    "linkColor.warning — sets --geist-link-color to var(--ds-amber-1000)"
+  ],
+  "key_features": [
+    "Amber color palette (text-amber-900, fill-amber-900)",
+    "Transparent or amber-200 filled background based on fill prop",
+    "Triangle-shaped WarningIcon (exclamation in a triangle)",
+    "All base Note features (sizes, label, action, disabled) preserved"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is user-controlled (e.g. a \"Review now\" button)"
+  ],
+  "when_to_use": [
+    "Cautionary banners about impending changes or limitations",
+    "Validation warnings that aren't blocking but should be acknowledged",
+    "Billing or quota warnings with an optional action"
+  ],
+  "when_not_to_use": [
+    "Critical errors — use type=\"error\" for red destructive styling",
+    "Pure informational content — use type=\"default\" or \"secondary\""
+  ],
+  "accessibility_notes": "Color paired with icon (triangle exclamation) and text — good practice. Consider role=\"status\" on the wrapper so screen readers announce the warning.",
+  "customization_guide": "Pass type=\"warning\" to enable. Color tokens are in the clsx conditionals — swap amber-* tokens to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "warning", "amber", "caution", "geist", "vercel-style", "tailwind", "feedback"],
+  "similar_components": ["shugar/note", "shugar/note/error", "shugar/note/success"]
+}

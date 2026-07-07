@@ -1,0 +1,79 @@
+{
+  "uid": "meghtrix/components/meghtrix/gradient-backgrounds/amber-glow-background",
+  "name": "gradient-backgrounds",
+  "slug": "gradient-backgrounds",
+  "author": "meghtrix",
+  "source_path": "components/meghtrix/gradient-backgrounds/amber-glow-background.tsx",
+  "url": "https://21st.dev/@meghtrix/components/gradient-backgrounds/amber-glow-background",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 101,
+  "likes": 0,
+  "bookmarks": 13,
+  "created_at": "2025-09-13T16:49:43.463678",
+  "original_prompt": "Here is Gradient Background Bottom Blue",
+  "what_it_does": "Renders a full-viewport background panel that paints a large radial gradient centered at the top of the screen, blending from pure white at the center out to indigo (#6366f1) at the edges. The component is purely decorative: it sets up a relative min-h-screen container with an absolutely-positioned gradient layer behind your content. An unused useState counter (`count`) is present but never wired to anything.",
+  "design_language": "Soft Swiss-minimal wash with a single oversized radial gradient over a near-white canvas. The chosen color is indigo (#6366f1) regardless of the variant filename, so every published variant in this family produces the same white-to-indigo glow. The look is calm, atmospheric, and content-first.",
+  "aesthetic": "Clean SaaS / marketing hero backdrop with a single accent glow.",
+  "components_breakdown": [
+    "Component \u2014 default export rendering a min-h-screen relative wrapper with an absolutely positioned radial-gradient div at z-0"
+  ],
+  "key_features": [
+    "Full-viewport (min-h-screen) gradient background",
+    "Single white-to-indigo radial gradient anchored at top-center",
+    "z-0 background layer ready for foreground content",
+    "Tailwind layout utilities plus inline CSS gradient",
+    "Zero runtime dependencies beyond React"
+  ],
+  "interactions": [
+    "None \u2014 purely static decorative background"
+  ],
+  "when_to_use": [
+    "As a soft hero or section background behind marketing copy",
+    "Behind a centered card or auth form on a landing page",
+    "When you want a calm, light, ambient wash with an indigo accent",
+    "As a placeholder backdrop while prototyping page layouts"
+  ],
+  "when_not_to_use": [
+    "When the filename advertises a different color (blue, gray, mint, orange, pink, purple, green) \u2014 the code is always indigo",
+    "When you need animated, multi-color, or interactive backgrounds",
+    "When you need dark-mode or high-contrast surfaces"
+  ],
+  "accessibility_notes": "The background is purely decorative and carries no semantic meaning, but the white-to-indigo wash can fail WCAG AA contrast for light-grey text placed directly on the indigo edges. Layer foreground content on a solid or glassy card to guarantee legibility.",
+  "customization_guide": "Swap the two hex values inside the inline `background` style (`#fff` center, `6366f1` edge) to recolor the glow, or change the `at 50% 10%` position to move the highlight. To make the variants actually match their filenames, edit each file's gradient stop colors individually. Restructuring into a single configurable component would require lifting the color/position into props.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 21,
+  "tags": [
+    "background-effect",
+    "gradient",
+    "radial-gradient",
+    "hero",
+    "marketing",
+    "minimalist",
+    "saas",
+    "decorative",
+    "indigo",
+    "static",
+    "light-mode",
+    "tailwind"
+  ],
+  "similar_components": [
+    "meghtrix/background-gradient-glow",
+    "meghtrix/radial-glow-background",
+    "meghtrix/dark-horizon-glow"
+  ]
+}

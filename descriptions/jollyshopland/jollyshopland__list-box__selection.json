@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/selection",
+  "name": "list-box",
+  "slug": "list-box/selection",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/selection.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/selection",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The selection variant highlights the selectionMode prop on ListBox (single or multiple) and the auto-rendered Check icon at left of selected items. The pl-8 left padding in selection mode hosts the absolute-positioned Check icon. The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style selectable listbox — selection-mode items get pl-8 left padding and a Check icon at left when selected, with hover/focus accent backgrounds for affordance.",
+  "aesthetic": "Selectable list panel (single or multi).",
+  "components_breakdown": [
+    "ListBox: aria listbox (selectionMode single|multiple passed by consumer)",
+    "ListBoxItem: aria item with Check icon when selected and pl-8 padding in selection mode",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "selectionMode prop drives single or multiple selection",
+    "Auto-rendered Check icon at left of selected items",
+    "pl-8 left padding hosts the Check icon in selection mode",
+    "Built on react-aria-components for full selection semantics"
+  ],
+  "interactions": [
+    "Click item toggles selection (single or multiple)",
+    "Selected items show Check icon at left",
+    "Keyboard navigation with selection (Space, Enter, arrow keys)"
+  ],
+  "when_to_use": [
+    "Single-select filter lists",
+    "Multi-select facets in search UIs",
+    "Anywhere accessible list selection is needed"
+  ],
+  "when_not_to_use": [
+    "Non-selectable lists (use selectionMode none)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ListBox, so selection state, selection mode, and keyboard navigation are properly announced to screen readers.",
+  "customization_guide": "Pass selectionMode=\"single|multiple\" to ListBox. The Check icon and pl-8 padding are wired automatically by the ListBoxItem renderProps.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "selection",
+    "single-select",
+    "multi-select",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "shadcn/command"
+  ]
+}

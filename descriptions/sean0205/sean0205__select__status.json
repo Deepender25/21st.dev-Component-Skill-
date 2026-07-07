@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/select/status",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select/status.tsx",
+  "url": "https://21st.dev/@reui/components/select/status",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix select primitive set as select.tsx, packaged as a demo focused on status-themed validation states. SelectTrigger applies aria-invalid:border-destructive/60 and aria-invalid:ring-destructive/10 (with stronger dark: variants) when the trigger is marked invalid, plus matching [[data-invalid=true]_&] selectors for when the parent form sets data-invalid='true'. Consumers pass aria-invalid={true} or set data-invalid='true' on a parent to switch the trigger to the destructive error styling.",
+  "design_language": "shadcn/Radix select with status-aware validation styling — invalid triggers get a destructive border (border-destructive/60, full destructive in dark mode) plus a subtle destructive ring (ring-destructive/10, /20 in dark mode). All other styling is identical to the base select.",
+  "aesthetic": "Enterprise SaaS select primitive — validation status demo.",
+  "components_breakdown": [
+    "Select: Root context provider",
+    "SelectTrigger: trigger with aria-invalid and data-invalid parent selector styling",
+    "SelectValue / SelectContent / SelectItem: standard slots",
+    "SelectGroup / SelectLabel / SelectSeparator: supporting primitives"
+  ],
+  "key_features": [
+    "aria-invalid prop on trigger swaps border and ring to destructive",
+    "data-invalid='true' on parent also triggers destructive styling (for form integration)",
+    "Stronger destructive ring in dark mode",
+    "All other Radix Select features intact (sizes, animations, keyboard nav)"
+  ],
+  "interactions": [
+    "Click trigger opens the select regardless of status",
+    "Status color shows on the trigger border/ring",
+    "Hover/focus highlights items",
+    "Arrow keys navigate, type-ahead filter, Esc closes"
+  ],
+  "when_to_use": [
+    "Form selects with server-side or client-side validation errors",
+    "Required-field selects in multi-step forms",
+    "Settings selects that need an error state when conflicts arise",
+    "Anywhere a select needs to visually indicate it has an issue"
+  ],
+  "when_not_to_use": [
+    "Selects that should never show an error (omit aria-invalid)",
+    "Read-only display selects (use a disabled state instead)"
+  ],
+  "accessibility_notes": "The aria-invalid prop on the trigger tells screen readers the field has an error. Pair the visual destructive styling with a text error message (e.g. via FormMessage) so screen-reader users know what's wrong. The data-invalid parent selector lets the form wrapper propagate error state to nested selects.",
+  "customization_guide": "Pass aria-invalid={true} on SelectTrigger to enable the destructive styling directly. For form-integration, set data-invalid='true' on a parent element to trigger the same styling via the [[data-invalid=true]_&] selector. Override the destructive color tokens in your Tailwind theme to recolor.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "status", "validation", "aria-invalid", "error-state", "radix-ui", "shadcn", "cva", "form", "design-system", "tailwind"],
+  "similar_components": ["sean0205/select", "sean0205/select/disabled", "sean0205/select/size"]
+}

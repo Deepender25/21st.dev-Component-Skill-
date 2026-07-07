@@ -1,0 +1,67 @@
+{
+  "uid": "sean0205/components/sean0205/breadcramb",
+  "name": "breadcramb",
+  "slug": "breadcramb",
+  "author": "sean0205",
+  "source_path": "components/sean0205/breadcramb.tsx",
+  "url": "https://21st.dev/@reui/components/breadcramb",
+  "preview_url": "https://cdn.21st.dev/sean0205/breadcramb/default/preview.1751443356891.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 38,
+  "likes": 0,
+  "bookmarks": 48,
+  "created_at": "2025-07-02T08:02:50.624268",
+  "original_prompt": "Displays a hierarchy of links to the current page or resource in an application.",
+  "what_it_does": "A shadcn-style breadcrumb component (note the author's spelling 'breadcramb') with Breadcrumb (nav with aria-label=breadcrumb), BreadcrumbList (flex-wrap <ol> with gap-1.5 muted-foreground text-sm), BreadcrumbItem (<li> inline-flex gap-1.5), BreadcrumbLink (anchor or Slot via asChild), BreadcrumbPage (current page span with role=link aria-disabled aria-current=page), BreadcrumbSeparator (ChevronRight that flips in RTL), and BreadcrumbEllipsis (MoreHorizontal with sr-only 'More').",
+  "design_language": "Minimal shadcn breadcrumb chrome — flex-wrap gap-1.5 muted-foreground text-sm list, ChevronRight separators that flip in RTL (rtl:rotate-180), and a h-9 w-9 ellipsis slot. Page (current) item uses font-normal text-foreground to distinguish from links.",
+  "aesthetic": "Clean breadcrumb trail for shadcn-style apps (file is misspelled 'breadcramb').",
+  "components_breakdown": [
+    "Breadcrumb — <nav> with aria-label=breadcrumb",
+    "BreadcrumbList — <ol> flex flex-wrap items-center gap-1.5 text-sm muted-foreground",
+    "BreadcrumbItem — <li> inline-flex items-center gap-1.5",
+    "BreadcrumbLink — <a> or Slot (asChild) with hover:text-foreground transition",
+    "BreadcrumbPage — <span> role=link aria-disabled=true aria-current=page, text-foreground",
+    "BreadcrumbSeparator — <li> role=presentation aria-hidden, ChevronRight with rtl:rotate-180",
+    "BreadcrumbEllipsis — <span> role=presentation aria-hidden with MoreHorizontal + sr-only 'More'"
+  ],
+  "key_features": [
+    "Semantic <nav>/<ol>/<li> structure with aria-label=breadcrumb",
+    "asChild support on BreadcrumbLink via Radix Slot",
+    "Current page marked with aria-current=page and role=link aria-disabled",
+    "RTL-aware ChevronRight separator (rtl:rotate-180)",
+    "Ellipsis with sr-only 'More' for screen readers",
+    "Custom separator support via the separator prop on Breadcrumb"
+  ],
+  "interactions": [
+    "Click a breadcrumb link to navigate",
+    "Current page (BreadcrumbPage) is non-interactive (aria-disabled)",
+    "Ellipsis collapses long breadcrumb trails"
+  ],
+  "when_to_use": [
+    "Page hierarchies (e.g. Home > Settings > Profile)",
+    "File browsers and category drill-downs",
+    "Anywhere users need to understand their location in a tree"
+  ],
+  "when_not_to_use": [
+    "Linear pagination (use sean0205/pagination)",
+    "Primary navigation (use sean0205/navigation-menu)",
+    "Single-level page headers (a heading is enough)"
+  ],
+  "accessibility_notes": "Nav has aria-label=breadcrumb. Current page uses aria-current=page and role=link aria-disabled=true. Separator and ellipsis are aria-hidden with sr-only fallback text. Use real <a href> for links.",
+  "customization_guide": "Wrap BreadcrumbList > BreadcrumbItem > BreadcrumbLink/BreadcrumbPage with BreadcrumbSeparator between items. Pass a custom separator via the separator prop on Breadcrumb. Use asChild on BreadcrumbLink to render as a Next.js Link or router Link.",
+  "dependencies": {
+    "runtime": ["lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": ["breadcrumb", "navigation", "shadcn", "tailwind", "ui-primitive", "accessibility", "lucide", "radix-ui", "rtl"],
+  "similar_components": ["sean0205/breadcramb/separator", "sean0205/breadcramb/icon", "sean0205/navigation-menu"]
+}

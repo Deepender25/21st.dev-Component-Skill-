@@ -1,0 +1,88 @@
+{
+  "uid": "shugar/components/shugar/input",
+  "name": "input",
+  "slug": "input",
+  "author": "shugar",
+  "source_path": "components/shugar/input.tsx",
+  "url": "https://21st.dev/@shugar/components/input",
+  "preview_url": "https://cdn.21st.dev/shugar/input/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 156,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A text input component with prefix/suffix slots, label, error state, and disabled state.",
+  "what_it_does": "Renders a labeled text input with optional prefix and suffix slots (icon or text), five sizes (xSmall through large), and built-in error and disabled states. Clicking anywhere on the wrapper focuses the underlying input. The error state uses a shadow-error-input ring instead of a border, and a string error renders the shugar Error component below the input.",
+  "design_language": "Vercel/Geist input — flat background-100 fill with hairline gray-alpha-400 border, focus-within triggers a transparent border plus a soft focus-input shadow ring. Prefix/suffix slots get a slightly darker background-200 fill with a left/right border, distinguishing them as adornments.",
+  "aesthetic": "SaaS form input, Vercel Geist style.",
+  "components_breakdown": [
+    "Input — exported labeled input component",
+    "sizes — map of five size presets (xSmall/small/mediumSmall/medium/large)",
+    "Error — sibling component rendered when error is a string"
+  ],
+  "key_features": [
+    "Five size presets (xSmall, small, mediumSmall, medium, large)",
+    "prefix/suffix slots accept ReactNode or string",
+    "prefixStyling / suffixStyling toggles adornment background/border (or accepts custom class)",
+    "Label rendered above the input with capitalize + text-[13px]",
+    "error as string renders the shugar Error component below",
+    "error as boolean applies error shadow ring only",
+    "disabled state: gray-100 bg, gray-700 text, cursor-not-allowed",
+    "Click anywhere on wrapper focuses the input",
+    "Controlled (value + onChange) or uncontrolled (defaults to empty string)",
+    "Forwarded ref and pass-through rest props"
+  ],
+  "interactions": [
+    "Hover changes border to gray-alpha-500",
+    "Focus-within swaps border to transparent + focus-input shadow ring",
+    "Error state swaps to shadow-error-input (hover: shadow-error-input-hover)",
+    "Disabled: cursor-not-allowed, gray-100 bg, gray-700 text",
+    "Clicking the wrapper div focuses the input"
+  ],
+  "when_to_use": [
+    "Form fields in SaaS dashboards",
+    "Search inputs with a leading magnifier icon prefix",
+    "Currency / unit inputs with a trailing suffix label",
+    "Inputs paired with inline validation errors"
+  ],
+  "when_not_to_use": [
+    "Marketing hero forms with custom gradient borders",
+    "Apps without the gray-alpha / background-100 Geist token system",
+    "Multi-line text — use a Textarea instead"
+  ],
+  "accessibility_notes": "The label is rendered as a div, not a <label htmlFor>, so the input lacks an explicit programmatic label association. Click-to-focus on the wrapper helps mouse users but screen readers may not announce the label correctly. Pass an explicit id/aria-label at the call site for production use.",
+  "customization_guide": "Sizes and adornment styles live in lookup objects at the top of the file. The error mode (string vs boolean) is differentiated by `typeof error === 'string'` — pass a string to render the inline Error message, or a boolean for the visual-only ring.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 120,
+  "tags": [
+    "input",
+    "form",
+    "text-input",
+    "prefix-suffix",
+    "label",
+    "error-state",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/error",
+    "shugar/select-1",
+    "shadcn/input",
+    "shugar/switch"
+  ]
+}

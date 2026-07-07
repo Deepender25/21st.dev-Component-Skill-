@@ -1,0 +1,73 @@
+{
+  "uid": "arihantcodes_1f7b8c4d/components/arihantcodes_1f7b8c4d/login-card-1/productivity-card-tracker",
+  "name": "productivity-card-tracker",
+  "slug": "login-card-1",
+  "author": "arihantcodes_1f7b8c4d",
+  "source_path": "components/arihantcodes_1f7b8c4d/login-card-1/productivity-card-tracker.tsx",
+  "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/login-card-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-12-30T16:13:09.972281",
+  "original_prompt": null,
+  "what_it_does": "Exports the canonical shadcn/ui Card primitive family: Card (rounded-lg bordered div with bg-card text-card-foreground shadow-sm), CardHeader (flex-col space-y-1.5 p-6), CardTitle (text-2xl font-semibold), CardDescription (text-sm muted-foreground), CardContent (p-6 pt-0), and CardFooter (flex items-center p-6 pt-0). All pieces are forwardRef components accepting className overrides via cn().",
+  "design_language": "Standard shadcn/ui Card primitive \u2014 flat, border-only, with a subtle shadow-sm and design-token colors (bg-card, text-card-foreground, text-muted-foreground). The structural pattern of Header/Title/Description/Content/Footer mirrors the original shadcn convention.",
+  "aesthetic": "Minimal shadcn card primitive (file slug does not match the actual content).",
+  "components_breakdown": [
+    "Card \u2014 root forwardRef div with rounded-lg border bg-card shadow-sm",
+    "CardHeader \u2014 flex-col p-6 header wrapper",
+    "CardTitle \u2014 h3 with text-2xl font-semibold tracking-tight",
+    "CardDescription \u2014 muted-foreground small text",
+    "CardContent \u2014 p-6 pt-0 content wrapper",
+    "CardFooter \u2014 flex items-center p-6 pt-0 footer wrapper"
+  ],
+  "key_features": [
+    "Six forwardRef Card subcomponents",
+    "className override via cn() (clsx + tailwind-merge)",
+    "Standard shadcn/ui design tokens",
+    "Accepts all div/h3/p HTML attributes"
+  ],
+  "interactions": [
+    "No interactive behavior \u2014 primitive layout components"
+  ],
+  "when_to_use": [
+    "As the foundation for any card-based UI (product cards, dashboard tiles, modals)",
+    "shadcn/ui design systems needing the canonical Card primitive",
+    "Composing complex card layouts with header/content/footer slots"
+  ],
+  "when_not_to_use": [
+    "Apps expecting a specific named card (billing, feedback, weather, etc.) \u2014 this file's slug is misleading; the content is the generic Card primitive only",
+    "Custom card designs requiring different structure \u2014 fork the primitive instead"
+  ],
+  "accessibility_notes": "Uses semantic <h3> for CardTitle and <p> for CardDescription. No ARIA roles are added; consumers should add appropriate role/aria-label when wrapping interactive content.",
+  "customization_guide": "Override any subcomponent's className to change padding, border-radius, or color. Replace bg-card text-card-foreground with custom theme tokens. All subcomponents accept standard HTML attributes.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 80,
+  "tags": [
+    "card",
+    "primitive",
+    "shadcn",
+    "tailwind",
+    "forward-ref",
+    "mislabeled"
+  ],
+  "similar_components": [
+    "arihantcodes_1f7b8c4d/login-card"
+  ]
+}

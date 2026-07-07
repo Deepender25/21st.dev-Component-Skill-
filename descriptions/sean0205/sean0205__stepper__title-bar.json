@@ -1,0 +1,86 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/title-bar",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/title-bar.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/title-bar",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper demonstrating the title-bar layout pattern. The Stepper is composed inside a Card or panel header that visually frames the steps as a horizontal navigation bar. The StepperSeparator lines fill the space between steps to create a continuous 'bar' look, with the StepperTitle prominently displayed above or below the indicator.",
+  "design_language": "SaaS stepper-as-title-bar pattern — the stepper itself becomes the section header, with the active step's content rendered below via StepperContent. The continuous separator line (filled bg-muted, transitioning to bg-primary on completed sections) reads as a progress bar across the top of the panel.",
+  "aesthetic": "SaaS panel-header stepper — steps form a navigation bar above the content.",
+  "components_breakdown": [
+    "Stepper — root, composed inside a Card or panel header",
+    "StepperItem — wraps indicator + title",
+    "StepperTrigger — inline-flex gap-3 container",
+    "StepperIndicator — circular indicator (size-6)",
+    "StepperTitle — h3 text-sm font-medium",
+    "StepperSeparator — flex-1 line (forms the 'bar')",
+    "StepperContent — content below the bar"
+  ],
+  "key_features": [
+    "Stepper composed as a panel header (title-bar pattern)",
+    "Continuous separator line forms a progress bar",
+    "Active step content rendered below via StepperContent",
+    "All keyboard nav and ARIA semantics preserved",
+    "Pairs naturally with Card / CardHeader for framing"
+  ],
+  "interactions": [
+    "Click trigger — advances active step",
+    "Arrow keys — focus navigation",
+    "Enter/Space — selects step",
+    "Tab — moves to active panel content"
+  ],
+  "when_to_use": [
+    "Multi-step forms inside a modal or side panel",
+    "Settings sections where the steps form a navigation header",
+    "Wizard flows where each step's content sits below the progress bar",
+    "Checkout flows with a clear linear progression"
+  ],
+  "when_not_to_use": [
+    "Standalone steppers without surrounding content — use the simpler title variant",
+    "Vertical layouts — the title-bar pattern is horizontal-only",
+    "Anywhere the stepper should be inline with other content rather than a header"
+  ],
+  "accessibility_notes": "Title-bar layout preserves the WAI-ARIA tablist pattern. Ensure the panel content below has role='tabpanel' and aria-labelledby pointing to the active trigger's id.",
+  "customization_guide": "Wrap the Stepper in a CardHeader for the framed title-bar look. Style the StepperSeparator via data-state classes to color completed sections differently from inactive ones.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "title-bar",
+    "panel-header",
+    "progress-bar",
+    "horizontal",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard"
+  ],
+  "similar_components": [
+    "sean0205/stepper",
+    "sean0205/stepper/title",
+    "sean0205/stepper/title-description",
+    "sean0205/stepper/controlled"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "uid": "shugar/components/shugar/scroller-1",
+  "name": "scroller-1",
+  "slug": "scroller-1",
+  "author": "shugar",
+  "source_path": "components/shugar/scroller-1.tsx",
+  "url": "https://21st.dev/@shugar/components/scroller-1",
+  "preview_url": "https://cdn.21st.dev/shugar/scroller-1/default/preview.1752153815553.png",
+  "video_url": "https://cdn.21st.dev/shugar/scroller-1/default/video.1752153815553.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 30,
+  "likes": 0,
+  "bookmarks": 20,
+  "created_at": "2025-07-10T13:23:49.139396",
+  "original_prompt": "Display an overflowing list of items.",
+  "what_it_does": "Renders a horizontally or vertically scrollable container with native overflow scrolling, optional prev/next arrow buttons, edge fade overlays that appear when there's more content in a given direction, and smart snap-to-item scrolling that picks the nearest child after a wheel scroll. Supports overflow modes 'x', 'y', and 'both'.",
+  "design_language": "Geist/Vercel-style flat scroller — hidden native scrollbar, hairline buttons in a secondary style, white-to-transparent gradient overlays at each edge that fade in/out with 300ms duration. Dark mode uses black/75 gradient starts. Buttons are positioned outside the scroll area for a clean strip look.",
+  "aesthetic": "carousel scroller, paginated content list, SaaS dashboard scroller",
+  "components_breakdown": [
+    "Scroller — main export taking children/overflow/height/width/withButtons/childrenContainerClassName",
+    "ArrowUp/ArrowDown/ArrowLeft/ArrowRight — inline 16×16 SVG arrow icons for the prev/next buttons",
+    "scrollToIndex — helper that uses scrollIntoView with smooth behavior to jump to a specific item",
+    "handleButtonClick — computes the nearest item index after wheel scroll and snaps to it"
+  ],
+  "key_features": [
+    "Three overflow modes: x (horizontal), y (vertical), both",
+    "Optional prev/next arrow buttons (rendered outside the scroll area)",
+    "Edge fade gradient overlays on all four sides that appear/disappear based on scroll position",
+    "Hidden native scrollbar (hide-scrollbar utility) for clean look",
+    "Smart snap-to-nearest-item after wheel scroll",
+    "Tracks scroll position via scroll event listener with proper cleanup"
+  ],
+  "interactions": [
+    "Wheel scroll inside container → sets lastScrollByWheel flag, affects next button click behavior",
+    "Click prev/next button → snaps to next/previous item or nearest item if wheel was used",
+    "Scroll position changes → toggles which edge overlays are visible",
+    "Smooth scroll behavior via scrollIntoView"
+  ],
+  "when_to_use": [
+    "Horizontal carousels of cards (testimonials, features, screenshots)",
+    "Long vertical lists with limited height (comments, activity feeds)",
+    "Paginated step-through UIs where arrow buttons guide navigation",
+    "Anywhere you need overflow scrolling with clean visual edges"
+  ],
+  "when_not_to_use": [
+    "Very short lists that fit without scrolling (overhead for nothing)",
+    "Touch/mobile-first carousels (no swipe gesture support, only buttons + wheel)",
+    "Drag-to-scroll UX (this uses buttons + snap, not free drag)"
+  ],
+  "accessibility_notes": "Buttons have aria-labels ('scroll top', 'scroll bottom', 'scroll left', 'scroll right') for screen readers. The scroll container itself is keyboard-scrollable by default, but there's no roving-focus or arrow-key handling for individual items.",
+  "customization_guide": "Toggle withButtons to add/remove the prev/next controls. Set overflow to 'x', 'y', or 'both' to control scroll direction. Pass childrenContainerClassName to style the inner flex container. Edge overlay colors are hardcoded white/black — edit the gradient classes to retheme.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/button-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 251,
+  "tags": ["scroller", "carousel", "horizontal-scroll", "vertical-scroll", "snap", "arrow-buttons", "edge-overlay", "tailwind", "vercel", "design-system", "ui", "overflow"],
+  "similar_components": ["shugar/scroller-1/horizontal-with-buttons", "shugar/scroller-1/vertical-with-buttons", "shugar/scroller-1/free"]
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/scrollable-sticky-footer",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/scrollable-sticky-footer.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/scrollable-sticky-footer",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended for scrollable content with a sticky footer — a Radix Dialog with `overflow-y-auto` baked into DialogContent and `max-h-[calc(100%-4rem)]` so long content scrolls within the modal. Callers compose a `sticky bottom-0` DialogFooter inside so the action buttons remain visible while the body scrolls. The shipped source is the generic Dialog; the listing preview shows it with a tall scrollable body and action buttons pinned to the bottom.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The DialogContent's overflow-y-auto creates a scroll container into which a sticky footer can be pinned.",
+  "aesthetic": "Quiet, professional SaaS modal with persistent action buttons over long scrollable body content.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with overflow-y-auto, max-h-[calc(100%-4rem)], Cross2Icon close button",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons (apply sticky bottom-0 in usage)",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically (overflow-y-auto) when content exceeds max-h-[calc(100%-4rem)]",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Scroll container supports sticky-positioned children for pinned footer (or header)"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Scroll inside DialogContent — footer stays pinned at bottom via sticky positioning",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Long forms where the primary action button should remain visible (settings panels, profile editors)",
+    "Multi-section dialogs where committing changes must be possible from any scroll position",
+    "Detail views (cart, comparison) where the action footer anchors the experience"
+  ],
+  "when_not_to_use": [
+    "Short dialogs where the footer is always visible anyway",
+    "Dialogs where the footer should scroll away with the content",
+    "Very long content better suited to a dedicated page"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. Sticky footers should keep action buttons keyboard-reachable from any scroll position.",
+  "customization_guide": "The DialogContent already has overflow-y-auto and a viewport-bounded max-height — apply `sticky bottom-0 bg-background z-10` to DialogFooter (via className) to pin it. To pin the header instead, apply `sticky top-0` to DialogHeader.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "scrollable", "sticky-footer", "shadcn", "radix", "tailwind", "overlay", "long-content", "saas"],
+  "similar_components": ["originui/dialog", "originui/dialog/scrollable-sticky-header", "originui/dialog/scrollable-custom-scrollbar", "shadcn/dialog"]
+}

@@ -1,0 +1,71 @@
+{
+  "uid": "coss.com/components/coss.com/alert-dialog/with-bare-footer",
+  "name": "AlertDialog",
+  "slug": "alert-dialog",
+  "author": "coss.com",
+  "source_path": "components/coss.com/alert-dialog/with-bare-footer.tsx",
+  "url": "https://21st.dev/@coss.com/components/alert-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `AlertDialog` system — eleven subcomponents wrapping @base-ui/react AlertDialog. The bare-footer variant is implemented inline via the `AlertDialogFooter` component's `variant=\"bare\"` prop, which removes the muted background and top border, leaving only `pb-6` bottom padding. No example composition is included; the consumer enables the bare look by passing `variant=\"bare\"`.",
+  "design_language": "Same modern shadcn dialog as the base: backdrop-blur overlay, rounded-2xl popup with scale/opacity transitions, 1px inset highlight shadows. The bare footer variant strips the bordered muted-bg footer band for a flatter, more minimal bottom area.",
+  "aesthetic": "Polished SaaS modal with optional flat footer.",
+  "components_breakdown": [
+    "AlertDialog: re-exported Root primitive",
+    "AlertDialogPortal: re-exported Portal",
+    "AlertDialogTrigger: trigger element",
+    "AlertDialogBackdrop: backdrop-blur overlay with fade",
+    "AlertDialogViewport: 3-row grid layout container",
+    "AlertDialogPopup: rounded-2xl popup with bottomStickOnMobile option",
+    "AlertDialogHeader: p-6 header slot",
+    "AlertDialogFooter: footer with variant=default (bordered muted) or variant=bare (padding-only)",
+    "AlertDialogTitle: semibold text-xl title",
+    "AlertDialogDescription: muted-foreground text-sm description",
+    "AlertDialogClose: close element",
+    "AlertDialogCreateHandle: re-exported imperative handle factory",
+    "AlertDialogPrimitive: re-exported base primitive"
+  ],
+  "key_features": [
+    "Footer `variant` prop switches between default (bordered muted bg) and bare (padding-only) styling",
+    "Bottom-sheet pattern on mobile via bottomStickOnMobile prop",
+    "Nested-dialog cascade via --nested-dialogs CSS var",
+    "Backdrop-blur fade and popup scale/opacity enter/exit transitions"
+  ],
+  "interactions": [
+    "Click backdrop or Close to dismiss",
+    "Escape closes the dialog",
+    "Focus trap and restore handled by the base primitive",
+    "Pass `variant=\"bare\"` to AlertDialogFooter to enable the bare footer look"
+  ],
+  "when_to_use": [
+    "Dialogs where the footer should feel like a continuation of the body (no visual separation)",
+    "Minimal alert dialogs with just one or two inline actions",
+    "Designs that prefer flat footers over bordered action bands"
+  ],
+  "when_not_to_use": [
+    "Dialogs with multiple stacked action buttons — the bordered default footer helps group them visually",
+    "When you need an example composition pre-built — only the primitive ships here"
+  ],
+  "accessibility_notes": "Same as the base AlertDialog: proper role=alertdialog semantics, focus trap, escape dismissal, and aria-labelledby/describedby wiring from the base primitive. Consumers must supply Title and Description.",
+  "customization_guide": "Pass `variant=\"bare\"` to AlertDialogFooter to get the padding-only footer. To add more variants, extend the variant union type in AlertDialogFooter and add a new conditional class branch.",
+  "dependencies": {
+    "runtime": ["@base-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 166,
+  "tags": ["alert-dialog", "modal", "bare-footer", "base-ui", "tailwind", "design-system", "primitive", "ui-kit", "bottom-sheet"],
+  "similar_components": ["@coss.com/alert-dialog"]
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/avatar-2/avatar-sizes",
+  "name": "Avatar Sizes",
+  "slug": "avatar-2",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/avatar-2/avatar-sizes.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/avatar-2",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe avatar component emphasizing the five sizes. Identical source — supports `size` prop with values x-small (5×5), small (6×6), medium (8×8 default), large (12×12), and x-large (16×16), with initials text scaling proportionally (10/10/14/18/24px). Also supports variant, image, and square.",
+  "design_language": "Subframe design system — five-step avatar sizing scale with proportional Inter typography for initials.",
+  "aesthetic": "SaaS avatar with five-step size scale.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): avatar with size-driven h/w classes and proportional text sizing"
+  ],
+  "key_features": [
+    "Five sizes: x-small, small, medium, large, x-large",
+    "Proportional text: 10px (x-small/small), 14px (medium), 18px (large), 24px (x-large)",
+    "All variant, image, square options still available"
+  ],
+  "interactions": [
+    "No interactive behavior — display only"
+  ],
+  "when_to_use": [
+    "Avatar lists needing visual hierarchy (e.g. owner large, members small)",
+    "Anywhere multiple avatar sizes are required"
+  ],
+  "when_not_to_use": [
+    "Custom sizes outside the five-step scale"
+  ],
+  "accessibility_notes": "Plain div; image alt is empty. Text size on x-small (10px) may fall below recommended minimum legible size.",
+  "customization_guide": "Pass `size` to pick a step. The size-to-text mapping is hardcoded — fork the className map to retune.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": ["avatar", "saas", "subframe", "ui", "user", "size-scale", "responsive", "variant"],
+  "similar_components": ["SubframeApp/avatar-2", "SubframeApp/avatar-2__avatar-mixed", "SubframeApp/avatar-2__avatar-variants"]
+}

@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/pinnable-columns-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/pinnable-columns-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/pinnable-columns-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on column pinning. Setting tableLayout.columnsPinnable = true exposes a 'Pin' / 'Unpin' action in each column's header menu (using the PinOff lucide-react icon when pinned). Pinned columns stick to the left edge of the table during horizontal scroll, with TanStack's columnPinning state syncing pin position.",
+  "design_language": "Enterprise SaaS data grid with sticky pinned columns — pinned cells get a subtle shadow divider on their trailing edge to visually separate them from the scrollable region.",
+  "aesthetic": "Linear/Notion-style admin grid — pinnable columns.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableHeadRowCell: header cell with pin state classes (sticky left, shadow divider)",
+    "DataGridTableBodyRowCell: body cell with matching pin state classes",
+    "DataGridColumnHeader: header with PinOff action in the column menu",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Column pinning via TanStack columnPinning state",
+    "PinOff icon menu action to toggle pin state",
+    "Sticky left positioning for pinned columns",
+    "Subtle shadow divider on pinned column trailing edge",
+    "All TanStack features remain available"
+  ],
+  "interactions": [
+    "Open column menu and click 'Pin' to stick the column to the left",
+    "Click 'Unpin' to release the column back to scrollable region",
+    "Horizontal scroll keeps pinned columns visible",
+    "Sort/filter still works on pinned columns"
+  ],
+  "when_to_use": [
+    "Wide admin tables with a key identifier column (ID, name) that should always be visible",
+    "Audit tables where users scroll right to inspect many columns but need the row label anchored",
+    "Pipeline/CRM tables with sticky first/last columns"
+  ],
+  "when_not_to_use": [
+    "Narrow tables where horizontal scrolling isn't needed",
+    "Mobile tables (sticky columns eat into the small viewport)"
+  ],
+  "accessibility_notes": "Pinned columns remain in the DOM and accessible to screen readers. The pin/unpin action is a standard menu item with proper role='menuitem'. Visually, ensure the shadow divider doesn't reduce text contrast at the pinned boundary.",
+  "customization_guide": "Toggle via tableLayout.columnsPinnable. Drive pin state through TanStack's columnPinning state. Adjust the shadow divider by editing the cn() class string in DataGridTableHeadRowCell/DataGridTableBodyRowCell. Right-pinning is supported by TanStack's columnPinning.right but not exposed in this demo.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "pinnable-columns", "sticky-columns", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table/column-controls", "sean0205/data-grid-table/draggable-columns-table", "sean0205/data-grid-table"]
+}

@@ -1,0 +1,66 @@
+{
+  "uid": "trophyso/components/trophyso/achievement-badge/rarity",
+  "name": "achievement-badge",
+  "slug": "achievement-badge",
+  "author": "trophyso",
+  "source_path": "components/trophyso/achievement-badge/rarity.tsx",
+  "url": "https://21st.dev/@trophyso/components/achievement-badge/rarity",
+  "preview_url": "https://cdn.21st.dev/larsen66/achievement-badge/default/preview.1779967238976.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 4,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2026-05-28T11:20:57.425189",
+  "original_prompt": "This is achievement badge",
+  "what_it_does": "Variant of the AchievementBadge component emphasizing the rarity label feature. Renders a single achievement badge with optional SVG progress ring, badge image or Trophy icon fallback, optional rarity percentage label (shown as 'X% of users' below the badge), and the achievement name. Becomes a keyboard-activatable button when onAchievementClick is provided.",
+  "design_language": "Self-contained badge card with circular SVG progress ring, centered badge image or Trophy icon, and bold label below. Rarity label appears as muted-foreground text below the badge. Locked state mutes the entire badge with opacity-50 and grayscale image filter.",
+  "aesthetic": "Trophy cabinet badge with rarity prominence, gaming achievement icon.",
+  "components_breakdown": [
+    "AchievementBadge (forwardRef) — main badge renderer with rarity display",
+    "Progress ring — SVG circle with computed dashOffset based on achievement.progress",
+    "Badge image — img with grayscale filter when locked, or Trophy icon fallback",
+    "Rarity label — 'X% of users' text shown when achievement.rarity is provided (1-100 clamped)",
+    "Achievement name — bold centered label"
+  ],
+  "key_features": [
+    "Four size variants (sm/default/lg/xl) for badge, icon, and progress ring",
+    "SVG progress ring with rounded line caps and rotate(-90) origin",
+    "Locked state via opacity-50 + grayscale image filter",
+    "Rarity percentage label (1-100 clamped, rounded) shown when achievement.rarity is a number",
+    "Keyboard activation (Enter/Space) when onAchievementClick provided",
+    "role=button with aria-label when clickable, role=listitem otherwise"
+  ],
+  "interactions": [
+    "Click badge → onAchievementClick callback (when provided)",
+    "Enter/Space on focused badge → onAchievementClick callback",
+    "Cursor pointer when clickable"
+  ],
+  "when_to_use": [
+    "Showcasing the rarity display feature on achievement badges",
+    "Profile pages highlighting rare achievements with percentage-of-users labels",
+    "Inside achievement grids or lists where each badge is a unit",
+    "Anywhere you need a clickable badge with optional progress and rarity"
+  ],
+  "when_not_to_use": [
+    "Achievements without rarity data — the label simply won't render",
+    "Multi-achievement layouts (use achievement-list or achievement-grid)",
+    "Detailed achievement views with description (use achievement-list or custom layout)"
+  ],
+  "accessibility_notes": "When clickable, switches role to button with aria-label='Name - Earned/Locked', tabIndex=0, and Enter/Space handlers. Decorative ring and Trophy icon are aria-hidden. Badge image alt text includes name and status. Rarity label is not aria-labelled separately — it's part of the visual context.",
+  "customization_guide": "badgeSize prop drives all internal sizing. To change ring stroke color edit var(--primary). Locked visual treatment (opacity + grayscale) is hardcoded. Rarity label format ('X% of users') is hardcoded text — edit the JSX to change wording. The rarity value is clamped to 1-100 and rounded.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 184,
+  "tags": ["achievement", "badge", "icon", "gamification", "progress-ring", "trophy", "rarity", "trophyso", "variant", "locked-state"],
+  "similar_components": ["trophyso/achievement-badge", "trophyso/achievement-list", "trophyso/achievement-grid"]
+}

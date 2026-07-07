@@ -1,0 +1,59 @@
+{
+  "uid": "shadcnblockscom/components/shadcnblockscom/hero-195-1",
+  "name": "hero-195-1",
+  "slug": "hero-195-1",
+  "author": "shadcnblockscom",
+  "source_path": "components/shadcnblockscom/hero-195-1.tsx",
+  "url": "https://21st.dev/@shadcnblockscom/components/hero-195-1",
+  "preview_url": "https://cdn.21st.dev/shadcnblockscom/hero-195/default/preview.1747616025475.png",
+  "video_url": "https://cdn.21st.dev/shadcnblockscom/hero-195-1/default/video.1747699066120.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 979,
+  "likes": 0,
+  "bookmarks": 1454,
+  "created_at": "2025-05-19T00:53:51.930358",
+  "original_prompt": "A modern hero section with tabs, animated border and crisp fading background lines framing the hero images.",
+  "what_it_does": "Note: the actual source file at this path is the standard shadcn/ui Card primitive module rather than a hero section — it exports forwardRef Card, CardHeader, CardTitle, CardDescription, CardContent and CardFooter building blocks. Each primitive composes cn() utility classes onto plain div/h3/p elements so they can be composed into card layouts. The metadata describes a hero-195 block but the source file shipped in this catalog is the Card primitives file.",
+  "design_language": "Flat shadcn/ui card system: rounded-lg border, bg-card surface, shadow-sm, p-6 padding, muted-foreground descriptions. Tokens map to CSS variables so the cards inherit the project theme.",
+  "aesthetic": "shadcn primitives utility kit.",
+  "components_breakdown": [
+    "Card — outer rounded container",
+    "CardHeader — flex flex-col p-6 wrapper",
+    "CardTitle — text-2xl font-semibold heading",
+    "CardDescription — text-sm muted-foreground paragraph",
+    "CardContent — p-6 pt-0 body wrapper",
+    "CardFooter — flex items-center p-6 pt-0 footer"
+  ],
+  "key_features": [
+    "Six composable card primitives via React.forwardRef",
+    "Token-driven styling through cn() utility",
+    "displayName set on each for React DevTools",
+    "Pure presentational, no state"
+  ],
+  "interactions": [
+    "No interactions; pass-through props via {...props} on each primitive"
+  ],
+  "when_to_use": [
+    "As the base card primitives for any shadcn/ui based project",
+    "Composing card-based blocks (blog cards, pricing cards, feature cards)"
+  ],
+  "when_not_to_use": [
+    "Anything needing hero animations or tabs — this file does not provide them despite the metadata"
+  ],
+  "accessibility_notes": "Each primitive renders a plain HTML element (div, h3, p) and forwards refs. No ARIA roles are imposed; semantic correctness depends on how callers compose them.",
+  "customization_guide": "The default classes are the canonical shadcn defaults; override via the className prop on any primitive. Restructuring the markup requires editing the forwardRef body.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 79,
+  "tags": ["card", "primitive", "shadcn", "ui-kit", "block", "container", "utility"],
+  "similar_components": []
+}

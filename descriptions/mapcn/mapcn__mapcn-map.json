@@ -1,0 +1,78 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map",
+  "name": "Map",
+  "slug": "map",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map/default/preview.1755259600000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map/default/video.1755259600000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 412,
+  "likes": 0,
+  "bookmarks": 678,
+  "created_at": "2025-08-15T11:10:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Provides a complete MapLibreGL-based React map library: a Map container with theme detection (document class or system preference) that swaps between CARTO dark-matter and positron styles, plus MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapRoute, MapArc, and MapClusterLayer primitives. Everything is wired through a MapContext and rendered via portals into MapLibreGL marker/popup elements.",
+  "design_language": "Modern map SDK: clean shadowed control buttons, rounded marker icons, minimal popovers with shadcn-like tokens (border, background, foreground, muted-foreground), and a default three-dot pulse loader overlay while the style loads.",
+  "aesthetic": "polished maplibre-gl component library with shadcn-inspired tokens",
+  "components_breakdown": [
+    "Map — forwardRef container that creates the MapLibreGL.Map, manages theme/style/viewport, and provides MapContext",
+    "useMap — hook to access the nearest MapLibreGL.Map instance",
+    "MapMarker — places a marker with click/hover/drag handlers and provides MarkerContext",
+    "MarkerContent — portals children into the marker's DOM element",
+    "MarkerPopup — popup attached to a marker that opens on click",
+    "MarkerTooltip — popup attached to a marker that opens on hover",
+    "MarkerLabel — absolutely-positioned text label above/below a marker",
+    "MapPopup — standalone popup at lng/lat with React children",
+    "MapControls — zoom/compass/locate/fullscreen control cluster",
+    "MapRoute — line layer for a coordinate path",
+    "MapArc — curved great-circle arcs between two points with hover/click handlers",
+    "MapClusterLayer — clustering source for many points"
+  ],
+  "key_features": [
+    "Theme detection via MutationObserver on documentElement class + matchMedia fallback",
+    "CARTO dark-matter and positron style URLs by default, overridable via styles prop",
+    "Controlled viewport via viewport + onViewportChange props with internal update guard",
+    "forwardRef Map exposing the raw MapLibreGL.Map instance",
+    "Loading overlay with three-dot pulse animation",
+    "All marker/popup children rendered through React portals into MapLibreGL elements",
+    "Cluster layer with supercluster and clickable clusters/points"
+  ],
+  "interactions": [
+    "Pan/zoom the map; onViewportChange fires on move",
+    "Click/hover/drag markers via MapMarker handlers",
+    "Hover a MarkerTooltip to open, leave to close",
+    "Click a MarkerPopup toggle to open/close",
+    "Zoom in/out, locate (geolocation), fullscreen, reset-bearing via MapControls",
+    "Click MapArc to trigger onClick; hover to apply hoverPaint",
+    "Click clusters to zoom in, points to fire onPointClick"
+  ],
+  "when_to_use": [
+    "Geospatial dashboards needing a clean, themeable maplibre setup",
+    "Apps with markers, popups, routes, arcs, or clustered points",
+    "Projects already using MapLibreGL that want a shadcn-flavoured wrapper",
+    "Dark/light theme-aware map surfaces"
+  ],
+  "when_not_to_use": [
+    "Lightweight pages where ~1800 LOC of maplibre wrapper is overkill",
+    "Apps needing Mapbox-GL features not in MapLibreGL",
+    "Sites that can't load external CARTO tile styles"
+  ],
+  "accessibility_notes": "Control buttons have aria-label and type='button' with focus-visible rings. Marker elements are div-based without role attributes; popups are not announced to screen readers. Map canvas keyboard navigation depends on MapLibreGL's built-in support.",
+  "customization_guide": "Pass theme='light'|'dark' to force, or omit for auto-detection. Override styles={light, dark} with MapLibreGL style specs. Use viewport + onViewportChange for controlled behaviour. All child components rely on the MapContext, so they must be descendants of Map.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "maplibre", "geospatial", "marker", "popup", "route", "arc", "cluster", "dark-mode", "theme-detection", "shadcn", "tailwind"],
+  "similar_components": ["mapcn/mapcn-map-marker", "mapcn/mapcn-map-controls", "mapcn/mapcn-map-arc"]
+}

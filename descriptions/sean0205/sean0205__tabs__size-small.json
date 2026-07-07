@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/tabs/size-small",
+  "name": "tabs",
+  "slug": "tabs",
+  "author": "sean0205",
+  "source_path": "components/sean0205/tabs/size-small.tsx",
+  "url": "https://21st.dev/@reui/components/tabs/size-small",
+  "preview_url": "https://cdn.21st.dev/sean0205/tabs/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/tabs highlighting `size='sm'`. The CVA primitive uses compact padding (py-1.5 to py-2 px-2.5 depending on variant), gap-1.5, text-xs, and [&_svg]:size-3.5 for icons. Used in dense SaaS dashboards, side panels, and inline toolbars where horizontal space is constrained.",
+  "design_language": "Compact SaaS tab bar — tighter padding, smaller font, denser grouping. The sm size is one step below the default md, ideal for secondary tab bars inside cards, side panels, and inline filter rows. Default variant uses rounded-md; button variant uses rounded-md (not rounded-lg) for tighter visual rhythm.",
+  "aesthetic": "Compact SaaS tab bar — denser than default, suited for inline use.",
+  "components_breakdown": [
+    "Tabs — Radix Tabs.Root",
+    "TabsList — list container with size='sm' (gap-1.5, compact padding)",
+    "TabsTrigger — compact trigger (py-1.5 to py-2, text-xs, [&_svg]:size-3.5)",
+    "TabsContent — panel content"
+  ],
+  "key_features": [
+    "sm size: gap-1.5 between triggers",
+    "Default variant sm: py-1.5 px-2.5 rounded-sm",
+    "Button variant sm: py-2 px-2.5 rounded-md",
+    "Line variant sm: py-2 (no horizontal padding), gap-4",
+    "Icons: [&_svg]:size-3.5 (14px)",
+    "Text: text-xs"
+  ],
+  "interactions": [
+    "Click trigger — activates the tab",
+    "ArrowLeft / ArrowRight — focus and activate next/prev tab",
+    "Home / End — focus first / last tab",
+    "Tab — move between tablist and active panel"
+  ],
+  "when_to_use": [
+    "Dense SaaS dashboards with limited horizontal space",
+    "Inline filter bars (e.g., 'All' / 'Active' / 'Archived')",
+    "Side panel tabs in modals and drawers",
+    "Card-level tab bars with secondary navigation"
+  ],
+  "when_not_to_use": [
+    "Marketing pages — sm feels too cramped and enterprise",
+    "Mobile-first UIs — touch targets fall below 44px guideline",
+    "Primary navigation — md or lg reads better for primary nav"
+  ],
+  "accessibility_notes": "sm size falls below the 44px touch-target guideline for mobile. Use only for desktop mouse-driven UIs, or pair with larger container padding for mobile.",
+  "customization_guide": "Pass size='sm' to TabsList. Combine with shape='pill' for compact pill tabs, or variant='line' for compact line tabs.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 196,
+  "tags": [
+    "tabs",
+    "size",
+    "small",
+    "sm",
+    "compact",
+    "dense",
+    "radix",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "dashboard"
+  ],
+  "similar_components": [
+    "sean0205/tabs/size-medium",
+    "sean0205/tabs/size-xsmall",
+    "sean0205/tabs/size-large",
+    "sean0205/tabs"
+  ]
+}

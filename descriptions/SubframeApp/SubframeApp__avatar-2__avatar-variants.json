@@ -1,0 +1,52 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/avatar-2/avatar-variants",
+  "name": "Avatar Variants",
+  "slug": "avatar-2",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/avatar-2/avatar-variants.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/avatar-2",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe avatar component emphasizing the five semantic color variants. Identical source — supports `variant` prop with values brand/neutral/error/success/warning, each tinting the background (100-shade) and the initials text (800-shade) accordingly. Also supports five sizes, image, square, and children.",
+  "design_language": "Subframe design system — semantic color pairs (brand-100/brand-800, neutral-100/neutral-800, etc.) for instant visual classification. Default is brand.",
+  "aesthetic": "SaaS avatar with five semantic color variants for status indication.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): avatar with conditional variant-based bg/text classes plus size/square/image/children support"
+  ],
+  "key_features": [
+    "Five semantic variants: brand, neutral, error, success, warning",
+    "Background and text paired by 100/800 shades",
+    "Five sizes supported",
+    "Image and initials both supported"
+  ],
+  "interactions": [
+    "No interactive behavior — display only"
+  ],
+  "when_to_use": [
+    "Avatars needing status semantics (e.g. success = active user, error = blocked)",
+    "Anywhere color-coded avatars help scanning"
+  ],
+  "when_not_to_use": [
+    "Projects without @subframe/core Tailwind tokens",
+    "Custom color requirements outside the five variants"
+  ],
+  "accessibility_notes": "Plain `<div>` with empty `alt=''` on image. Color variants alone shouldn't convey meaning — pair with text or aria-label.",
+  "customization_guide": "Pass `variant` to switch semantic color. The 100/800 pairs are tied to Subframe tokens; forking the className map lets you retint.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": ["avatar", "saas", "subframe", "ui", "user", "semantic-color", "variant", "status", "color-pairs"],
+  "similar_components": ["SubframeApp/avatar-2", "SubframeApp/avatar-2__avatar-mixed", "SubframeApp/avatar-2__avatar-sizes"]
+}

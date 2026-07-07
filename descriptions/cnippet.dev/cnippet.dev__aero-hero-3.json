@@ -1,0 +1,55 @@
+{
+  "uid": "cnippet.dev/components/cnippet.dev/aero-hero-3",
+  "name": "aero-hero-3",
+  "slug": "aero-hero-3",
+  "author": "cnippet.dev",
+  "source_path": "components/cnippet.dev/aero-hero-3.tsx",
+  "url": "https://21st.dev/@cnippet_dev/components/aero-hero-3",
+  "preview_url": "https://cdn.21st.dev/cnippet.dev/aero-hero-3/default/preview.1773257562627.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 229,
+  "created_at": "2026-03-11T19:32:49.139071",
+  "original_prompt": null,
+  "what_it_does": "Renders a minimal placeholder counter component — a centered column with a 'Component Example' heading, the current count, and two buttons (+/-) that increment or decrement the count. Despite the slug 'aero-hero-3', the source contains no hero markup; it appears to be a template stub rather than the intended aero hero block.",
+  "design_language": "Bare-bones Tailwind utility layout — flex-col items-center, gap-4, p-4, rounded-lg. No styling beyond the default browser button appearance and standard font weights. No theme, no animation, no decoration.",
+  "aesthetic": "Generic counter stub — not visually representative of an aero hero block.",
+  "components_breakdown": [
+    "Component — single named export, renders heading + count + two buttons"
+  ],
+  "key_features": [
+    "useState counter (increment / decrement)",
+    "cn() class merge utility usage",
+    "Tailwind flex-col layout"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a placeholder or starter template for a real hero",
+    "Testing that a component pipeline renders"
+  ],
+  "when_not_to_use": [
+    "Any production hero section — this is not a hero",
+    "Pages needing real hero content, imagery, or CTAs"
+  ],
+  "accessibility_notes": "The buttons have no aria-label or visible text beyond '+/-', which screen readers may announce poorly. The heading hierarchy (h1 then h2) is reasonable.",
+  "customization_guide": "Replace the entire component body with your hero markup. The cn import from @/lib/utils and React useState are already in place. For an aero-themed hero, see cnippet.dev/aero-hero-2 which has a working implementation.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["hero", "placeholder", "counter", "stub", "template", "minimal", "cnippet", "tailwind"],
+  "similar_components": ["cnippet.dev/aero-hero-1", "cnippet.dev/hero", "cnippet.dev/davincho-hero-1"]
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "micka_design/components/micka_design/badge-fluid-functionalism/dot",
+  "name": "Badge",
+  "slug": "badge-fluid-functionalism",
+  "author": "micka_design",
+  "source_path": "components/micka_design/badge-fluid-functionalism/dot.tsx",
+  "url": "https://21st.dev/@micka_design/components/badge-fluid-functionalism",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "The Badge component (showcased in its dot variant). Renders a pill-shaped badge with border-border outline, a colored dot indicator (6/7/8px based on size), and the label text in foreground color. Supports 17 named colors with the dot using the color's hex value. Sizes: sm (h-5), md (h-6), lg (h-7).",
+  "design_language": "Pill-shaped minimal badge with rounded-[20px] corners and border-border outline. The dot variant uses a colored dot for the visual indicator rather than a tinted background — the dot color is the chosen color's hex value, while the text uses foreground color. Dot sizes scale with badge size.",
+  "aesthetic": "Refined SaaS badge with a dot indicator for status semantics.",
+  "components_breakdown": [
+    "Badge — forwardRef component (dot variant shown) with variant, size, color props",
+    "badgeVariants — cva definition with solid/dot variants and sm/md/lg sizes",
+    "badgeColors — 17-color map from gray through rose with hex values",
+    "useShape — inline hook returning the pill shape (rounded-[20px])"
+  ],
+  "key_features": [
+    "Dot variant: bordered pill with colored dot indicator",
+    "Three sizes: sm (h-5, 6px dot), md (h-6, 7px dot default), lg (h-7, 8px dot)",
+    "17 named colors; dot uses the color's hex value",
+    "Gray color uses var(--muted-foreground) for the dot",
+    "Text uses foreground color in dot variant",
+    "Forwards ref and accepts arbitrary span props"
+  ],
+  "interactions": [
+    "Static display element with no interaction handlers"
+  ],
+  "when_to_use": [
+    "Status indicators where a colored dot conveys presence (online, pending)",
+    "Tag chips needing a subtle, bordered aesthetic",
+    "Notification badges where the dot hints at category",
+    "SaaS UIs wanting a less-heavy alternative to the solid badge"
+  ],
+  "when_not_to_use": [
+    "Use cases needing strong color tints (use solid variant instead)",
+    "Interactive chips requiring click handlers",
+    "Apps without color-mix browser support (for solid variant fallback)"
+  ],
+  "accessibility_notes": "Renders as a span with no semantic role. The colored dot is decorative — pair with text labels to convey meaning. Some color dots (e.g. yellow) may have low visibility on certain backgrounds.",
+  "customization_guide": "Pass variant=\"dot\", size=\"sm\" | \"md\" | \"lg\", and color from the 17 named colors. The dot color is the chosen color's hex value; gray falls back to var(--muted-foreground). Add new colors by extending the badgeColors map.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 129,
+  "tags": [
+    "badge",
+    "pill",
+    "dot-variant",
+    "status-indicator",
+    "variants",
+    "color-system",
+    "cva",
+    "minimalist",
+    "saas",
+    "tag",
+    "bordered",
+    "dark-mode"
+  ],
+  "similar_components": []
+}

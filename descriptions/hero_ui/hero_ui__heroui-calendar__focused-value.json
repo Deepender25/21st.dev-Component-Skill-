@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/focused-value",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/focused-value.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/focused-value",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The focused-value variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase uses the `focusedValue` prop to programmatically control which date the calendar is centered on — independent of the selected value — so the user can be looking at, say, July while a value in December is selected. All date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system. The focused cell typically receives a distinct focus-ring treatment, separate from the selected-cell highlight, so keyboard users can see where they are without affecting the selection.",
+  "aesthetic": "HeroUI v3 design-system calendar with explicit focused-value control.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts focusedValue + onFocusChange"
+  ],
+  "key_features": [
+    "Independent `focusedValue` prop separate from the selected value",
+    "Year picker, controlled state, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode",
+    "Cell indicators, multiple-month layout",
+    "Custom styles via HeroUI v3 slot system"
+  ],
+  "interactions": [
+    "Keyboard arrows move the focused date without changing the selection",
+    "Enter/Space selects the focused date",
+    "Navigation arrows move the visible month"
+  ],
+  "when_to_use": [
+    "Calendar apps that need to scroll/preview months without committing a selection",
+    "Scheduling dashboards where the focused date drives other panels",
+    "Accessibility flows that need explicit focus management"
+  ],
+  "when_not_to_use": [
+    "Simple date pickers where focus and selection are always the same",
+    "Read-only calendars where focus doesn't matter"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the focused value typically maps to the roving-tabindex cell so screen readers announce the focused date.",
+  "customization_guide": "The `focusedValue`/`onFocusChange` props on `Calendar` control focus independently of `value`/`onChange`.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "focused-value", "keyboard-navigation", "heroui", "design-system", "scheduling", "accessibility", "wrapper"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__controlled"]
+}

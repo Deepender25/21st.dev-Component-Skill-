@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/dashed",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/dashed.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/dashed",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 that highlights the `variant='dashed'` configuration of the Button primitive. The underlying source is identical to the parent button-1.tsx — this entry exists so consumers can preview the dashed-border look directly. Renders a button with a dashed 1px border, accent-foreground text, transparent background, and an accent fill on hover.",
+  "design_language": "Same flat shadcn-adjacent system as the parent Button; the dashed variant is intentionally lighter than outline, signalling an optional or 'add new' affordance. Compound variant rules dim child icons to 60% opacity in default mode, and shadow-xs black/5 is applied for the default appearance.",
+  "aesthetic": "SaaS utility button — dotted outline suggests an additive or empty-state action.",
+  "components_breakdown": [
+    "Button — the same CVA-driven primitive, showcased here with variant='dashed'",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Dashed 1px border-input with bg-background and accent hover fill",
+    "Icon auto-dimming via compound variant [&_svg:not(...)]:opacity-60",
+    "Selected state mirrors hover via data-state='open'",
+    "Supports all sizes (sm/md/lg/icon) and shape=circle",
+    "Dark-mode aware"
+  ],
+  "interactions": [
+    "Hover — fills bg-accent and lifts text to accent-foreground",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 60% opacity"
+  ],
+  "when_to_use": [
+    "Empty-state 'Add new item' buttons",
+    "Optional or non-critical actions in card footers",
+    "Dropzone-style 'Upload file' triggers",
+    "Secondary toolbar affordances where a solid border feels too heavy"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs — dashed borders read as tentative, not committed",
+    "Destructive actions — destructive variant is the clearer signal",
+    "Dense data tables where dashed borders add visual noise"
+  ],
+  "accessibility_notes": "Inherits the parent Button's focus-visible ring and disabled pointer-event handling. Icon-only dashed buttons still need an aria-label from the consumer.",
+  "customization_guide": "Adjust the border color via Tailwind's --input token or override the dashed variant entry in buttonVariants. Swap 'border-dashed' for 'border-dotted' for a softer dotted look.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "dashed-border",
+    "variant",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "empty-state",
+    "add-action",
+    "secondary-action"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/outline",
+    "sean0205/button-1/ghost",
+    "sean0205/button-1/secondary"
+  ]
+}

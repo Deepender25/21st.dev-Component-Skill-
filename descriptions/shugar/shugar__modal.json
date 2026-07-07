@@ -1,0 +1,68 @@
+{
+  "uid": "shugar/components/shugar/modal",
+  "name": "modal",
+  "slug": "modal",
+  "author": "shugar",
+  "source_path": "components/shugar/modal.tsx",
+  "url": "https://21st.dev/@shugar/components/modal",
+  "preview_url": "https://cdn.21st.dev/shugar/modal/default/preview.1752056473033.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 82,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-07-09T10:21:27.72596",
+  "original_prompt": "Display popup content that requires attention or provides additional information.",
+  "what_it_does": "Renders a composable Modal dialog composed via compound subcomponents (Modal, Header, Inset, Body, Title, Subtitle, Actions, Action). On desktop it shows a centered 540px panel with backdrop dim; on mobile it automatically swaps to a bottom Drawer. The modal manages Escape-to-close, click-outside-to-close, focus trapping via an auto-focused action button, and supports a sticky header/footer via a prop.",
+  "design_language": "Geist/Vercel UI dialog — soft Material elevation via the imported <Material type=\"modal\"> wrapper, 540px fixed width capped at 80vh, scale-95→100 opacity fade-in, sticky header and footer with hairline gray-alpha borders. Title uses 2xl font-semibold with tight tracking; body uses 14px text-sm.",
+  "aesthetic": "Modern SaaS modal, calm and centered.",
+  "components_breakdown": [
+    "Modal.Modal — root container; renders Drawer on mobile, Material panel on desktop, handles Escape and focus",
+    "Modal.Header — sticky top header with optional sticky background when sticky prop is set",
+    "Modal.Body — scrollable content region with sticky-aware padding",
+    "Modal.Inset — full-bleed inset block with top/bottom hairline borders and accents-1 background",
+    "Modal.Title — 2xl font-semibold heading",
+    "Modal.Subtitle — base-size descriptive paragraph",
+    "Modal.Actions — sticky bottom footer with border-t, holds action buttons",
+    "Modal.Action — thin wrapper over the shared Button component"
+  ],
+  "key_features": [
+    "Responsive: bottom Drawer on mobile, centered modal on desktop (via useBreakpoints)",
+    "Escape key and backdrop-click dismiss via onClickOutside callback",
+    "Auto-focus on the first Modal.Action when no initialFocusRef is supplied",
+    "Optional initialFocusRef prop to override initial focus target",
+    "Sticky header and footer support via the sticky prop drilled through Body/Header",
+    "Scale + opacity transition on open/close"
+  ],
+  "interactions": [
+    "Escape key dismisses the modal",
+    "Click on backdrop calls onClickOutside",
+    "Click inside the panel is stopped from bubbling",
+    "First action button receives focus on open",
+    "Sticky header/footer stay pinned while body scrolls"
+  ],
+  "when_to_use": [
+    "Confirmation dialogs with primary + secondary actions",
+    "Forms or detail panels that need focused attention away from the page",
+    "Mobile-friendly flows where the same dialog should collapse into a bottom sheet",
+    "Multi-section content with header, inset banner, scrollable body and persistent footer"
+  ],
+  "when_not_to_use": [
+    "When you need true focus trapping across the whole document — this implementation only auto-focuses one element",
+    "For non-modal popovers that should not block the rest of the UI — use a Popover or Tooltip instead",
+    "When you need to stack modals — the z-index is fixed and the focus logic does not handle a stack"
+  ],
+  "accessibility_notes": "Escape-to-close and auto-focus on the first action button are good starts, but there is no full focus trap (Tab can leak to background elements) and no aria-modal/role=\"dialog\" attributes set on the panel — you'll want to add those for production a11y.",
+  "customization_guide": "Width and max-height are hardcoded in the Material className (540px / min(800px, 80vh)) — tweak there for different sizes. Subcomponents are simple composition primitives, so swapping Title typography or Actions padding is a one-line change per component. The Drawer swap is automatic via the useBreakpoints hook.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["modal", "dialog", "overlay", "responsive", "drawer-fallback", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component", "accessibility"],
+  "similar_components": ["shugar/drawer", "shugar/tooltip", "shugar/context-card"]
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "micka_design/components/micka_design/select/grouped",
+  "name": "Select",
+  "slug": "select",
+  "author": "micka_design",
+  "source_path": "components/micka_design/select/grouped.tsx",
+  "url": "https://21st.dev/@micka_design/components/select",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "A compound select dropdown variant showcased with grouped options using SelectGroup, SelectLabel, and SelectSeparator primitives. Rendered via portal with proximity-based hover tracking that animates a highlight pill between options. The trigger supports bordered/borderless variants and the dropdown supports keyboard navigation with an animated checkmark on selected items.",
+  "design_language": "Soft-functional pill-based UI with rounded-[20px] containers, neutral tints, and a 6B97FF focus ring. Spring physics drive the dropdown entry, hover pill position, and checkmark draw. Group labels use 11px muted text with separators in border/60.",
+  "aesthetic": "Refined SaaS form control with grouped options.",
+  "components_breakdown": [
+    "Select — root context provider with controlled/uncontrolled value, open state, and labelMap",
+    "SelectTrigger — combobox button with bordered/borderless variants, leading icon, placeholder, and error slot",
+    "SelectContent — portal-rendered listbox with proximity hover, animated checked/active/focus pills",
+    "SelectItem — option row with optional icon, animated checkmark on selected",
+    "SelectGroup — wraps a labeled group of options with role=group",
+    "SelectLabel — small muted label for group headings",
+    "SelectSeparator — horizontal divider between groups",
+    "useProximityHover — inline hook tracking nearest option to cursor"
+  ],
+  "key_features": [
+    "Grouped options via SelectGroup/SelectLabel/SelectSeparator",
+    "Controlled and uncontrolled value",
+    "Portal-rendered dropdown positioned relative to trigger rect",
+    "Proximity-based hover pill animates between options",
+    "Animated checked background and checkmark path-length draw",
+    "Full keyboard navigation: arrows, Home, End, Enter, Space, Escape",
+    "Outside-click and Escape close handlers"
+  ],
+  "interactions": [
+    "Click trigger opens dropdown",
+    "Mouse move over dropdown animates hover pill to nearest option",
+    "Click option selects and closes dropdown, focus returns to trigger",
+    "Keyboard arrow keys navigate options with roving tabindex",
+    "Escape closes dropdown and returns focus to trigger",
+    "Outside click closes dropdown"
+  ],
+  "when_to_use": [
+    "Form fields with categorized options (e.g. timezone groups, currency groups)",
+    "Settings panels needing labeled option sections",
+    "Filters where the selected value should be visually confirmed",
+    "Apps wanting a grouped non-native dropdown with custom motion"
+  ],
+  "when_not_to_use": [
+    "Forms requiring native select semantics and browser autofill",
+    "Simple flat option lists where grouping adds no value",
+    "Apps without Framer Motion or Radix UI available"
+  ],
+  "accessibility_notes": "Uses ARIA combobox/listbox/option roles, aria-expanded, aria-haspopup, aria-selected. Group labels use role=group and separators use role=separator. Full keyboard navigation with roving tabindex and Escape-to-close is implemented.",
+  "customization_guide": "Adjust the `springs` and `shape` constants to change motion and corner radius. Group label styling is in SelectLabel; separator styling in SelectSeparator. The hover pill and checked pill colors use neutral tints — override via className or by modifying the motion.div background classes.",
+  "dependencies": {
+    "runtime": ["framer-motion", "lucide-react", "clsx", "tailwind-merge", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 439,
+  "tags": [
+    "select",
+    "dropdown",
+    "combobox",
+    "grouped-options",
+    "proximity-hover",
+    "spring-animation",
+    "portal",
+    "compound-component",
+    "minimalist",
+    "saas",
+    "form-control",
+    "keyboard-nav"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/tag-group/tag-group-error-message",
+  "name": "tag-group",
+  "slug": "tag-group/tag-group-error-message",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/tag-group/tag-group-error-message.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/tag-group/tag-group-error-message",
+  "preview_url": "https://cdn.21st.dev/larsen66/tag-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TagGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland tag-group primitive library. The tag-group-error-message variant highlights the errorMessage slot on JollyTagGroup, which renders a destructive-toned Text below the tag list via react-aria-components Text slot=errorMessage. The file is byte-identical to tag-group.tsx and ships the same TagGroup, TagList, Tag, badgeVariants, JollyTagGroup exports.",
+  "design_language": "shadcn-style tag group with validation feedback — destructive-toned error text rendered below the tag list via Text slot=errorMessage.",
+  "aesthetic": "Enterprise SaaS tag selector with validation error.",
+  "components_breakdown": [
+    "TagGroup: re-export of AriaTagGroup (validation via react-aria)",
+    "TagList: aria tag list with flex-wrap gap-2",
+    "Tag: aria tag with badgeVariants",
+    "JollyTagGroup: composed with errorMessage prop for destructive-toned error text"
+  ],
+  "key_features": [
+    "Error message via Text slot=errorMessage with destructive color",
+    "Built on react-aria-components for proper aria-errormessage wiring",
+    "Compatible with label, description, and renderEmptyState slots",
+    "All badgeVariants still available"
+  ],
+  "interactions": [
+    "Error text persists below the tag list when validation fails",
+    "Click tag toggles selected state, may clear error",
+    "Error announced to screen readers as aria-errormessage"
+  ],
+  "when_to_use": [
+    "Tag selectors requiring server-side or client-side validation",
+    "Required-tag forms with explicit error messaging",
+    "Anywhere conditional error text needs to render below a tag group"
+  ],
+  "when_not_to_use": [
+    "Tag groups that never fail validation",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Error message uses react-aria-components Text slot=errorMessage, which wires proper aria-errormessage and aria-invalid associations for screen readers.",
+  "customization_guide": "Pass an errorMessage prop to JollyTagGroup to render the error text. Style via the Text className in the underlying primitives.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 159,
+  "tags": [
+    "tag-group",
+    "chips",
+    "error-message",
+    "validation",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter"
+  ],
+  "similar_components": [
+    "jollyshopland/tag-group",
+    "shadcn/badge"
+  ]
+}

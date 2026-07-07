@@ -1,0 +1,59 @@
+{
+  "uid": "shugar/components/shugar/progress",
+  "name": "progress",
+  "slug": "progress",
+  "author": "shugar",
+  "source_path": "components/shugar/progress.tsx",
+  "url": "https://21st.dev/@shugar/components/progress",
+  "preview_url": "https://cdn.21st.dev/shugar/progress/default/preview.1751618999928.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 36,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-04T08:50:10.46915",
+  "original_prompt": "Display progress relative to a limit or related to a task.",
+  "what_it_does": "Renders a native <progress> element styled with Tailwind to look like a Geist-style horizontal progress bar. Accepts a value, optional max (default 100), optional type (default/success/warning/error/secondary), and optional custom colors object (value-keyed color stops). The selected color is exposed via a --ds-progress-color CSS variable on the element.",
+  "design_language": "Vercel/Geist horizontal progress — 10px tall (h-2.5), w-full, with rounded-[5px] on both the bar background (bg-gray-200) and the value fill. Webkit and Mozilla pseudo-elements are styled for cross-browser consistency. Transition-all on the value fill for smooth updates.",
+  "aesthetic": "Calm SaaS progress bar.",
+  "components_breakdown": [
+    "Progress — single export; renders a <progress> with cross-browser pseudo-element styling",
+    "getColor — helper that resolves the value-keyed color from the colors prop or falls back to the type-based CSS variable",
+    "TProgressType — default/success/warning/error/secondary union"
+  ],
+  "key_features": [
+    "Native <progress> element for accessibility and cross-browser behavior",
+    "Five type variants: default, success, warning, error, secondary",
+    "Custom colors prop accepts value-keyed color stops (e.g. {0: '#ff0000', 50: '#ffff00', 100: '#00ff00'})",
+    "Cross-browser styling: ::-webkit-progress-bar, ::-webkit-progress-value, ::-moz-progress-bar",
+    "transition-all on the value fill for smooth updates",
+    "Color exposed via --ds-progress-color CSS variable (consume in your global CSS to actually color the fill)"
+  ],
+  "interactions": [
+    "Pure display — no user interaction",
+    "Value updates animate via transition-all"
+  ],
+  "when_to_use": [
+    "Task completion indicators (e.g. upload progress, install progress)",
+    "Form completion meters in multi-step wizards",
+    "Quota or limit indicators (e.g. storage used vs total)"
+  ],
+  "when_not_to_use": [
+    "Indeterminate progress — use a Spinner instead",
+    "Circular progress — use the Gauge component",
+    "When you need rich progress UX (cancel, pause) — wrap with your own controls"
+  ],
+  "accessibility_notes": "Native <progress> element has solid screen-reader support — announces value, max, and current position automatically. No extra aria attributes needed. Make sure colors meet contrast against the bg-gray-200 backdrop.",
+  "customization_guide": "Pass `value` (0-max) and optional `max`. Type picks from default/success/warning/error/secondary color tokens (defined via CSS variables --ds-gray-1000, --ds-blue-700, etc.). For custom colors, pass a {threshold: color} object — the helper picks the highest threshold <= value. Note: the type/custom color is exposed as a CSS variable, so your global CSS must consume --ds-progress-color to actually color the fill.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 46,
+  "tags": ["progress", "progress-bar", "native-element", "geist", "vercel-style", "tailwind", "accessibility", "feedback", "ui", "determinate"],
+  "similar_components": ["shugar/gauge", "shugar/spinner", "shugar/skeleton"]
+}

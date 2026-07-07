@@ -1,0 +1,53 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-textarea/with-label",
+  "name": "Textarea",
+  "slug": "Textarea",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-textarea/with-label.tsx",
+  "url": "https://21st.dev/@jshguo/components/Textarea",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-textarea.tsx: a single styled shadcn <textarea> with field-sizing-content, min-h-16, rounded-md border, focus-visible ring, dark-mode-aware background, and disabled styling. The 'with-label' filename suggests a textarea paired with a label, but the code itself ships only the bare textarea primitive — consumers wrap it with their own Label at usage time.",
+  "design_language": "Standard shadcn textarea — rounded-md border-input, px-3 py-2, sm text on md+, shadow-xs, focus-visible ring. No label or wrapper in the file.",
+  "aesthetic": "Plain shadcn Textarea primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Textarea — styled native textarea element"
+  ],
+  "key_features": [
+    "field-sizing-content auto-height",
+    "min-h-16 default",
+    "Focus-visible and aria-invalid rings",
+    "Dark-mode-aware bg",
+    "Disabled styling"
+  ],
+  "interactions": [
+    "Type to enter text, focus shows ring, grows with content"
+  ],
+  "when_to_use": [
+    "Long-form text inputs where you'll pair the textarea with your own Label",
+    "Anywhere you need the shadcn Textarea primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked textarea+label combo — this is just the primitive",
+    "Single-line inputs"
+  ],
+  "accessibility_notes": "Renders a native <textarea>; consumers must add their own <label> with htmlFor for proper a11y.",
+  "customization_guide": "Wrap with a Label and pass id/htmlFor at the call site. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 18,
+  "tags": ["textarea", "input", "form", "shadcn", "primitive", "tailwind", "ui-primitive", "accessible", "label-pairing", "variant"],
+  "similar_components": ["jshguo/interfaces-textarea"]
+}

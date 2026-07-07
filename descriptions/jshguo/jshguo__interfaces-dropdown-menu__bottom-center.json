@@ -1,0 +1,73 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-dropdown-menu",
+  "name": "DropdownMenu",
+  "slug": "DropdownMenu",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-dropdown-menu/bottom-center.tsx",
+  "url": "https://21st.dev/@jshguo/components/DropdownMenu",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Full shadcn-style DropdownMenu primitive wrapping @radix-ui/react-dropdown-menu with Carbon Design icons. Exports DropdownMenu (Root), Portal, Trigger, Content (portal-rendered, sideOffset=4, max-height aware, animated), Group, Label (with inset option), Item (default or destructive variant, inset option), CheckboxItem (Carbon Checkmark indicator), RadioGroup, RadioItem (Carbon CircleSolid indicator), Separator, Shortcut, Sub, SubTrigger (Carbon ChevronRight), and SubContent. Local cn() helper is defined inline rather than imported.",
+  "design_language": "Standard shadcn dropdown — bg-popover rounded-lg border shadow-md p-1, sm text, accent hover, destructive variant with red text and tinted focus bg. Animations use Tailwind data-state utilities (fade, zoom, slide-from-side). Carbon icons (Checkmark, ChevronRight, CircleSolid) replace the usual lucide set.",
+  "aesthetic": "Polished shadcn dropdown menu with Carbon iconography and calm motion.",
+  "components_breakdown": [
+    "DropdownMenu — Root wrapper",
+    "DropdownMenuPortal — Portal passthrough",
+    "DropdownMenuTrigger — cursor-pointer trigger",
+    "DropdownMenuContent — portal-rendered animated content with sideOffset=4",
+    "DropdownMenuGroup — grouping wrapper",
+    "DropdownMenuLabel — px-2 py-1.5 label with optional inset",
+    "DropdownMenuItem — selectable row with default/destructive variant and inset option",
+    "DropdownMenuCheckboxItem — checkbox row with Carbon Checkmark indicator",
+    "DropdownMenuRadioGroup / DropdownMenuRadioItem — radio rows with Carbon CircleSolid indicator",
+    "DropdownMenuSeparator — hairline bg-border separator",
+    "DropdownMenuShortcut — muted-foreground ml-auto shortcut text",
+    "DropdownMenuSub / DropdownMenuSubTrigger / DropdownMenuSubContent — nested submenu support"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dropdown-menu for full keyboard and a11y",
+    "Item variant prop: default or destructive (red text + tinted focus bg)",
+    "Inset option on Item and Label for indented hierarchy",
+    "Checkbox and Radio item variants with Carbon icon indicators",
+    "Nested submenus via DropdownMenuSub + SubTrigger (Carbon ChevronRight)",
+    "Animated open/close via Tailwind data-state utilities (fade, zoom, slide)",
+    "Max-height aware content (--radix-dropdown-menu-content-available-height)",
+    "Local cn() helper defined inline (no @/lib/utils import)"
+  ],
+  "interactions": [
+    "Click trigger to open menu",
+    "Arrow keys to navigate items",
+    "Enter/Space to select an item",
+    "Hover for accent highlight",
+    "Click outside or Escape to close",
+    "Submenu opens on hover/arrow-right"
+  ],
+  "when_to_use": [
+    "Context menus, action menus, kebab menus in tables or cards",
+    "Settings panels with checkbox/radio-style toggles in a dropdown",
+    "Anywhere you need a shadcn-style dropdown with submenus"
+  ],
+  "when_not_to_use": [
+    "Form select fields — use Select instead",
+    "Always-visible command palettes — use Command"
+  ],
+  "accessibility_notes": "Inherits Radix's robust menu semantics: roving tabindex, arrow-key navigation, role=menu/menuitem, escape to close, focus trap. Destructive items use color plus a variant attribute so AT users still perceive them.",
+  "customization_guide": "Tweak content padding, max-height, or animation classes via className on DropdownMenuContent. Use variant=\"destructive\" on DropdownMenuItem for delete-style actions. The icon imports are Carbon — swap by editing the relevant component functions.",
+  "dependencies": { "runtime": ["@radix-ui/react-dropdown-menu", "@carbon/icons-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 247,
+  "tags": ["dropdown", "menu", "shadcn", "radix", "primitive", "tailwind", "carbon-icons", "ui-primitive", "accessible", "context-menu"],
+  "similar_components": ["jshguo/interfaces-dropdown-menu"]
+}

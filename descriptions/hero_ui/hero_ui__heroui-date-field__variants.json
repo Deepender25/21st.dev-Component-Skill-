@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/variants",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/variants.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/variants",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The variants showcase for the hero_ui DateField. The component ships two visual variants on its input group: `primary` (default, with a soft drop shadow and elevated fill) and `secondary` (shadow-less, lower-contrast background) set via the `variant` prop on `DateField.Group`. Both share the same per-segment spinbutton input behavior.",
+  "design_language": "Dark-mode-first design system using injected CSS with `data-slot` selectors. The `primary` variant uses a `--field` background with a `0 1px 2px rgb(0 0 0 / .28)` shadow; the `secondary` variant drops the shadow and uses `--default` (slightly lighter) so it sits flush on dense surfaces. Both keep the same 36px height, 12px radius, and violet focus ring.",
+  "aesthetic": "Modern SaaS dark UI showing primary/secondary input-group treatments.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — context provider",
+    "DateField.Group (DateInputGroup) — accepts `variant` (primary|secondary) and threads it via context",
+    "DateField.Input / Segment — segmented input area and per-segment spinbuttons",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Label / Description / FieldError — text slots",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Two input-group variants: `primary` (shadowed, elevated) and `secondary` (flush, default background)",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled and uncontrolled modes",
+    "Granularity prop (day/hour/minute/second) controls which time segments render",
+    "Required, disabled, and invalid states with ARIA",
+    "Light and dark theme tokens"
+  ],
+  "interactions": [
+    "Click the input group to focus the first editable segment",
+    "Type digits to fill the focused segment; auto-advances when buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right move between segments",
+    "Backspace/Delete clear the value"
+  ],
+  "when_to_use": [
+    "Dense settings panels where the secondary variant avoids visual stacking of shadowed inputs",
+    "Forms that need a visual distinction between primary and secondary date fields",
+    "Inline filter rows on dashboards where the flush secondary variant reads better"
+  ],
+  "when_not_to_use": [
+    "Marketing or hero forms where the elevated primary variant creates needed hierarchy",
+    "Tables where the input is the only element and variant choice has no visible impact"
+  ],
+  "accessibility_notes": "Variant choice is purely cosmetic; both variants share the same ARIA wiring, focus ring, and per-segment spinbutton semantics. The contrast on the secondary variant in dark mode should be checked against your brand tokens to ensure readability.",
+  "customization_guide": "Add a new variant by extending the `DateInputGroupProps.variant` union and adding a matching `[data-variant=\"...\"]` rule in the injected `<style>` block. The `DateInputGroupContext` exposes the active variant to children if deeper conditional styling is needed.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "variants", "primary-secondary", "design-system", "heroui", "dark-mode", "form-input", "spinbutton", "keyboard-navigation"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__in-surface"]
+}

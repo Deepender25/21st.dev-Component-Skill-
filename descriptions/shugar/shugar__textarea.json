@@ -1,0 +1,60 @@
+{
+  "uid": "shugar/components/shugar/textarea",
+  "name": "textarea",
+  "slug": "textarea",
+  "author": "shugar",
+  "source_path": "components/shugar/textarea.tsx",
+  "url": "https://21st.dev/@shugar/components/textarea",
+  "preview_url": "https://cdn.21st.dev/shugar/textarea/default/preview.1751441799389.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 59,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2025-07-02T07:36:50.854467",
+  "original_prompt": "Retrieve multi-line user input.",
+  "what_it_does": "Renders a styled multi-line <textarea> with rounded-md border, optional placeholder, controlled or uncontrolled value, disabled and error states, four size presets (xSmall/small/mediumSmall/large), and an inline <Error> subcomponent when the error prop is set. autoComplete/autoCorrect/autoCapitalize/spellCheck are all forced off for clean text entry.",
+  "design_language": "Geist/Vercel form control — rounded-md, hairline gray-alpha border that darkens on hover, with a focus state that swaps to a darker border and a `shadow-focus-input` ring. Error state uses a 4px red-300 ring and red-900 text. Background-100 fill with text-geist-foreground.",
+  "aesthetic": "Calm SaaS textarea.",
+  "components_breakdown": [
+    "Textarea — single export; renders a wrapper div + <textarea> + optional <Error>",
+    "Error — imported from @/components/ui/error, rendered when error prop is non-empty"
+  ],
+  "key_features": [
+    "Four size presets via the size prop (xSmall/small/mediumSmall/large) — large gets h-12 + text-base, others h-10 + text-sm",
+    "Controlled (value+onChange) or uncontrolled (defaultValue) usage",
+    "Disabled state with gray-100 background, gray-700 text, not-allowed cursor",
+    "Error state with red-300 4px ring, red-900 text, and inline Error message below",
+    "autoComplete/autoCorrect/autoCapitalize forced off, spellCheck false",
+    "resize-none so the textarea stays at its fixed height"
+  ],
+  "interactions": [
+    "Focus swaps border to gray-alpha-600 and adds a focus-input shadow",
+    "Hover darkens border to gray-alpha-500",
+    "Typing fires onChange with the new string value (not the event)",
+    "Disabled state blocks input and shows not-allowed cursor"
+  ],
+  "when_to_use": [
+    "Form fields for messages, descriptions, or notes",
+    "Comment or feedback boxes in product UI",
+    "Anywhere multi-line plain-text input is needed with consistent Geist styling"
+  ],
+  "when_not_to_use": [
+    "Rich-text editing — use a dedicated editor component",
+    "Single-line inputs — use the Input component instead",
+    "When you need char-count or maxLength UX — wire those up yourself"
+  ],
+  "accessibility_notes": "Uses a real <textarea> so keyboard and screen-reader behavior is solid; however, the error message is not linked via aria-describedby and aria-invalid is not set. Pair with a visible label htmlFor for full a11y.",
+  "customization_guide": "Sizes live in the clsx conditionals — large vs other. Colors and ring tokens can be swapped via Tailwind. The forced autocomplete/spellcheck attributes are hardcoded; remove them if you need browser-default behavior.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 64,
+  "tags": ["textarea", "form-control", "input", "geist", "vercel-style", "tailwind", "shadcn-pattern", "error-state", "disabled-state", "multi-line"],
+  "similar_components": ["shugar/select-1", "shugar/combobox", "shugar/checkbox"]
+}

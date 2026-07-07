@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/loading",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/loading.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/loading",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'loading' variant of the one-button registry family, but the actual source code renders only a default shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. No spinner, no loading state, no aria-busy attribute is present; consumers would need to layer on a Loader2 icon with animate-spin and disabled prop themselves.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling. The intended loading treatment typically pairs a spinning Loader2 icon with a disabled state and reduced opacity, but the source does not implement it.",
+  "aesthetic": "Placeholder example file for a loading-state shadcn button.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (no loading state applied)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies loading state, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Loading appearance requires manually adding a spinner icon and disabled prop"
+  ],
+  "interactions": [
+    "Click — native button click (no disabled loading state)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a loading button",
+    "When you want the basic Button01 example under a 'loading' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a loading state — add a spinner icon, disable the button, and set aria-busy",
+    "When you need async-submit feedback"
+  ],
+  "accessibility_notes": "If completing this variant, set aria-busy='true' and disable the button while loading so assistive tech announces the pending state.",
+  "customization_guide": "Add a Loader2 icon from lucide-react with className='animate-spin' as a leading child, pass disabled to the Button while pending, and set aria-busy='true'.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "loading", "spinner", "demo", "variant", "placeholder", "minimal", "ui", "example"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

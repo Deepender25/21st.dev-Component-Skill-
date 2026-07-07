@@ -1,0 +1,58 @@
+{
+  "uid": "arihantcodes_1f7b8c4d/components/arihantcodes_1f7b8c4d/navbars/floating-navbar",
+  "name": "Navbardemo",
+  "slug": "navbars",
+  "author": "arihantcodes_1f7b8c4d",
+  "source_path": "components/arihantcodes_1f7b8c4d/navbars/floating-navbar.tsx",
+  "url": "https://21st.dev/@arihantcodes_1f7b8c4d/components/navbars",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-12-30T16:13:09.972281",
+  "original_prompt": null,
+  "what_it_does": "Despite its 'floating-navbar' name, this file contains the same dashboard sidebar demo as its sibling navbars files: a left vertical nav (Home, Team, Messages, Settings) inside a ResizablePanelGroup, with a Sheet drawer on mobile. No floating or fixed-position styling is present — the slug is misleading.",
+  "design_language": "Identical to the sibling navbars.tsx: shadcn dashboard chrome with ghost-button nav items, ResizablePanelGroup with handle, Sheet drawer on mobile. Flat Tailwind aesthetic.",
+  "aesthetic": "Dashboard sidebar navigation demo (slug mislabeled as 'floating').",
+  "components_breakdown": [
+    "Navbardemo — default export with Sheet drawer + ResizablePanelGroup",
+    "VerticalNav — ScrollArea-wrapped nav with four ghost Buttons"
+  ],
+  "key_features": [
+    "Responsive: Sheet drawer on mobile, inline sidebar on desktop",
+    "Resizable two-panel layout",
+    "ScrollArea-enabled nav list",
+    "Ghost-button nav items with Lucide icons"
+  ],
+  "interactions": [
+    "Click hamburger to open Sheet drawer on mobile",
+    "Drag ResizableHandle to resize panels",
+    "Click ghost nav buttons (no handlers wired)"
+  ],
+  "when_to_use": [
+    "Dashboard sidebar demos",
+    "shadcn Sheet + Resizable composition examples"
+  ],
+  "when_not_to_use": [
+    "If you actually need a floating/fixed-position navbar (this file does not implement one)",
+    "Production apps requiring real routing"
+  ],
+  "accessibility_notes": "Sheet provides Radix focus trapping. Nav buttons lack aria-current active state.",
+  "customization_guide": "Replace nav Button items with real links and add an active state. Adjust ResizablePanel defaultSize values for different initial splits.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 78,
+  "tags": ["navbar", "sidebar", "dashboard", "sheet", "resizable", "shadcn", "lucide-react", "tailwind", "responsive", "navigation", "mislabeled"],
+  "similar_components": ["arihantcodes_1f7b8c4d/navbars", "arihantcodes_1f7b8c4d/navbars/circular-navbar", "arihantcodes_1f7b8c4d/navbars/sidebar-navbar", "arihantcodes_1f7b8c4d/navbars/tab-navbar"]
+}

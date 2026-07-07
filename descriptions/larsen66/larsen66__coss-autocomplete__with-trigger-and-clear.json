@@ -1,0 +1,72 @@
+{
+  "uid": "larsen66/components/larsen66/coss-autocomplete/with-trigger-and-clear",
+  "name": "coss-autocomplete",
+  "slug": "coss-autocomplete",
+  "author": "larsen66",
+  "source_path": "components/larsen66/coss-autocomplete/with-trigger-and-clear.tsx",
+  "url": "https://21st.dev/@reapollo/components/coss-autocomplete/with-trigger-and-clear",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "The 'with-trigger-and-clear' variant file contains the same source as the base coss-autocomplete: a comprehensive Autocomplete primitive set built on `@base-ui/react/autocomplete`, `@base-ui/react/input` and `@base-ui/react/scroll-area`. Includes Autocomplete, AutocompleteInput (with start addon, trigger and clear), AutocompletePopup, AutocompleteItem, AutocompleteSeparator, AutocompleteGroup, AutocompleteGroupLabel, AutocompleteEmpty, AutocompleteRow, AutocompleteValue, AutocompleteList, AutocompleteClear, AutocompleteStatus, AutocompleteCollection, AutocompleteTrigger, plus local Input and ScrollArea. The 'with-trigger-and-clear' filename indicates the variant intended for usage with both the dropdown trigger and clear button shown.",
+  "design_language": "shadcn-inspired primitive set tuned for Base UI: rounded-lg borders, focus-visible ring, destructive-on-aria-invalid, shadow-xs/5, popover with rounded-lg border and shadow-lg/5. Heavy use of @container-aware classes and CSS variables.",
+  "aesthetic": "Base UI Autocomplete primitive set intended for use with both trigger and clear buttons.",
+  "components_breakdown": [
+    "Autocomplete — re-export of Base UI's Autocomplete.Root",
+    "AutocompleteInput — Input with optional start addon, trigger and clear buttons",
+    "AutocompletePopup — positioned popover",
+    "AutocompleteItem — list item with highlighted/disabled states",
+    "AutocompleteSeparator / AutocompleteGroup / AutocompleteGroupLabel / AutocompleteEmpty / AutocompleteRow / AutocompleteValue / AutocompleteList / AutocompleteClear / AutocompleteStatus / AutocompleteCollection / AutocompleteTrigger",
+    "Input — local Input primitive with size variants and nativeInput fallback",
+    "ScrollArea / ScrollBar — local scroll-area wrappers"
+  ],
+  "key_features": [
+    "Built on Base UI primitives (not Radix)",
+    "Optional start addon positioned absolutely",
+    "Optional trigger (ChevronsUpDown) and clear (X) buttons — both enabled in this variant",
+    "Portal-based popup with side/align/sideOffset/alignOffset positioning",
+    "ScrollArea with mask-based fade and scrollbar gutter",
+    "Size variants (sm/default/lg) on Input",
+    "Native <input> fallback via nativeInput prop",
+    "pointer-coarse accessibility — enlarges tap target via :after pseudo",
+    "Dark mode aware",
+    "Re-exports useAutocompleteFilter for custom filtering"
+  ],
+  "interactions": [
+    "Type in the input to filter the list",
+    "Click the trigger to open the popup",
+    "Click the clear button to clear the input",
+    "Arrow-key navigation through items (Base UI)",
+    "Hover and click items to select"
+  ],
+  "when_to_use": [
+    "Combobox-style autocompletes that need both a dropdown trigger and a clear button",
+    "shadcn/Base UI projects wanting a polished autocomplete primitive",
+    "Forms needing searchable selects"
+  ],
+  "when_not_to_use": [
+    "Apps using Radix UI instead of Base UI",
+    "Apps that don't want the heavy CSS-variable-based styling"
+  ],
+  "accessibility_notes": "Base UI Autocomplete provides full keyboard navigation, ARIA combobox semantics, and focus management. The trigger and clear buttons have aria-hidden icons but accessible names via title attributes.",
+  "customization_guide": "Pass `showTrigger={true}` and `showClear={true}` to AutocompleteInput to enable both buttons. Use `triggerProps`/`clearProps` for finer control.",
+  "dependencies": {
+    "runtime": ["@base-ui/react", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 441,
+  "tags": ["autocomplete", "combobox", "base-ui", "shadcn", "trigger", "clear", "form", "primitive", "accessible", "popover"],
+  "similar_components": ["larsen66/coss-autocomplete", "larsen66/coss-autocomplete/with-search-icon", "larsen66/coss-autocomplete/with-groups"]
+}

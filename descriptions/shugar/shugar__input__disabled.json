@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/input/disabled",
+  "name": "input",
+  "slug": "input",
+  "author": "shugar",
+  "source_path": "components/shugar/input/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/input/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/input/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 156,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A text input component with prefix/suffix slots, label, error state, and disabled state.",
+  "what_it_does": "Same Input component as the default, demonstrated with the `disabled` prop set. The disabled state applies a gray-100 background, gray-700 text color, and cursor-not-allowed across the wrapper, the input, and any prefix/suffix slots. The native disabled attribute is also set on the underlying input so it is excluded from the focus order.",
+  "design_language": "Vercel/Geist disabled input — desaturated gray-100 background with gray-700 text replaces the standard background-100/gray-1000 combination, signaling unavailability while keeping the layout identical.",
+  "aesthetic": "SaaS disabled form input, Vercel Geist style.",
+  "components_breakdown": [
+    "Input — exported labeled input component, disabled variant demo"
+  ],
+  "key_features": [
+    "Native disabled attribute set on the <input>",
+    "gray-100 background + gray-700 text across wrapper, input, and adornments",
+    "cursor-not-allowed hints unavailability",
+    "All other props still apply"
+  ],
+  "interactions": [
+    "Input cannot be focused or typed in",
+    "Hover does not change border (disabled style overrides)",
+    "Click-to-focus on wrapper is suppressed by the browser for disabled inputs"
+  ],
+  "when_to_use": [
+    "Read-only fields that should not be edited",
+    "Inputs gated behind permissions or feature flags",
+    "Inputs awaiting upstream data"
+  ],
+  "when_not_to_use": [
+    "Editable fields — disabled implies 'do not interact'",
+    "Hover-revealed editable fields — better to hide"
+  ],
+  "accessibility_notes": "Uses the native disabled attribute so screen readers correctly announce the input as unavailable. No aria-disabled fallback for custom logic.",
+  "customization_guide": "Pass `disabled` to enable. The disabled styling is hard-coded inside the clsx expression; tweak the gray-100/gray-700 tokens to match your palette.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 120,
+  "tags": [
+    "input",
+    "form",
+    "disabled-state",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/input",
+    "shugar/button-1/disabled",
+    "shugar/select-1/disabled"
+  ]
+}

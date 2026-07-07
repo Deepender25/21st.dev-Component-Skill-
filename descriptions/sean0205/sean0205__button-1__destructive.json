@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/destructive",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/destructive.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/destructive",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 highlighting `variant='destructive'`. Same underlying CVA-driven Button primitive as the parent, but previewed with the destructive red fill (bg-destructive text-destructive-foreground) and an appearance='ghost' compound option that turns it into a transparent red-text danger button.",
+  "design_language": "Standard SaaS danger semantics — solid red fill for primary destructive actions, ghost appearance available for inline or toolbar destructive affordances. Inherits shadow-xs black/5 lift and rounded-md from the parent system.",
+  "aesthetic": "SaaS confirmation button — clear visual weight reserved for irreversible actions.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with variant='destructive' (and optionally appearance='ghost')",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Solid destructive fill by default with /90 hover dim",
+    "Ghost appearance compound: transparent background with destructive/90 text and 5% fill on hover",
+    "Shadow-xs black/5 lift in default appearance",
+    "Works with all sizes, icon mode, and asChild",
+    "Selected/open state mirrors hover"
+  ],
+  "interactions": [
+    "Hover — destructive bg dims to /90 (solid) or 5% fill (ghost)",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 60% opacity"
+  ],
+  "when_to_use": [
+    "Delete, remove, or revoke confirmations in modal dialogs",
+    "Destructive toolbar actions (e.g., 'Discard changes')",
+    "Inline danger links inside row actions",
+    "Account closure or data purge CTAs"
+  ],
+  "when_not_to_use": [
+    "Non-destructive secondary actions — use secondary or outline instead",
+    "Confirmation steps that need a softer warning — use the warning-style Alert component",
+    "Marketing CTAs where red implies urgency that doesn't exist"
+  ],
+  "accessibility_notes": "Color alone conveys the destructive intent, so consumers should pair it with clear text labels. Inherits the parent's focus-visible ring and disabled handling.",
+  "customization_guide": "Tweak destructive color via the --destructive CSS variable in your Tailwind theme. The ghost compound variant can be enabled by passing appearance='ghost' alongside variant='destructive'.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "destructive",
+    "danger",
+    "variant",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "confirmation",
+    "delete-action"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/ghost",
+    "sean0205/button-1/outline",
+    "sean0205/button-1/secondary"
+  ]
+}

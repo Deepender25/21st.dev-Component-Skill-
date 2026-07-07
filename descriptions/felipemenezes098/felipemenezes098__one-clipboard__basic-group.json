@@ -1,0 +1,61 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-clipboard/basic-group",
+  "name": "one-clipboard",
+  "slug": "one-clipboard",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-clipboard/basic-group.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-clipboard/basic-group",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/preview.1780057333827.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/video.1780057333827.mp4",
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-29T12:23:07.268272",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'basic-group' variant of the one-clipboard registry family — a dropdown menu showcasing a basic grouped set of items. However, the actual source code is identical to the base one-clipboard.tsx: a complete shadcn DropdownMenu primitive family built on @radix-ui/react-dropdown-menu, exporting Root, Trigger, Content, Item, CheckboxItem, RadioItem, Label, Separator, Shortcut, Group, Portal, Sub, SubContent, SubTrigger and RadioGroup. No grouped-items demo is composed in this file; consumers must compose one themselves using the exported primitives.",
+  "design_language": "Standard shadcn/ui dropdown-menu aesthetic: small rounded-md popover panels with bg-popover and text-popover-foreground tokens, hairline border, shadow-md/lg, and subtle px-2 py-1.5 menu items that pick up focus:bg-accent. Lucide icons (Check, ChevronRight, Circle) supply checkbox, sub-trigger and radio indicators.",
+  "aesthetic": "Shadcn design-system dropdown menu — flat, monochrome, keyboard-friendly popover with slide-in animations.",
+  "components_breakdown": [
+    "DropdownMenu — re-export of Radix Root",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuSubTrigger / SubContent / Content / Item / CheckboxItem / RadioItem / Label / Separator / Shortcut — forwardRef'd styled wrappers"
+  ],
+  "key_features": [
+    "Full shadcn DropdownMenu primitive family (15 exports)",
+    "Built on @radix-ui/react-dropdown-menu for keyboard and focus management",
+    "Direction-aware slide-in animations via data-[side] selectors",
+    "Variant filename implies a basic grouped-items demo, but source is the base primitive file",
+    "Lucide icons for indicators (Check, ChevronRight, Circle)"
+  ],
+  "interactions": [
+    "Click trigger — opens the dropdown",
+    "Hover / arrow-key — focus:bg-accent item navigation",
+    "Enter/Space — activates item",
+    "Esc / outside click — closes menu"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a basic grouped-items demo",
+    "When you need the underlying DropdownMenu primitives to compose your own grouped menu"
+  ],
+  "when_not_to_use": [
+    "When you actually need a clipboard utility — the registry name is misleading; the source is a dropdown menu primitive",
+    "When you need a pre-composed grouped-items demo — you must build it yourself with DropdownMenuGroup + DropdownMenuItem"
+  ],
+  "accessibility_notes": "Radix provides proper ARIA roles, keyboard arrow navigation, and focus trap. Group your items with DropdownMenuGroup and a DropdownMenuLabel for screen-reader-perceptible grouping.",
+  "customization_guide": "Compose a basic-group demo by wrapping multiple DropdownMenuItem elements inside <DropdownMenuGroup> and adding a <DropdownMenuLabel> above. Override item className to tweak padding or color per group.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 199,
+  "tags": ["dropdown-menu", "radix-ui", "shadcn", "menu", "group", "popover", "primitive", "keyboard-navigation", "ui", "design-system"],
+  "similar_components": ["felipemenezes098/one-clipboard", "shadcn/ui/dropdown-menu"]
+}

@@ -1,0 +1,57 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/filter-badge/pill",
+  "name": "pill",
+  "slug": "pill",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/filter-badge/pill.tsx",
+  "url": "https://21st.dev/@serafimcloud/components/filter-badge/pill",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Currently identical to the parent filter-badge.tsx — exports the FilterBadge component with all three CVA variants (default, pill, avatar). Intended as a starter scaffold specialized for the pill variant; pass variant='pill' to render label + vertical divider + value + remove, all wrapped in a rounded-tremor-full pill.",
+  "design_language": "Tremor design system — the pill variant uses rounded-tremor-full, gap-x-2.5, py-1, pl-2.5, pr-1, bg-background, border, text-tremor-label, text-muted-foreground. Value text uses font-medium text-foreground.",
+  "aesthetic": "Tremor pill filter badge, dashboard, dismissible.",
+  "components_breakdown": [
+    "FilterBadge — exported span with CVA variants (default/pill/avatar)",
+    "filterBadgeVariants — CVA function for the three variants"
+  ],
+  "key_features": [
+    "Same three variants as parent (default/pill/avatar)",
+    "Pill variant: rounded-tremor-full with label + divider + value + remove",
+    "Remove button with rounded-tremor-full and aria-label='Remove'",
+    "Hover state on remove button (bg-muted, text-foreground)"
+  ],
+  "interactions": [
+    "Click remove button: calls onRemove"
+  ],
+  "when_to_use": [
+    "Filter bars with pill-shaped dismissible badges",
+    "Search 'applied filters' strips needing rounded pills",
+    "Apps already using the parent FilterBadge primitive"
+  ],
+  "when_not_to_use": [
+    "Apps without Tremor tokens — retheme or use shadcn Badge",
+    "Filters needing the avatar variant (use variant='avatar' on parent)"
+  ],
+  "accessibility_notes": "Remove button has aria-label='Remove' and aria-hidden on the RiCloseFill icon.",
+  "customization_guide": "Pass variant='pill', label, value, and onRemove. Extend filterBadgeVariants to add new shapes or colors.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "@remixicon/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": ["badge", "filter", "pill", "tremor", "dismissible", "cva", "remix-icon", "design-system", "dashboard"],
+  "similar_components": ["serafimcloud/filter-badge"]
+}

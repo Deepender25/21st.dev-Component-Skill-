@@ -1,0 +1,78 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/dialog-2/popover-dialog",
+  "name": "dialog-2",
+  "slug": "dialog-2/popover-dialog",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/dialog-2/popover-dialog.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/dialog-2/popover-dialog",
+  "preview_url": "https://cdn.21st.dev/larsen66/dialog-2/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Dialog component",
+  "what_it_does": "Variant registry entry for the jollyshopland dialog primitive library. The popover-dialog variant demonstrates using the same Dialog primitives inside a Popover trigger (consumers wrap DialogTrigger with a Popover from the popover-1 module) to render non-modal dialogs. The file is byte-identical to dialog-2.tsx and ships the same Dialog, DialogOverlay, DialogTrigger, DialogContent, DialogHeader, DialogFooter, DialogTitle, DialogDescription exports.",
+  "design_language": "shadcn-style dialog primitives intended for popover embedding — the DialogContent/modal styling is reused but consumers typically omit DialogOverlay and place DialogTrigger inside a Popover for non-modal affordance.",
+  "aesthetic": "Popover-embedded dialog content.",
+  "components_breakdown": [
+    "Dialog: re-export of AriaDialog (used inside a Popover)",
+    "DialogTrigger: re-export of AriaDialogTrigger",
+    "DialogContent: AriaModal variant (used without overlay in popover mode)",
+    "DialogHeader/Footer/Title/Description: layout primitives",
+    "sheetVariants: cva config (still available for sheet usage)"
+  ],
+  "key_features": [
+    "Dialog primitives reusable inside a Popover for non-modal dialogs",
+    "Built on react-aria-components DialogTrigger and Popover composition",
+    "Same header/footer/title/description layout primitives",
+    "Close button and animations still available"
+  ],
+  "interactions": [
+    "Trigger opens the popover-hosted dialog",
+    "Click outside or Escape closes the popover (react-aria)",
+    "Keyboard focus moves into the dialog content"
+  ],
+  "when_to_use": [
+    "Inline edit popovers that need dialog semantics",
+    "Quick forms embedded in a popover",
+    "Anywhere a non-modal dialog is preferred over a centered modal"
+  ],
+  "when_not_to_use": [
+    "Modal dialogs (use the base dialog-2 component with DialogOverlay)",
+    "Side sheets (use the sheet-dialog variant)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "When used inside a Popover, react-aria-components still provides keyboard focus management and proper dialog role assignment.",
+  "customization_guide": "Wrap DialogTrigger inside a Popover from popover-1 and place Dialog > DialogContent inside. Omit DialogOverlay for the non-modal pattern.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": [
+    "dialog",
+    "popover-dialog",
+    "popover",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "inline"
+  ],
+  "similar_components": [
+    "jollyshopland/dialog-2",
+    "jollyshopland/popover-1"
+  ]
+}

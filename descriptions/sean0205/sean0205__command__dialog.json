@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/command/dialog",
+  "name": "command",
+  "slug": "command",
+  "author": "sean0205",
+  "source_path": "components/sean0205/command/dialog.tsx",
+  "url": "https://21st.dev/@reui/components/command/dialog",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the dialog variant of the command registry entry. The actual code is the full cmdk-based command palette including the CommandDialog wrapper that mounts the command inside a Radix Dialog with a hidden DialogTitle for accessibility. The dialog variant is the standard ⌘K-style launcher pattern with shadow-lg, overflow-hidden p-0 chrome.",
+  "design_language": "Tailwind-driven shadcn-style command palette with hairline borders, muted-foreground headings, rounded-sm items, and accent background on selection.",
+  "aesthetic": "SaaS command palette dialog (cmdk-style) with keyboard navigation.",
+  "components_breakdown": [
+    "Command — root cmdk container",
+    "CommandDialog — Radix Dialog wrapper with hidden DialogTitle",
+    "CommandInput — search field with Search icon",
+    "CommandList — scrollable list (max-h-[300px])",
+    "CommandEmpty, CommandGroup, CommandSeparator, CommandItem, CommandShortcut, CommandCheck"
+  ],
+  "key_features": [
+    "Dialog mode for global ⌘K palette",
+    "Hidden DialogTitle for screen-reader accessibility",
+    "Built on cmdk for keyboard navigation",
+    "Configurable check icon via LucideIcon prop"
+  ],
+  "interactions": [
+    "Type to filter items",
+    "Arrow keys to navigate",
+    "Enter to select",
+    "Esc closes dialog"
+  ],
+  "when_to_use": [
+    "Global ⌘K command palettes launched from a modal",
+    "Quick-action launchers in dashboards"
+  ],
+  "when_not_to_use": [
+    "Inline command palettes (use the bare Command without Dialog)",
+    "Simple dropdown menus with few items"
+  ],
+  "accessibility_notes": "CommandDialog includes a visually-hidden DialogTitle so screen readers announce the dialog. cmdk handles keyboard navigation and ARIA live regions.",
+  "customization_guide": "Override Dialog chrome via className on CommandDialog. Inner Command children are configured through the standard subcomponents.",
+  "dependencies": {
+    "runtime": ["cmdk", "lucide-react", "@radix-ui/react-dialog"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 141,
+  "tags": ["command-palette", "cmdk", "dialog", "modal", "search", "keyboard-navigation", "tailwind", "shadcn", "lucide", "saas", "minimal", "dashboard"],
+  "similar_components": ["shadcn/command", "reui/command"]
+}

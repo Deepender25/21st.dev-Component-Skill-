@@ -1,0 +1,67 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-marker/draggable-marker",
+  "name": "MapMarker",
+  "slug": "mapcn-map-marker",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-marker/draggable-marker.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-marker",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-marker/default/preview.1755259630000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-marker/default/video.1755259630000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 312,
+  "created_at": "2025-08-15T11:12:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the full mapcn maplibre library as a draggable-marker variant. The MapMarker primitive supports draggable=true plus onDragStart/onDrag/onDragEnd callbacks, allowing users to drag a marker to a new lng/lat position while the parent tracks the coordinates via React state.",
+  "design_language": "Same shadcn-flavoured maplibre token system as the rest of mapcn: rounded shadowed control buttons, blue-dot default marker, dark/light theme detection via document class and matchMedia.",
+  "aesthetic": "draggable-marker maplibre wrapper variant",
+  "components_breakdown": [
+    "MapMarker — supports draggable prop and drag event callbacks; provides MarkerContext",
+    "MarkerContent — portals children into the marker element",
+    "MarkerPopup / MarkerTooltip — popup and tooltip attached to marker",
+    "MarkerLabel — top/bottom absolute-positioned text label",
+    "Full library: Map, MapPopup, MapControls, MapRoute, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "Draggable markers with live onDrag callbacks",
+    "Live lng/lat updates without recreating the marker instance",
+    "Drag handlers wired through refs to avoid stale closures",
+    "All marker children rendered via React portals",
+    "Theme-aware map styles (dark-matter / positron)",
+    "Controlled viewport support"
+  ],
+  "interactions": [
+    "Drag the marker to a new position; onDrag fires with the latest lng/lat",
+    "Release to fire onDragEnd",
+    "Click and hover handlers fire as usual",
+    "Update lng/lat props to programmatically reposition the marker"
+  ],
+  "when_to_use": [
+    "Location pickers (drop a pin, drag to refine)",
+    "Route planners where waypoints are user-adjustable",
+    "Geo-tagging UIs",
+    "Any map where the user must place or adjust a point"
+  ],
+  "when_not_to_use": [
+    "Read-only maps with fixed markers",
+    "Apps that can't load maplibre-gl",
+    "Tiny pin displays where a single SVG marker suffices"
+  ],
+  "accessibility_notes": "Draggable markers rely on pointer drag with no keyboard equivalent. Marker elements are div-based without role/tabindex. Consider providing a coordinate input as a keyboard-accessible alternative.",
+  "customization_guide": "Pass draggable=true and onDrag/onDragStart/onDragEnd callbacks. Track the latest lng/lat in React state and feed it back via the longitude/latitude props to keep the marker in sync. Children of MapMarker render into the marker's element via MarkerContent.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "marker", "draggable", "maplibre", "geospatial", "interactive", "location-picker", "dark-mode", "shadcn", "tailwind"],
+  "similar_components": ["mapcn/mapcn-map-marker", "mapcn/mapcn-map", "mapcn/mapcn-map-popup"]
+}

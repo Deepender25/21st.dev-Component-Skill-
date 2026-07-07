@@ -1,0 +1,59 @@
+{
+  "uid": "sean0205/components/sean0205/slider/tooltip",
+  "name": "slider",
+  "slug": "slider",
+  "author": "sean0205",
+  "source_path": "components/sean0205/slider/tooltip.tsx",
+  "url": "https://21st.dev/@reui/components/slider/tooltip",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the tooltip variant of the slider registry entry. The actual code is the full Radix Slider wrapper with Slider and SliderThumb. The tooltip variant composes a Radix Tooltip around the SliderThumb to display the current value on hover or drag — consumers would wrap each SliderThumb with a Tooltip provider to render the value bubble.",
+  "design_language": "Tailwind-driven minimalist slider with rounded-full track, primary-colored range fill, and a bordered circular thumb. The tooltip variant adds a floating value display on the thumb.",
+  "aesthetic": "Clean SaaS slider with hover/drag tooltip showing the current value.",
+  "components_breakdown": [
+    "Slider — Radix Slider.Root with track and range fill",
+    "SliderThumb — Radix Slider.Thumb (consumer wraps with Tooltip)"
+  ],
+  "key_features": [
+    "Thumb supports arbitrary children (including Tooltip trigger)",
+    "Touch-friendly (touch-none select-none)",
+    "Rounded-full track with bg-accent",
+    "Configurable via Radix Slider.Root props"
+  ],
+  "interactions": [
+    "Drag thumb to change value; tooltip updates with current value",
+    "Hover thumb to reveal value tooltip",
+    "Keyboard arrows to nudge value"
+  ],
+  "when_to_use": [
+    "Volume or opacity sliders where precise value visibility matters",
+    "Numeric range sliders with feedback on each thumb",
+    "Editor controls (brush size, zoom level) with live readout"
+  ],
+  "when_not_to_use": [
+    "Sliders where the value is implied by position (e.g. color hue)",
+    "Mobile-only contexts where hover tooltips aren't useful"
+  ],
+  "accessibility_notes": "The tooltip must have an accessible label or aria-text for screen readers; the underlying Slider provides aria-valuenow on the thumb.",
+  "customization_guide": "Wrap the SliderThumb in a Tooltip component (Radix Tooltip) and display the current value as content. Slider's onValueChange drives the tooltip text.",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 35,
+  "tags": ["slider", "range-input", "tooltip", "value-display", "radix", "design-system", "tailwind", "form", "minimal", "saas", "touch-friendly", "control"],
+  "similar_components": ["shadcn/slider", "reui/slider"]
+}

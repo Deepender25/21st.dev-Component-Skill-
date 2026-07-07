@@ -1,0 +1,62 @@
+{
+  "uid": "rbzdev/components/rbzdev/dialog-modal-drawer/label",
+  "name": "label",
+  "slug": "dialog-modal-drawer",
+  "author": "rbzdev",
+  "source_path": "components/rbzdev/dialog-modal-drawer/label.tsx",
+  "url": "https://21st.dev/@rbzdev/components/dialog-modal-drawer",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-02-24T05:54:33.925424",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename `label.tsx`, this file contains the same multi-variant Radix Dialog primitive as `dialog-modal-drawer.tsx` (Dialog, DialogContent with variant prop for default/expand/slide-up/drawer-right/drawer-bottom, plus Header/Footer/Title/Description/Overlay/Trigger/Close). It does not export a Label component.",
+  "design_language": "Identical to the sibling dialog-modal-drawer.tsx: shadcn-flavored Radix dialog with white/zinc-950 surfaces, rounded-2xl/3xl corners, layered shadows, frosted backdrop overlay, and tailwindcss-animate in/out keyframes.",
+  "aesthetic": "mislabeled dialog primitive file, duplicate of dialog-modal-drawer.tsx",
+  "components_breakdown": [
+    "Dialog / DialogTrigger / DialogPortal / DialogClose — re-exported Radix primitives",
+    "DialogOverlay — backdrop with fade/blur animation",
+    "DialogContent — variant-aware content panel (default/expand/slide-up/drawer-right/drawer-bottom)",
+    "DialogHeader / DialogFooter / DialogTitle / DialogDescription — layout + typography helpers"
+  ],
+  "key_features": [
+    "Five layout variants via `variant` prop",
+    "Frosted backdrop overlay with fade animation",
+    "tailwindcss-animate in/out keyframes",
+    "Built-in circular close button with sr-only label",
+    "Dark mode styling baked in"
+  ],
+  "interactions": [
+    "Open/close → overlay fades, content animates per variant",
+    "Click close button or overlay → closes dialog",
+    "Focus ring on close button",
+    "Drawer variants slide from right or bottom edge"
+  ],
+  "when_to_use": [
+    "Treat as duplicate of dialog-modal-drawer.tsx — prefer the canonical file",
+    "Likely should be replaced with an actual Label primitive"
+  ],
+  "when_not_to_use": [
+    "As a Label component (it does not export one)",
+    "When importing from this path — use the canonical dialog-modal-drawer.tsx instead"
+  ],
+  "accessibility_notes": "Built on Radix Dialog so focus trapping, Escape-to-close, and ARIA roles are inherited. Close button has sr-only 'Close' label and visible focus ring.",
+  "customization_guide": "This file appears to be a copy-paste mistake; replace with a proper Label primitive or delete and re-export from the canonical dialog file.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "@/lib/utils"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 131,
+  "tags": ["dialog", "modal", "drawer", "radix-ui", "shadcn", "duplicate", "mislabeled", "ui-primitive", "variant"],
+  "similar_components": ["rbzdev/dialog-modal-drawer"]
+}

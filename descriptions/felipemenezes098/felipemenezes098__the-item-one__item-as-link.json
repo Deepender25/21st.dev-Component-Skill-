@@ -1,0 +1,60 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-item-one/item-as-link",
+  "name": "the-item-one",
+  "slug": "the-item-one",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-item-one/item-as-link.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-item-one/item-as-link",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-item-one/default/preview.1780008708681.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "Here is The Item  components",
+  "what_it_does": "Intended as the 'item-as-link' variant of the the-item-one registry family — likely a list item rendered as an anchor link. However, the actual source code is identical to the base the-item-one.tsx: the canonical shadcn Button primitive built on @radix-ui/react-slot and class-variance-authority. It exports Button and buttonVariants with six variants and four sizes; no link-style item is composed. The asChild prop on the Button primitive is the intended mechanism for this variant.",
+  "design_language": "Standard shadcn/ui Button aesthetic: rounded-md, font-medium, ring-offset-background, focus-visible ring, disabled pointer-events-none. Variant tokens cover primary, destructive, outline, secondary, ghost, and link; sizes span sm through lg and icon.",
+  "aesthetic": "Shadcn design-system button — flat, monochrome, token-driven, with cva variants.",
+  "components_breakdown": [
+    "buttonVariants — cva helper returning className for variant + size combinations",
+    "Button — forwardRef'd button (or Slot when asChild) merging buttonVariants className",
+    "ButtonProps — extends ButtonHTMLAttributes plus VariantProps"
+  ],
+  "key_features": [
+    "Six cva variants and four sizes",
+    "asChild prop for Slot composition — the intended mechanism for rendering the Button as an <a> or Next.js Link",
+    "forwardRef'd and disabled-state-aware",
+    "Variant filename implies an item-as-link demo, but source is the base Button primitive file"
+  ],
+  "interactions": [
+    "Click — native button click (or anchor navigation via asChild)",
+    "Hover — variant-specific background shift",
+    "Focus — focus-visible:ring-2",
+    "Disabled — pointer-events-none and 50% opacity"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show an item-as-link demo",
+    "When you need the underlying Button primitive to compose your own link-styled items"
+  ],
+  "when_not_to_use": [
+    "When you actually need an item-as-link demo — wrap the Button with asChild around a Next.js Link or <a> yourself",
+    "When you need pure navigation without button styling"
+  ],
+  "accessibility_notes": "When using asChild with an anchor, ensure the anchor has an href and a descriptive accessible name. The focus-visible ring and disabled styling still apply through Slot.",
+  "customization_guide": "Compose an item-as-link demo by rendering <Button asChild><a href='...'>Link text</a></Button> (or use a Next.js Link). The variant='link' cva token gives a text-primary underline-on-hover styling if you want pure link aesthetics.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 57,
+  "tags": ["button", "shadcn", "link", "as-child", "list-item", "primitive", "cva", "placeholder", "ui", "design-system"],
+  "similar_components": ["felipemenezes098/the-item-one"]
+}

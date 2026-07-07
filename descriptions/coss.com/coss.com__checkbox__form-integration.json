@@ -1,0 +1,61 @@
+{
+  "uid": "coss.com/components/coss.com/checkbox/form-integration",
+  "name": "Checkbox",
+  "slug": "checkbox",
+  "author": "coss.com",
+  "source_path": "components/coss.com/checkbox/form-integration.tsx",
+  "url": "https://21st.dev/@coss.com/components/checkbox",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a form-integration example, the source is identical to the base `Checkbox` — a single component wrapping @base-ui/react Checkbox with check/indeterminate SVG indicators. No form library (react-hook-form, formik, Conway, etc.) wiring is present; the consumer must integrate it into their form via the primitive's `name`, `checked`, and `onCheckedChange` props.",
+  "design_language": "Same minimal shadcn checkbox as the base: hairline border, primary fill on check, dark-mode inset shadows, focus-visible ring, and disabled dimming. Nothing form-specific is layered on top.",
+  "aesthetic": "Crisp SaaS form control; form-integration glue is consumer-side.",
+  "components_breakdown": [
+    "Checkbox: bare checkbox primitive — ready to wire into a form via name/checked/onCheckedChange",
+    "CheckboxPrimitive.Indicator: render-prop indicator swapping check/dash SVGs",
+    "CheckboxPrimitive: re-exported base primitive"
+  ],
+  "key_features": [
+    "Compatible with form libs via name/checked/onCheckedChange props from base-ui",
+    "Check and indeterminate inline SVG indicators",
+    "aria-invalid destructive styling for form validation errors",
+    "No actual form library import or Controller wrapper in the source"
+  ],
+  "interactions": [
+    "Click toggles checked state",
+    "Space toggles when focused",
+    "Focus-visible shows a 2px ring",
+    "aria-invalid triggers destructive red border/ring for form validation"
+  ],
+  "when_to_use": [
+    "Inside react-hook-form / formik / native form flows where you bind via Controller or register",
+    "Standard form checkbox needs where you control checked state yourself",
+    "Forms that need aria-invalid feedback styling"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made form library adapter — none is included",
+    "Mutually exclusive choices"
+  ],
+  "accessibility_notes": "The base primitive exposes proper aria-checked semantics; the consumer's form integration must attach labels and trigger aria-invalid when validation fails. The component already styles itself under aria-invalid.",
+  "customization_guide": "Wire form state by passing `checked` and `onCheckedChange` (or the base-ui equivalent). To integrate with react-hook-form, use a Controller around this Checkbox and pass `aria-invalid={!!errors.fieldName}` to get destructive styling.",
+  "dependencies": {
+    "runtime": ["@base-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 69,
+  "tags": ["checkbox", "form-control", "form-integration", "base-ui", "tailwind", "design-system", "primitive", "ui-kit", "validation"],
+  "similar_components": ["@coss.com/checkbox"]
+}

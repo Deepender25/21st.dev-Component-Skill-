@@ -1,0 +1,58 @@
+{
+  "uid": "ibelick/components/ibelick/border-trail/with-inpit",
+  "name": "BorderTrail",
+  "slug": "border-trail",
+  "author": "ibelick",
+  "source_path": "components/ibelick/border-trail/with-inpit.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/border-trail/with-inpit",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the BorderTrail primitive, identical source to the base component. Intended to demo the BorderTrail composited around an input element so a small square dot continuously traces the input's border using CSS offset-path. Configurable size, transition, and delay.",
+  "design_language": "Pure visual-effect primitive — a pointer-events-none overlay with a transparent border that masks everything except the actual border line, plus a small square motion.div traveling along a rounded-rect offset-path. Default zinc-500 dot color blends with most input styles.",
+  "aesthetic": "Animated border trace utility, input-focused.",
+  "components_breakdown": [
+    "BorderTrail: overlay that animates a square dot along the element's border via offset-path rect()"
+  ],
+  "key_features": [
+    "CSS offset-path rect() with rounded corners for border tracing",
+    "Configurable size (default 60px) and transition (default 5s linear loop)",
+    "Optional delay and onAnimationComplete callback",
+    "Mask-composite trick reveals only the border area",
+    "Forwards className and style for color/size overrides"
+  ],
+  "interactions": [
+    "Continuously animates by default",
+    "No direct user interaction (paired with input focus in the demo)"
+  ],
+  "when_to_use": [
+    "Focused inputs that should pulse with a tracing accent",
+    "Login/signup forms with a premium feel",
+    "Search bars that should draw the eye"
+  ],
+  "when_not_to_use": [
+    "Forms with many inputs where multiple traces would compete",
+    "Inputs where motion would distract from typing"
+  ],
+  "accessibility_notes": "Purely decorative overlay; no a11y concerns directly, but the animated trace should not be the only focus indicator — pair with a real focus ring.",
+  "customization_guide": "Tune `size` for the dot width and `transition` for speed. Override the dot color via className (e.g. `bg-blue-500`).",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 48,
+  "tags": ["border", "trail", "motion-primitive", "framer-motion", "offset-path", "tailwind", "visual-effect", "input", "form", "loop"],
+  "similar_components": ["ibelick/border-trail", "magicui/border-beam", "ibelick/glow-effect"]
+}

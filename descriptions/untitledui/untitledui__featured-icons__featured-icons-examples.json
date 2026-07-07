@@ -1,0 +1,70 @@
+{
+  "uid": "untitledui/components/untitledui/featured-icons/featured-icons-examples",
+  "name": "featured-icons",
+  "slug": "featured-icons",
+  "author": "untitledui",
+  "source_path": "components/untitledui/featured-icons/featured-icons-examples.tsx",
+  "url": "https://21st.dev/@untitledui/components/featured-icons/featured-icons-examples",
+  "preview_url": "https://cdn.21st.dev/larsen66/featured-icons/default/preview.1755268599093.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": "Here is Featured icons component",
+  "what_it_does": "Multi-theme featured icon component used to showcase all variants of the FeaturedIcon primitive in one entry point. Renders a circular or rounded-square container that wraps an icon in a colored fill plus a subtle inset top highlight. The `theme` prop switches between light, gradient, dark, modern, modern-neue, and outline; `size` (sm/md/lg/xl) and `color` (brand/gray/error/warning/success) drive the rest.",
+  "design_language": "Untitled UI design-system primitive — restrained enterprise SaaS styling with skeuomorphic depth via masked pseudo-elements and `shadow-xs-skeumorphic`. Tokens are semantic Tailwind keys like `bg-brand-solid`, `text-fg-white`, `border-utility-brand-200/12`, so the visual identity is driven by theme aliasing rather than hardcoded hex values.",
+  "aesthetic": "Enterprise SaaS design-system primitive, clean and restrained.",
+  "components_breakdown": [
+    "FeaturedIcon: container that picks theme/size/color classes and centers an icon",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for the icon prop",
+    "styles: nested object with base, sizes, and color classes for each of six themes"
+  ],
+  "key_features": [
+    "Six themes: light, gradient, dark, modern, modern-neue, outline",
+    "Four sizes (sm/md/lg/xl) with proportional icon scaling via `*:data-icon:size-*`",
+    "Five semantic colors (brand/gray/error/warning/success)",
+    "Icon prop accepts function component, forwardRef, class component, or any ReactNode",
+    "Extended tailwind-merge lets consumer className win",
+    "All depth/shadow done with masked pseudo-elements (no JS)"
+  ],
+  "interactions": [
+    "Purely presentational — no hover, focus, or click state; inherits interactivity from any wrapper"
+  ],
+  "when_to_use": [
+    "As a status or empty-state icon tile inside cards, list rows, or toasts",
+    "When you want a single primitive that covers the full Untitled UI icon-tile spectrum",
+    "As the canonical examples export when documenting the design system"
+  ],
+  "when_not_to_use": [
+    "As a clickable button — it renders a div without semantics",
+    "Without the Untitled UI Tailwind theme tokens (color classes will not resolve)",
+    "Where you need hover/active state on the icon container itself"
+  ],
+  "accessibility_notes": "Plain div with `data-featured-icon` — no role, label, or focus. Wrap in semantic markup and supply an accessible name when used standalone.",
+  "customization_guide": "Pass `icon`, `size`, `color`, and `theme` props; override with `className`. For deeper restyling, edit the `styles` object or remap the Untitled UI Tailwind tokens (`bg-brand-solid`, etc.) to your palette.",
+  "dependencies": {
+    "runtime": ["tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 211,
+  "tags": [
+    "icon", "featured-icon", "badge", "design-system", "untitledui",
+    "tailwind", "skeuomorphic", "semantic-colors", "saas", "primitive",
+    "themable", "examples"
+  ],
+  "similar_components": [
+    "untitledui/featured-icons",
+    "untitledui/featured-icons__featured-icons-dark",
+    "untitledui/featured-icons__featured-icons-gradient"
+  ]
+}

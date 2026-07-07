@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/select/size",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select/size.tsx",
+  "url": "https://21st.dev/@reui/components/select/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix select primitive set as select.tsx, packaged as a demo focused on the size dimension. SelectTrigger uses cva with three sizes — sm (h-7 px-2.5 text-xs gap-1), md (h-8.5 px-3 text-[0.8125rem] gap-1), lg (h-10 px-4 text-sm gap-1.5) — so the same select can fit in a toolbar, a form, or a hero section. All other Radix Select features remain available.",
+  "design_language": "shadcn/Radix select with three trigger sizes via cva — sm/md/lg with proportional height, padding, gap, and text size. All sizes use rounded-md corners and the same border-input hairline + shadow-xs elevation.",
+  "aesthetic": "Enterprise SaaS select primitive — size variants demo.",
+  "components_breakdown": [
+    "Select: Root context provider",
+    "SelectTrigger: trigger with cva-driven size variants (sm/md/lg)",
+    "SelectValue / SelectContent / SelectItem: standard slots",
+    "SelectGroup / SelectLabel / SelectSeparator: supporting primitives",
+    "selectTriggerVariants: cva config defining the size ladder"
+  ],
+  "key_features": [
+    "Three size variants: sm (h-7), md (h-8.5), lg (h-10)",
+    "Proportional padding, gap, and text size per size",
+    "Same border-input + shadow-xs + rounded-md chrome across sizes",
+    "Default size is 'md'",
+    "All other Radix Select features intact"
+  ],
+  "interactions": [
+    "Click trigger opens the select",
+    "Same open/close animations regardless of trigger size",
+    "Hover/focus highlights items",
+    "Arrow keys navigate, type-ahead filter, Esc closes"
+  ],
+  "when_to_use": [
+    "Compact sm selects inside dense toolbars or table rows",
+    "Default md selects for typical form fields",
+    "Large lg selects on hero or marketing pages where prominence matters",
+    "Anywhere the same select needs to fit multiple density zones"
+  ],
+  "when_not_to_use": [
+    "Hero-scale announcement selectors (use a custom component)",
+    "Mobile selects where a native select would be more ergonomic"
+  ],
+  "accessibility_notes": "The smallest size (sm) uses h-7 (28px) which is below the 44px touch target guideline — verify tap target size in your consumer layout. Built on Radix UI Select so keyboard navigation is fully supported at every size.",
+  "customization_guide": "Set size='sm'|'md'|'lg' on SelectTrigger. Adjust the size variant entries in selectTriggerVariants (cva config) to tune height/padding/gap/text-size per size. Per-instance overrides work via className through cn().",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "size-variants", "radix-ui", "shadcn", "cva", "form", "design-system", "tailwind", "responsive", "density", "accessibility"],
+  "similar_components": ["sean0205/select", "sean0205/select/custom-indicator", "sean0205/select/status"]
+}

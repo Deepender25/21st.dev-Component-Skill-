@@ -1,0 +1,74 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-input",
+  "name": "calendar-input",
+  "slug": "calendar-input",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-input.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-input",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-input/default/preview.1749975109836.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 22,
+  "likes": 0,
+  "bookmarks": 10,
+  "created_at": "2025-06-15T08:11:56.083056",
+  "original_prompt": "Here is calendar input with date picker",
+  "what_it_does": "Intended to render a shadcn Calendar combined with a date-picker input (an input field that opens a calendar popover). The preview image and original prompt confirm a calendar input with date picker. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar and input logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar and popover dependencies.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual visual in the preview follows shadcn aesthetic — an input field with a calendar icon button that opens a Calendar in a popover.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn date-picker input with calendar popover.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a date-picker input that opens a shadcn Calendar in a popover"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended component: click the calendar icon button to open a Calendar popover"
+  ],
+  "when_to_use": [
+    "Form inputs where the user picks a date from a calendar",
+    "Date-of-birth fields with calendar affordance",
+    "Schedule-date inputs with popover picker",
+    "Filter inputs with date constraints"
+  ],
+  "when_not_to_use": [
+    "Inline calendars that are always visible (use dual-calendar variant)",
+    "Free-text date inputs without calendar (use a plain Input)",
+    "Range pickers (use range-selection-calendar variant)"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended component should wire the calendar trigger button with aria-haspopup=dialog and the popover with role=dialog. Keyboard users should be able to open the popover with Enter/Space and navigate the calendar with arrow keys.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real component, combine a shadcn Input (or Button) with a shadcn Popover containing a shadcn Calendar. Use a Date state and update both the input value and the calendar selected prop. Format the date with date-fns or dayjs for display.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "date-picker",
+    "input",
+    "popover",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "form",
+    "ui-primitive"
+  ],
+  "similar_components": [
+    "shadcn/dual-calendar",
+    "shadcn/calendar-with-disabled-days",
+    "shadcn/calendar-with-time-piker"
+  ]
+}

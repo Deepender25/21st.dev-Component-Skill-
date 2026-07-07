@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/min-max-dates",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/min-max-dates.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/min-max-dates",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The min-max-dates variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase passes `minValue` and `maxValue` props so dates outside the allowed range are rendered as disabled and cannot be selected. All interaction, navigation, and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system with out-of-range dates dimmed and non-interactive. In-range dates keep the default treatment so users see the selectable window at a glance.",
+  "aesthetic": "HeroUI v3 design-system calendar with bounded selectable range.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts minValue and maxValue"
+  ],
+  "key_features": [
+    "Min/max date constraints disable out-of-range cells",
+    "Year picker, controlled state, week/day views, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "Out-of-range dates ignore clicks and keyboard selection",
+    "Navigation arrows can still move into out-of-range months for context"
+  ],
+  "when_to_use": [
+    "Booking flows where reservations can only be made within a service window",
+    "Forms that collect a date of birth with a minimum age requirement",
+    "Reports where the user picks a date within the available data range"
+  ],
+  "when_not_to_use": [
+    "Open-ended date pickers where any date is valid",
+    "Read-only date display where constraints are irrelevant"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; out-of-range cells typically expose `aria-disabled` so screen readers announce them as unavailable.",
+  "customization_guide": "Pass `minValue`/`maxValue` props on `Calendar`; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "min-max-dates", "range-constraints", "heroui", "design-system", "scheduling", "form-validation", "wrapper"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__unavailable-dates"]
+}

@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/book/custom-illustration",
+  "name": "book",
+  "slug": "book",
+  "author": "shugar",
+  "source_path": "components/shugar/book/custom-illustration.tsx",
+  "url": "https://21st.dev/@shugar/components/book/custom-illustration",
+  "preview_url": "https://cdn.21st.dev/shugar/book/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 67,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A 3D book cover component for showcasing titles with cover art.",
+  "what_it_does": "Same Book component as the default, demonstrated with the `illustration` prop populated with a custom ReactNode. The custom illustration replaces the default Vercel circles SVG in the top half of the stripe variant (or as the lower-half adornment in the simple variant). Consumer has full control over the SVG/image content.",
+  "design_language": "Vercel/Geist 3D book with custom cover art — same flat cover + 3D spine, but the top-half illustration is whatever the consumer provides (any SVG, image, or JSX). The illustration is absolutely positioned to fill the top half.",
+  "aesthetic": "Editorial / marketing 3D book cover with custom artwork.",
+  "components_breakdown": [
+    "Book — exported 3D book cover component, custom-illustration variant demo"
+  ],
+  "key_features": [
+    "illustration prop accepts any ReactNode (SVG, <img>, JSX)",
+    "Custom illustration replaces the default Vercel circles SVG",
+    "Illustration absolutely positioned to fill the top half (stripe variant)",
+    "Also used in the bottom half of the simple variant",
+    "All other props (variant, color, width, textured) still apply"
+  ],
+  "interactions": [
+    "Same hover behavior as the default (book-rotate CSS class)"
+  ],
+  "when_to_use": [
+    "Book covers with brand-specific artwork",
+    "Custom illustrations matching the book's title or theme",
+    "Ebook / report covers with a designed illustration"
+  ],
+  "when_not_to_use": [
+    "When the default Vercel illustration is fine — passing a custom one adds no value",
+    "Apps where the illustration is essential to a11y — provide an alt or aria-label"
+  ],
+  "accessibility_notes": "The illustration is rendered inside a div with no role or alt. If it conveys information (e.g., a brand logo), provide an accessible name. Same default caveats apply.",
+  "customization_guide": "Pass `illustration={<MySVG />}`. Ensure the SVG is responsive (width/height 100% or viewBox-based) so it scales with the book's fluid containerType sizing.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": [
+    "book",
+    "3d",
+    "cover",
+    "custom-illustration",
+    "artwork",
+    "marketing",
+    "vercel-geist",
+    "tailwind",
+    "perspective",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/book",
+    "shugar/book/custom-color",
+    "shugar/book/variants"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "uid": "mvp_Subha/components/mvp_Subha/footer-column/footer-with-newsletter",
+  "name": "footer-column",
+  "slug": "footer-column",
+  "author": "mvp_Subha",
+  "source_path": "components/mvp_Subha/footer-column/footer-with-newsletter.tsx",
+  "url": "https://21st.dev/@mvp_Subha/components/footer-column",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the same Footer4Col component as footer-column.tsx (4-column footer with brand column + About/Services/Helpful/Contact link columns, 5 social icons, Live Chat ping indicator, and copyright bar). The demo file ships the same code; consumers can extend it with a newsletter signup form. Currently the footer does not render a newsletter input — the variant name suggests intended usage.",
+  "design_language": "Clean shadcn-style footer on bg-secondary with rounded-t-xl — primary-tinted social icons, muted link text, animate-ping Live Chat indicator, and a border-t copyright bar. Same as the base footer-column.tsx.",
+  "aesthetic": "Standard SaaS marketing footer (intended for newsletter extension).",
+  "components_breakdown": [
+    "Footer4Col — default export (same as footer-column.tsx)",
+    "Brand column — logo + name + description + 5 social icons",
+    "About/Services/Helpful/Contact columns — 4-column link grid",
+    "Live Chat indicator — animate-ping primary dot",
+    "Copyright bar — border-t with 'All rights reserved' + '© 2025 Mvpblocks'"
+  ],
+  "key_features": [
+    "Same 4-column footer as footer-column.tsx",
+    "5 social icons with sr-only labels",
+    "Live Chat animate-ping indicator",
+    "Contact info with Mail/Phone/MapPin icons",
+    "Centralized data object",
+    "Next.js Link for social icons",
+    "Dark-mode aware"
+  ],
+  "interactions": [
+    "Hover social icons: text-primary/80",
+    "Hover links: muted transition",
+    "Live Chat ping pulses continuously"
+  ],
+  "when_to_use": [
+    "SaaS footers intended to be extended with a newsletter form",
+    "Marketing site footers wanting the same base as footer-column",
+    "Demos of footer patterns ready for newsletter customization"
+  ],
+  "when_not_to_use": [
+    "Apps already using the base footer-column (this is identical code)",
+    "Footers needing a distinctly different layout from the base"
+  ],
+  "accessibility_notes": "Same as footer-column.tsx — social icons have sr-only labels, contact uses semantic <address>, links are real <a> tags.",
+  "customization_guide": "Edit the data object for content; add a newsletter form by extending the brand column or adding a 5th column. The 4-column structure can be adjusted via grid classes.",
+  "dependencies": { "runtime": ["lucide-react", "next"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 221,
+  "tags": ["footer", "newsletter", "marketing", "links", "social", "shadcn-style", "next-js", "responsive"],
+  "similar_components": ["mvp_Subha/footer-column", "mvp_Subha/footer-column/glowing-footer"]
+}

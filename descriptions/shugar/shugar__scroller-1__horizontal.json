@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/scroller-1/horizontal",
+  "name": "scroller-1",
+  "slug": "scroller-1",
+  "author": "shugar",
+  "source_path": "components/shugar/scroller-1/horizontal.tsx",
+  "url": "https://21st.dev/@shugar/components/scroller-1/horizontal",
+  "preview_url": "https://cdn.21st.dev/shugar/scroller-1/default/preview.1752153815553.png",
+  "video_url": "https://cdn.21st.dev/shugar/scroller-1/default/video.1752153815553.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 30,
+  "likes": 0,
+  "bookmarks": 25,
+  "created_at": "2025-07-10T13:23:49.139396",
+  "original_prompt": "Display an overflowing list of items.",
+  "what_it_does": "Source file for the Scroller component shown in the 'horizontal' example — overflow set to 'x' with no arrow buttons, demonstrating a pure free-scrolling horizontal strip. Same underlying implementation as the base Scroller: hidden scrollbar, left/right edge fade overlays, optional snap-to-item logic active only when withButtons is on.",
+  "design_language": "Geist flat horizontal scroller — clean overflow container with white-to-transparent gradient overlays at the left and right edges when more content exists. No buttons, no visible scrollbar — just the edge fades communicating overflow.",
+  "aesthetic": "minimal horizontal scroller, edge-fade carousel, SaaS UI",
+  "components_breakdown": [
+    "Scroller — main export taking children/overflow/height/width/withButtons",
+    "ArrowLeft/ArrowRight/ArrowUp/ArrowDown — inline SVG icons (unused without buttons)",
+    "scrollToIndex/handleButtonClick — helpers (unused when withButtons is off)"
+  ],
+  "key_features": [
+    "Horizontal-only free scroll (overflow='x', no buttons)",
+    "Left/right edge fade overlays indicating more content",
+    "Hidden native scrollbar via hide-scrollbar utility",
+    "Flex-row layout for children",
+    "Optional snap-to-item logic available via withButtons prop"
+  ],
+  "interactions": [
+    "Wheel or touch horizontal scroll inside container",
+    "Left/right edge overlays fade in/out (300ms) based on scroll position",
+    "No button clicks in this variant"
+  ],
+  "when_to_use": [
+    "Horizontal card feeds (testimonials, blog post previews)",
+    "Image strips and thumbnail rows",
+    "Anywhere free horizontal scroll is preferred over step-through",
+    "Compact horizontal navigation strips"
+  ],
+  "when_not_to_use": [
+    "Step-through carousels (use horizontal-with-buttons variant)",
+    "Vertical lists (use vertical-with-buttons or free mode)",
+    "Touch-first carousels that need swipe gestures (not implemented)"
+  ],
+  "accessibility_notes": "Scroll container is keyboard-scrollable by default. No additional ARIA landmarks; edge overlays are decorative only.",
+  "customization_guide": "Set overflow='x' and omit withButtons to get this free-scroll horizontal behavior. Children render in a flex-row; pass childrenContainerClassName to add gaps or padding.",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/button-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 251,
+  "tags": ["scroller", "horizontal-scroll", "edge-overlay", "free-scroll", "tailwind", "vercel", "design-system", "ui", "overflow", "minimalist", "hidden-scrollbar", "carousel"],
+  "similar_components": ["shugar/scroller-1", "shugar/scroller-1/free", "shugar/scroller-1/horizontal-with-buttons"]
+}

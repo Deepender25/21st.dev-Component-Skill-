@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/card-container-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/card-container-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/card-container-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo where the table is rendered inside a Card-style container with rounded corners, border, and shadow chrome around the grid. The DataGridContainer wrapper applies the card chrome while the inner DataGridTable renders the rows. All TanStack features (sort, filter, paginate, drag-and-drop, expandable rows) remain available.",
+  "design_language": "Enterprise SaaS data grid framed in a shadcn Card — border-border hairline, rounded-lg, shadow-md/black-5 elevation, with the table cells using text-sm density and hover/selected row backgrounds.",
+  "aesthetic": "Linear/Notion-style admin grid — card-framed.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridContainer: outer card-style container with rounded/border/shadow",
+    "DataGridTableBase: <table> element",
+    "DataGridTableHead / Body / Row / Cell: chrome slots",
+    "DataGridPagination: footer pagination",
+    "DataGridTableDnd family: drag-and-drop variants"
+  ],
+  "key_features": [
+    "Card-style container chrome around the grid",
+    "All TanStack Table v8 features available",
+    "Drag-and-drop row/column reordering via @dnd-kit",
+    "Skeleton loading states with per-column skeleton nodes",
+    "Pagination footer with page-size Select"
+  ],
+  "interactions": [
+    "Click header to sort",
+    "Open filter popover to filter values",
+    "Click pagination controls",
+    "Drag rows or columns when enabled"
+  ],
+  "when_to_use": [
+    "Dashboard widgets showing a small grid inside a card",
+    "Settings panels where the grid is one of several cards on the page",
+    "Marketing/admin hybrid pages where the grid sits beside other content"
+  ],
+  "when_not_to_use": [
+    "Full-page data grids where the table is the primary content (no card needed)",
+    "Mobile layouts (card chrome adds visual weight)"
+  ],
+  "accessibility_notes": "Built on TanStack Table with proper grid ARIA roles. Pagination buttons are keyboard-accessible. Drag handles need aria-labels.",
+  "customization_guide": "Override the card chrome via the tableClassNames.base and tableClassNames.edgeCell fields. Combine with dense, cellBorder, headerSticky for visual density. Card padding can be adjusted via className on DataGridContainer.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "card", "container", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/light-table", "sean0205/data-grid-table/dense-table"]
+}

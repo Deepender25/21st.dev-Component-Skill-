@@ -1,0 +1,67 @@
+{
+  "uid": "shadcn/components/shadcn/command/dense",
+  "name": "Command",
+  "slug": "command",
+  "author": "shadcn",
+  "source_path": "components/shadcn/command/dense.tsx",
+  "url": "https://21st.dev/@shadcn/components/command/dense",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the dense file name, the source is the full base shadcn Command primitive: an 8-piece cmdk-based command palette with Input (with Search icon), List (max-h-300px scroll), Empty state, Group (with heading), Item, Separator, Shortcut, and a Dialog wrapper for modal use. No dense (tighter padding/spacing) styling is pre-applied.",
+  "design_language": "Flat shadcn command — rounded-md bg-popover surface, items use py-1.5 px-2 default padding, group headings get py-1.5 muted-foreground. Dialog variant uses p-0 + shadow-lg. To achieve the dense look, you would override padding yourself.",
+  "aesthetic": "SaaS app command palette, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Command — forwardRef cmdk CommandPrimitive wrapper",
+    "CommandDialog — Dialog wrapper for modal command palettes",
+    "CommandInput — input with leading Search icon",
+    "CommandList — scrollable max-h-[300px] list",
+    "CommandEmpty — empty-state placeholder",
+    "CommandGroup — labeled group of items",
+    "CommandItem — selectable item with data-[selected=true] highlight",
+    "CommandSeparator — 1px divider",
+    "CommandShortcut — right-aligned shortcut hint"
+  ],
+  "key_features": [
+    "Built on cmdk for typeahead fuzzy matching and keyboard nav",
+    "Dialog variant for ⌘K modal pattern",
+    "Search icon prefix on input",
+    "Empty-state placeholder",
+    "Group headings and separators"
+  ],
+  "interactions": [
+    "Type to filter via cmdk's fuzzy search",
+    "ArrowUp/ArrowDown navigates items",
+    "Enter activates highlighted item",
+    "Esc closes the dialog in modal mode"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Command (no dense styling is bundled)",
+    "As a starting point for composing your own dense command palette",
+    "App-level ⌘K command palettes"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built dense variant with tighter padding — this file does not provide it"
+  ],
+  "accessibility_notes": "cmdk provides role=\"combobox\" and role=\"listbox\" semantics with proper aria-activedescendant. Provide text labels for each CommandItem.",
+  "customization_guide": "Achieve a dense look by overriding CommandItem's padding via className (e.g. py-1 instead of py-1.5) and reducing the Search icon and input height. Override max-h on CommandList for taller scroll regions.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "cmdk", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 156,
+  "tags": ["command", "shadcn", "primitive", "cmdk", "command-palette", "tailwind", "ui-primitive", "minimalist", "search", "accessibility"],
+  "similar_components": ["shadcn/components/shadcn/command", "shadcn/components/shadcn/command/simple", "shadcn/components/shadcn/dialog"]
+}

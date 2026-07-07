@@ -1,0 +1,55 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-with-time-pressets",
+  "name": "calendar-with-time-pressets",
+  "slug": "calendar-with-time-pressets",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-with-time-pressets.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-with-time-pressets",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Despite its filename, the actual source is a minimal counter demo component — a column with an `h1` heading 'Component Example', an `h2` showing the count, and two buttons (`-` and `+`) that decrement/increment a `useState(0)` counter. There is no calendar, no time, and no time-preset functionality in the code.",
+  "design_language": "Bare-bones demo layout — `flex flex-col items-center gap-4 p-4 rounded-lg` container with bold `text-2xl` heading, `text-xl` count, and two plain inline buttons separated by a `gap-2` row. No theme tokens, no design system polish.",
+  "aesthetic": "Generic placeholder/example counter — feels like a scaffolding template, not a production component.",
+  "components_breakdown": [
+    "Component (default export): stateful counter with `useState(0)` and two buttons"
+  ],
+  "key_features": [
+    "Demonstrates basic React `useState` usage",
+    "Tiny self-contained component (~17 lines)",
+    "No external dependencies beyond React and `cn`"
+  ],
+  "interactions": [
+    "Click '+' to increment the count",
+    "Click '-' to decrement the count"
+  ],
+  "when_to_use": [
+    "As a copy-paste starting point for a new stateful component",
+    "Verifying that a build pipeline renders React + Tailwind correctly"
+  ],
+  "when_not_to_use": [
+    "Anywhere an actual calendar with time presets is required (the filename promises one but the code doesn't deliver)",
+    "Production UI — buttons are unstyled beyond browser defaults"
+  ],
+  "accessibility_notes": "Buttons are plain `<button>` elements with text labels, so they are keyboard accessible and screen-reader readable. The h1/h2 provide some semantic structure. No aria-live region announces count changes.",
+  "customization_guide": "Everything is inline in this single function — change the heading text, the initial count, or the button labels directly in the JSX. There is no API surface to speak of.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "demo", "placeholder", "stateful", "minimal", "tailwind", "template", "useState", "starter", "stub"],
+  "similar_components": ["shadcn/calendar", "shadcn/date-picker"]
+}

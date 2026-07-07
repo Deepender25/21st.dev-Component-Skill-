@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/snippet-1/no-prompt",
+  "name": "snippet-1",
+  "slug": "snippet-1",
+  "author": "shugar",
+  "source_path": "components/shugar/snippet-1/no-prompt.tsx",
+  "url": "https://21st.dev/@shugar/components/snippet-1/no-prompt",
+  "preview_url": "https://cdn.21st.dev/shugar/snippet-1/default/preview.1752151862320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 81,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-10T12:51:18.861907",
+  "original_prompt": "Display a snippet of copyable code for the command line.",
+  "what_it_does": "Same Snippet component as the base entry; the variant preview demonstrates the `prompt` prop set to false, which suppresses the leading \"$\" pseudo-element before each line. Useful for displaying tokens, IDs, or non-shell code that should not be confused with a CLI command.",
+  "design_language": "Identical Geist/Vercel snippet — only the $ prompt is removed. Monospaced 13px text, hairline border, copy icon, and all color variants remain unchanged.",
+  "aesthetic": "Plain code chip without shell semantics.",
+  "components_breakdown": [
+    "Snippet — root container; `prompt` prop toggles the before:content['$_'] pseudo-element",
+    "Copy + Check SVGs — same icon swap behavior as base"
+  ],
+  "key_features": [
+    "prompt prop (default true) controls the $ prefix",
+    "When false, lines render without any leading sigil",
+    "All base Snippet features (multi-line, variants, onCopy, width) preserved",
+    "Useful for non-shell code (tokens, IDs, config snippets)"
+  ],
+  "interactions": [
+    "Click copy writes to clipboard",
+    "Icon swap copy → check for ~2s",
+    "Layout is identical to prompt-on mode minus the prefix"
+  ],
+  "when_to_use": [
+    "Displaying API keys, tokens, or IDs that aren't shell commands",
+    "Showing config file excerpts without implying CLI execution",
+    "URLs or paths that should be copyable but not run"
+  ],
+  "when_not_to_use": [
+    "Actual shell commands — keep the prompt on so users know it's a CLI input",
+    "When the leading $ helps signal copy-paste-into-terminal affordance"
+  ],
+  "accessibility_notes": "Removing the $ prompt reduces semantic confusion for screen reader users; otherwise the same keyboard/label caveat applies to the copy icon.",
+  "customization_guide": "Pass `prompt={false}` to suppress the $. The sigil is implemented as a CSS before:content pseudo-element with the literal string '$_' — edit the clsx string to change it (e.g. to '>' for a PowerShell-style prompt).",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": ["snippet", "code-block", "copy-to-clipboard", "no-prompt", "token", "geist", "vercel-style", "tailwind", "terminal", "docs"],
+  "similar_components": ["shugar/snippet-1", "shugar/note", "shugar/textarea"]
+}

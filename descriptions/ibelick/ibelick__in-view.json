@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/in-view",
+  "name": "InView",
+  "slug": "in-view",
+  "author": "ibelick",
+  "source_path": "components/ibelick/in-view.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/in-view",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Wraps children in a motion.div that animates from a hidden variant to a visible variant when the element scrolls into view, using framer-motion's useInView hook. Accepts custom hidden/visible Variants, a Transition, and UseInViewOptions (threshold, margin, once, etc.). Reverses back to hidden when out of view unless viewOptions.once is set.",
+  "design_language": "Headless motion primitive — no styling of its own. Default variant is a simple opacity 0 → 1 fade; consumers typically pass custom variants for slide/scale/blur reveals.",
+  "aesthetic": "Scroll-triggered reveal utility, content-agnostic.",
+  "components_breakdown": [
+    "InView: wrapper that triggers variant animation based on useInView"
+  ],
+  "key_features": [
+    "useInView-driven variant switching (hidden/visible)",
+    "Custom Variants, Transition, and UseInViewOptions (threshold, margin, once, amount)",
+    "Default opacity-fade variant if none provided",
+    "Reverses when out of view (unless once: true)",
+    "Forwards ref to the motion.div"
+  ],
+  "interactions": [
+    "Scroll into view: animates to visible variant",
+    "Scroll out of view (when not once): reverses to hidden variant"
+  ],
+  "when_to_use": [
+    "Section reveals on long landing pages",
+    "Feature grid items that should animate as they enter the viewport",
+    "Stats counters, image grids, or any content that benefits from scroll-triggered motion",
+    "Paired with AnimatedGroup for staggered child reveals"
+  ],
+  "when_not_to_use": [
+    "Above-the-fold content that should appear instantly",
+    "Contexts without a clear scroll trigger",
+    "Apps without framer-motion"
+  ],
+  "accessibility_notes": "Animation is purely visual; content remains in the DOM. Pair with prefers-reduced-motion handling externally if the reveal could disorient users.",
+  "customization_guide": "Pass `variants={{ hidden, visible }}` for custom motion, `transition` for timing, and `viewOptions` (e.g. `{ once: true, amount: 0.5 }`) for trigger behavior.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 46,
+  "tags": ["in-view", "scroll-animation", "reveal", "framer-motion", "motion-primitive", "intersection-observer", "entrance", "tailwind", "marketing", "section"],
+  "similar_components": ["ibelick/animated-group", "ibelick/text-effect", "ibelick/scroll-progress"]
+}

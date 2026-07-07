@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/input/size",
+  "name": "input",
+  "slug": "input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/input/size.tsx",
+  "url": "https://21st.dev/@reui/components/input/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/input/default/preview.1751535692156.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-03T09:41:59.067106",
+  "original_prompt": "Displays a form input field, input groups, number input spinners, date input, date time input, time inputs, etc.",
+  "what_it_does": "Variant page for the size flavor of the sean0205 input system. The source file mirrors the canonical input.tsx, exporting Input, InputAddon, InputGroup, and InputWrapper. This variant showcases the three coordinated size variants: sm (h-7, px-2.5, text-xs), md (h-8.5, px-3, text-sm), and lg (h-10, px-4, text-sm) — applied consistently to inputs, addons, and wrappers.",
+  "design_language": "Same shadcn token system as the parent. Sizes are coordinated across the input height/padding/text-size, the addon height/min-width/icon-size, and the wrapper gap/icon-size so the three scales stay visually consistent.",
+  "aesthetic": "Input size variants (sm/md/lg) demo for shadcn-style forms.",
+  "components_breakdown": [
+    "Input — styled <input> with variant='sm'|'md'|'lg' coordinating h-/px-/text-classes",
+    "InputAddon — addon with matching h-/min-w-/text- and [&_svg] sizing per variant",
+    "InputGroup — size-agnostic flex container",
+    "InputWrapper — wrapper with matching gap and [&_svg] sizing per variant",
+    "inputVariants / inputAddonVariants / inputGroupVariants / inputWrapperVariants — cva exports"
+  ],
+  "key_features": [
+    "Three coordinated size variants (sm h-7, md h-8.5, lg h-10)",
+    "Each size adjusts input height, padding, text size, and file-button padding",
+    "Addon min-width and icon size scale per variant",
+    "Wrapper gap and icon size scale per variant"
+  ],
+  "interactions": [
+    "Focus any size to see the 3px ring + ring-colored border",
+    "Sizes are visual only — interaction model is identical"
+  ],
+  "when_to_use": [
+    "Compact UIs needing sm inputs (e.g. inline filters, toolbar fields)",
+    "Default form inputs at md",
+    "Hero or large forms at lg",
+    "Demoing the size scale"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical input.tsx)",
+    "Custom sizes outside sm/md/lg (would require extending the cva)"
+  ],
+  "accessibility_notes": "Tap targets should remain ≥44px where possible — the sm variant (h-7, 28px) is below that threshold, so consider lg on touch-only UIs.",
+  "customization_guide": "Pass variant='sm'|'md'|'lg' to Input, InputAddon, or InputWrapper. To add a new size, extend all four cva configurations (inputVariants, inputAddonVariants, inputWrapperVariants) for visual consistency.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 155,
+  "tags": ["input", "size", "variants", "form", "shadcn", "tailwind", "ui-primitive", "cva", "variant", "demo"],
+  "similar_components": ["sean0205/input", "sean0205/input/addon", "sean0205/input/disable"]
+}

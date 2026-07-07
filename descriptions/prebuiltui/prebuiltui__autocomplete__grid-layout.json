@@ -1,0 +1,86 @@
+{
+  "uid": "prebuiltui/prebuiltui/autocomplete/grid-layout",
+  "name": "autocomplete",
+  "slug": "autocomplete",
+  "author": "prebuiltui",
+  "source_path": "components/prebuiltui/autocomplete/grid-layout.tsx",
+  "url": "https://21st.dev/@prebuiltui/components/autocomplete/grid-layout",
+  "preview_url": "https://cdn.21st.dev/larsen66/autocomplete/default/preview.1757050974664.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 34,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-05T05:43:23.700666",
+  "original_prompt": "Here is Autocomplete component",
+  "what_it_does": "Variant of the prebuiltui autocomplete component. The filename advertises 'grid layout for results' but the source code is identical to the base — a labeled autocomplete text input backed by Base UI's Autocomplete primitive filtering a hardcoded list of 36 tags (six generic labels plus 30 'component: X' entries), with a portal popup below the input and a 'No tags found.' empty state. No grid layout for results is implemented — the component uses Base UI's default filtering, highlighting and rendering behavior.",
+  "design_language": "Base UI form control aesthetic with canvas-coloured popup, gray-200 hairline outline, gray-900 highlighted-row indicator (before pseudo bg), 2px blue-800 focus outline, and dark-mode overrides. Tight 0.925rem empty-state copy.",
+  "aesthetic": "Headless-UI form control",
+  "components_breakdown": [
+    "ExampleAutocomplete (default export): composes Autocomplete.Root with a labeled Input, Portal, Positioner, Popup, Empty state and List rendering one Item per tag",
+    "Tag interface: { id, value } shape consumed by the Autocomplete items",
+    "tags dataset: 36 hardcoded tag entries (feature, fix, bug, docs, internal, mobile + 30 'component: X' labels)"
+  ],
+  "key_features": [
+    "Base UI Autocomplete primitive with portal-rendered popup and anchor-width matching",
+    "Filters a 36-entry static tag dataset by input text",
+    "'No tags found.' empty state inside the popup",
+    "Highlighted item uses a gray-900 ::before background pill for clear focus indication",
+    "Max-height clamped to min(available-height, 23rem) with overscroll-contain",
+    "Dark-mode outline and shadow overrides built in"
+  ],
+  "interactions": [
+    "Type in input: popup opens with filtered items",
+    "Hover / arrow-key navigate items: row is highlighted with gray-900 background",
+    "Select an item: input value updates to the selected tag",
+    "Empty filter result: 'No tags found.' message appears"
+  ],
+  "when_to_use": [
+    "Tag / label pickers in admin dashboards and CMS editors",
+    "Component-categorisation filters in design-system browsers",
+    "Search-as-you-type inputs with small static option sets",
+    "Anywhere a headless, fully styleable autocomplete is preferred over a select"
+  ],
+  "when_not_to_use": [
+    "When you actually need grid layout for results — the filename promises this but the code does not deliver",
+    "When you need real backend / async search — the dataset is hardcoded in-file",
+    "Projects not already depending on @base-ui-components/react"
+  ],
+  "accessibility_notes": "Wraps the input in a <label> with associated text, and Base UI handles arrow-key navigation, roving highlight and Escape-to-close for free. The popup uses semantic list/item roles via Base UI. No explicit aria-label on the input is set, but the label association covers it.",
+  "customization_guide": "Swap the hardcoded `tags` array for your own data source (or a hook returning async results). Adjust the Tailwind classes on Input/Popup/Item for theming — colours, padding, popup max-height and the highlighted-row indicator are all class-driven. To add grouping, virtualization, async loading or multi-select you would extend the Autocomplete.Root props and item renderer.",
+  "dependencies": {
+    "runtime": [
+      "@base-ui-components/react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 86,
+  "tags": [
+    "autocomplete",
+    "combobox-like",
+    "form-control",
+    "base-ui",
+    "search-input",
+    "tag-picker",
+    "portal",
+    "popup",
+    "filter",
+    "dark-mode",
+    "prebuiltui"
+  ],
+  "similar_components": [
+    "prebuiltui/autocomplete",
+    "prebuiltui/combobox",
+    "prebuiltui/combobox/multiple-select-combobox"
+  ]
+}

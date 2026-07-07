@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/rating-dialog",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/rating-dialog.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/rating-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended to host a rating collection form — a Radix Dialog with centered translate animation, scrollable content area, built-in Cross2Icon close button, black/80 backdrop overlay, and standard header/footer/title/description helpers. The shipped source is the generic Dialog; the listing preview composes it with a star rating, optional review textarea, and Submit button inside.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The narrow default max-width (sm:max-w-[400px]) suits the compact rating form.",
+  "aesthetic": "Quiet, professional SaaS modal suited to feedback and rating collection.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with Cross2Icon close button, scrollable, animated",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically when content exceeds viewport",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Narrow default max-width (sm:max-w-[400px]) suits compact rating forms"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Tab cycles between star rating, optional review textarea, and Submit button",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Post-purchase or post-task rating prompts",
+    "App-store-style review collection inside a product",
+    "Feature feedback launched after a user completes a workflow"
+  ],
+  "when_not_to_use": [
+    "Inline rating widgets where a popover is less intrusive",
+    "Long-form surveys better suited to a dedicated page",
+    "Critical alerts where a non-dismissible AlertDialog is more appropriate"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. Pair with an accessible star-rating component that supports keyboard arrow-key navigation and announces the current rating.",
+  "customization_guide": "Compose DialogHeader/Title/Description for the rating prompt, drop a star-rating component and optional review textarea into the body, and place Submit/Cancel buttons in DialogFooter. Override DialogContent's max-width via className to widen the form.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "rating", "feedback", "review", "shadcn", "radix", "tailwind", "overlay", "saas"],
+  "similar_components": ["originui/dialog", "originui/dialog/feedback-dialog", "originui/dialog/newsletter-dialog", "shadcn/dialog"]
+}

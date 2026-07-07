@@ -1,0 +1,61 @@
+{
+  "uid": "shadcn/components/shadcn/accordion/separate-card-based",
+  "name": "Accordion",
+  "slug": "accordion",
+  "author": "shadcn",
+  "source_path": "components/shadcn/accordion/separate-card-based.tsx",
+  "url": "https://21st.dev/@shadcn/components/accordion/separate-card-based",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the separate-card-based file name, the source is the base shadcn Accordion primitive: a Radix AccordionPrimitive wrapper with bordered items, chevron-rotating triggers, and animated content panels. No separate-card surfaces are included.",
+  "design_language": "Flat shadcn accordion — single-pixel bottom borders, hover-underline triggers, chevron rotation on open, CSS keyframe height animation. No separate card surfaces or rounded corners by default.",
+  "aesthetic": "SaaS dashboard primitive, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Accordion — Radix Root re-export",
+    "AccordionItem — bordered bottom container",
+    "AccordionTrigger — flex header with chevron",
+    "AccordionContent — overflow-hidden animated panel"
+  ],
+  "key_features": [
+    "Built on Radix AccordionPrimitive for accessibility",
+    "Chevron rotates 180deg on open",
+    "Custom accordion-up/down keyframe animations",
+    "Single or multiple open items via Radix type prop"
+  ],
+  "interactions": [
+    "Click trigger toggles the panel",
+    "Hover underlines the trigger text",
+    "Chevron rotates on open",
+    "Keyboard: Enter/Space and arrow navigation"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Accordion (the file does not implement separate cards)",
+    "FAQ sections and settings disclosure",
+    "As a starting point for composing your own separate-card accordion"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-styled separate-card accordion — this file does not provide it"
+  ],
+  "accessibility_notes": "Radix AccordionPrimitive handles aria-expanded, aria-controls, and keyboard navigation. Triggers should have descriptive text labels.",
+  "customization_guide": "To achieve the separate-card look, render each AccordionItem inside its own Card with mb-2 spacing and override border-b to border-none. Customize the chevron by replacing the lucide-react ChevronDown.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-accordion", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 59,
+  "tags": ["accordion", "shadcn", "primitive", "radix", "disclosure", "tailwind", "ui-primitive", "minimalist", "faq", "accessibility"],
+  "similar_components": ["shadcn/components/shadcn/accordion", "shadcn/components/shadcn/accordion/card-based", "shadcn/components/shadcn/accordion/with-icons"]
+}

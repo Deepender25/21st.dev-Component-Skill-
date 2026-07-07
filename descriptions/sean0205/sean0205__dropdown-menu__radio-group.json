@@ -1,0 +1,77 @@
+{
+  "uid": "sean0205/components/sean0205/dropdown-menu/radio-group",
+  "name": "dropdown-menu",
+  "slug": "dropdown-menu",
+  "author": "sean0205",
+  "source_path": "components/sean0205/dropdown-menu/radio-group.tsx",
+  "url": "https://21st.dev/@reui/components/dropdown-menu/radio-group",
+  "preview_url": "https://cdn.21st.dev/sean0205/dropdown-menu/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix dropdown-menu primitive set as the parent file — Root, Trigger, Portal, Content, Group, Item, Label, Separator, Shortcut, Sub, plus CheckboxItem, RadioGroup, RadioItem — packaged to highlight the radio-group pattern. RadioGroup wraps a set of RadioItem entries and enforces single selection: when one item is selected, the others deselect automatically, with a small filled circle indicator on the active item.",
+  "design_language": "Shadcn/Radix popover chrome with hairline borders, bg-popover fill, shadow-md/black-5 elevation, rounded-md corners, and full open/close animation suite (fade + zoom + directional slide). RadioItem uses a 1.5×1.5 fill-primary dot inside a 3.5×3.5 indicator box.",
+  "aesthetic": "Enterprise SaaS menu — single-select radio items.",
+  "components_breakdown": [
+    "DropdownMenu: Root context",
+    "DropdownMenuTrigger: select-none trigger",
+    "DropdownMenuContent: portal-rendered animated content",
+    "DropdownMenuGroup: semantic grouping",
+    "DropdownMenuItem: standard item with inset/destructive variants",
+    "DropdownMenuRadioGroup: container with shared value (single-select)",
+    "DropdownMenuRadioItem: dot-indicator radio item using Circle icon",
+    "DropdownMenuCheckboxItem: checkmark checkbox alternative",
+    "DropdownMenuLabel: muted section label",
+    "DropdownMenuSeparator: h-px divider",
+    "DropdownMenuShortcut: shortcut hint span",
+    "DropdownMenuSub / SubTrigger / SubContent: nested submenu"
+  ],
+  "key_features": [
+    "Single-select RadioGroup with auto-deselect of siblings",
+    "Filled-circle indicator (Circle icon with fill-primary)",
+    "Animated open/close transitions (fade + zoom + slide)",
+    "Destructive item variant",
+    "Inset alignment for indented items",
+    "RTL-aware submenu indicator",
+    "Full keyboard navigation via Radix primitives"
+  ],
+  "interactions": [
+    "Click a radio item to select it (others deselect)",
+    "Click trigger opens menu",
+    "Hover/focus highlights items via focus:bg-accent",
+    "Arrow keys move between items",
+    "Esc closes the menu"
+  ],
+  "when_to_use": [
+    "Sort order menus (Newest, Oldest, Alphabetical)",
+    "View density menus (Compact, Comfortable, Spacious)",
+    "Theme switcher menus (Light, Dark, System)",
+    "Filter by single value (All, Active, Archived)",
+    "Default assignee picker inside an issue menu"
+  ],
+  "when_not_to_use": [
+    "Multi-select filters (use CheckboxItem)",
+    "Form radio inputs on full pages (use RadioGroup form primitive)",
+    "Searchable single-select (use Combobox)"
+  ],
+  "accessibility_notes": "Built on Radix UI so radio items expose role='menuitemradio' with proper aria-checked state. Keyboard navigation with arrow keys, Enter to select, and Escape to close is fully supported out of the box.",
+  "customization_guide": "RadioGroup takes the standard Radix value/onValueChange props. Swap the indicator icon by replacing the lucide-react Circle in DropdownMenuRadioItem. Override radio item padding/alignment via className through cn(). The dot size is fixed at h-1.5 w-1.5 — change the className string to resize.",
+  "dependencies": {
+    "runtime": ["radix-ui", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 225,
+  "tags": ["dropdown", "menu", "radio-group", "radix-ui", "shadcn", "single-select", "navigation", "design-system", "tailwind", "animated", "rtl", "accessibility"],
+  "similar_components": ["sean0205/dropdown-menu", "sean0205/dropdown-menu/checkbox", "sean0205/select"]
+}

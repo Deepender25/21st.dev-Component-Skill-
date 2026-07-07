@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/popover-1/popover-offset-and-cross-offset",
+  "name": "popover-1",
+  "slug": "popover-1/popover-offset-and-cross-offset",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/popover-1/popover-offset-and-cross-offset.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/popover-1/popover-offset-and-cross-offset",
+  "preview_url": "https://cdn.21st.dev/larsen66/popover-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Popover component",
+  "what_it_does": "Variant registry entry for the jollyshopland popover primitive library. The popover-offset-and-cross-offset variant highlights the offset prop on Popover (default 4) and consumers' ability to also pass crossOffset for fine-grained positioning control via react-aria-components. The file is byte-identical to popover-1.tsx and ships the same Popover, PopoverTrigger, PopoverDialog exports.",
+  "design_language": "shadcn-style popover with configurable offset (default 4) and consumer-set crossOffset — same z-50 rounded-md bordered panel with placement-aware slide-in animations.",
+  "aesthetic": "Enterprise SaaS popover with tunable offset.",
+  "components_breakdown": [
+    "Popover: aria popover wrapper with offset=4 default and crossOffset passthrough",
+    "PopoverTrigger: re-export of AriaDialogTrigger",
+    "PopoverDialog: padded inner dialog wrapper"
+  ],
+  "key_features": [
+    "offset prop default of 4 (configurable)",
+    "crossOffset passthrough for cross-axis adjustment",
+    "Built on react-aria-components Popover for full positioning semantics",
+    "Placement-aware slide-in animations still apply"
+  ],
+  "interactions": [
+    "Popover appears at the configured offset from the trigger",
+    "crossOffset shifts the popover along the cross-axis",
+    "Click outside or Escape closes the popover"
+  ],
+  "when_to_use": [
+    "Popovers that need custom gap from the trigger (e.g., to clear a tooltip arrow)",
+    "Cross-axis shifted popovers for unusual trigger shapes",
+    "Anywhere precise popover positioning is required"
+  ],
+  "when_not_to_use": [
+    "Default-offset popovers (the base popover-1 component is enough)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Popover, so positioning is automatically flipped/clamped for viewport bounds regardless of offset values.",
+  "customization_guide": "Pass offset and crossOffset numbers to Popover for fine-grained positioning. The default offset is 4.",
+  "dependencies": {
+    "runtime": ["react-aria-components"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 42,
+  "tags": [
+    "popover",
+    "dropdown",
+    "offset",
+    "positioning",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "floating-panel"
+  ],
+  "similar_components": [
+    "jollyshopland/popover-1",
+    "shadcn/popover"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/auto-width-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/auto-width-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/auto-width-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on the auto-width table layout. Setting tableLayout.width = 'auto' lets each column size to its content via the underlying table-auto CSS, so wide columns expand and narrow columns shrink without horizontal scrolling. The full grid slot architecture (DataGrid, DataGridTable, DataGridPagination, DataGridColumnHeader, etc.) remains available.",
+  "design_language": "Enterprise SaaS data grid — content-driven column widths via table-auto layout. Hairline borders, hover/selected row backgrounds, text-sm density, shadcn-style chrome.",
+  "aesthetic": "Linear/Notion-style admin grid — auto-fitting columns.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBase: <table> element with width=auto classes applied",
+    "DataGridTableHead / Body / Row / Cell: chrome slots",
+    "DataGridColumnHeader: header cell with sort/filter controls",
+    "DataGridPagination: footer pagination",
+    "DataGridTableDnd family: drag-and-drop variants"
+  ],
+  "key_features": [
+    "tableLayout.width='auto' for content-driven column sizing",
+    "No horizontal scrolling — columns expand/shrink to fit content",
+    "All TanStack Table v8 features remain available (sort, filter, paginate, etc.)",
+    "Drag-and-drop row/column reordering supported via @dnd-kit",
+    "Skeleton loading states with per-column skeleton nodes"
+  ],
+  "interactions": [
+    "Click header to sort column",
+    "Open filter popover to filter values",
+    "Click pagination controls to navigate pages",
+    "Drag rows or columns to reorder (when enabled)"
+  ],
+  "when_to_use": [
+    "Tables with heterogeneous content widths (some long text, some short codes)",
+    "Admin screens where showing all columns without scroll is preferred",
+    "Preview/read-only tables in modals or drawers"
+  ],
+  "when_not_to_use": [
+    "Wide tables with many columns (use fixed width with horizontal scroll)",
+    "Mobile-first layouts (auto-width can break on small viewports)"
+  ],
+  "accessibility_notes": "Built on TanStack Table with proper grid ARIA roles. Column headers expose sortable semantics; pagination buttons are keyboard-accessible. Drag handles need aria-labels.",
+  "customization_guide": "Toggle width via the tableLayout.width prop ('auto' | 'fixed'). Combine with dense, cellBorder, headerSticky for different visual densities. Per-column min/max widths can be set in the TanStack column definition's size/minSize/maxSize fields.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "auto-width", "tanstack-table", "shadcn", "enterprise", "dashboard", "responsive", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/dense-table", "sean0205/data-grid-table/light-table"]
+}

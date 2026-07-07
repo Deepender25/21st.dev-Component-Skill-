@@ -1,0 +1,60 @@
+{
+  "uid": "larsen66/components/larsen66/highlighted-text",
+  "name": "highlighted-text",
+  "slug": "highlighted-text",
+  "author": "larsen66",
+  "source_path": "components/larsen66/highlighted-text.tsx",
+  "url": "https://21st.dev/@reapollo/components/highlighted-text",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "Wraps any inline text in a span that sweeps a black (light mode) or white (dark mode) highlight bar across the text from one of four directions (left/right/top/bottom) using a Framer Motion spring. The text itself uses `mix-blend-difference` so it inverts against the moving highlight, producing a marker-pen reveal effect that can trigger on mount or on scroll into view.",
+  "design_language": "Minimalist Swiss-style text effect: a single solid highlight bar with no shadow or gradient, paired with crisp typography. The mix-blend-difference inversion gives it an editorial poster feel — closer to Linear's marketing or Frank Body product reveals than to glassy UI.",
+  "aesthetic": "Editorial marker-pen text reveal with mix-blend-difference inversion.",
+  "components_breakdown": [
+    "HighlightedText — animated span wrapper that takes children, direction (`from`), delay, inView and once props"
+  ],
+  "key_features": [
+    "Four reveal directions (left, right, top, bottom)",
+    "Spring physics (damping 30, stiffness 300) for a snappy sweep",
+    "Optional inView mode with `whileInView` and `once`",
+    "Light/dark aware via `bg-black dark:bg-white`",
+    "mix-blend-difference keeps text legible against the bar"
+  ],
+  "interactions": [
+    "On mount or scroll-into-view the highlight bar slides over the text",
+    "If `inView=false`, the highlight plays immediately on mount"
+  ],
+  "when_to_use": [
+    "Editorial hero headlines that need a marker-pen sweep",
+    "Section titles in dark/light portfolios that want a reveal moment",
+    "Pricing or feature headlines where one word should pop",
+    "Anywhere you want a subtle, motion-rich text emphasis"
+  ],
+  "when_not_to_use": [
+    "Body copy where the inversion will hurt readability",
+    "Apps that must support very old browsers without mix-blend-mode",
+    "Performance-critical pages with dozens of animated spans"
+  ],
+  "accessibility_notes": "The animation is purely decorative and the underlying text remains fully readable in the DOM; pair with `prefers-reduced-motion` checks at the app level to disable. No aria attributes are needed.",
+  "customization_guide": "Pass `from`, `delay`, `inView`, `once` as props; tweak the spring in the `transition` object for snappier or lazier motion. The highlight color is hard-coded as `bg-black dark:bg-white` — swap for a CSS var to brand it.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 75,
+  "tags": ["text-effect", "hover-animation", "scroll-animation", "marker-pen", "mix-blend", "motion", "editorial", "headline", "reveal", "minimalist"],
+  "similar_components": []
+}

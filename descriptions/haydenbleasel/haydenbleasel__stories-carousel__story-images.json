@@ -1,0 +1,66 @@
+{
+  "uid": "haydenbleasel/components/haydenbleasel/stories-carousel/story-images",
+  "name": "stories-carousel",
+  "slug": "stories-carousel",
+  "author": "haydenbleasel",
+  "source_path": "components/haydenbleasel/stories-carousel/story-images.tsx",
+  "url": "https://21st.dev/@haydenbleasel/components/stories-carousel",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Story-images variant of the stories-carousel — identical source to the parent file. A composable Instagram-style stories carousel built on shadcn Carousel with Story cards (200px wide) supporting StoryImage (object-cover), StoryVideo (hover/focus play with #t=NN start time), StoryAuthor avatar + name overlays, StoryTitle, and StoryOverlay gradients.",
+  "design_language": "Story-card aesthetic — rounded-xl cards with bg-muted/40, hover:scale-[1.02] + shadow-lg, object-cover media, white text overlays, gradient backdrops.",
+  "aesthetic": "Social-media stories carousel (images variant copy)",
+  "components_breakdown": [
+    "Stories / StoriesContent: Carousel wrapper and content",
+    "Story: 200px-wide focusable role=button card",
+    "StoryImage: Absolute-fill object-cover img with required alt",
+    "StoryVideo: Hover/focus-play video with #t=NN start time",
+    "StoryAuthor + StoryAuthorImage + StoryAuthorName: Avatar + name overlay",
+    "StoryTitle / StoryOverlay: Top text and gradient overlays"
+  ],
+  "key_features": [
+    "Embla carousel via shadcn",
+    "Hover-to-play video with #t=NN start time",
+    "200px-wide story cards with hover scale",
+    "Keyboard accessible (role=button, tabIndex=0, focus-visible ring)",
+    "Required alt on StoryImage",
+    "Identical source to stories-carousel.tsx"
+  ],
+  "interactions": [
+    "Drag carousel horizontally",
+    "Hover video story plays; mouse-out pauses and resets",
+    "Focus video story plays; blur pauses and resets",
+    "Hover story scales up"
+  ],
+  "when_to_use": [
+    "Social-media-style stories carousels with image content",
+    "Product preview rows",
+    "Anywhere short hover-to-play media previews fit"
+  ],
+  "when_not_to_use": [
+    "Apps without shadcn Carousel",
+    "Mobile-only contexts (hover doesn't work)"
+  ],
+  "accessibility_notes": "Story has role=button and tabIndex=0 with focus-visible ring. StoryImage alt is required. StoryVideo is keyboard-focusable. Avatars have alt text.",
+  "customization_guide": "Compose Stories > StoriesContent > Story with StoryImage/StoryVideo + StoryAuthor/StoryTitle/StoryOverlay. Source is identical to stories-carousel.tsx.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["carousel", "stories", "social", "image", "shadcn", "embla", "compound-component", "media"],
+  "similar_components": ["haydenbleasel/stories-carousel"]
+}

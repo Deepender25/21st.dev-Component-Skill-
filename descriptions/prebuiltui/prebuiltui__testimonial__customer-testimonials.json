@@ -1,0 +1,75 @@
+{
+  "uid": "prebuiltui/prebuiltui/testimonial/customer-testimonials",
+  "name": "testimonial",
+  "slug": "testimonial",
+  "author": "prebuiltui",
+  "source_path": "components/prebuiltui/testimonial/customer-testimonials.tsx",
+  "url": "https://21st.dev/@prebuiltui/components/testimonial/customer-testimonials",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 108,
+  "likes": 0,
+  "bookmarks": 24,
+  "created_at": "2025-09-11T07:04:08.910134",
+  "original_prompt": "Here is Testimonial component",
+  "what_it_does": "Variant of the prebuiltui testimonial component that matches its filename intent — three customer testimonial cards in a flex-wrap row, each with a portrait image (hover scale-105), quote, author name ('— John Doe') and gradient-clipped job title. Identical to the base testimonial component.",
+  "design_language": "Dark editorial testimonial cards with rounded-2xl corners, gradient-clipped job titles (purple → orange → purple via #8B5CF6/#E0724A/#9938CA), and a subtle gray-600 border-b under the quote. Uses Poppins font, a 270px portrait image with object-top cropping, and a bottom fade for legibility.",
+  "aesthetic": "Dark editorial testimonial showcase",
+  "components_breakdown": [
+    "Example (default export): centered flex-wrap row of three identical black testimonial cards"
+  ],
+  "key_features": [
+    "Three hardcoded testimonial cards with portrait image, quote, author and gradient job title",
+    "Hover scale-105 zoom on the portrait image with 300ms transition",
+    "Black-to-transparent gradient overlay on each image for bottom-area legibility",
+    "Gradient-clipped job titles using bg-gradient-to-r from-[#8B5CF6] via-[#E0724A] to-[#9938CA]",
+    "Responsive flex-wrap layout with gap-6 between cards",
+    "Poppins font loaded via inline Google Fonts @import"
+  ],
+  "interactions": [
+    "Hover a card image: scales up to 1.05 over 300ms"
+  ],
+  "when_to_use": [
+    "Marketing landing pages showcasing customer testimonials",
+    "Dark-themed product pages needing a testimonial strip",
+    "Agency or studio portfolio sites",
+    "Anywhere a compact three-card testimonial row fits"
+  ],
+  "when_not_to_use": [
+    "When you need a carousel or scrollable list — the layout is a static three-card row",
+    "Data-driven testimonials — the three cards are hardcoded with identical copy",
+    "Light-themed pages — the black card backgrounds would clash"
+  ],
+  "accessibility_notes": "Portrait images use empty alt attributes, so screen readers skip them entirely. The card has no heading or blockquote semantics — the quote is rendered as a plain <p>. The hover zoom provides no focus equivalent for keyboard users.",
+  "customization_guide": "Replace the three card image URLs and the quote/author/job-title copy in each div, adjust the gradient-clipped job title colours by changing the three hex stops, and tweak the max-w-80 card width. Restructuring would be needed to map over a testimonials prop array rather than hardcoding three near-identical blocks.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 50,
+  "tags": [
+    "testimonial",
+    "card",
+    "dark",
+    "gradient-text",
+    "marketing",
+    "saas",
+    "poppins",
+    "hover-animation",
+    "landing-page",
+    "prebuiltui"
+  ],
+  "similar_components": [
+    "prebuiltui/testimonial",
+    "prebuiltui/testimonial/customer-review-cards",
+    "prebuiltui/testimonial/modern-customer-testimonial"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "patrick.thomas.dunn1988/components/patrick.thomas.dunn1988/bloodline",
+  "name": "bloodline",
+  "slug": "bloodline",
+  "author": "patrick.thomas.dunn1988",
+  "source_path": "components/patrick.thomas.dunn1988/bloodline.tsx",
+  "url": "https://21st.dev/@patrick.thomas.dunn1988/components/bloodline",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Renders a basic counter demo: a heading 'Component Example', a subheading showing the current count, and two buttons (+/-) that increment or decrement the count via useState. The container is a centered flex column with rounded-lg padding.",
+  "design_language": "Generic demo placeholder using Tailwind utility classes for a centered column layout with a 2xl bold heading, xl semibold count, and two side-by-side buttons. No theme tokens or design system beyond cn() and raw utilities.",
+  "aesthetic": "Generic starter counter demo",
+  "components_breakdown": [
+    "Component: default export with useState count, renders h1, h2 and two buttons in a flex-col container"
+  ],
+  "key_features": [
+    "useState counter with increment and decrement buttons",
+    "cn() utility applied to a static class string (no conditional classes)",
+    "Centered flex-col layout with rounded-lg padding"
+  ],
+  "interactions": [
+    "Click + increments count",
+    "Click - decrements count"
+  ],
+  "when_to_use": [
+    "Quick scaffolding to verify a build or render pipeline",
+    "As a starting point for a more elaborate counter UI"
+  ],
+  "when_not_to_use": [
+    "Production UIs (it's a placeholder)",
+    "Anywhere meaningful design is expected"
+  ],
+  "accessibility_notes": "Buttons are native <button> elements so they are keyboard accessible, but they lack aria-labels and the count has no aria-live region to announce changes. Heading hierarchy (h1 then h2) is reasonable.",
+  "customization_guide": "This is a placeholder. Replace the body with real content; the cn import and useState can be removed if unused. The class string is static so cn adds little value here.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "demo", "placeholder", "starter", "useState", "minimalist", "button", "interactive"],
+  "similar_components": []
+}

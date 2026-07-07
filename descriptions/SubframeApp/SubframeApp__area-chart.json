@@ -1,0 +1,55 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/area-chart",
+  "name": "Area Chart",
+  "slug": "area-chart",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/area-chart.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/area-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Wraps `@subframe/core`'s `AreaChart` primitive with safe defaults: a demo dataset of Psychology/Business/Biology values across five years, a `Year` index, a four-shade teal palette (`#0c6d62`, `#12a594`, `#10b3a3`, `#0b544a`), and `dark` mode forced on. Accepts `data`, `categories`, `index`, `stacked`, and `className` props to override.",
+  "design_language": "Subframe dashboard aesthetic — fixed 80px height full-width chart panel with a tonal teal palette and dark theme. The wrapper handles twClassNames via `@subframe/core`'s utility.",
+  "aesthetic": "Dashboard area chart in dark teal palette.",
+  "components_breakdown": [
+    "AreaChartRoot (default + named export, forwardRef): wraps SubframeCore.AreaChart with safe defaults and a teal color palette"
+  ],
+  "key_features": [
+    "Safe-defaults dataset (5 years × 3 categories)",
+    "Four-shade teal color palette baked in",
+    "Dark mode forced via `dark` prop",
+    "Configurable data, categories, index, stacked flag",
+    "Fixed h-80 w-full sizing with className override"
+  ],
+  "interactions": [
+    "Hover: SubframeCore.AreaChart provides native tooltip on hover (per underlying primitive)"
+  ],
+  "when_to_use": [
+    "Dashboard analytics panels showing trends over time",
+    "Multi-series comparisons (e.g. departments, products, regions)",
+    "Anywhere a Subframe-styled dark area chart fits"
+  ],
+  "when_not_to_use": [
+    "Light-theme dashboards (dark is hardcoded on)",
+    "Projects not using @subframe/core",
+    "Charts requiring custom tooltip or legend markup"
+  ],
+  "accessibility_notes": "Delegates to SubframeCore.AreaChart for SVG markup and any built-in ARIA; the wrapper does not add aria-label or summary text — consumers should provide a descriptive label or table fallback.",
+  "customization_guide": "Pass your own `data`, `categories`, and `index` props; toggle `stacked={true}` for stacked areas. Override the colors by extending `otherProps` (the wrapper hardcodes the palette via the `colors` prop, so remove it from the spread or fork the file). The dark flag is also hardcoded — fork or override.",
+  "dependencies": { "runtime": ["@subframe/core"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 77,
+  "tags": ["chart", "area-chart", "data-visualization", "dashboard", "subframe", "teal", "dark-mode", "analytics", "ui", "saas"],
+  "similar_components": ["SubframeApp/area-chart__area-chart-one", "SubframeApp/area-chart__area-chart-two", "SubframeApp/area-chart__dark-chart", "SubframeApp/bar-chart"]
+}

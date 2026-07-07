@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-scroll-shadow/visibility-change",
+  "name": "heroui-scroll-shadow",
+  "slug": "heroui-scroll-shadow",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-scroll-shadow/visibility-change.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-scroll-shadow/visibility-change",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-scroll-shadow/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-scroll-shadow/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ScrollShadow — scroll container that fades overflowing edges with configurable orientation, size, visibility, and hidden scrollbar.",
+  "what_it_does": "Re-exports HeroUI v3's ScrollShadow primitive and ScrollShadowVisibility type in the visibility-change variant, which demonstrates configuring when the fade shadows are visible (always, while scrolling, or auto based on overflow). This is a thin client wrapper that imports HeroUI styles and re-exports the primitive and its visibility type.",
+  "design_language": "HeroUI v3 token-driven styling with gradient fade shadows whose visibility is governed by the ScrollShadowVisibility mode. Always-visible modes show the fade whenever there's overflow; auto modes hide the fade when at rest.",
+  "aesthetic": "minimalist scroll-fade with visibility modes",
+  "components_breakdown": [
+    "ScrollShadow — HeroUI scroll container with configurable shadow visibility",
+    "ScrollShadowVisibility — type controlling when shadows are visible"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ScrollShadow with visibility modes",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Supports always, while-scrolling, and auto visibility modes"
+  ],
+  "interactions": [
+    "Fade shadows appear or hide based on the visibility mode and scroll position",
+    "Auto mode typically hides the fade at rest"
+  ],
+  "when_to_use": [
+    "Polished UIs where always-visible fades feel heavy",
+    "Mobile-style scroll areas where fades should only appear while scrolling",
+    "HeroUI v3 apps wanting fine-grained fade control"
+  ],
+  "when_not_to_use": [
+    "Cases where the default visibility is sufficient",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI ScrollShadow primitive. Visibility mode is purely decorative; ensure the scroll container remains keyboard-operable regardless of fade visibility.",
+  "customization_guide": "Visibility mode is set via the visibility prop at the call site; theme tokens control the fade color. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["scroll-shadow", "scroll-container", "visibility", "heroui", "client-component", "ui-primitive", "re-export", "fade-shadow"],
+  "similar_components": ["hero_ui/heroui-scroll-shadow", "hero_ui/heroui-scroll-shadow__hide-scroll-bar"]
+}

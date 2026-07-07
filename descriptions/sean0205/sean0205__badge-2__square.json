@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/square",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/square.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/square",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 highlighting the default `shape='default'` (square-cornered) configuration. The CVA primitive uses size-aware radius — rounded-md for lg/md and rounded-sm for sm/xs — to keep the badge optically balanced across sizes. This entry previews the default square-cornered look (as opposed to shape='circle' for pills).",
+  "design_language": "Functional SaaS square badge — slightly rounded corners that read as 'data' rather than 'callout'. The rounded-md (lg/md) and rounded-sm (sm/xs) ramp keeps small badges from looking too sharp while large badges retain a clean rectangular feel.",
+  "aesthetic": "Standard SaaS data badge — functional, scannable, never decorative.",
+  "components_breakdown": [
+    "Badge — CVA primitive showcased with shape='default' (the implicit default)",
+    "BadgeButton — dismiss icon",
+    "BadgeDot — status dot",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Size-aware radius: rounded-md for lg/md, rounded-sm for sm/xs",
+    "Default shape (no extra prop needed) — square is the implicit baseline",
+    "Works with all variants, appearances, and sizes",
+    "Inherits focus:ring-2 and disabled handling",
+    "Pairs cleanly with text content (single-line labels)"
+  ],
+  "interactions": [
+    "Hover — BadgeButton opacity lifts from 60% to 100%",
+    "Focus — focus:ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 50% opacity"
+  ],
+  "when_to_use": [
+    "Status pills in data tables and lists",
+    "Category tags in filter sidebars",
+    "Notification count badges in headers",
+    "Audit-log event labels (created, updated, deleted)"
+  ],
+  "when_not_to_use": [
+    "Marketing callouts where a pill (shape='circle') feels friendlier",
+    "Avatar-overlay count badges where rounded-full matches the avatar shape",
+    "Onboarding flows where softer shapes match the editorial tone"
+  ],
+  "accessibility_notes": "Square badges inherit the parent's focus-ring and disabled semantics. No additional a11y considerations beyond the base Badge.",
+  "customization_guide": "The default shape requires no extra prop — simply omit shape. To get a fully square (radius=0) look, override the rounded-* utilities in your className.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "square",
+    "default-shape",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "status-pill",
+    "data-badge"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/circle",
+    "sean0205/badge-2/size",
+    "sean0205/badge-2/outline"
+  ]
+}

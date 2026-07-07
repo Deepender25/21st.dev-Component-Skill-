@@ -1,0 +1,49 @@
+{
+  "uid": "lyanchouss/components/lyanchouss/login-signup/register-card",
+  "name": "login-signup",
+  "slug": "login-signup",
+  "author": "lyanchouss",
+  "source_path": "components/lyanchouss/login-signup/register-card.tsx",
+  "url": "https://21st.dev/@lyanchouss/components/login-signup",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/login-signup/default/preview.1756677907262.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-01T10:00:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Subpath copy of the lyanchouss login-signup card bundled as a 'register-card' variant. Renders the same dark zinc-950 auth screen with animated accent lines, Canvas 2D particle field, glassmorphic Card, email/password fields, OAuth buttons, and fade-up entrance.",
+  "design_language": "Brutalist glassmorphic auth identical to parent: zinc-950 backdrop, animated zinc-800 accent lines, backdrop-blur Card, white Continue button.",
+  "aesthetic": "Minimalist dark auth screen subpath variant for registration flows.",
+  "components_breakdown": [
+    "LoginCardSection: default export identical to parent login-signup file"
+  ],
+  "key_features": [
+    "shadcn Card primitives",
+    "Password toggle, remember-me, forgot password",
+    "GitHub + Google OAuth",
+    "Animated accent lines with draw-in + shimmer",
+    "Canvas 2D particle field",
+    "Card fade-up entrance"
+  ],
+  "interactions": [
+    "Toggle password visibility",
+    "Click Continue / OAuth (no handlers wired)"
+  ],
+  "when_to_use": ["Dark SaaS auth screens", "shadcn auth demos", "Premium registration experiences"],
+  "when_not_to_use": ["Light-theme contexts", "Production auth without submit wiring"],
+  "accessibility_notes": "Inputs have associated Labels, password toggle has aria-label. Canvas not aria-hidden.",
+  "customization_guide": "Swap copy, replace OAuth icons, wire Continue onClick.",
+  "dependencies": { "runtime": ["lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 268,
+  "tags": ["auth", "register", "sign-up", "shadcn", "dark", "glassmorphism", "particles", "oauth", "minimalist", "brutalist", "form", "subpath"],
+  "similar_components": ["lyanchouss/login-signup"]
+}

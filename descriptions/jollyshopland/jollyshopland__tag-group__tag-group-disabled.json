@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/tag-group/tag-group-disabled",
+  "name": "tag-group",
+  "slug": "tag-group/tag-group-disabled",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/tag-group/tag-group-disabled.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/tag-group/tag-group-disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/tag-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TagGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland tag-group primitive library. The tag-group-disabled variant showcases the Tag's data-[disabled] styling: cursor-not-allowed and opacity-50 on each tag, with react-aria-components blocking interaction. The file is byte-identical to tag-group.tsx and ships the same TagGroup, TagList, Tag, badgeVariants, JollyTagGroup exports.",
+  "design_language": "shadcn-style tag group with explicit disabled affordance — 50% opacity and not-allowed cursor on each tag — preserving the rounded-full pill and badgeVariants visual language.",
+  "aesthetic": "Enterprise SaaS tag selector, disabled state.",
+  "components_breakdown": [
+    "TagGroup: re-export of AriaTagGroup (isDisabled passed by consumer)",
+    "TagList: aria tag list with flex-wrap gap-2",
+    "Tag: aria tag with data-[disabled] opacity-50 and cursor-not-allowed",
+    "JollyTagGroup: composed component passing isDisabled through"
+  ],
+  "key_features": [
+    "Disabled styling via data-[disabled] Tailwind variants on Tag",
+    "Built on react-aria-components for proper disabled semantics",
+    "Visual dimming via opacity-50 and cursor-not-allowed",
+    "All badgeVariants still render but dimmed"
+  ],
+  "interactions": [
+    "Disabled tags are non-interactive on click",
+    "Keyboard activation is blocked by react-aria when isDisabled is true",
+    "Hover/selected visuals still render but dimmed"
+  ],
+  "when_to_use": [
+    "Forms where the tag group is visible but gated by another control",
+    "Read-only views that show stored tags without allowing edits",
+    "Conditional form states where some tag groups are locked"
+  ],
+  "when_not_to_use": [
+    "Editable tag groups (use the base tag-group component)",
+    "Hidden controls (use conditional rendering instead)"
+  ],
+  "accessibility_notes": "Disabled tag groups inherit react-aria's isDisabled semantics, exposing aria-disabled and preventing keyboard interaction while remaining visible to assistive tech.",
+  "customization_guide": "Pass isDisabled to JollyTagGroup or TagGroup to activate the disabled styling. Adjust dimming via the data-[disabled] utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 159,
+  "tags": [
+    "tag-group",
+    "chips",
+    "disabled",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter",
+    "readonly"
+  ],
+  "similar_components": [
+    "jollyshopland/tag-group",
+    "shadcn/badge"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/item/header",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item/header.tsx",
+  "url": "https://21st.dev/@shadcn/components/item/header",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Variant of the shadcn Item primitive intended for compositions using ItemHeader (a basis-full row that wraps to its own line above the main content). The shipped source is identical to the base item module — it exports ItemGroup, ItemSeparator, Item, ItemMedia, ItemContent, ItemTitle, ItemDescription, ItemActions, ItemHeader, and ItemFooter. The header variant is composed by rendering ItemHeader (with title and timestamp or actions) as the first child of Item so it visually separates from the body via flex-wrap.",
+  "design_language": "shadcn/ui minimal flat. ItemHeader uses flex basis-full items-center justify-between gap-2 to span the full width and place left/right content on opposite edges. Item uses flex flex-wrap so the basis-full header wraps to its own line, with ItemMedia + ItemContent + ItemActions flowing on the next line.",
+  "aesthetic": "Editorial SaaS list item with full-width header row, dark-mode ready.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container",
+    "ItemSeparator — horizontal divider",
+    "Item — flex container with variant/size/asChild and flex-wrap for header support",
+    "ItemMedia — media slot (icon, image, or avatar)",
+    "ItemContent — flex-1 inner wrapper for title + description",
+    "ItemTitle — small font-medium title",
+    "ItemDescription — muted line-clamp-2 description",
+    "ItemActions — actions slot",
+    "ItemHeader — basis-full header row with justify-between for left/right content",
+    "ItemFooter — basis-full footer row"
+  ],
+  "key_features": [
+    "ItemHeader uses basis-full to wrap to its own line in flex-wrap layouts",
+    "ItemHeader justify-between places left/right content on opposite edges",
+    "Item supports flex-wrap so header + body + footer stack naturally",
+    "Item supports variant (default/outline/muted) and size (default/sm)",
+    "Item supports asChild via Radix Slot",
+    "Anchor children get hover:bg-accent/50 transition"
+  ],
+  "interactions": [
+    "Hover on anchor-wrapped Item triggers bg-accent/50",
+    "Focus-visible on Item triggers border-ring and ring-[3px]",
+    "Header content (timestamps, badges) is non-interactive by default"
+  ],
+  "when_to_use": [
+    "Notification items with a header row showing actor + timestamp",
+    "Comment items with a header row showing author + post date",
+    "Activity feed items with a header row showing action type + relative time",
+    "List rows where a top-row label/timestamp improves scannability"
+  ],
+  "when_not_to_use": [
+    "Items where the header would duplicate the title (skip ItemHeader)",
+    "Compact single-line items (use ItemMedia + ItemContent + ItemActions only)",
+    "Items where header/footer rows add visual noise without value"
+  ],
+  "accessibility_notes": "ItemGroup uses role=list. ItemHeader content like timestamps should use the <time> element with datetime attribute for screen readers. Header badges should have accessible names.",
+  "customization_guide": "Place ItemHeader as the first child of Item to get a full-width top row. Use justify-between to split left/right content. Pair with ItemFooter for a footer row. Override basis-full if you want the header to sit inline with body content.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "header",
+    "list-item",
+    "flex-wrap",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "notification-list",
+    "activity-feed"
+  ],
+  "similar_components": [
+    "shadcn/item",
+    "shadcn/item/dropdown",
+    "shadcn/card"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "dillionverma/components/dillionverma/meteors",
+  "name": "Meteors",
+  "slug": "meteors",
+  "author": "dillionverma",
+  "source_path": "components/dillionverma/meteors.tsx",
+  "url": "https://21st.dev/@dillionverma/components/meteors",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Renders N (default 20) meteor streaks emanating from a center point, each rotated 215° with a 50px gradient tail (`from-[#64748b]` to transparent) drawn via a `::before` pseudo-element. Each meteor has randomized horizontal offset (-400 to +400px), animation delay (0.2–0.8s), and animation duration (2–10s) via the `animate-meteor-effect` Tailwind keyframes.",
+  "design_language": "MagicUI meteor shower — slate-500 dots with a slate-600→transparent tail streaking diagonally across the parent. Designed to layer over a dark hero section.",
+  "aesthetic": "magicui meteor-shower background",
+  "components_breakdown": [
+    "Meteors — fragment of N span elements with randomized offsets, delays, durations, and a ::before gradient tail"
+  ],
+  "key_features": [
+    "N meteors (default 20) with randomized positions and timings",
+    "215° rotation for diagonal streak direction",
+    "::before gradient tail (50px, slate-600 → transparent)",
+    "Random animation delay (0.2–0.8s) and duration (2–10s)",
+    "Driven by `animate-meteor-effect` Tailwind keyframes (host must define)",
+    "Configurable count via `number` prop"
+  ],
+  "interactions": [
+    "Idle — meteors continuously streak across the parent at random intervals",
+    "No user interaction"
+  ],
+  "when_to_use": [
+    "Dark hero sections wanting a cosmic/space vibe",
+    "Sci-fi or astronomy themed landing pages",
+    "404 or 'under construction' pages with a meteor shower accent",
+    "Anywhere a dynamic dark background adds drama"
+  ],
+  "when_not_to_use": [
+    "Light backgrounds — the slate meteors are nearly invisible",
+    "Reading-focused sections — motion distracts",
+    "Apps requiring prefers-reduced-motion support (no fallback)"
+  ],
+  "accessibility_notes": "Spans are decorative but lack `aria-hidden`. The continuous motion has no reduced-motion fallback. Add aria-hidden explicitly when integrating.",
+  "customization_guide": "Pass `number` to control meteor count and `className` to override styling. The position range (-400 to +400), delay range (0.2–0.8s), duration range (2–10s), rotation (215°), and tail length (50px) are hardcoded — edit the source to change. The `animate-meteor-effect` keyframes must be defined in the host Tailwind config.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 32,
+  "tags": ["background-effect", "meteors", "magicui", "animation", "cosmic", "dark-mode", "decorative", "hero", "streak", "marketing"],
+  "similar_components": ["dillionverma/particles", "dillionverma/orbiting-circles", "dillionverma/warp-background"]
+}

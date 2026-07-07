@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/toggle-button/toggle-with-text",
+  "name": "toggle-button",
+  "slug": "toggle-button/toggle-with-text",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/toggle-button/toggle-with-text.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/toggle-button/toggle-with-text",
+  "preview_url": "https://cdn.21st.dev/larsen66/toggle-button/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ToggleButton component",
+  "what_it_does": "Variant registry entry for the jollyshopland toggle-button primitive library. The toggle-with-text variant demonstrates using the Toggle primitive with a text label child (rather than icon-only). The toggleVariants inline-flex items-center justify-center baseline handles text alignment. The file is byte-identical to toggle-button.tsx (and toggle-group.tsx) and ships the same Toggle, ToggleButtonGroup, toggleVariants exports.",
+  "design_language": "shadcn-style text toggle button — rounded-md inline-flex items-center justify-center, ready to host a text label, with accent-on-selected and muted-on-hover treatment.",
+  "aesthetic": "Text-label segmented control toggle.",
+  "components_breakdown": [
+    "Toggle: aria toggle button with text children",
+    "ToggleButtonGroup: aria toggle button group",
+    "toggleVariants: cva config with inline-flex items-center justify-center"
+  ],
+  "key_features": [
+    "Text-label toggle button via toggleVariants baseline",
+    "Built on react-aria-components for full semantics",
+    "Both default and outline variants compatible",
+    "All sizes (default, sm, lg) compatible"
+  ],
+  "interactions": [
+    "Click toggle to select/deselect",
+    "Selected toggle swaps to accent background",
+    "Hover dims to muted background"
+  ],
+  "when_to_use": [
+    "Segmented controls with text labels (e.g., 'Left | Center | Right' alignment)",
+    "View-mode toggles with text descriptors",
+    "Anywhere text-based toggle groups are needed"
+  ],
+  "when_not_to_use": [
+    "Icon-only toggles (use the icon-only pattern)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ToggleButton; the text label provides the accessible name automatically.",
+  "customization_guide": "Nest text inside Toggle. Add gap-X utilities via className if pairing text with an icon.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": [
+    "toggle-button",
+    "with-text",
+    "segmented-control",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "toolbar"
+  ],
+  "similar_components": [
+    "jollyshopland/toggle-button",
+    "shadcn/toggle"
+  ]
+}

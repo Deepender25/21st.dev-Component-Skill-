@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/scrollable-native-scrollbar",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/scrollable-native-scrollbar.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/scrollable-native-scrollbar",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended for scrollable dialog content using the browser's native scrollbar — a Radix Dialog with `overflow-y-auto` baked into DialogContent and `max-h-[calc(100%-4rem)]` so long content scrolls within the modal. The shipped source is the generic Dialog (no custom scrollbar styling); the listing preview shows it with tall scrollable body content rendered with the OS-default scrollbar.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The DialogContent's overflow-y-auto surfaces the browser-native scrollbar inside the modal.",
+  "aesthetic": "Quiet, professional SaaS modal with native-look scrollbar inside the content area.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with overflow-y-auto, max-h-[calc(100%-4rem)], Cross2Icon close button",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically (overflow-y-auto) when content exceeds max-h-[calc(100%-4rem)]",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Responsive footer stacks on mobile and goes row on sm+"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Scroll inside DialogContent when body content exceeds the viewport-bounded height — uses OS-native scrollbar",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Long-form content where the OS-native scrollbar is preferred over a custom-styled one",
+    "Cross-platform consistency where you want scrollbar behaviour to match the rest of the OS",
+    "Dialogs shown on platforms where custom scrollbar styling may render inconsistently"
+  ],
+  "when_not_to_use": [
+    "Design systems that mandate a custom-styled scrollbar for brand consistency",
+    "Short confirmation dialogs where scroll is unnecessary",
+    "Very long content that would be more usable on a dedicated page"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. Native scrollbars are well-supported by assistive technology.",
+  "customization_guide": "The DialogContent already has overflow-y-auto and a viewport-bounded max-height — drop in tall content directly and the native scrollbar will appear automatically. To switch to a custom-styled scrollbar, layer WebKit scrollbar utility classes onto DialogContent via className.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "scrollable", "native-scrollbar", "shadcn", "radix", "tailwind", "overlay", "long-content", "saas"],
+  "similar_components": ["originui/dialog", "originui/dialog/scrollable-custom-scrollbar", "originui/dialog/scrollable-sticky-header", "shadcn/dialog"]
+}

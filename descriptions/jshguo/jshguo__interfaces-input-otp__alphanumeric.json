@@ -1,0 +1,52 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-input-otp/alphanumeric",
+  "name": "InputOTP",
+  "slug": "InputOTP",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-input-otp/alphanumeric.tsx",
+  "url": "https://21st.dev/@jshguo/components/InputOTP",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-input-otp.tsx: the shadcn OTP input primitive built on the input-otp library, exporting InputOTP, InputOTPGroup, InputOTPSlot, and InputOTPSeparator. The 'alphanumeric' filename suggests a letters+digits variant, but the code itself ships only the primitive — the allowed character set is configured by passing the pattern prop to OTPInput at the call site, not in this file.",
+  "design_language": "Standard shadcn OTP aesthetic — 36px bordered cells, dark-mode-aware tokens, active-slot ring, blinking fake caret. No variant-specific styling.",
+  "aesthetic": "Plain shadcn OTP primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator — primitive set identical to the base file"
+  ],
+  "key_features": [
+    "input-otp library under the hood",
+    "Per-slot active ring and fake caret animation",
+    "Carbon Subtract icon separator",
+    "Local cn() helper"
+  ],
+  "interactions": [
+    "Type to fill slots, backspace to delete, paste to auto-fill"
+  ],
+  "when_to_use": [
+    "OTP / verification code entry where you intend to allow alphanumeric input via the pattern prop",
+    "Anywhere the shadcn OTP primitive is expected"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-configured alphanumeric-pattern demo — this is just the primitive",
+    "Single-line numeric inputs"
+  ],
+  "accessibility_notes": "Relies on input-otp's a11y semantics; separator has role=separator.",
+  "customization_guide": "Pass pattern=\"[A-Z0-9]\" (or similar) to InputOTP at the call site to enable alphanumeric entry. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["input-otp", "@carbon/icons-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 79,
+  "tags": ["input", "otp", "verification", "auth", "shadcn", "primitive", "tailwind", "input-otp", "carbon-icons", "ui-primitive", "form", "variant"],
+  "similar_components": ["jshguo/interfaces-input-otp"]
+}

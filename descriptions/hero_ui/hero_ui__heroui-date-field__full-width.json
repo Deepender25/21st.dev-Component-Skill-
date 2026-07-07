@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/full-width",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/full-width.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/full-width",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The full-width variant of the hero_ui DateField. Passing `fullWidth` to the root sets `data-full-width=\"true\"`, which makes the field container take 100% of its parent's width, and the input group follows via the same attribute selector. All other behavior — per-segment spinbutton input, controlled/uncontrolled modes, granularity, validation — is identical to the base component.",
+  "design_language": "Dark-mode-first design system using injected CSS. The full-width mode simply swaps the input-group's inline-flex sizing to `width: 100%`; the field container itself goes from `width: fit-content` to `width: 100%`. All other tokens (height, radius, focus ring) are preserved.",
+  "aesthetic": "Modern SaaS dark UI stretching the segmented input to fill its parent.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — accepts `fullWidth`, sets `data-full-width` on root",
+    "DateField.Group (DateInputGroup) — accepts `fullWidth`, mirrors the attribute",
+    "DateField.Input / Segment — segmented input area and per-segment spinbuttons",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Label / Description / FieldError — text slots",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Full-width mode via `fullWidth` prop on both root and input group",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled and uncontrolled modes",
+    "Granularity prop (day/hour/minute/second) controls which time segments render",
+    "Required, disabled, and invalid states with ARIA",
+    "Light and dark theme tokens"
+  ],
+  "interactions": [
+    "Type digits into the focused segment; auto-advances when buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right move between segments",
+    "Backspace/Delete clear the value",
+    "Width follows the parent container at all viewport sizes"
+  ],
+  "when_to_use": [
+    "Mobile-first forms where the date input should span the full screen width",
+    "Modal dialogs where the input needs to align with other full-width fields",
+    "Filter rows that stretch to fill a column"
+  ],
+  "when_not_to_use": [
+    "Inline forms where a fixed-width date field is desired for visual rhythm",
+    "Tables where a wide date input would push other columns"
+  ],
+  "accessibility_notes": "Full-width mode doesn't change the ARIA wiring; per-segment spinbutton semantics, focus ring, and `role=\"alert\"` field error all remain intact. The wider click target improves touch usability.",
+  "customization_guide": "The full-width behavior is purely CSS via `[data-full-width=\"true\"] { width: 100% }`. To change the max width, add a `max-width` rule on the same selector, or wrap the field in a constrained container.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "full-width", "responsive", "design-system", "heroui", "dark-mode", "form-input", "spinbutton", "keyboard-navigation"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__variants"]
+}

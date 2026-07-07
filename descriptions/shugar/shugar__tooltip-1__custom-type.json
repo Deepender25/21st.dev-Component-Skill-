@@ -1,0 +1,57 @@
+{
+  "uid": "shugar/components/shugar/tooltip-1/custom-type",
+  "name": "tooltip-1",
+  "slug": "tooltip-1",
+  "author": "shugar",
+  "source_path": "components/shugar/tooltip-1/custom-type.tsx",
+  "url": "https://21st.dev/@shugar/components/tooltip-1/custom-type",
+  "preview_url": "https://cdn.21st.dev/shugar/tooltip-1/default/preview.1751892199167.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 72,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-07T12:43:33.957713",
+  "original_prompt": "A set of headings, vertically stacked, that each reveal an related section of content. Commonly referred to as an accordion.",
+  "what_it_does": "Same Tooltip component as the base entry; the variant preview demonstrates the `type` prop, which selects one of five color tokens — default (geist-foreground on background-100), success (green), warning (amber with black text), error (red), or violet (purple). All other props (position, boxAlign, delay, tip, center) remain available.",
+  "design_language": "Geist/Vercel status-colored tooltip palette: each type swaps both the background and text color (success/warning/error/violet) for high contrast. Same 13px font-sans, max-w-52, rounded-lg shape as the default type.",
+  "aesthetic": "Status-aware tooltip gallery.",
+  "components_breakdown": [
+    "Tooltip — root wrapper; `type` prop selects a token from the types map",
+    "types map — default/success/warning/error/violet color triplets (bg + text)"
+  ],
+  "key_features": [
+    "Five color types: default, success, warning, error, violet",
+    "Each type swaps background and text color together for guaranteed contrast",
+    "Warning uses black-on-amber for legibility; others use white-on-color",
+    "All base Tooltip features (position, boxAlign, delay, tip, center, custom content) preserved"
+  ],
+  "interactions": [
+    "Hover for delay (default 500ms) shows the colored tooltip",
+    "Mouseleave hides the tooltip",
+    "Color is fixed per-render"
+  ],
+  "when_to_use": [
+    "Success tooltips confirming an action (e.g. \"Copied!\")",
+    "Warning tooltips on potentially destructive hover targets",
+    "Error tooltips showing why an icon is in an error state",
+    "Violet tooltips for branded or premium-tier hints"
+  ],
+  "when_not_to_use": [
+    "Default neutral tooltips — the default type is usually the right call",
+    "When color alone conveys meaning — pair with text or icon for accessibility"
+  ],
+  "accessibility_notes": "Status color is paired with text content, not color alone — good practice. The white-on-success/error/violet and black-on-warning combinations all meet WCAG AA contrast at 13px.",
+  "customization_guide": "Edit the `types` map to swap status colors; each entry is a pair of Tailwind classes (bg + text). The `!` prefixes override react-tooltip's defaults.",
+  "dependencies": { "runtime": ["react-tooltip", "clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": ["tooltip", "popover", "hover", "color-variants", "status", "react-tooltip", "geist", "vercel-style", "tailwind", "callout"],
+  "similar_components": ["shugar/tooltip-1", "shugar/tooltip", "shugar/note"]
+}

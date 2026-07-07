@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-radio-group/horizontal-orientation",
+  "name": "heroui-radio-group",
+  "slug": "heroui-radio-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-radio-group/horizontal-orientation.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-radio-group/horizontal-orientation",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-radio-group/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-radio-group/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 RadioGroup — accessible radio group with orientation, validation, variants, custom indicator, and disabled options.",
+  "what_it_does": "Re-exports HeroUI v3's RadioGroup and Radio primitives in the horizontal-orientation variant, where the radio options are laid out in a row instead of a column. This is a thin client wrapper that imports HeroUI styles and re-exports the primitives.",
+  "design_language": "HeroUI v3 token-driven form-field styling with bordered/filled variants and consistent focus rings. Horizontal orientation is set via the orientation prop; visual treatment per option is identical to the vertical variant.",
+  "aesthetic": "minimalist horizontal radio group",
+  "components_breakdown": [
+    "RadioGroup — HeroUI accessible single-select radio group container (horizontal)",
+    "Radio — individual radio option element"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 RadioGroup with horizontal orientation",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Options rendered in a single row"
+  ],
+  "interactions": [
+    "Arrow Left/Right and Up/Down keys move between options",
+    "Selection updates via controlled or uncontrolled props"
+  ],
+  "when_to_use": [
+    "Compact forms where vertical space is limited",
+    "Yes/No or short-option groups that fit in a row",
+    "HeroUI v3 apps needing horizontally laid out radios"
+  ],
+  "when_not_to_use": [
+    "Long option lists better suited to vertical layout",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI RadioGroup primitive. Horizontal orientation does not change the radiogroup role or arrow-key behaviour.",
+  "customization_guide": "Orientation is set via the orientation prop at the call site; theme tokens control visual treatment. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["radio-group", "single-select", "horizontal", "orientation", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-radio-group", "hero_ui/heroui-list-box"]
+}

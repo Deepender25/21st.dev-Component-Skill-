@@ -1,0 +1,75 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/line-chart/rainbow-line-chart",
+  "name": "line-chart",
+  "slug": "line-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/line-chart/rainbow-line-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/line-chart/rainbow-line-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual `<LineChart>` whose `<Line>` uses a multi-stop rainbow linearGradient stroke (typically via a `<defs><linearGradient>` with red→orange→yellow→green→blue→purple stops) on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; the rainbow stroke itself is supplied by the consumer via an SVG linearGradient. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, and shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — rainbow-gradient line chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with unique chart id and ChartContext provider",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark themes)",
+    "ChartTooltip — re-export of Recharts' Tooltip primitive",
+    "ChartTooltipContent — shadcn-styled tooltip body with dot/line/dashed indicators",
+    "ChartLegend — re-export of Recharts' Legend primitive",
+    "ChartLegendContent — shadcn-styled legend row with icon or color swatch",
+    "getPayloadConfigFromPayload — helper that resolves a payload back to its ChartConfig entry"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors)",
+    "Designed to be composed with a `<Line stroke=\"url(#rainbow)\">` referencing a consumer-defined multi-stop linearGradient"
+  ],
+  "interactions": [
+    "Hover the chart to trigger the shadcn-styled tooltip"
+  ],
+  "when_to_use": [
+    "Marketing dashboards that want a playful, eye-catching gradient stroke",
+    "Children's / education analytics where rainbow theming fits the brand",
+    "Hero charts where the line itself is the focal point"
+  ],
+  "when_not_to_use": [
+    "Accessibility-critical dashboards (rainbow strokes can be hard to read for colorblind users)",
+    "Multi-series charts where color encoding must distinguish series (rainbow would conflict)",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Rainbow strokes encode no semantic information; pair with text labels or tooltips so colorblind users can read the data.",
+  "customization_guide": "Pass a `config` prop for series labels. Compose with a Recharts `<LineChart>` and define your own `<linearGradient>` in `<defs>` with the desired rainbow stops, then reference it via `stroke=\"url(#your-gradient-id)`. Override className to change sizing.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "line-chart",
+    "rainbow",
+    "gradient",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "marketing",
+    "tooltip",
+    "legend"
+  ],
+  "similar_components": ["LegionWebDev/line-chart", "LegionWebDev/line-chart/glowing-line-chart"]
+}

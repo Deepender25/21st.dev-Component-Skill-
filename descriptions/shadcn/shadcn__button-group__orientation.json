@@ -1,0 +1,81 @@
+{
+  "uid": "shadcn/components/shadcn/button-group/orientation",
+  "name": "button-group",
+  "slug": "button-group",
+  "author": "shadcn",
+  "source_path": "components/shadcn/button-group/orientation.tsx",
+  "url": "https://21st.dev/@shadcn/components/button-group/orientation",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-group/default/preview.1760007612702.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 71,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-09T11:00:27.237026",
+  "original_prompt": "Here is Button Group component",
+  "what_it_does": "Variant of the shadcn ButtonGroup that demonstrates the orientation prop. The shipped source is identical to the base button-group module and exports ButtonGroup, ButtonGroupText, ButtonGroupSeparator, and buttonGroupVariants. The orientation variant switches the container between flex-row (horizontal, default) and flex-col (vertical), with adjacent-sibling border/radius stripping rules targeting left/right corners (horizontal) or top/bottom corners (vertical) accordingly.",
+  "design_language": "shadcn/ui minimal flat. CVA variant prop drives orientation without inline conditionals: horizontal strips rounded-l-none and border-l-0 on middle children, vertical strips rounded-t-none and border-t-0. The container uses w-fit items-stretch so children fill cross-axis height.",
+  "aesthetic": "Toolbar-style segmented control, horizontal or vertical, minimal SaaS UI.",
+  "components_breakdown": [
+    "ButtonGroup — container with role=group, data-orientation, and orientation variant",
+    "ButtonGroupText — muted bg-muted label/badge with asChild via Radix Slot",
+    "ButtonGroupSeparator — self-stretch divider, defaults to vertical orientation",
+    "buttonGroupVariants — exported CVA function"
+  ],
+  "key_features": [
+    "orientation=horizontal (default) — flex-row, strips left corners and borders on middle children",
+    "orientation=vertical — flex-col, strips top corners and borders on middle children",
+    "data-orientation attribute on container for CSS targeting",
+    "Separator defaults to vertical (suitable for horizontal groups); switch to horizontal for vertical groups",
+    "Focus-visible children elevated via [&>*]:focus-visible:z-10",
+    "ButtonGroupText supports asChild"
+  ],
+  "interactions": [
+    "Focus on any child elevates it to z-10",
+    "Click on children triggers their own handlers"
+  ],
+  "when_to_use": [
+    "Vertical tool palettes (image editor tools stacked)",
+    "Horizontal alignment toolbars (left/center/right/justify)",
+    "Volume sliders with vertical +/- controls",
+    "Sidebar action stacks where horizontal space is constrained"
+  ],
+  "when_not_to_use": [
+    "Single buttons (no need to fuse)",
+    "Responsive layouts that switch between orientations (use two separate groups instead)",
+    "Cases where children need independent rounded corners"
+  ],
+  "accessibility_notes": "Container uses role=\"group\". For toolbar semantics add role=\"toolbar\" and aria-orientation matching the visual orientation. Children inherit their own focus and keyboard semantics.",
+  "customization_guide": "Orientation is set via the orientation prop on ButtonGroup (\"horizontal\" | \"vertical\"). For vertical groups, set ButtonGroupSeparator orientation=\"horizontal\" so the divider reads correctly. Override the CVA variant rules to change which corners are stripped.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 83,
+  "tags": [
+    "button-group",
+    "orientation",
+    "vertical",
+    "horizontal",
+    "toolbar",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "segmented-control"
+  ],
+  "similar_components": [
+    "shadcn/button-group",
+    "shadcn/button",
+    "shadcn/tabs"
+  ]
+}

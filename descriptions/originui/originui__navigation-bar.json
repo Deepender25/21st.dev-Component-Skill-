@@ -1,0 +1,56 @@
+{
+  "uid": "originui/components/originui/navigation-bar",
+  "name": "navigation-bar",
+  "slug": "navigation-bar",
+  "author": "originui",
+  "source_path": "components/originui/navigation-bar.tsx",
+  "url": "https://21st.dev/@originui/components/navigation-bar",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": "Here is navigation bar component",
+  "what_it_does": "Renders a minimal counter demo: a centered card with 'Component Example' heading, the current count, and two unlabeled +/- buttons that increment and decrement the count. Despite being named 'navigation-bar', the implementation contains no navigation links, menus or routing — it is a placeholder/starter component using useState for a counter.",
+  "design_language": "Bare-bones Tailwind utility layout — a rounded-lg padded flex-column card with bold 2xl heading, semibold count display and two plain buttons in a row. No design tokens, no shadcn primitives, no theming. Buttons are unstyled beyond browser defaults.",
+  "aesthetic": "minimal starter counter placeholder",
+  "components_breakdown": [
+    "Component — default export with a count state and two increment/decrement buttons"
+  ],
+  "key_features": [
+    "useState-driven counter",
+    "Tailwind layout (flex-col items-center gap-4 p-4 rounded-lg)",
+    "Two buttons wired to setCount",
+    "cn helper imported but only used for static className composition"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a starter template to fork into a real navigation bar",
+    "Quick local verification that the dev environment renders React state"
+  ],
+  "when_not_to_use": [
+    "Any actual navigation use case — this does not navigate",
+    "Production UIs where unstyled buttons and placeholder copy would ship"
+  ],
+  "accessibility_notes": "Buttons are unlabeled (only '+' and '-' text) which is poor for screen readers — they should have aria-labels like 'increment'/'decrement'. The heading hierarchy (h1 then h2) is reasonable. No nav landmark is used despite the component name.",
+  "customization_guide": "Replace the buttons and count display with actual navigation links or a shadcn NavigationMenu. The cn helper and Tailwind classes can stay for layout. There is nothing here specific to navigation — treat it as a blank canvas.",
+  "dependencies": {
+    "runtime": ["react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 18,
+  "tags": ["navbar", "placeholder", "counter", "starter", "tailwind", "minimal", "demo", "use-state"],
+  "similar_components": []
+}

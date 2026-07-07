@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/toast/preserve",
+  "name": "toast",
+  "slug": "toast",
+  "author": "shugar",
+  "source_path": "components/shugar/toast/preserve.tsx",
+  "url": "https://21st.dev/@shugar/components/toast/preserve",
+  "preview_url": "https://cdn.21st.dev/shugar/toast/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Show transient toast notifications.",
+  "what_it_does": "Same Toast component as the default, demonstrated via the `message({text, preserve: true})` API. When `preserve` is true the toast skips the auto-dismiss timer entirely — no setTimeout, no pause/resume methods — and remains on screen until the user explicitly closes it (or until `toastStore.remove(id)` is called programmatically).",
+  "design_language": "Vercel/Geist persistent toast — identical visual treatment to a default message toast, but with no fade timer so the user must take action to dismiss it.",
+  "aesthetic": "SaaS persistent notification, Vercel Geist style.",
+  "components_breakdown": [
+    "useToasts — exported hook (preserve variant demo)",
+    "ToastContainer — internal portal-mounted stack component"
+  ],
+  "key_features": [
+    "No auto-dismiss timer when preserve is true",
+    "Pause/resume methods are not attached (since there's no timer)",
+    "Hover behavior still spreads the stack but does not pause anything",
+    "Close button still dismisses on click"
+  ],
+  "interactions": [
+    "Click X to dismiss",
+    "Click outside the stack — no effect (toasts persist)",
+    "Hover spreads the stack but does not pause a timer"
+  ],
+  "when_to_use": [
+    "Important confirmations that should not fade (e.g., 'Export ready — click to download')",
+    "Background-process status messages that need explicit acknowledgement",
+    "Errors that the user must read and act on"
+  ],
+  "when_not_to_use": [
+    "Ephemeral success messages — preserve will leave clutter",
+    "Apps with a strict toast cap — preserved toasts count against the 3-visible limit"
+  ],
+  "accessibility_notes": "Same as default — no aria-live region. Because preserved toasts do not auto-dismiss, ensure they have a clear close affordance for keyboard users.",
+  "customization_guide": "Call `message({text: 'Export ready', preserve: true})`. To remove programmatically, call toastStore.remove(id) — but the id is internal; expose your own removal mechanism if needed.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 321,
+  "tags": [
+    "toast",
+    "notification",
+    "persistent",
+    "preserve",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "snackbar",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/toast",
+    "shugar/toast/action",
+    "shadcn/sonner"
+  ]
+}

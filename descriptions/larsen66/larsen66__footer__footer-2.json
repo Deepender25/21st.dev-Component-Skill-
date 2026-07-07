@@ -1,0 +1,72 @@
+{
+  "uid": "larsen66/components/larsen66/footer/footer-2",
+  "name": "footer",
+  "slug": "footer",
+  "author": "larsen66",
+  "source_path": "components/larsen66/footer/footer-2.tsx",
+  "url": "https://21st.dev/@reapollo/components/footer",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Identical source to footer.tsx — renders a muted-background footer with a centered link list (Features, Solution, Customers, Pricing, Help, About), a row of six social-media icon links (X, LinkedIn, Facebook, Threads, Instagram, TikTok) as inline SVGs, and a centered dynamic-year copyright line. The home logo Link has no visible children.",
+  "design_language": "Tailark-style minimal shadcn footer using bg-muted surface, muted-foreground text, hover:text-primary transitions, and centered flex-wrap layouts. Social icons are 24-unit currentColor SVGs in a small gap row.",
+  "aesthetic": "Minimal shadcn-style marketing footer variant 2.",
+  "components_breakdown": [
+    "FooterSection — Default export rendering footer with link list, social row, and copyright",
+    "links array — Six navigation link objects",
+    "Social icons — Six inline SVG paths wrapped in next/link"
+  ],
+  "key_features": [
+    "next/link for client-side navigation",
+    "Tailwind utility classes for muted surface and hover transitions",
+    "Inline SVG social icons (no icon library)",
+    "Dynamic copyright year",
+    "External links use target=_blank rel=noopener noreferrer"
+  ],
+  "interactions": [
+    "Link hover transitions text color to primary",
+    "Social links open in new tab",
+    "Home link has aria-label 'go home'"
+  ],
+  "when_to_use": [
+    "Alternate footer variant slot in a multi-footer block",
+    "Standard marketing footers with nav and social row",
+    "shadcn/ui apps reusing the Tailark footer pattern"
+  ],
+  "when_not_to_use": [
+    "When you need a distinct visual treatment — this file is byte-identical to footer.tsx",
+    "Multi-column enterprise footers with newsletter and contact info",
+    "Apps not using Next.js"
+  ],
+  "accessibility_notes": "Social links have aria-labels naming each platform, and the home link has aria-label 'go home'. Empty logo link is a minor concern.",
+  "customization_guide": "Edit the links array and SVG paths to customize. Tuning max-w-5xl and py-16 spacing is straightforward.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom", "next"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 166,
+  "tags": [
+    "footer",
+    "shadcn",
+    "links",
+    "social-icons",
+    "marketing",
+    "navigation",
+    "minimal",
+    "next-js",
+    "variant"
+  ],
+  "similar_components": ["larsen66/footer", "larsen66/footer-1", "larsen66/footer-advanced"]
+}

@@ -1,0 +1,87 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/title-description",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/title-description.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/title-description",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper demonstrating the stacked title-and-description layout. Each step shows StepperIndicator + StepperTitle (h3 text-sm font-medium) + StepperDescription (div text-sm text-muted-foreground) — typically with the title and description stacked vertically next to the indicator, rather than inline. Used in horizontal steppers where each step needs a brief explanatory description below the title.",
+  "design_language": "Standard SaaS stepper with stacked title + description — indicator on the left, title and description stacked vertically to its right. The description's text-muted-foreground color creates clear visual hierarchy, and the StepperSeparator fills remaining horizontal space between steps.",
+  "aesthetic": "SaaS horizontal stepper with descriptions — explanatory, scannable, two-line per step.",
+  "components_breakdown": [
+    "Stepper — root (horizontal orientation)",
+    "StepperItem — wraps indicator + stacked title/description",
+    "StepperTrigger — container with indicator + title/description block",
+    "StepperIndicator — circular indicator (size-6)",
+    "StepperTitle — h3 text-sm font-medium leading-none",
+    "StepperDescription — div text-sm text-muted-foreground",
+    "StepperSeparator — flex-1 line between steps"
+  ],
+  "key_features": [
+    "Stacked title + description layout (title above description)",
+    "StepperTitle: h3 text-sm font-medium leading-none",
+    "StepperDescription: div text-sm text-muted-foreground",
+    "Description in muted-foreground for visual hierarchy",
+    "StepperSeparator flex-1 fills remaining horizontal space",
+    "All keyboard nav and ARIA semantics preserved"
+  ],
+  "interactions": [
+    "Click trigger — advances active step",
+    "Arrow keys — focus navigation",
+    "Enter/Space — selects step",
+    "Tab — moves to active panel"
+  ],
+  "when_to_use": [
+    "Horizontal wizards with explanatory step descriptions",
+    "Onboarding flows where each step needs context",
+    "Checkout flows with brief descriptions of each stage",
+    "Multi-step forms where descriptions aid user understanding"
+  ],
+  "when_not_to_use": [
+    "Compact horizontal steppers — use the inline-title-description or title-only variant",
+    "Vertical layouts — use the vertical-title-description variant",
+    "Anywhere long descriptions would break the horizontal rhythm"
+  ],
+  "accessibility_notes": "Stacked title + description reads naturally for screen readers. The h3 + div structure preserves heading hierarchy.",
+  "customization_guide": "Stack the title and description vertically via flex-col on a wrapper div inside StepperTrigger. Adjust the gap between title and description via space-y-1 or similar.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "title-description",
+    "stacked",
+    "horizontal",
+    "explanatory",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard"
+  ],
+  "similar_components": [
+    "sean0205/stepper/title",
+    "sean0205/stepper/inline-title-description",
+    "sean0205/stepper/vertical-title-description",
+    "sean0205/stepper/inline-title"
+  ]
+}

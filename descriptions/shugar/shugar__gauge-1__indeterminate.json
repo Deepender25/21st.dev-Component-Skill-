@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/gauge-1/indeterminate",
+  "name": "gauge-1",
+  "slug": "gauge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/gauge-1/indeterminate.tsx",
+  "url": "https://21st.dev/@shugar/components/gauge-1/indeterminate",
+  "preview_url": "https://cdn.21st.dev/shugar/gauge-1/default/preview.1751634980606.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-04T13:16:37.789708",
+  "original_prompt": "A circular visual for conveying a percentage.",
+  "what_it_does": "Source file for the Gauge component shown in the 'indeterminate' example — demonstrates the indeterminate=true mode where the gauge fills the full circumference with the secondary color (no primary arc) and displays a small heartbeat-style icon in the center. Same underlying SVG gauge as the base Gauge; the indeterminate mode is for unknown-progress loading states.",
+  "design_language": "Geist-style indeterminate gauge — full-circle secondary arc with no primary arc, gray fill (#a1a1a1) heartbeat icon centered. The visual reads as 'loading, value unknown' rather than 'value at 0%'.",
+  "aesthetic": "indeterminate loading gauge, SaaS dashboard placeholder",
+  "components_breakdown": [
+    "Gauge — main export taking size/value/colors/showValue/arcPriority/indeterminate",
+    "defaultColors — threshold map (unused in indeterminate mode)",
+    "Heartbeat icon — inline SVG path rendered in the center when indeterminate=true"
+  ],
+  "key_features": [
+    "Indeterminate mode via indeterminate=true prop",
+    "Full-circumference secondary arc (no primary arc)",
+    "Centered heartbeat/activity icon",
+    "Value label is hidden in indeterminate mode",
+    "Four sizes: tiny/small/medium/large",
+    "role='progressbar' preserved for accessibility"
+  ],
+  "interactions": [
+    "Purely presentational — no animation built in (icon is static)",
+    "Indeterminate state communicates 'loading' visually"
+  ],
+  "when_to_use": [
+    "Loading states where progress is unknown (initial fetch, async ops)",
+    "Placeholder gauges before data arrives",
+    "Status indicators during long-running operations",
+    "Anywhere a deterministic value isn't yet available"
+  ],
+  "when_not_to_use": [
+    "When you know the actual value (use the standard gauge instead)",
+    "Animated loaders (no built-in animation; the icon is static)",
+    "Where a simple spinner would suffice"
+  ],
+  "accessibility_notes": "role='progressbar' is preserved but aria-valuenow still receives the value prop, which is misleading in indeterminate mode — consider omitting aria-valuenow when indeterminate to signal 'unknown' to screen readers.",
+  "customization_guide": "Pass indeterminate=true to enable the loading state. The heartbeat icon color is hardcoded #a1a1a1 — edit the SVG fill to retheme. The full-circumference arc uses the secondary color or default gray-alpha.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 157,
+  "tags": ["gauge", "circular-progress", "indeterminate", "loading", "svg", "indicators", "tailwind", "vercel", "design-system", "ui", "kpi", "dashboard"],
+  "similar_components": ["shugar/gauge-1", "shugar/gauge-1/label", "shugar/loading-dots"]
+}

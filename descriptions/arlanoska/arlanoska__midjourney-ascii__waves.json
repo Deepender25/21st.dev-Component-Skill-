@@ -1,0 +1,59 @@
+{
+  "uid": "arlanoska/components/arlanoska/midjourney-ascii/waves",
+  "name": "midjourney-ascii",
+  "slug": "midjourney-ascii",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/midjourney-ascii/waves.tsx",
+  "url": "https://21st.dev/@arlanoska/components/midjourney-ascii/waves",
+  "preview_url": "https://cdn.21st.dev/larsen66/midjourney-ascii/waves/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/midjourney-ascii/waves/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "An interactive rebuild of Midjourney Medical's ASCII intro: a vortex field of monospace cells that spins and condenses into a word, finished with a CRT post pass (scanlines, chromatic aberration, barrel curvature).",
+  "what_it_does": "Renders the SwirlPlayground with the ClickShock (shockwaves) variant preset — clicking the canvas emits shockwaves that ripple outward through the ASCII field, perturbing the vortex cells, all still finished with the CRT post pass. The control panel still allows live retuning and variant switching.",
+  "design_language": "Terminal-cyberpunk — ASCII glyphs perturbed by click-driven shockwaves through the vortex, CRT scanlines and chromatic aberration on top. Hairline-bordered panel keeps the controls Swiss-clean.",
+  "aesthetic": "CRT terminal shockwave ASCII, click-reactive vortex, WebGL2 cyberpunk",
+  "components_breakdown": [
+    "SwirlPlayground — interactive canvas plus control panel (default export)",
+    "ClickShock — click-shockwave variant (previewed by this file)",
+    "LogoGenerator, SoundSwirl, CursorTrail, GradientInk — sibling variants re-exported",
+    "ExperimentStage, useSwirlStage hook — for custom stages"
+  ],
+  "key_features": [
+    "Click-driven shockwave perturbation of the ASCII vortex field",
+    "WebGL2 instanced text renderer with CRT post pass",
+    "Variant preset switcher across the experiments",
+    "Live controls for colours, zoom, scanlines, aberration, curvature",
+    "Graceful fallback when WebGL2 is unavailable"
+  ],
+  "interactions": [
+    "Click the canvas to emit shockwaves through the field",
+    "Pick a variant from the segmented control to swap presets and replay",
+    "Adjust colour pickers and sliders to retune the effect live"
+  ],
+  "when_to_use": [
+    "Hero sections needing a tactile, click-driven effect",
+    "Demo playgrounds for WebGL text effects",
+    "Launch pages that reward interaction"
+  ],
+  "when_not_to_use": [
+    "Sections where clicks should trigger navigation, not visual play",
+    "Pages where WebGL2 may not be supported"
+  ],
+  "accessibility_notes": "The canvas has no semantic role beyond the WebGL2 fallback message. Clicks are decorative and not keyboard-accessible.",
+  "customization_guide": "Pick the ClickShock preset via the segmented control or call the re-exported ClickShock component directly. Tune the shockwave math in midjourney-ascii-utils to change amplitude and decay.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 149,
+  "tags": ["ascii", "vortex", "webgl2", "crt", "shockwave", "click-animation", "interactive", "background-effect", "hero", "cyberpunk", "terminal"],
+  "similar_components": ["arlanoska/midjourney-ascii", "arlanoska/midjourney-ascii__gradient", "arlanoska/midjourney-ascii__logo-generator", "arlanoska/midjourney-ascii__sound", "arlanoska/midjourney-ascii__trail"]
+}

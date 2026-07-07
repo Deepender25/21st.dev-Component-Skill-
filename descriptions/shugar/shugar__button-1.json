@@ -1,0 +1,85 @@
+{
+  "uid": "shugar/components/shugar/button-1",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "shugar",
+  "source_path": "components/shugar/button-1.tsx",
+  "url": "https://21st.dev/@shugar/components/button-1",
+  "preview_url": "https://cdn.21st.dev/shugar/button-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 355,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Trigger an action or event, such as submitting a form or displaying a dialog.",
+  "what_it_does": "Renders a polymorphic Button with five semantic types (primary, secondary, tertiary, error, warning), four sizes, three shapes (square, circle, rounded), and props for prefix/suffix slots, loading, disabled, full-width, and svgOnly icon buttons. Loading swaps the prefix slot for an inline Spinner, and disabled/loading states both apply a muted gray disabled style with cursor-not-allowed. Default behavior submits its parent form via type=\"submit\".",
+  "design_language": "Vercel/Geist-inspired monochrome design system: dark gray-1000 fills, hairline gray-alpha borders, soft hover backgrounds, and a focus ring drawn via shadow rather than an outline. Sizes follow a tight 8px-based rhythm (h-6/h-8/h-10/h-12) with matching rounded radii per shape. The aesthetic is utilitarian and developer-tool-flavored, prioritizing legibility and restraint over ornamentation.",
+  "aesthetic": "SaaS dashboard / developer-tool UI primitive, Vercel Geist style.",
+  "components_breakdown": [
+    "Button — the exported button component, polymorphic via props",
+    "sizes — array of two Tailwind size maps (regular vs svgOnly)",
+    "types — map of five color/fill variants",
+    "shapes — map of three corner-radius variants per size"
+  ],
+  "key_features": [
+    "Five semantic variants (primary, secondary, tertiary, error, warning)",
+    "Four sizes (tiny, small, medium, large) with auto-adapt for svgOnly mode",
+    "Three shapes: square, circle (fully rounded), rounded (pill)",
+    "Built-in loading state renders a Spinner in place of prefix",
+    "prefix/suffix slots for icons or labels",
+    "fullWidth, shadow, and unstyled escape-hatch variants",
+    "Forwarded ref and pass-through rest props"
+  ],
+  "interactions": [
+    "Hover swaps background to a slightly lighter gray-alpha shade",
+    "Focus triggers a focus-ring shadow and removes outline",
+    "Click fires onClick handler unless disabled",
+    "Disabled/loading states render cursor-not-allowed and muted styling",
+    "Loading replaces prefix content with a Spinner"
+  ],
+  "when_to_use": [
+    "Form submit / cancel button pairs in SaaS dashboards",
+    "Icon-only action buttons in toolbars (svgOnly + circle)",
+    "Destructive confirmations (type=\"error\") and caution (type=\"warning\")",
+    "Inline loading indicators on async actions"
+  ],
+  "when_not_to_use": [
+    "Marketing hero CTAs where brand gradients or large radii are required",
+    "Apps not on the Vercel/Geist color token system (gray-1000, gray-alpha-*) — would need token remapping",
+    "Projects that need an anchor-style button (the component always renders <button type=\"submit\">)"
+  ],
+  "accessibility_notes": "Uses a native <button> with type=\"submit\", tabIndex={0}, and a visible focus-ring shadow; disabled state uses the native disabled attribute so it is correctly excluded from the focus order. No ARIA helpers for the loading state — the spinner is not announced to screen readers.",
+  "customization_guide": "Colors and radius scales live in three small lookup objects (sizes, types, shapes) at the top of the file and are trivial to extend or re-theme. Restructuring would be needed to support arbitrary `as` polymorphism (e.g., rendering an <a>) since the component hard-codes <button type=\"submit\">.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": [
+    "button",
+    "ui-primitive",
+    "vercel-geist",
+    "monochrome",
+    "loading-state",
+    "icon-button",
+    "tailwind",
+    "saas",
+    "design-system",
+    "form",
+    "shugar"
+  ],
+  "similar_components": [
+    "shadcn/button",
+    "magicui/button",
+    "yixiaoqian/button",
+    "shugar/spinner-1"
+  ]
+}

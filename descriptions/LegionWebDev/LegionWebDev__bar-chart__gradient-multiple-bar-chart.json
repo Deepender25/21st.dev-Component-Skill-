@@ -1,0 +1,72 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/bar-chart/gradient-multiple-bar-chart",
+  "name": "bar-chart",
+  "slug": "bar-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/bar-chart/gradient-multiple-bar-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/bar-chart/gradient-multiple-bar-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual multi-series `<BarChart>` whose multiple `<Bar>` elements each use a vertical linearGradient fill on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; gradient fills are supplied per-series by the consumer via separate `<linearGradient>` definitions. Per-theme CSS variables for series colors, muted-foreground axis ticks, softened grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — gradient multi-series bar chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark) — essential for multi-series",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts internals (cartesian grid, tooltip cursors, sectors)",
+    "Designed to be composed with multiple `<Bar>` elements, each with its own linearGradient fill"
+  ],
+  "interactions": [
+    "Hover bars to trigger the shadcn-styled tooltip showing all series at that x value"
+  ],
+  "when_to_use": [
+    "Multi-series comparisons with a premium gradient treatment",
+    "Marketing dashboards with 2–4 categorical series",
+    "Reports where gradient bars fit the brand across multiple series"
+  ],
+  "when_not_to_use": [
+    "Charts with more than ~4 series (legend and tooltip become cluttered)",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Pair with a screen-reader-only data table for keyboard users.",
+  "customization_guide": "Pass a `config` prop mapping each series key to its label and color. Compose with a Recharts `<BarChart>` containing multiple `<Bar dataKey=\"...\">` elements, each with its own `fill=\"url(#series-gradient-<key>)\"`. Define one `<linearGradient>` per series in `<defs>`.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "bar-chart",
+    "gradient",
+    "multiple-series",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "comparison",
+    "marketing",
+    "tooltip"
+  ],
+  "similar_components": ["LegionWebDev/bar-chart/gradient-bar-chart", "LegionWebDev/bar-chart/multiple-bar-chart"]
+}

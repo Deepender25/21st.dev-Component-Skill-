@@ -1,0 +1,53 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-accordion/multiple",
+  "name": "Accordion",
+  "slug": "Accordion",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-accordion/multiple.tsx",
+  "url": "https://21st.dev/@jshguo/components/Accordion",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-accordion.tsx: the shadcn Accordion primitive wrapping @radix-ui/react-accordion, exporting Accordion (Root styled as rounded-xl bordered card), AccordionItem, AccordionTrigger (with rotating lucide ChevronDownIcon), and AccordionContent (animated accordion-up/down). The 'multiple' filename suggests a multi-open demo, but the code itself ships only the primitive — consumers enable multiple-open by passing type=\"multiple\" on Accordion at usage time.",
+  "design_language": "Standard shadcn accordion — rounded-xl bordered card, p-3 trigger with hover accent, rotating chevron, animated content. No variant-specific styling in the file.",
+  "aesthetic": "Plain shadcn Accordion primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Accordion, AccordionItem, AccordionTrigger, AccordionContent — primitive set identical to the base file"
+  ],
+  "key_features": [
+    "Radix accordion with type=\"multiple\" support baked in",
+    "Rotating ChevronDownIcon",
+    "Custom accordion-up/down animations",
+    "Focus-visible ring",
+    "max-w-xl default"
+  ],
+  "interactions": [
+    "Click trigger to toggle, arrow keys to navigate, multiple items can be open at once when type=\"multiple\""
+  ],
+  "when_to_use": [
+    "FAQs or settings sections where multiple panels can be open simultaneously — pass type=\"multiple\"",
+    "Anywhere you need the shadcn Accordion primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked multi-open demo with sample items — this is just the primitive",
+    "Single-open accordions — pass type=\"single\" instead"
+  ],
+  "accessibility_notes": "Inherits Radix's accordion semantics (aria-expanded, arrow-key nav, Home/End).",
+  "customization_guide": "Pass type=\"multiple\" on Accordion at the call site. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["@radix-ui/react-accordion", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 73,
+  "tags": ["accordion", "disclosure", "shadcn", "radix", "primitive", "tailwind", "lucide", "ui-primitive", "multiple", "variant"],
+  "similar_components": ["jshguo/interfaces-accordion"]
+}

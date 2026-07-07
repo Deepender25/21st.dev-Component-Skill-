@@ -1,0 +1,58 @@
+{
+  "uid": "shugar/components/shugar/modal/single-button",
+  "name": "modal",
+  "slug": "modal",
+  "author": "shugar",
+  "source_path": "components/shugar/modal/single-button.tsx",
+  "url": "https://21st.dev/@shugar/components/modal/single-button",
+  "preview_url": "https://cdn.21st.dev/shugar/modal/default/preview.1752056473033.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 82,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2025-07-09T10:21:27.72596",
+  "original_prompt": "Display popup content that requires attention or provides additional information.",
+  "what_it_does": "Same Modal component as the base entry; the variant preview shows the footer with only a single Action button instead of the typical primary+secondary pair. The sticky footer still renders and justify-between layout still applies — a single button simply sits on one side. All base behaviors (responsive Drawer fallback, Escape/click-outside dismiss, auto-focus on first Action) remain unchanged.",
+  "design_language": "Geist/Vercel modal with a minimal single-button footer; the sticky Actions bar keeps its border-t hairline and bg-background-200, with the lone button justified to one edge.",
+  "aesthetic": "Acknowledgement-only modal, calm and unambiguous.",
+  "components_breakdown": [
+    "Modal.Modal — root container, all base behavior unchanged",
+    "Modal.Actions — sticky footer with justify-between, hosting a single Action",
+    "Modal.Action — thin wrapper over Button, becomes the auto-focus target on open"
+  ],
+  "key_features": [
+    "Single-button footer for acknowledgement-style modals",
+    "Auto-focus still lands on the lone Action for keyboard dismiss",
+    "Sticky footer with border-t and bg-background-200 retained",
+    "All base Modal features (responsive, Escape, click-outside, sticky regions) unchanged"
+  ],
+  "interactions": [
+    "Escape dismisses",
+    "Backdrop click calls onClickOutside",
+    "Clicking the single Action fires the supplied onClick",
+    "Action button receives focus on open"
+  ],
+  "when_to_use": [
+    "Info-only modals where the user just needs to acknowledge and close",
+    "Read-only Terms-of-Service or changelog popups",
+    "Success/notice modals where there is no secondary action to take"
+  ],
+  "when_not_to_use": [
+    "Confirmation flows — they need both confirm and cancel actions",
+    "Destructive action modals — a single button removes the escape hatch"
+  ],
+  "accessibility_notes": "Single-action modals pair well with Escape-to-close, but consider whether the lone button should be the dismiss action or a primary CTA — make the label unambiguous (e.g. \"Got it\" vs \"Delete\").",
+  "customization_guide": "Just render one Modal.Action inside Modal.Actions; no other change is needed. To right-align the lone button, add a spacer or change the Actions' justify-* class.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["modal", "dialog", "overlay", "acknowledgement", "single-action", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/modal", "shugar/button", "shugar/note"]
+}

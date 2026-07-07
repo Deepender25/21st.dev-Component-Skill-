@@ -1,0 +1,54 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/avatar-2/avatar-mixed",
+  "name": "Avatar Mixed",
+  "slug": "avatar-2",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/avatar-2/avatar-mixed.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/avatar-2",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe avatar component intended for mixed usage (image + text). Identical source to the base — renders a circular avatar that supports a `variant` (brand/neutral/error/success/warning), five sizes (x-small → x-large), an optional `image` URL, an optional `square` flag (renders as rounded-md), and `children` rendered as initials/text content.",
+  "design_language": "Subframe design system — circular avatar with brand-color tinted backgrounds (brand-100, neutral-100, success-100, etc.) and matching 800-shade text. Inter font for initials, object-cover for images.",
+  "aesthetic": "SaaS avatar with semantic color variants and five sizes.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): avatar div with conditional size/variant/square classes, optional children (initials) span, and optional image"
+  ],
+  "key_features": [
+    "Five sizes: x-small (5×5), small (6×6), medium (8×8 default), large (12×12), x-large (16×16)",
+    "Five semantic variants: brand, neutral, error, success, warning",
+    "Square mode (rounded-md) via `square` prop",
+    "Supports both image (object-cover) and initials/text children",
+    "Initials text size scales with avatar size"
+  ],
+  "interactions": [
+    "No interactive behavior — display only"
+  ],
+  "when_to_use": [
+    "User avatars in lists, headers, comments",
+    "Team member displays",
+    "Anywhere a SaaS-style avatar with semantic variants fits"
+  ],
+  "when_not_to_use": [
+    "Projects not using @subframe/core (uses Tailwind tokens like brand-100/brand-800)",
+    "Custom-shaped avatars (only circle or square supported)"
+  ],
+  "accessibility_notes": "Renders a plain `<div>`; the image has an empty `alt=''` (decorative). Consumers should add an aria-label or wrap with a meaningful title for accessibility — initials are visible text but not associated with a name.",
+  "customization_guide": "Pass `image` for photo avatars or `children` for initials. Choose `variant` for semantic tinting and `size` for dimensions. Override `square` for rounded-md. Further customization requires forking the className map.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": ["avatar", "saas", "subframe", "ui", "user", "image", "initials", "semantic-color", "variant"],
+  "similar_components": ["SubframeApp/avatar-2", "SubframeApp/avatar-2__avatar-variants", "SubframeApp/avatar-2__avatar-sizes", "SubframeApp/avatar-2__avatar-with-squared-image", "SubframeApp/avatar-2__avatar-with-image"]
+}

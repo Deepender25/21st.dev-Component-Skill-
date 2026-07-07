@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/sortable-columns-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/sortable-columns-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/sortable-columns-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on sortable columns. The DataGridColumnHeader slot renders a sort button with a lucide-react icon that cycles through asc (ArrowUp), desc (ArrowDown), and unsorted (ChevronsUpDown) states on click. TanStack's getSortedRowModel handles the actual sort, with multi-sort supported via shift-click.",
+  "design_language": "Enterprise SaaS data grid with sortable headers — sort direction indicator icon next to the column title, hover/active background on the sort button, text-sm density throughout.",
+  "aesthetic": "Linear/Notion-style admin grid — sortable columns.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableHeadRowCell: header cell hosting the sort button",
+    "DataGridColumnHeader: sort button with ArrowUp/ArrowDown/ChevronsUpDown indicators synced to TanStack sorting state",
+    "DataGridTableBody / Row / Cell: chrome slots",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Per-column sort via TanStack getSortedRowModel",
+    "Sort direction icons: ArrowUp (asc), ArrowDown (desc), ChevronsUpDown (unsorted)",
+    "Multi-sort supported via shift-click",
+    "Server-side sorting supported via manualSorting mode",
+    "All TanStack features remain available"
+  ],
+  "interactions": [
+    "Click header sort button to cycle asc → desc → unsorted",
+    "Shift-click to add a secondary sort column",
+    "Sort direction icon reflects current state",
+    "Pagination still applies after sort"
+  ],
+  "when_to_use": [
+    "Admin tables where users need to scan by date, name, status, or amount",
+    "Audit log tables sorted by timestamp",
+    "CRM tables sorted by deal value or last activity",
+    "Any list where users expect spreadsheet-like sort behavior"
+  ],
+  "when_not_to_use": [
+    "Tables with a fixed/opinionated sort order (hide the sort UI)",
+    "Marketing tables where sort isn't meaningful"
+  ],
+  "accessibility_notes": "The sort button should be a real button with aria-sort reflecting the column's sort state (ascending/descending/none). TanStack supports this out of the box. Keyboard users can sort by focusing the header and pressing Enter.",
+  "customization_guide": "Drive sort via TanStack's sorting state and setSorting. For server-side sort, enable manualSorting and pass the sorting state to your API call. Override the sort icons by importing different lucide-react icons into DataGridColumnHeader.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "sortable-columns", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "multi-sort", "accessibility"],
+  "similar_components": ["sean0205/data-grid-table/column-controls", "sean0205/data-grid-table", "sean0205/data-grid-table/columns-icon-table"]
+}

@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/circle",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/circle.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/circle",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 highlighting `shape='circle'`. The CVA primitive applies rounded-full to the button surface, turning any variant into a pill (when sized to the content) or a circular icon button (when paired with mode='icon' / size='icon'). All variants, sizes, and modes are compatible — the shape override simply swaps the radius.",
+  "design_language": "Pill / circular SaaS button — softened corners for friendlier affordances. Often used for avatar-style action buttons, FAB-style primary actions, and brand-colored pill CTAs in marketing contexts. The rounded-full radius works with any height because Tailwind's rounded-full uses min(50%, ...).",
+  "aesthetic": "Soft SaaS pill / circular button — friendlier than rounded-md, still professional.",
+  "components_breakdown": [
+    "Button — CVA primitive showcased with shape='circle' (rounded-full)",
+    "ButtonArrow — trailing icon helper",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "shape='circle' applies rounded-full to any variant",
+    "Pairs naturally with size='icon' or mode='icon' for circular icon buttons",
+    "Works with all sizes (sm/md/lg) for pill-shaped labeled buttons",
+    "Inherits shadow-xs black/5 lift and focus-visible ring",
+    "Available with autoHeight for wrapping pill labels"
+  ],
+  "interactions": [
+    "Hover — variant-specific fill or dim",
+    "Focus-visible — ring-2 ring-ring with offset (ring still visible around the circle)",
+    "Disabled — pointer-events-none, 60% opacity"
+  ],
+  "when_to_use": [
+    "Avatar-style action buttons (e.g., user menu trigger)",
+    "FAB-style primary actions in mobile-first UIs",
+    "Brand-colored pill CTAs in marketing contexts",
+    "Floating action buttons (FAB) overlaid on content"
+  ],
+  "when_not_to_use": [
+    "Form submit buttons in dense SaaS layouts — rounded-md reads as more professional",
+    "Toolbar button clusters — square icon buttons pack more densely",
+    "Tables and data grids — circular shapes break the grid rhythm"
+  ],
+  "accessibility_notes": "The focus-visible ring still renders around the circle, but its rectangular offset may look slightly off — consumers can override with a custom ring shape if needed. Inherited disabled and label semantics from the parent.",
+  "customization_guide": "Combine shape='circle' with mode='icon' for circular icon buttons, or with any size for pill labeled buttons. The rounded-full class is in the shape variant map and can be swapped for rounded-2xl if a softer pill is preferred.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "circle",
+    "pill",
+    "rounded-full",
+    "fab",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "avatar-style"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/icon-only",
+    "sean0205/button-1/ghost",
+    "sean0205/button-1/with-icon"
+  ]
+}

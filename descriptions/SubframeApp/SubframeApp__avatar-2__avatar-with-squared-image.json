@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/avatar-2/avatar-with-squared-image",
+  "name": "Avatar With Squared Image",
+  "slug": "avatar-2",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/avatar-2/avatar-with-squared-image.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/avatar-2",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe avatar component emphasizing the squared-image presentation. Identical source — sets `square=true` to render the avatar with rounded-md corners (instead of rounded-full) and an `image` URL filling the container via object-cover. Still supports all five sizes and five semantic variants.",
+  "design_language": "Subframe design system — same semantic color pairs as the base, but with rounded-md corners for a square-card avatar look.",
+  "aesthetic": "Squared SaaS avatar for product/brand imagery.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): avatar with `square` flag toggling rounded-md and `image` filling the box"
+  ],
+  "key_features": [
+    "Square (rounded-md) corner mode via `square` prop",
+    "Image rendered with object-cover to fill the container",
+    "All five sizes and five variants supported",
+    "Initials fallback still available if no image"
+  ],
+  "interactions": [
+    "No interactive behavior — display only"
+  ],
+  "when_to_use": [
+    "Product/logo avatars where square aspect fits better than circle",
+    "Brand imagery in lists",
+    "Catalog variant explicitly labeled as squared"
+  ],
+  "when_not_to_use": [
+    "User profile photos (circle is more conventional)",
+    "Custom corner radius requirements"
+  ],
+  "accessibility_notes": "Plain div; image alt is empty (decorative). Provide a meaningful aria-label on the wrapper.",
+  "customization_guide": "Pass `square image=\"url\"` to render. The corner radius is fixed at rounded-md — fork to retune.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 115,
+  "tags": ["avatar", "saas", "subframe", "ui", "image", "square", "rounded-md", "variant", "product-image"],
+  "similar_components": ["SubframeApp/avatar-2", "SubframeApp/avatar-2__avatar-with-image", "SubframeApp/avatar-2__avatar-mixed"]
+}

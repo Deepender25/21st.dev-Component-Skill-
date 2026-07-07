@@ -1,0 +1,64 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-route",
+  "name": "MapRoute",
+  "slug": "mapcn-map-route",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-route.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-route",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-route/default/preview.1755259660000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-route/default/video.1755259660000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 142,
+  "likes": 0,
+  "bookmarks": 234,
+  "created_at": "2025-08-15T11:15:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the mapcn maplibre library with a focus on the MapRoute primitive: a React component that adds a geojson line layer for a coordinate path with configurable color, width, opacity, and dash array, plus click/hover handlers. The route source and layer are created on mount and updated when coordinates or paint props change.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded control buttons, theme-aware styles, and shadcn design tokens. Route uses MapLibreGL line layer with round joins and caps by default.",
+  "aesthetic": "route-line maplibre wrapper for path visualisations",
+  "components_breakdown": [
+    "MapRoute — adds a geojson source + line layer for the route, with live updates to coordinates and paint properties",
+    "Plus full library: Map, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "Configurable color, width, opacity, and dash array",
+    "Live source data updates when coordinates change",
+    "Live paint property updates when color/width/opacity/dashArray change",
+    "Click, mouseenter, mouseleave handlers on the route layer",
+    "Auto-generated or explicit id for source/layer naming",
+    "Round line-join and line-cap defaults for smooth paths",
+    "interactive flag to disable hit detection"
+  ],
+  "interactions": [
+    "Click the route to fire onClick",
+    "Hover the route to fire onMouseEnter, leave to fire onMouseLeave",
+    "Update coordinates prop to re-stream the path"
+  ],
+  "when_to_use": [
+    "Turn-by-turn navigation displays",
+    "Activity trackers showing a route (run, ride, hike)",
+    "Delivery or vehicle tracking maps",
+    "Any app showing a path between sequential points"
+  ],
+  "when_not_to_use": [
+    "Curved connections (use MapArc instead)",
+    "Apps without maplibre-gl",
+    "Static route images where no interactivity is needed"
+  ],
+  "accessibility_notes": "Routes are pointer-interactive only and not keyboard-focusable. Provide a turn-by-turn list for keyboard users.",
+  "customization_guide": "Pass coordinates: [lng, lat][] (at least 2 points). Tune color (default #4285F4), width (3), opacity (0.8), and dashArray. Set interactive=false to disable hit detection. Use beforeId via MapLibreGL layer ordering if needed.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "route", "maplibre", "geospatial", "navigation", "line", "interactive", "dark-mode", "shadcn", "tailwind"],
+  "similar_components": ["mapcn/mapcn-map", "mapcn/mapcn-map-arc", "mapcn/mapcn-map-route/route-planning"]
+}

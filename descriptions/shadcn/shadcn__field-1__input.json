@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/field-1/input",
+  "name": "field-1",
+  "slug": "field-1",
+  "author": "shadcn",
+  "source_path": "components/shadcn/field-1/input.tsx",
+  "url": "https://21st.dev/@shadcn/components/field-1/input",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-1/default/preview.1760071813040.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 64,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T04:50:48.909417",
+  "original_prompt": "Here is Field component",
+  "what_it_does": "Variant of the shadcn Field-1 primitive intended for single-input compositions (Field + FieldLabel + FieldDescription + Input). The shipped source is identical to the base field-1 module and exports FieldSet, FieldLegend, FieldGroup, Field, FieldContent, FieldLabel, FieldTitle, FieldDescription, FieldSeparator, and FieldError. Consumers compose a vertical/horizontal/responsive Field with a FieldLabel, a shadcn Input, and a FieldDescription or FieldError below.",
+  "design_language": "shadcn/ui minimal flat. CVA orientation prop drives Field layout (vertical default, horizontal row, responsive that switches at @md/field-group). FieldDescription uses muted-foreground with text-balance for horizontal layouts; FieldError uses role=alert and text-destructive.",
+  "aesthetic": "Editorial SaaS form input, dark-mode ready.",
+  "components_breakdown": [
+    "FieldSet — semantic fieldset for grouping",
+    "FieldLegend — legend with variant=legend or label",
+    "FieldGroup — flex-col container with @container/field-group",
+    "Field — flex container with orientation variants",
+    "FieldContent — inner content wrapper for label + description + input",
+    "FieldLabel — Label primitive for input association",
+    "FieldTitle — non-form-label title",
+    "FieldDescription — muted helper text with link styling",
+    "FieldSeparator — hairline divider",
+    "FieldError — role=alert error renderer accepting errors array"
+  ],
+  "key_features": [
+    "Three Field orientations via CVA (vertical, horizontal, responsive)",
+    "Responsive orientation switches at @md/field-group breakpoint",
+    "FieldError accepts errors array and renders single message or bulleted list",
+    "FieldDescription uses text-balance for horizontal layouts",
+    "Disabled state propagated via group-data-[disabled=true]/field:opacity-50",
+    "Invalid state via data-[invalid=true]:text-destructive"
+  ],
+  "interactions": [
+    "Focus on Input inside Field triggers standard input focus",
+    "Hover on FieldDescription links triggers text-primary",
+    "Disabled field dims children to opacity-50"
+  ],
+  "when_to_use": [
+    "Labeled text inputs with helper text or validation errors",
+    "Form rows that should switch from vertical (mobile) to horizontal (desktop)",
+    "Settings panels with label + input + description triples",
+    "Onboarding flows with multiple error messages per field"
+  ],
+  "when_not_to_use": [
+    "Standalone inputs without a label (use Input directly)",
+    "Inputs that need an addon (use InputGroup instead)",
+    "Search fields (use a search-specific InputGroup variant)"
+  ],
+  "accessibility_notes": "FieldLabel wraps the shadcn Label primitive, which associates with the Input via htmlFor. FieldError uses role=alert for live announcement. Always wire aria-describedby from the Input to the FieldDescription id.",
+  "customization_guide": "Orientation is set via the orientation prop on Field (default vertical). To customize Input styling, pass className to the Input directly. FieldError rendering can be replaced by passing children instead of the errors prop.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 244,
+  "tags": [
+    "field",
+    "input",
+    "form",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "responsive",
+    "accessibility",
+    "error-message"
+  ],
+  "similar_components": [
+    "shadcn/field-1",
+    "shadcn/input",
+    "shadcn/input-group"
+  ]
+}

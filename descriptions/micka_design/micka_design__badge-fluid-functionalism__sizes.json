@@ -1,0 +1,76 @@
+{
+  "uid": "micka_design/components/micka_design/badge-fluid-functionalism/sizes",
+  "name": "Badge",
+  "slug": "badge-fluid-functionalism",
+  "author": "micka_design",
+  "source_path": "components/micka_design/badge-fluid-functionalism/sizes.tsx",
+  "url": "https://21st.dev/@micka_design/components/badge-fluid-functionalism",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "The Badge component (showcased across all three sizes). A pill-shaped badge with solid and dot variants. Size scale: sm (h-5, text-11, 6px dot), md (h-6, text-12, 7px dot), lg (h-7, text-13, 8px dot). Supports 17 named colors with the solid variant using color-mix 15% tint and the dot variant using a colored dot indicator.",
+  "design_language": "Pill-shaped minimal badge with rounded-[20px] corners. Size scale uses height-based sizing (h-5/h-6/h-7) with proportional text sizes (11/12/13px) and dot sizes (6/7/8px). Solid variant uses color-mix 15% tint; dot variant uses border-border with colored dot. Gray color uses the --accent token for solid and var(--muted-foreground) for dot.",
+  "aesthetic": "Refined SaaS badge system across the size scale.",
+  "components_breakdown": [
+    "Badge — forwardRef component with variant, size, color props (all three sizes shown)",
+    "badgeVariants — cva definition with solid/dot variants and sm/md/lg sizes",
+    "badgeColors — 17-color map from gray through rose with hex values",
+    "useShape — inline hook returning the pill shape (rounded-[20px])"
+  ],
+  "key_features": [
+    "Two variants: solid and dot",
+    "Three sizes: sm (h-5), md (h-6 default), lg (h-7)",
+    "Proportional text sizing: 11px / 12px / 13px",
+    "Proportional dot sizing: 6px / 7px / 8px",
+    "17 named colors",
+    "Forwards ref and accepts arbitrary span props"
+  ],
+  "interactions": [
+    "Static display element with no interaction handlers"
+  ],
+  "when_to_use": [
+    "Design systems needing a consistent badge size scale",
+    "Dense UIs where sm fits comfortably alongside larger lg badges",
+    "Tables and lists where badge density matters",
+    "SaaS UIs wanting consistent badge sizing across surfaces"
+  ],
+  "when_not_to_use": [
+    "Apps needing only a single badge size",
+    "Interactive chips requiring click handlers",
+    "Apps without color-mix browser support"
+  ],
+  "accessibility_notes": "Renders as a span with no semantic role. The sm size (h-5, 11px text) may be too small for some users; consider md or lg where readability is critical. Color is the primary differentiator — pair with text labels.",
+  "customization_guide": "Pass size=\"sm\" | \"md\" | \"lg\". Add new sizes by extending the badgeVariants cva size variants. The dot size logic is in the component (size === 'sm' ? 6 : size === 'lg' ? 8 : 7). Colors use the badgeColors map.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 129,
+  "tags": [
+    "badge",
+    "pill",
+    "variants",
+    "sizes",
+    "color-system",
+    "color-mix",
+    "cva",
+    "minimalist",
+    "saas",
+    "status-indicator",
+    "tag",
+    "dark-mode"
+  ],
+  "similar_components": []
+}

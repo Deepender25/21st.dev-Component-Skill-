@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/file-upload/avatar-upload",
+  "name": "file-upload",
+  "slug": "file-upload",
+  "author": "sean0205",
+  "source_path": "components/sean0205/file-upload/avatar-upload.tsx",
+  "url": "https://21st.dev/@reui/components/file-upload/avatar-upload",
+  "preview_url": "https://cdn.21st.dev/sean0205/file-upload/default/preview.1753469683048.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 7,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant page for the avatar-upload flavor of the sean0205 file-upload hook. The source file mirrors the canonical useFileUpload hook, exposing the same drag-and-drop, validation, preview, and lifecycle API. Consuming UI uses single-file mode with image previews to render a circular avatar uploader.",
+  "design_language": "Headless logic with no UI styling; visual avatar treatment is provided by the consuming component (typically a rounded-full preview with hover-to-replace affordance).",
+  "aesthetic": "Profile-picture upload UX built on the file-upload hook.",
+  "components_breakdown": [
+    "useFileUpload — main hook returning [state, actions]",
+    "FileMetadata — type for pre-existing remote files",
+    "FileWithPreview — file wrapper with id and preview URL",
+    "FileUploadOptions / FileUploadState / FileUploadActions — option/state/action types",
+    "formatBytes — byte-to-human-readable helper"
+  ],
+  "key_features": [
+    "Same drag-and-drop and validation logic as the parent hook",
+    "Single-file mode suitable for avatar replacement",
+    "Image preview generation via URL.createObjectURL",
+    "Memory-safe object URL revocation"
+  ],
+  "interactions": [
+    "Drag or click to select an avatar image",
+    "Preview shows the selected image instantly",
+    "Removing the avatar clears the preview and revokes the object URL"
+  ],
+  "when_to_use": [
+    "Profile pages needing avatar upload",
+    "User onboarding flows with a single profile image",
+    "Account settings screens"
+  ],
+  "when_not_to_use": [
+    "Multi-image galleries (use the gallery-upload variant)",
+    "Cover photo uploads (use the cover-upload variant)"
+  ],
+  "accessibility_notes": "Headless; a11y depends on the wrapping component. Use a real <button> for the upload trigger and provide alt text on the preview <img>.",
+  "customization_guide": "Configure { multiple: false, accept: 'image/*', maxSize: <bytes> }. Render state.files[0]?.preview in a rounded-full container. Use openFileDialog() on a button click.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 387,
+  "tags": ["file-upload", "avatar", "drag-and-drop", "hook", "headless", "form", "image", "react", "ui-primitive", "input"],
+  "similar_components": ["sean0205/file-upload", "sean0205/file-upload/cover-upload", "sean0205/file-upload/compact-upload"]
+}

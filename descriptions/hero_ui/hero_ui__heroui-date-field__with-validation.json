@@ -1,0 +1,67 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/with-validation",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/with-validation.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/with-validation",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "The with-validation variant of the hero_ui DateField, pairing the `isInvalid` prop with the bundled `FieldError` slot. Setting `isInvalid` triggers a red border, red ring, red segment text, and the description slot is auto-hidden via CSS so only the field-error (`role=\"alert\"`) is shown. The actual validation rules are owned by the consumer — the field only renders the failure state.",
+  "design_language": "Dark-mode-first design system using injected CSS with `data-slot` selectors. The invalid state layers red border (`rgb(244 63 94)`), red ring box-shadow, and red segment text; the focus state on invalid segments uses a red-tinted background and a lighter red text for legibility. FieldError uses a 12px font in the same red.",
+  "aesthetic": "Modern SaaS dark UI with paired validation error display.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — accepts `isInvalid` and threads it through context",
+    "FieldError — span with `role=\"alert\"`, shown when the field is invalid",
+    "Description — helper slot, hidden via CSS when `data-invalid` is true",
+    "DateField.Group / Input / Segment — input shell and per-segment spinbuttons",
+    "Label — label with optional required asterisk",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Invalid state with red border, ring, and segment text",
+    "FieldError slot with `role=\"alert\"` so screen readers announce failures",
+    "Description auto-hides when the field is invalid",
+    "Per-segment spinbutton with arrow-key and digit-buffer entry",
+    "Controlled and uncontrolled modes",
+    "Light and dark theme tokens"
+  ],
+  "interactions": [
+    "Type digits into the focused segment; auto-advances when buffer fills",
+    "ArrowUp/Down increment/decrement; ArrowLeft/Right move between segments",
+    "Backspace/Delete clear the value",
+    "Invalid segments get a red-tinted background on focus"
+  ],
+  "when_to_use": [
+    "Forms where the date entered must be in the future (e.g., booking flows)",
+    "Date-range pickers where the end date must follow the start date",
+    "Settings pages with format or business-day constraints"
+  ],
+  "when_not_to_use": [
+    "Fields where validation is purely informational — the red error styling is heavy",
+    "Forms that prefer inline success styling; this variant only renders errors"
+  ],
+  "accessibility_notes": "The `role=\"alert\"` on `FieldError` ensures failures are announced. Because the description is hidden via CSS (not removed from the DOM) when invalid, screen readers may still encounter it — consider explicitly linking the field error via `aria-describedby` to disambiguate.",
+  "customization_guide": "To change the invalid color, override the `[data-invalid=\"true\"]` selectors or the `rgb(244 63 94)` literals in the injected `<style>` block. Validation logic itself is owned by the consumer; pass `isInvalid` and the matching `FieldError` content.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "with-validation", "error-state", "form-validation", "accessibility", "design-system", "heroui", "dark-mode", "form-input"],
+  "similar_components": ["hero_ui/heroui-date-field__validation", "hero_ui/heroui-date-field__required-field"]
+}

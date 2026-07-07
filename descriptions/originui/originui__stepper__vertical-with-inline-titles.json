@@ -1,0 +1,64 @@
+{
+  "uid": "originui/components/originui/stepper/vertical-with-inline-titles",
+  "name": "Stepper",
+  "slug": "stepper",
+  "author": "originui",
+  "source_path": "components/originui/stepper/vertical-with-inline-titles.tsx",
+  "url": "https://21st.dev/@originui/components/stepper/vertical-with-inline-titles",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Stepper",
+  "what_it_does": "Ships the originui Stepper primitive intended for a vertical layout with inline titles — a context-driven Stepper where `orientation=\"vertical\"` and each StepperItem renders the indicator and StepperTitle in the same horizontal row, with the StepperDescription (if any) on the line below. The vertical separator (w-0.5 h-12) connects step indicators down the column. The shipped source is the generic Stepper; the listing preview shows it in vertical orientation with titles inline next to each indicator.",
+  "design_language": "Swiss-minimal shadcn-derived design with circular size-6 indicators stacked vertically, primary-tinted active/completed states, and a thin vertical separator (w-0.5 h-12). The inline-titles composition places the StepperTitle beside the indicator and the StepperDescription beneath, creating a clear hierarchy per step.",
+  "aesthetic": "Quiet, professional SaaS vertical step indicator with inline titles beside each step.",
+  "components_breakdown": [
+    "Stepper: context provider and layout root — orientation=\"vertical\" produces a flex-col container",
+    "StepperItem: per-step wrapper that derives state from the active step",
+    "StepperTrigger: button (or asChild wrapper) that sets the active step on click",
+    "StepperIndicator: circular indicator (size-6) that swaps step number / CheckIcon / spinning LoaderCircle based on state",
+    "StepperTitle: small h3 with text-sm font-medium for inline step labels",
+    "StepperDescription: muted-foreground text-sm supporting line (rendered beneath the title)",
+    "StepperSeparator: vertical bar (w-0.5 h-12) that fills with primary when step is completed"
+  ],
+  "key_features": [
+    "Vertical orientation via `orientation=\"vertical\"` — flex-col layout with vertical separators",
+    "Per-step state machine: active, completed, inactive, loading",
+    "Indicator swaps between step number, CheckIcon (completed), and spinning LoaderCircle (loading)",
+    "Vertical separator (w-0.5 h-12) fills with primary colour when its owning step is completed",
+    "StepperTitle + StepperDescription components support inline-titles layouts beside each indicator"
+  ],
+  "interactions": [
+    "Click a StepperTrigger to set the active step (disabled items are non-interactive)",
+    "Completed steps show a CheckIcon, active step shows the step number, loading step shows a spinner",
+    "Vertical separator between completed steps fills with primary colour",
+    "Inline titles remain visible alongside each step indicator"
+  ],
+  "when_to_use": [
+    "Sidebar-style multi-step forms where titles should stay aligned with indicators",
+    "Onboarding flows where each step label is short and reads naturally inline",
+    "Settings walkthroughs where the step name plus a brief description suffices"
+  ],
+  "when_not_to_use": [
+    "Long step titles that wrap awkwardly beside the indicator (use a stacked layout instead)",
+    "Horizontal top-of-page progress indicators (use default orientation)",
+    "Single-step contexts where a stepper adds clutter"
+  ],
+  "accessibility_notes": "Built with semantic buttons (StepperTrigger renders a `<button>` when not `asChild`) and aria-hidden decorative icons. Pair StepperTitle (h3) with StepperDescription (p) so screen readers convey the step hierarchy.",
+  "customization_guide": "Pass `orientation=\"vertical\"`. Inside each StepperItem, place a flex row with StepperIndicator + StepperTitle, and place StepperDescription below. The `StepperSeparator` sits between items — its height (h-12) can be overridden via className for tighter or looser spacing.",
+  "dependencies": { "runtime": ["lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 260,
+  "tags": ["stepper", "vertical", "inline-titles", "shadcn", "radix", "tailwind", "context", "form", "onboarding", "saas"],
+  "similar_components": ["originui/stepper", "originui/stepper/vertical", "originui/stepper/vertical-with-inline-titles-and-descriptions", "shadcn/stepper"]
+}

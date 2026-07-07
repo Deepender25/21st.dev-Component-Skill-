@@ -1,0 +1,56 @@
+{
+  "uid": "larsen66/components/larsen66/heroui-fieldset/in-surface",
+  "name": "heroui-fieldset",
+  "slug": "heroui-fieldset",
+  "author": "larsen66",
+  "source_path": "components/larsen66/heroui-fieldset/in-surface.tsx",
+  "url": "https://21st.dev/@reapollo/components/heroui-fieldset/in-surface",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "The 'in-surface' variant file contains the same thin re-export of `@heroui/react`'s Fieldset component as the base heroui-fieldset. Imports the HeroUI styles CSS and a local index.css, then re-exports Fieldset as both named and default export. The 'in-surface' filename indicates the variant intended for usage inside a HeroUI Surface container.",
+  "design_language": "Pure HeroUI design system pass-through — all styling comes from @heroui/styles/css and the local index.css. No custom theming in this file.",
+  "aesthetic": "Default HeroUI Fieldset primitive intended for in-surface usage.",
+  "components_breakdown": [
+    "Fieldset — re-export of @heroui/react's Fieldset (both named and default)"
+  ],
+  "key_features": [
+    "Re-exports HeroUI's Fieldset with no modifications",
+    "Imports @heroui/styles/css for design system styles",
+    "Imports a local ../../index.css for app-level overrides",
+    "use client directive for Next.js App Router",
+    "Both named and default export"
+  ],
+  "interactions": [
+    "All interactions come from the underlying HeroUI Fieldset"
+  ],
+  "when_to_use": [
+    "Apps using HeroUI that need a Fieldset inside a Surface container",
+    "Cases needing a HeroUI Fieldset re-export at a stable import path"
+  ],
+  "when_not_to_use": [
+    "Apps not using HeroUI",
+    "Cases needing a custom-styled fieldset"
+  ],
+  "accessibility_notes": "Accessibility is fully delegated to the underlying HeroUI Fieldset primitive.",
+  "customization_guide": "Override styles via the local ../../index.css. Wrap in a HeroUI Surface component for the in-surface look.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 9,
+  "tags": ["fieldset", "heroui", "primitive", "re-export", "in-surface", "form", "minimal", "wrapper", "design-system"],
+  "similar_components": ["larsen66/heroui-fieldset", "larsen66/heroui-input-group", "larsen66/heroui-input"]
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "shadcn/components/shadcn/input/grouped-with-button",
+  "name": "Input",
+  "slug": "input",
+  "author": "shadcn",
+  "source_path": "components/shadcn/input/grouped-with-button.tsx",
+  "url": "https://21st.dev/@shadcn/components/input/grouped-with-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "The file name suggests an input grouped with a button, but the actual source is the base shadcn Input primitive — a styled native <input> with h-10 height, rounded-md border, file-input transparent styling, focus ring, and disabled state. No button-grouping markup is included.",
+  "design_language": "Flat shadcn form input with hairline border, bg-background fill, and 2px focus ring with 2px offset. File inputs inherit transparent styling so they blend with the input chrome.",
+  "aesthetic": "SaaS form primitive, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Input — forwardRef native input with shadcn form-control styling",
+    "InputProps — type alias for native input attributes"
+  ],
+  "key_features": [
+    "Native input with full attribute passthrough",
+    "File-input transparent styling",
+    "Focus-visible ring with offset",
+    "Disabled state with not-allowed cursor",
+    "Forwarded ref"
+  ],
+  "interactions": [
+    "Focus shows 2px ring with 2px offset",
+    "Disabled dims opacity and disables interaction"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Input (this file does not include button grouping)",
+    "As the starting point for composing your own input-group with an adjacent button",
+    "Text, email, password, and search fields"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built input-with-attached-button group — this file does not provide that"
+  ],
+  "accessibility_notes": "Native <input> semantics give keyboard and label association for free. The focus-visible ring provides a visible focus indicator.",
+  "customization_guide": "Override height, padding, or radius via className. Wrap in a relative div with a flex row to build your own input-group-with-button layout on top.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 26,
+  "tags": ["input", "shadcn", "primitive", "form", "tailwind", "ui-primitive", "minimalist", "neutral-palette", "accessibility"],
+  "similar_components": ["shadcn/components/shadcn/input", "shadcn/components/shadcn/button", "shadcn/components/shadcn/textarea"]
+}

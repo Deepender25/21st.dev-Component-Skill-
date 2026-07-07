@@ -1,0 +1,78 @@
+{
+  "uid": "shadcn/components/shadcn/spinner/input-group",
+  "name": "spinner",
+  "slug": "spinner",
+  "author": "shadcn",
+  "source_path": "components/shadcn/spinner/input-group.tsx",
+  "url": "https://21st.dev/@shadcn/components/spinner/input-group",
+  "preview_url": "https://cdn.21st.dev/larsen66/spinner/default/preview.1760079695249.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 55,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-10-10T07:02:04.690527",
+  "original_prompt": "Here is Spinner component",
+  "what_it_does": "Variant of the shadcn Spinner intended for embedding inside an InputGroup to indicate async input state (e.g., search-in-progress, validation-in-progress). The shipped source is identical to the base spinner module — it renders lucide-react's Loader2Icon at size-4 with animate-spin, role=status, and aria-label=Loading. The input-group variant is composed by passing the Spinner as a child of an InputGroupAddon (typically on the inline-end side).",
+  "design_language": "shadcn/ui minimal — 16px lucide icon with continuous rotation. Inherits the InputGroup's muted-foreground color via currentColor, sitting flush in the addon slot alongside icons or buttons.",
+  "aesthetic": "Minimal SaaS in-input loading indicator, monochrome.",
+  "components_breakdown": [
+    "Spinner — Loader2Icon with animate-spin, role=status, aria-label=Loading"
+  ],
+  "key_features": [
+    "Built on lucide-react Loader2Icon",
+    "Default size-4 (16px) matches typical input icon size",
+    "animate-spin Tailwind utility for continuous rotation",
+    "role=status and aria-label=Loading for screen readers",
+    "Inherits currentColor from InputGroupAddon (muted-foreground by default)",
+    "Accepts all native SVG props via spread"
+  ],
+  "interactions": [
+    "Continuous CSS rotation (animate-spin)",
+    "No direct user interaction — purely decorative loading state"
+  ],
+  "when_to_use": [
+    "Search inputs while a query is running (replaces the search icon)",
+    "Username inputs during async uniqueness validation",
+    "URL inputs while fetching a link preview",
+    "Async autocomplete inputs while results are loading"
+  ],
+  "when_not_to_use": [
+    "Inputs without async behavior (use a regular icon instead)",
+    "Inputs that need a clear button (use a button with X icon instead)",
+    "Loading states outside an InputGroup (use Spinner directly)"
+  ],
+  "accessibility_notes": "Spinner sets role=status and aria-label=Loading so screen readers announce the in-progress state. Pair with aria-busy=true on the input or its container for full coverage.",
+  "customization_guide": "Size is overridden via className — use size-3 for compact inputs. Color follows currentColor automatically (muted-foreground in InputGroupAddon context). To swap to a different spinner icon, replace Loader2Icon with another lucide loader.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": [
+    "spinner",
+    "input-group",
+    "search",
+    "loader",
+    "loading",
+    "lucide",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "async-input"
+  ],
+  "similar_components": [
+    "shadcn/spinner",
+    "shadcn/input-group",
+    "shadcn/spinner/button-spinner"
+  ]
+}

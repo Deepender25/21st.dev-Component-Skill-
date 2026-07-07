@@ -1,0 +1,73 @@
+{
+  "uid": "untitledui/components/untitledui/button-1/disabled-buttons",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1/disabled-buttons.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1/disabled-buttons",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI Button primitive — this entry showcases the disabled state. Setting `isDisabled` lowers the button to a neutral disabled background (`bg-disabled`) with `text-fg-disabled` text and a `cursor-not-allowed` cursor. For anchor variants (href supplied) the component can't rely on the native `disabled` attribute, so it sets `data-rac` and `data-disabled` and removes the href so Tailwind's `disabled:` selectors still work via `[data-disabled]`.",
+  "design_language": "Untitled UI design system. Disabled treatment uses muted gray fills (`bg-disabled`, `ring-disabled_subtle`) consistent across primary, secondary, link, and destructive variants. Maintains the same inner border highlight via masked `before:` pseudo-element but flattens the shadow to `shadow-xs`.",
+  "aesthetic": "Enterprise SaaS design-system primitive — clean, restrained, accessible disabled state.",
+  "components_breakdown": [
+    "Button: polymorphic component (AriaButton or AriaLink) with disabled + loading + icon + color/size variants",
+    "styles: nested object with common, sizes, and nine color variants (each with disabled: overrides)",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces"
+  ],
+  "key_features": [
+    "Disabled state uses `bg-disabled` + `text-fg-disabled` + `cursor-not-allowed`",
+    "Disabled icons drop to `text-fg-disabled_subtle`",
+    "Anchor disabled workaround via data-rac + data-disabled attributes (and removed href)",
+    "Nine color variants (primary/secondary/tertiary/link-gray/link-color/primary-destructive/secondary-destructive/tertiary-destructive/link-destructive)",
+    "Four sizes (sm/md/lg/xl) with proportional padding",
+    "Loading state with inline SVG spinner"
+  ],
+  "interactions": [
+    "Disabled: pointer-events effectively blocked; cursor shows not-allowed; visual muted",
+    "Hover: disabled state suppresses hover background change",
+    "Focus: disabled buttons are not focusable in modern browsers"
+  ],
+  "when_to_use": [
+    "When an action is unavailable until other prerequisites are met (e.g., submit before validation passes)",
+    "To communicate 'not yet' without removing the affordance",
+    "In forms with required fields incomplete"
+  ],
+  "when_not_to_use": [
+    "To indicate 'successfully done' — use a different visual treatment",
+    "For hiding actions entirely (consider removing the button instead)",
+    "Outside an Untitled UI Tailwind theme — color tokens won't resolve"
+  ],
+  "accessibility_notes": "Built on react-aria-components for correct disabled semantics on both button and anchor. Anchor disabled uses data attributes plus removed href since native anchors can't be disabled.",
+  "customization_guide": "Pass `isDisabled` to enter the disabled state. Override disabled visuals by editing the `disabled:` Tailwind utility classes in the `styles.colors` object. To customize beyond color, alias the Untitled UI tokens to your palette.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "design-system", "untitledui", "tailwind", "react-aria",
+    "disabled-state", "polymorphic", "skeuomorphic", "icon-button",
+    "destructive", "link-button", "saas", "primitive", "accessibility"
+  ],
+  "similar_components": [
+    "untitledui/button-1",
+    "untitledui/button-1__loading-buttons",
+    "untitledui/button-1__primary-buttons-destructive"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/book/custom-color",
+  "name": "book",
+  "slug": "book",
+  "author": "shugar",
+  "source_path": "components/shugar/book/custom-color.tsx",
+  "url": "https://21st.dev/@shugar/components/book/custom-color",
+  "preview_url": "https://cdn.21st.dev/shugar/book/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 67,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A 3D book cover component for showcasing titles with cover art.",
+  "what_it_does": "Same Book component as the default, demonstrated with the `color` (and optionally `textColor`) props set to custom values. The color prop overrides the variant-default cover color (background-200 for simple, amber-600 for stripe), and textColor overrides the default gray-1000 title color. Both accept any CSS color string.",
+  "design_language": "Vercel/Geist 3D book with custom cover color — same flat cover + 3D spine, but the cover background and title color come from explicit props. The book-bind strip overlay (8.2% width) is still applied on top of the custom color.",
+  "aesthetic": "SaaS / editorial 3D book cover, custom color variant.",
+  "components_breakdown": [
+    "Book — exported 3D book cover component, custom-color variant demo"
+  ],
+  "key_features": [
+    "color prop overrides the variant-default cover color",
+    "textColor prop overrides the default gray-1000 title color",
+    "Both accept any CSS color string (hex, hsl, var(--token), etc.)",
+    "Book-bind strip overlay (8.2% width) still applied",
+    "All other props (variant, width, illustration, textured) still apply"
+  ],
+  "interactions": [
+    "Same hover behavior as the default (book-rotate CSS class)"
+  ],
+  "when_to_use": [
+    "Brand-tinted book covers matching a marketing campaign",
+    "Multiple books in a series, each with a different color",
+    "Apps that want to map book color to a category or status"
+  ],
+  "when_not_to_use": [
+    "When the default amber-600 / background-200 colors are fine — passing a custom color adds no value",
+    "Apps without sufficient contrast between color and textColor — verify legibility"
+  ],
+  "accessibility_notes": "Same as default — no role or alt text on the book wrapper. When using custom colors, verify the title (textColor) meets WCAG AA contrast against the cover (color).",
+  "customization_guide": "Pass `color=\"#3b82f6\"` and `textColor=\"#ffffff\"` (or any CSS color). For token-based theming, pass `var(--your-token)` so the cover follows design-token updates.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": [
+    "book",
+    "3d",
+    "cover",
+    "custom-color",
+    "brand-color",
+    "marketing",
+    "vercel-geist",
+    "tailwind",
+    "perspective",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/book",
+    "shugar/book/variants",
+    "shugar/book/textured"
+  ]
+}

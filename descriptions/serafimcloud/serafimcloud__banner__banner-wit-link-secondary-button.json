@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/banner-wit-link-secondary-button",
+  "name": "Banner",
+  "slug": "banner",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/banner-wit-link-secondary-button.tsx",
+  "url": "https://21st.dev/@serafim/components/banner/banner-wit-link-secondary-button",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/banner/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 269,
+  "likes": 7,
+  "bookmarks": 27,
+  "created_at": "2025-01-21T10:13:10.377863",
+  "original_prompt": "Banner alert inspired by shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Banner primitive configured for a primary link + secondary button CTA cluster. The forwardRef div carries cva variants (default, muted dark, border-bottom), three sizes (sm/default/lg), a rounded toggle, an isClosable flag with onClose, and a layout prop ('row' | 'center' | 'complex'). The action slot is a flex gap-3 container — pass a Fragment with a primary link/Button and a secondary ghost/outline Button to render both CTAs side-by-side; the optional close (X) button is appended after them.",
+  "design_language": "Shadcn flat design with relative w-full surface. The action cluster uses gap-3 to give primary + secondary CTAs clean spacing; the close button is rendered as the last item so the visual hierarchy reads body → primary → secondary → close.",
+  "aesthetic": "Multi-CTA banner, design-system grade, balanced.",
+  "components_breakdown": [
+    "Banner — forwardRef container with cva variants and layout prop",
+    "Action cluster — flex gap-3 container holding primary link + secondary button",
+    "Close button — shadcn Button (ghost) with lucide X icon, appended after actions",
+    "bannerVariants — exported cva function"
+  ],
+  "key_features": [
+    "Action slot accommodates a primary link + secondary button (Fragment-wrapped)",
+    "Three CVA variants (default, muted dark, border-bottom)",
+    "Three sizes, rounded toggle, optional isClosable close",
+    "Row/center/complex layouts to fit multi-CTA compositions"
+  ],
+  "interactions": [
+    "Click primary link or secondary button — both rendered via the action slot",
+    "Close (X) button fires onClose when isClosable is set"
+  ],
+  "when_to_use": [
+    "Upgrade banners with 'Upgrade now' (primary) + 'Maybe later' (secondary)",
+    "Announcement strips with 'Read more' + 'Dismiss'",
+    "Onboarding banners with 'Take the tour' + 'Skip'"
+  ],
+  "when_not_to_use": [
+    "Single-CTA banners (use banner-with-link instead)",
+    "Three or more CTAs (gets crowded — switch to a modal)"
+  ],
+  "accessibility_notes": "When two CTAs share the banner, ensure focus order matches visual order (primary first, secondary next, close last). The close button has aria-label='Close banner'.",
+  "customization_guide": "Pass a Fragment with two buttons (primary + secondary) into the action prop; the close button is appended automatically when isClosable is set. Use the muted variant for upgrade-style emphasis.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": ["banner", "secondary-button", "link", "cta", "shadcn", "cva", "design-system", "announcement", "strip", "closable", "primitive"],
+  "similar_components": ["serafimcloud/banner", "serafimcloud/banner-with-link", "serafimcloud/upgrade-banner"]
+}

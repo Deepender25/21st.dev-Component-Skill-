@@ -1,0 +1,78 @@
+{
+  "uid": "sshahaider/components/sshahaider/dialog",
+  "name": "dialog",
+  "slug": "dialog",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/dialog.tsx",
+  "url": "https://21st.dev/@efferd/components/dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "shadcn-style Dialog primitive built on @radix-ui/react-dialog. Exports a centered modal with backdrop-blur overlay, zoom-in/out entrance, optional close button in the header, and composed Header/Body/Footer/Title/Description subcomponents for assembling app-info, scrollable, color-picker, settings, share, success, form and search dialog variants.",
+  "design_language": "Standard shadcn dialog — muted header/footer bands with hairline borders, centered rounded-lg content with shadow, backdrop-blurred 50%-opacity overlay and 200ms zoom transitions. The hideCloseButton prop supports variants that need a custom close affordance.",
+  "aesthetic": "Crisp shadcn modal primitive — restrained, professional.",
+  "components_breakdown": [
+    "Dialog — Radix Root wrapper",
+    "DialogTrigger / DialogClose — Radix trigger and close",
+    "DialogPortal / DialogOverlay — portal + backdrop-blur overlay",
+    "DialogContent — centered modal panel with zoom-in/out animation",
+    "DialogHeader — bordered muted header slot with optional close button",
+    "DialogBody — padded content slot",
+    "DialogFooter — bordered muted footer slot",
+    "DialogTitle / DialogDescription — accessible title and description text"
+  ],
+  "key_features": [
+    "Full Radix Dialog accessibility (focus trap, ESC, scroll lock, aria-*)",
+    "Backdrop-blur overlay with fade animation",
+    "Centered zoom-in/out content (95% scale, 200ms)",
+    "Optional header close button (hideCloseButton prop)",
+    "Muted header/footer bands with hairline borders",
+    "data-slot attributes for styling hooks",
+    "Composable subcomponents for many dialog variants"
+  ],
+  "interactions": [
+    "Click trigger to open",
+    "Click overlay or close button, or press ESC, to close",
+    "Zoom-in animation on open; zoom-out on close"
+  ],
+  "when_to_use": [
+    "App-info or about dialogs",
+    "Settings, share or quick-action modals",
+    "Form, search or success confirmation dialogs",
+    "Anywhere a centered modal is preferable to a sheet"
+  ],
+  "when_not_to_use": [
+    "Slide-over panels (use the Sheet primitive instead)",
+    "Always-visible content that should not animate in/out"
+  ],
+  "accessibility_notes": "Built on Radix Dialog so it inherits focus trapping, ESC-to-close, scroll lock and proper aria-* roles. DialogTitle should always be provided for screen-reader announcements. The close button includes an sr-only 'Close' label.",
+  "customization_guide": "Compose Dialog, DialogTrigger, DialogContent, DialogHeader, DialogBody, DialogFooter, DialogTitle and DialogDescription. Pass hideCloseButton to the header to remove the default close button. All visual styling is in Tailwind classes and can be overridden via className on each subcomponent.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": [
+    "dialog",
+    "modal",
+    "shadcn",
+    "radix-ui",
+    "ui-primitive",
+    "accessibility",
+    "zoom-animation",
+    "backdrop-blur"
+  ],
+  "similar_components": []
+}

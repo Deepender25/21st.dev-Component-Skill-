@@ -1,0 +1,68 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/column-controls",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/column-controls.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/column-controls",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on column-control features (sort, filter, visibility, pin, resize). The grid exposes DataGridColumnHeader, DataGridColumnFilter, and DataGridColumnVisibility slots, each with a dropdown menu driven by lucide-react icons (ChevronsUpDown, Settings2, PinOff) and a Command-based searchable filter popover. Consumers toggle which controls are visible per-column via the column's meta and the tableLayout prop.",
+  "design_language": "Enterprise SaaS data grid built on shadcn primitives — hairline borders, hover/selected row backgrounds, sortable header indicators, dropdown-driven column menus with consistent lucide icons, text-sm density throughout.",
+  "aesthetic": "Linear/Notion-style admin grid — column controls in the header.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTable and family: table chrome (Base/Head/Body/Row/Cell)",
+    "DataGridColumnHeader: header cell with sort + filter + column menu controls",
+    "DataGridColumnFilter: searchable filter popover using Command primitive",
+    "DataGridColumnVisibility: dropdown of checkbox toggles for show/hide",
+    "DataGridPagination: footer with page-size Select and prev/next/first/last",
+    "DataGridTableDnd family: drag-and-drop row/column variants"
+  ],
+  "key_features": [
+    "Per-column sort/filter/visibility/pin/resize controls in the header",
+    "Searchable filter value popover via Command primitive",
+    "Visibility dropdown with CheckboxItem per column",
+    "Server-side pagination and sorting supported",
+    "All TanStack Table v8 features enabled (filtering, sorting, column visibility, pinning, sizing)",
+    "Drag-and-drop row and column reordering via @dnd-kit"
+  ],
+  "interactions": [
+    "Click header sort button toggles asc/desc/clear",
+    "Open filter popover to search and pick filter values",
+    "Open column menu (Settings2 icon) to access pin/hide/resize actions",
+    "Open visibility dropdown to toggle column show/hide",
+    "Click pagination controls to navigate pages"
+  ],
+  "when_to_use": [
+    "Admin tables where users need fine control over which columns and filters are active",
+    "Power-user data exploration grids (filter + sort + pin together)",
+    "Customizable report tables where each user persists their own view"
+  ],
+  "when_not_to_use": [
+    "Read-only display tables (use a stripped-down variant)",
+    "Marketing pricing tables (use Card layouts)"
+  ],
+  "accessibility_notes": "Built on TanStack Table + Radix popovers, so the column controls are keyboard-navigable with proper ARIA roles. Drag handles (GripVertical) need explicit aria-labels. Filter popovers use Command which exposes role='combobox' semantics.",
+  "customization_guide": "Enable/disable column controls per-column via the column definition's meta field and the tableLayout prop (columnsVisibility, columnsResizable, columnsPinnable, columnsMovable). Override filter behavior by passing a custom onColumnFiltersChange handler to the TanStack table.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "column-controls", "filtering", "sorting", "tanstack-table", "shadcn", "enterprise", "dashboard", "visibility", "pinning", "design-system"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/column-visibility-table", "sean0205/data-grid-table/sortable-columns-table"]
+}

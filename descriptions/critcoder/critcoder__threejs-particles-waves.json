@@ -1,0 +1,52 @@
+{
+  "uid": "critcoder/components/critcoder/threejs-particles-waves",
+  "name": "threejs-particles-waves",
+  "slug": "threejs-particles-waves",
+  "author": "critcoder",
+  "source_path": "components/critcoder/threejs-particles-waves.tsx",
+  "url": "https://21st.dev/@critcoder/components/threejs-particles-waves",
+  "preview_url": "https://cdn.21st.dev/critcoder/threejs-particles-waves/default/preview.1758217980920.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 147,
+  "created_at": "2025-09-18T17:53:06.657449",
+  "original_prompt": "Interactive Three.js particle wave animation with 2500 white dots creating undulating wave patterns against black background, controlled by mouse movement.RetryG",
+  "what_it_does": "A minimal React + TypeScript placeholder component that renders a centered card with a heading, a numeric counter, and two increment/decrement buttons. The actual Three.js particle wave described in the prompt is not present in this source file; the code only contains a basic useState counter. It is essentially a starter scaffold rather than the advertised particle effect.",
+  "design_language": "Plain unstyled Tailwind skeleton with default browser button styling and generic vertical centering. There is no visual design language, color system, or typography hierarchy beyond bold/semibold text utilities. The look is purely utilitarian scaffolding.",
+  "aesthetic": "starter-template, anti-design placeholder with no visual polish.",
+  "components_breakdown": [
+    "Component — default export rendering a centered column with a counter and +/- buttons"
+  ],
+  "key_features": [
+    "useState-driven counter",
+    "Tailwind layout utilities",
+    "cn() class merge helper imported from @/lib/utils"
+  ],
+  "interactions": [
+    "Click + button increments count",
+    "Click - button decrements count"
+  ],
+  "when_to_use": [
+    "As a sanity-check scaffold for new component files",
+    "When you need the absolute minimal React + Tailwind starter"
+  ],
+  "when_not_to_use": [
+    "If you actually need the advertised Three.js particle wave (it is not implemented in this source)",
+    "For any production UI where visual design or animation matters"
+  ],
+  "accessibility_notes": "The +/- buttons have no aria-labels, no semantic grouping, and the heading hierarchy relies only on default styles. Keyboard support is implicit via native button elements but no focus styling is provided.",
+  "customization_guide": "Swap the Component body for your real Three.js particle wave implementation; the cn import and Tailwind container are the only conventions to preserve. No props are exposed yet, so adding the three.js scene requires restructuring the whole file.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 18,
+  "tags": ["placeholder", "counter", "starter", "react", "tailwind", "minimal", "scaffold", "no-visual-design", "interactive", "typescript"],
+  "similar_components": []
+}

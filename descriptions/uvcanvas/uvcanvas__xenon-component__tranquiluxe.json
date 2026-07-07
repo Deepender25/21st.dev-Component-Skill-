@@ -1,0 +1,65 @@
+{
+  "uid": "uvcanvas/components/uvcanvas/xenon-component/tranquiluxe",
+  "name": "xenon-component",
+  "slug": "xenon-component",
+  "author": "uvcanvas",
+  "source_path": "components/uvcanvas/xenon-component/tranquiluxe.tsx",
+  "url": "https://21st.dev/@uvcanvas/components/xenon-component/tranquiluxe",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Wrapper around the `Xenon` shader from the `uvcanvas` package, named for the 'Tranquiluxe' preview variant. Renders a full-viewport (`h-screen w-full`) WebGL canvas displaying the Xenon animated shader. The shader implementation and animation loop live inside the uvcanvas library — this file is the demo wrapper.",
+  "design_language": "Full-bleed WebGL canvas. The Xenon shader (inside uvcanvas) is an animated abstract visual; the 'Tranquiluxe' naming suggests a calm/luxurious variant of the same shader.",
+  "aesthetic": "Abstract animated WebGL background — shader-driven, full-screen.",
+  "components_breakdown": [
+    "Demo (default export): functional component returning a full-viewport div containing <Xenon /> from uvcanvas"
+  ],
+  "key_features": [
+    "Renders the uvcanvas Xenon shader in a full-viewport container",
+    "Client component ('use client') — browser-only",
+    "Minimal wrapper — all shader logic delegated to uvcanvas",
+    "h-screen w-full layout fills the viewport"
+  ],
+  "interactions": [
+    "Shader animation runs continuously; no user interaction by default"
+  ],
+  "when_to_use": [
+    "Hero section backgrounds needing a premium animated visual",
+    "Landing pages where a full-bleed shader sets the mood",
+    "Loading screens or transition overlays"
+  ],
+  "when_not_to_use": [
+    "On content pages where the shader competes with text",
+    "On low-power devices — WebGL shaders can be expensive",
+    "Without the `uvcanvas` package installed"
+  ],
+  "accessibility_notes": "Pure decorative canvas with no role, label, or fallback content. Add aria-hidden and provide a static fallback image for accessibility.",
+  "customization_guide": "Swap `Xenon` for other uvcanvas shaders by changing the import. Adjust container size via the wrapping div's className.",
+  "dependencies": {
+    "runtime": ["uvcanvas"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": true,
+  "complexity": "trivial",
+  "lines_of_code": 12,
+  "tags": [
+    "shader", "webgl", "background", "uvcanvas", "full-screen",
+    "animated", "hero", "canvas", "visual-effect", "abstract",
+    "tranquiluxe", "decorative"
+  ],
+  "similar_components": [
+    "uvcanvas/xenon-component",
+    "uvcanvas/xenon-component__opulento",
+    "uvcanvas/xenon-component__velustro"
+  ]
+}

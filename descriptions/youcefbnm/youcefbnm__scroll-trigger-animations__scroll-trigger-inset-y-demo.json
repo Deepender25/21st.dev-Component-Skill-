@@ -1,0 +1,60 @@
+{
+  "uid": "youcefbnm/components/youcefbnm/scroll-trigger-animations/scroll-trigger-inset-y-demo",
+  "name": "scroll-trigger-animations",
+  "slug": "scroll-trigger-animations",
+  "author": "youcefbnm",
+  "source_path": "components/youcefbnm/scroll-trigger-animations/scroll-trigger-inset-y-demo.tsx",
+  "url": "https://21st.dev/@YoucefBnm/components/scroll-trigger-animations/scroll-trigger-inset-y-demo",
+  "preview_url": "https://cdn.21st.dev/youcefbnm/scroll-trigger-animations/default/preview.1751383795251.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 33,
+  "likes": 0,
+  "bookmarks": 33,
+  "created_at": "2025-07-01T15:08:07.136364",
+  "original_prompt": "- Motion (framer motion) animations triggered by scroll event.",
+  "what_it_does": "Demo variant of the scroll-trigger-animations library that ships the same primitives bundle (ContainerScrollAnimation, ContainerScrollInsetX/Y, ContainerScrollInset, ContainerScrollTranslate, ContainerScrollScale, ContainerScrollRadius and the useSmoothScroll Lenis hook) so the ContainerScrollInsetY primitive (vertical clip-path inset reveal) can be showcased. The source is byte-identical to the parent scroll-trigger-animations.tsx.",
+  "design_language": "Same scroll-trigger primitives library as the parent file — Lenis smooth-scroll + six scroll-mapped motion primitives.",
+  "aesthetic": "scroll-trigger animation primitives (inset-y demo)",
+  "components_breakdown": [
+    "useSmoothScroll — Lenis hook",
+    "ContainerScrollAnimation — context provider owning scrollYProgress",
+    "ContainerScrollInsetY — vertical clip-path inset (default 48 to 0)",
+    "ContainerScrollInsetX — horizontal clip-path inset",
+    "ContainerScrollInset — combined inset + roundedness",
+    "ContainerScrollTranslate — Y translate",
+    "ContainerScrollScale — scale",
+    "ContainerScrollRadius — border-radius"
+  ],
+  "key_features": [
+    "Six scroll-triggered animation primitives (insetX, insetY, inset, translate, scale, radius)",
+    "Lenis smooth-scroll integration",
+    "Configurable inputRange and output range per primitive",
+    "Context-coordinated scroll so children stay in sync"
+  ],
+  "interactions": [
+    "Scroll to drive all child primitives in sync",
+    "Lenis smooth-scroll wheel and touch handling"
+  ],
+  "when_to_use": [
+    "Demo / showcase of the ContainerScrollInsetY primitive",
+    "Anywhere the full scroll-trigger-animations bundle is needed in a separate file"
+  ],
+  "when_not_to_use": [
+    "Use the parent scroll-trigger-animations.tsx directly — this file is a duplicate",
+    "Mobile-only contexts or pages needing prefers-reduced-motion"
+  ],
+  "accessibility_notes": "Pure animation primitives — semantic structure depends on children. No prefers-reduced-motion fallback. Lenis hijacks native scroll.",
+  "customization_guide": "Wrap your section in <ContainerScrollAnimation> and use the ContainerScrollInsetY child for the vertical inset reveal. Pass insetRange and inputRange props to retune the inset mapping.",
+  "dependencies": { "runtime": ["motion", "lenis"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": ["scroll-animation", "clip-path", "inset-y", "motion", "lenis", "smooth-scroll", "block", "demo", "duplicate", "ui"],
+  "similar_components": ["youcefbnm/scroll-trigger-animations"]
+}

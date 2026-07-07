@@ -1,0 +1,72 @@
+{
+  "uid": "shugar/components/shugar/button-1/disabled",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "shugar",
+  "source_path": "components/shugar/button-1/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/button-1/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/button-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 355,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Trigger an action or event, such as submitting a form or displaying a dialog.",
+  "what_it_does": "Same Button component as the default, demonstrated in its disabled state. When `disabled` is true the component sets the native disabled attribute, applies a muted gray-100 background with gray-700 text and a gray-400 border, and switches cursor to not-allowed. This variant showcases how the button looks when an action is unavailable.",
+  "design_language": "Vercel/Geist monochrome — disabled uses a desaturated gray-100/gray-700 palette with a hairline gray-400 border, distinguishing itself from the active primary gray-1000 fill.",
+  "aesthetic": "SaaS dashboard / developer-tool UI primitive, Vercel Geist style, disabled state.",
+  "components_breakdown": [
+    "Button — polymorphic button, disabled variant demo"
+  ],
+  "key_features": [
+    "Native disabled attribute set on the underlying <button>",
+    "Shared disabled/loading visual style (gray-100 bg, gray-700 text, gray-400 border)",
+    "cursor-not-allowed hints unavailability",
+    "Focus ring still applied to the styled variant (though disabled buttons typically do not receive focus)"
+  ],
+  "interactions": [
+    "Click events suppressed by the native disabled attribute",
+    "Hover does not change background (disabled style overrides types[type])"
+  ],
+  "when_to_use": [
+    "Submit buttons while a form is invalid",
+    "Action buttons gated behind permissions or quotas",
+    "Buttons awaiting upstream data before becoming actionable"
+  ],
+  "when_not_to_use": [
+    "Hover-revealed actions where disabled would be confusing — better to hide the button",
+    "Scenarios requiring an explanation tooltip — the component does not render one"
+  ],
+  "accessibility_notes": "Uses the native disabled attribute so screen readers correctly announce the button as unavailable and excludes it from interaction. No aria-disabled fallback for custom logic.",
+  "customization_guide": "The disabled styling is hard-coded inside the clsx expression; to differentiate from loading, split the conditional into two branches. Otherwise the rest of the type/size/shape system still applies.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": [
+    "button",
+    "disabled-state",
+    "ui-primitive",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "form",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/button-1",
+    "shadcn/button",
+    "shugar/input"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "uid": "shadcn/components/shadcn/dropdown-menu/folder",
+  "name": "DropdownMenu",
+  "slug": "dropdown-menu",
+  "author": "shadcn",
+  "source_path": "components/shadcn/dropdown-menu/folder.tsx",
+  "url": "https://21st.dev/@shadcn/components/dropdown-menu/folder",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the folder file name, the source is the full base shadcn DropdownMenu primitive: a 15-piece wrapper around Radix DropdownMenuPrimitive exposing Root, Trigger, Content, Item, CheckboxItem, RadioItem, Label, Separator, Shortcut, Group, Portal, Sub, SubContent, SubTrigger, and RadioGroup. No folder-specific styling is included.",
+  "design_language": "Flat shadcn menu — rounded-md popover content with hairline border, shadow-md, and bg-popover. Items use rounded-sm with focus:bg-accent highlight. Sub-menus slide-in from the parent side, and content uses zoom+fade animations on open/close.",
+  "aesthetic": "SaaS app menu, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "DropdownMenu — Radix Root re-export",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuContent — portal-rendered popover with zoom/fade/slide animations",
+    "DropdownMenuItem — actionable row with inset padding option",
+    "DropdownMenuCheckboxItem — item with Check indicator on the left",
+    "DropdownMenuRadioItem — item with Circle indicator on the left",
+    "DropdownMenuLabel — semibold header text",
+    "DropdownMenuSeparator — muted-foreground 1px horizontal line",
+    "DropdownMenuShortcut — right-aligned muted shortcut hint",
+    "DropdownMenuSubTrigger / SubContent — nested sub-menu primitives"
+  ],
+  "key_features": [
+    "15 subcomponents for full menu composition",
+    "Built on Radix DropdownMenuPrimitive for accessible keyboard nav",
+    "Side-aware slide-in animations (top/bottom/left/right)",
+    "Checkbox and radio item variants with Check/Circle icons",
+    "Inset padding option for grouped items"
+  ],
+  "interactions": [
+    "Click trigger opens the menu",
+    "Hover highlights items with bg-accent",
+    "Sub-menu opens on hover or arrow-right",
+    "Keyboard: Arrows navigate, Enter activates, Esc closes",
+    "Click outside or Esc dismisses the menu"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn DropdownMenu (the file does not provide a folder-styled variant)",
+    "Context menus, action menus, and overflow menus",
+    "Settings menus with checkbox/radio items",
+    "User profile dropdowns"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-styled folder-specific dropdown — this file is the base primitive"
+  ],
+  "accessibility_notes": "Radix DropdownMenuPrimitive provides role=\"menu\", aria-haspopup, and full keyboard navigation. Items get role=\"menuitem\" and proper aria-disabled handling. Always provide a text label for the trigger.",
+  "customization_guide": "Override content width and padding via className on DropdownMenuContent. Use DropdownMenuShortcut to display ⌘K-style hints. The CheckboxItem/RadioItem indicators are inline lucide icons you can swap.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 201,
+  "tags": ["dropdown-menu", "shadcn", "primitive", "radix", "menu", "tailwind", "ui-primitive", "minimalist", "accessibility", "context-menu"],
+  "similar_components": ["shadcn/components/shadcn/dropdown-menu", "shadcn/components/shadcn/dropdown-menu/help-menu", "shadcn/components/shadcn/dropdown-menu/profile-dropdown"]
+}

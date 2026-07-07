@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/delete-project-dialog",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/delete-project-dialog.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/delete-project-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended to host a destructive delete-project confirmation — a Radix Dialog with centered translate animation, scrollable content area, built-in Cross2Icon close button, black/80 backdrop overlay, and standard header/footer/title/description helpers. The shipped source is the generic Dialog; the listing preview composes it with a warning title, descriptive body and a destructive Delete button in the footer.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The footer's responsive flex (column on mobile, row on sm+) accommodates a destructive action button alongside a cancel button.",
+  "aesthetic": "Quiet, professional SaaS modal suited to destructive-action confirmation.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with Cross2Icon close button, scrollable, animated",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically when content exceeds viewport",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Responsive footer stacks on mobile and goes row on sm+"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Tab cycles through focusable elements within the dialog",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Destructive-action confirmations (delete project, remove user, purge data)",
+    "Critical decisions where accidental clicks must be prevented",
+    "Flows that benefit from explicit acknowledgement before proceeding"
+  ],
+  "when_not_to_use": [
+    "Non-destructive confirmations where a simple alert suffices",
+    "Reversible actions where an undo mechanism is more user-friendly",
+    "Inline deletions where a popover is less intrusive"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. For irreversible actions consider using AlertDialog for stronger dismissal semantics.",
+  "customization_guide": "Compose DialogHeader/Title/Description with a clear warning, drop any additional confirmation input (e.g. type project name) into the body, and place Cancel + destructive Delete buttons in DialogFooter. Use the destructive button variant for the delete action.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "delete-confirmation", "destructive", "shadcn", "radix", "tailwind", "overlay", "saas", "form"],
+  "similar_components": ["originui/dialog", "originui/dialog/feedback-dialog", "originui/alert-dialog", "shadcn/dialog"]
+}

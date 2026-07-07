@@ -1,0 +1,67 @@
+{
+  "uid": "trophyso/components/trophyso/achievement-badge/locked",
+  "name": "achievement-badge",
+  "slug": "achievement-badge",
+  "author": "trophyso",
+  "source_path": "components/trophyso/achievement-badge/locked.tsx",
+  "url": "https://21st.dev/@trophyso/components/achievement-badge/locked",
+  "preview_url": "https://cdn.21st.dev/larsen66/achievement-badge/default/preview.1779967238976.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 4,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T11:20:57.425189",
+  "original_prompt": "This is achievement badge",
+  "what_it_does": "Variant of the AchievementBadge component emphasizing the locked-achievement visual state. When achievement.achievedAt is null, the entire badge is rendered at 50% opacity with the badge image (if any) desaturated via grayscale filter, and the Trophy icon fallback uses primary-color background. Becomes a keyboard-activatable button when onAchievementClick is provided.",
+  "design_language": "Self-contained badge card with circular SVG progress ring, centered badge image or Trophy icon, and bold label below. Locked state mutes the entire badge with opacity-50 plus grayscale image filter. Size variants (sm/default/lg/xl) scale badge, icon, and ring dimensions proportionally.",
+  "aesthetic": "Trophy cabinet badge in locked/dimmed state, gaming achievement icon.",
+  "components_breakdown": [
+    "AchievementBadge (forwardRef) — main badge renderer with locked-state emphasis",
+    "Progress ring — SVG circle (only renders when unlocked + numeric progress)",
+    "Badge image — img with grayscale filter when locked, or Trophy icon fallback",
+    "Trophy icon fallback — bg-primary text-primary-foreground when locked, bg-muted when unlocked",
+    "Rarity label — optional 'X% of users' text below badge",
+    "Achievement name — bold centered label, muted-foreground when locked"
+  ],
+  "key_features": [
+    "Locked state: opacity-50 on entire badge, grayscale on image, muted name color",
+    "Trophy icon fallback swaps background based on locked status",
+    "Four size variants (sm/default/lg/xl) for badge, icon, and progress ring",
+    "SVG progress ring (only when unlocked + numeric progress)",
+    "Optional rarity percentage label (1-100 clamped)",
+    "Keyboard activation (Enter/Space) when onAchievementClick provided"
+  ],
+  "interactions": [
+    "Click badge → onAchievementClick callback (when provided)",
+    "Enter/Space on focused badge → onAchievementClick callback",
+    "Cursor pointer when clickable"
+  ],
+  "when_to_use": [
+    "Showcasing the locked visual state of achievement badges",
+    "Trophy cabinet views showing locked achievements alongside earned ones",
+    "Anywhere you need a clickable badge with optional progress and rarity",
+    "Onboarding screens hinting at upcoming achievements"
+  ],
+  "when_not_to_use": [
+    "Already-unlocked achievements — the locked treatment won't apply",
+    "Multi-achievement layouts (use achievement-list or achievement-grid)",
+    "Detailed achievement views with description (use achievement-list or custom layout)"
+  ],
+  "accessibility_notes": "When clickable, switches role to button with aria-label='Name - Earned/Locked', tabIndex=0, and Enter/Space handlers. Decorative ring and Trophy icon are aria-hidden. Badge image alt text includes name and status (Earned or Locked). Locked state relies on opacity for visual distinction — screen readers still expose the Locked label.",
+  "customization_guide": "badgeSize prop drives all internal sizing. To change locked visual treatment edit the opacity-50 and grayscale class conditions. To change ring stroke color edit var(--primary). The locked determination is purely based on achievement.achievedAt === null.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 184,
+  "tags": ["achievement", "badge", "icon", "gamification", "progress-ring", "trophy", "locked-state", "trophyso", "variant", "rarity"],
+  "similar_components": ["trophyso/achievement-badge", "trophyso/achievement-list", "trophyso/achievement-grid"]
+}

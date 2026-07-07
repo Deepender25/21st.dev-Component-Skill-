@@ -1,0 +1,75 @@
+{
+  "uid": "larsen66/components/larsen66/background-snippets-noise-effect11/background-dots-dual-radial-indigo-cyan-noise",
+  "name": "background-snippets-noise-effect11",
+  "slug": "background-snippets-noise-effect11",
+  "author": "larsen66",
+  "source_path": "components/larsen66/background-snippets-noise-effect11/background-dots-dual-radial-indigo-cyan-noise.tsx",
+  "url": "https://21st.dev/@reapollo/components/background-snippets-noise-effect11",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Renders a fixed full-screen dark background (bg-slate-950) with a single orange radial spotlight gradient (radial-gradient circle 560px at 50% 200px #f97316) overlaid by an animated canvas noise grain. The noise canvas redraws a 1024x1024 ImageData of random grayscale pixels every other frame with adjustable alpha (default 18) and pixelated rendering. NOTE: the file name suggests indigo/cyan, but the actual source renders orange.",
+  "design_language": "Atmospheric background snippet pairing a single bright radial spotlight with a continuously refreshing film-grain canvas overlay. The slate-950 base anchors the spotlight while the noise layer adds organic texture. Pure CSS gradient plus canvas2D ImageData, no external assets.",
+  "aesthetic": "Cinematic noise-over-spotlight background snippet, single-color radial.",
+  "components_breakdown": [
+    "Noise — Inline canvas component with configurable patternRefreshInterval and patternAlpha, drawing random grayscale pixels via ImageData",
+    "Component — Default export composing the slate-950 fixed background with the orange radial and Noise overlay"
+  ],
+  "key_features": [
+    "Canvas2D animated film grain via ImageData, redrawn every Nth frame",
+    "Single radial spotlight gradient (#f97316 orange)",
+    "Pixelated imageRendering for crisp grain",
+    "Fixed -z-10 layer covers viewport at 100vw/100vh",
+    "Resize listener re-applies canvas dimensions"
+  ],
+  "interactions": [
+    "No user interactions — purely decorative background",
+    "Animation loop runs continuously via requestAnimationFrame"
+  ],
+  "when_to_use": [
+    "Hero or section backgrounds needing textured atmospheric depth",
+    "Pages where a single warm spotlight complements dark UI",
+    "Demo snippets showing the noise-overlay technique"
+  ],
+  "when_not_to_use": [
+    "When the filename's indigo/cyan palette is actually required — source renders orange only",
+    "Performance-critical mobile pages — continuous canvas redraw is expensive",
+    "Sections needing multiple gradients or interactive parallax"
+  ],
+  "accessibility_notes": "The canvas is pointer-events-none and purely decorative; no aria-label is provided. The continuous animation may impact users sensitive to motion — consider gating behind prefers-reduced-motion.",
+  "customization_guide": "Swap the #f97316 color and 560px/200px position in the radial-gradient string to change the spotlight. Tune patternRefreshInterval and patternAlpha on the Noise component to adjust grain density and opacity. To add a second radial (e.g., indigo or cyan), insert another absolutely positioned div with its own bg-[radial-gradient(...)] class.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 90,
+  "tags": [
+    "background",
+    "noise",
+    "canvas",
+    "radial-gradient",
+    "spotlight",
+    "orange",
+    "atmospheric",
+    "film-grain",
+    "decorative"
+  ],
+  "similar_components": [
+    "larsen66/background-dots-radial-orange-noise",
+    "larsen66/background-grid-blur-emerald-noise",
+    "larsen66/background-grid-spotlight-blue-noise",
+    "larsen66/background-snippets-noise-effect11"
+  ]
+}

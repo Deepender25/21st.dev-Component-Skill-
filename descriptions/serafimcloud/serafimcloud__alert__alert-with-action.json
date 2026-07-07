@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-with-action",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-with-action.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/alert-with-action",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 24,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Packages the shadcn-style Alert primitive configured to showcase the action slot. The forwardRef div carries role='alert', cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification floating mode, and a layout prop ('row' or 'complex'). The action render-prop is placed at the trailing edge of the alert — in row layout it sits inline on the same baseline as the children, and in complex layout it docks to the upper-right — ready to receive a Button or link.",
+  "design_language": "Shadcn flat primitive with rounded-lg, hairline borders, 50%-opacity semantic color borders. The action slot uses flex shrink-0 so it never gets squeezed; the row layout uses items-center while the complex layout stacks icon and children vertically with the action anchored to the side.",
+  "aesthetic": "Inline actionable alert, design-system grade, restrained.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with action render-prop slot",
+    "AlertTitle — h5 text-sm font-medium",
+    "AlertDescription — muted-foreground supporting text",
+    "AlertContent — space-y-1 grouped wrapper",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Dedicated action slot rendered as a shrink-0 trailing element",
+    "Five semantic variants and two sizes via CVA",
+    "isNotification floating-card mode for elevated alerts",
+    "Row and complex layouts accommodate action buttons of different sizes"
+  ],
+  "interactions": [
+    "Pass any ReactNode (typically a shadcn Button or Link) into the action prop — it becomes the alert's primary CTA"
+  ],
+  "when_to_use": [
+    "Inline alerts that need a one-tap action ('Undo', 'Retry', 'Subscribe')",
+    "Permission or upgrade prompts where the user should respond inline",
+    "Form-level validation summary with a 'Fix all' shortcut"
+  ],
+  "when_not_to_use": [
+    "Pure informational messages (an empty action slot is fine but wasteful)",
+    "Multi-step flows where a modal is more appropriate"
+  ],
+  "accessibility_notes": "role='alert' is assertive; pair the action with a clear aria-label if the button uses only an icon. AlertTitle's h5 may need to be overridden to fit the page's heading hierarchy.",
+  "customization_guide": "Pass any element via the action prop to define the CTA. Use the complex layout when the action label is long. The 50%-opacity border tokens can be swapped to your theme palette via the alertVariants CVA map.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "action", "shadcn", "cva", "design-system", "notification", "cta", "semantic-colors", "forwardref", "primitive"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-with-multiple-actions", "serafimcloud/alert-notification"]
+}

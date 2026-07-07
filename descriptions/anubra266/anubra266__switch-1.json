@@ -1,0 +1,85 @@
+{
+  "uid": "anubra266/anubra266/switch-1",
+  "name": "switch-1",
+  "slug": "switch-1",
+  "author": "anubra266",
+  "source_path": "components/anubra266/switch-1.tsx",
+  "url": "https://21st.dev/@anubra266/components/switch-1",
+  "preview_url": "https://cdn.21st.dev/larsen66/switch-1/default/preview.1756154623505.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 48,
+  "likes": 0,
+  "bookmarks": 5,
+  "created_at": "2025-08-25T20:44:22.90152",
+  "original_prompt": "Here is Switch component",
+  "what_it_does": "Renders a basic toggle switch using Ark UI's Switch primitive. The thumb slides horizontally on toggle and the control surface flips from gray-300 to blue-500 when checked, with a HiddenInput for form submission.",
+  "design_language": "Bare 11-unit-wide pill toggle with a 5-unit white thumb that slides via translate-x-full on check. Single blue-500 accent for the checked state, gray-300/gray-600 for the unchecked surface. 200ms ease-in-out transitions on both color and transform.",
+  "aesthetic": "Settings toggle, preference switch.",
+  "components_breakdown": [
+    "Switch.Root — top-level flex row container",
+    "Switch.Control — pill surface with data-[state=checked]:bg-blue-500",
+    "Switch.Thumb — white 5-unit circle that translates x on check",
+    "Switch.HiddenInput — form-submittable hidden checkbox"
+  ],
+  "key_features": [
+    "Two-state toggle with data-[state=checked] styling",
+    "200ms ease-in-out transitions on color and thumb transform",
+    "Focus-visible ring on the Control",
+    "Dark mode surface and checked colors",
+    "HiddenInput for native form integration"
+  ],
+  "interactions": [
+    "Click the control to toggle checked/unchecked",
+    "Focus the switch to show a focus-visible ring",
+    "Space/Enter activates the toggle via Ark UI's keyboard wiring"
+  ],
+  "when_to_use": [
+    "Boolean preferences (notifications, dark mode, etc.)",
+    "Compact settings rows",
+    "Feature-flag toggles",
+    "Anywhere a checkbox would be too heavy"
+  ],
+  "when_not_to_use": [
+    "Multi-state or tri-state options",
+    "Anywhere the off-state should be hidden entirely",
+    "Forms needing a labeled checkbox group"
+  ],
+  "accessibility_notes": "Ark UI's Switch wires role=switch with aria-checked and full keyboard support. The demo does not render a visible label, so screen readers rely on the hidden input's name attribute or an externally provided label.",
+  "customization_guide": "Swap bg-blue-500 for a brand color, or edit w-11/w-5 to resize the control. Add a sibling label element (or aria-label) to give the switch an accessible name. For controlled state, pass checked/onCheckedChange to Switch.Root.",
+  "dependencies": {
+    "runtime": [
+      "@ark-ui/react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": [
+    "switch",
+    "toggle",
+    "ark-ui",
+    "boolean",
+    "preference",
+    "settings",
+    "forms",
+    "minimalist",
+    "dark-mode",
+    "ui-primitive",
+    "hidden-input",
+    "accessibility"
+  ],
+  "similar_components": [
+    "anubra266/switch-1",
+    "anubra266/password-input"
+  ]
+}

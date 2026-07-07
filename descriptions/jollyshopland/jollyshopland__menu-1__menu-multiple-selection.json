@@ -1,0 +1,77 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/menu-1/menu-multiple-selection",
+  "name": "menu-1",
+  "slug": "menu-1/menu-multiple-selection",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/menu-1/menu-multiple-selection.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/menu-1/menu-multiple-selection",
+  "preview_url": "https://cdn.21st.dev/larsen66/menu-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Menu component",
+  "what_it_does": "Variant registry entry for the jollyshopland menu primitive library. The menu-multiple-selection variant highlights the selectionMode=\"multiple\" prop on Menu, which renders a Check icon at left of each selected item (selectionMode multiple triggers the Check branch in MenuItem's renderProps). The file is byte-identical to menu-1.tsx and ships the same MenuTrigger, Menu, MenuPopover, MenuItem, MenuHeader, MenuSeparator, MenuKeyboard, MenuSection, MenuSubTrigger, MenuCollection, JollyMenu exports.",
+  "design_language": "shadcn-style multi-select dropdown menu — selected items show a Check icon at left, with pl-8 left padding in selection mode hosting the icon, and accent-on-hover/focus accent backgrounds.",
+  "aesthetic": "Multi-select dropdown menu.",
+  "components_breakdown": [
+    "Menu: aria menu with selectionMode=\"multiple\"",
+    "MenuItem: aria item rendering Check icon when selected (multi mode)",
+    "JollyMenu: composed component passing selectionMode through"
+  ],
+  "key_features": [
+    "selectionMode=\"multiple\" allows multiple selected items",
+    "Check icon auto-rendered at left of selected items",
+    "pl-8 left padding hosts the Check icon",
+    "Built on react-aria-components for full multi-selection menu semantics"
+  ],
+  "interactions": [
+    "Click item toggles its selection in the multi-select array",
+    "Selected items show Check icon at left",
+    "Keyboard navigation with Space/Enter to toggle (react-aria)",
+    "Escape closes the menu"
+  ],
+  "when_to_use": [
+    "Multi-select filter menus (e.g., select multiple tags)",
+    "Bulk-action menus where each item is toggleable",
+    "Anywhere multi-select dropdown semantics are needed"
+  ],
+  "when_not_to_use": [
+    "Single-select menus (use the menu-selection variant)",
+    "Non-selectable action menus (omit selectionMode)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components Menu with selectionMode=\"multiple\", so each menuitem exposes proper aria-selected state for screen readers.",
+  "customization_guide": "Pass selectionMode=\"multiple\" to Menu. The Check icon and pl-8 padding are wired automatically by the MenuItem renderProps.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": [
+    "menu",
+    "dropdown",
+    "multiple-selection",
+    "multi-select",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "filter"
+  ],
+  "similar_components": [
+    "jollyshopland/menu-1",
+    "shadcn/dropdown-menu"
+  ]
+}

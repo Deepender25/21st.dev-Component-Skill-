@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/progress-1/radial",
+  "name": "progress-1",
+  "slug": "progress-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/progress-1/radial.tsx",
+  "url": "https://21st.dev/@reui/components/progress-1/radial",
+  "preview_url": "https://cdn.21st.dev/sean0205/progress-1/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same progress trio source as progress-1.tsx (Progress, ProgressCircle, ProgressRadial), packaged as a demo focused on the ProgressRadial variant. ProgressRadial renders an SVG with two <path> arcs — a track arc from startAngle to endAngle and an indicator arc from startAngle to startAngle + progressAngle. The arc math uses toRadians + cos/sin to compute endpoint coordinates and picks largeArc=1 when the swept angle exceeds 180°. Default startAngle=-90 / endAngle=90 produces a semicircle gauge, with an optional showLabel that renders the percentage in the center.",
+  "design_language": "Radix + Tailwind radial gauge — SVG arc paths with strokeLinecap='round', transition-all duration-300 ease-in-out on the indicator path, currentColor-driven track/indicator. The container is inline-flex centered with the label absolutely positioned over the SVG.",
+  "aesthetic": "Enterprise SaaS radial gauge — semicircle progress.",
+  "components_breakdown": [
+    "Progress: linear bar variant (also exported)",
+    "ProgressCircle: full-circle variant (also exported)",
+    "ProgressRadial: SVG arc gauge with configurable startAngle/endAngle and showLabel"
+  ],
+  "key_features": [
+    "SVG arc paths with computed endpoints via cos/sin",
+    "Configurable startAngle and endAngle (in degrees) for semicircle, three-quarter, or full-circle",
+    "largeArc=1 when swept angle > 180°",
+    "Optional showLabel renders the percentage in the center",
+    "Optional children slot for custom center content",
+    "currentColor-driven track and indicator",
+    "transition-all duration-300 ease-in-out on value changes"
+  ],
+  "interactions": [
+    "Value prop change animates the indicator arc smoothly over 300ms",
+    "showLabel renders the value% in the center"
+  ],
+  "when_to_use": [
+    "Semicircular gauges (battery, capacity, speed)",
+    "Score/grade visualizations on dashboards",
+    "Anywhere a horizontal bar would feel too wide",
+    "Three-quarter gauges for compact KPI tiles"
+  ],
+  "when_not_to_use": [
+    "Full-circle progress (use ProgressCircle instead)",
+    "Linear upload/download progress (use Progress)",
+    "Multi-segment gauges (use a stacked radial)"
+  ],
+  "accessibility_notes": "The SVG-based Radial variant is decorative by default — add role='progressbar' and aria-valuenow/min/max manually for screen-reader support. The percentage label uses text-lg font-bold but should be wrapped in an aria-label for context.",
+  "customization_guide": "Drive the indicator with the value prop (0–100). Override track color via trackClassName and indicator color via indicatorClassName. Set startAngle/endAngle in degrees (-90 = top, 0 = right, 90 = bottom, 180 = left). Toggle showLabel to render the percentage in the center, or pass custom children.",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 224,
+  "tags": ["progress", "radial-progress", "gauge", "semicircle", "radix-ui", "shadcn", "svg", "design-system", "tailwind", "indicator", "feedback", "animation"],
+  "similar_components": ["sean0205/progress-1", "sean0205/progress-1/circle", "sean0205/progress/radial", "sean0205/progress/spinner"]
+}

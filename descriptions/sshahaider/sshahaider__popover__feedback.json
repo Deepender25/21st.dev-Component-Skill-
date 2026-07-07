@@ -1,0 +1,65 @@
+{
+  "uid": "sshahaider/components/sshahaider/popover/feedback",
+  "name": "popover",
+  "slug": "popover",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/popover/feedback.tsx",
+  "url": "https://21st.dev/@efferd/components/popover/feedback",
+  "preview_url": "https://cdn.21st.dev/sshahaider/popover/default/preview.1753470878115.png",
+  "video_url": "https://cdn.21st.dev/sshahaider/popover/default/video.1753470878115.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 152,
+  "likes": 0,
+  "bookmarks": 36,
+  "created_at": "2025-07-25T19:15:03.648354",
+  "original_prompt": "A beautifully wrapped Radix Popover with custom slots, animations, and sections like header, body, and footer — all styled for seamless integration.\nEasily build interactive popups with consistent UI and flexible layout support.",
+  "what_it_does": "The shared shadcn-style Radix Popover primitive set (Popover, Trigger, Content, Header, Title, Description, Body, Footer, Anchor, Close) intended as the base for feedback popovers. With animated content (fade/zoom/slide) and sectioned header/body/footer, consumers can compose a small feedback form (rating, message, submit) using the same primitives.",
+  "design_language": "Minimal shadcn popover aesthetic — bordered rounded surface, hairline divider borders between header/body/footer, muted-foreground description text. Content uses Tailwind data-state animations (fade + zoom-95 + directional slide) driven by Radix state attributes.",
+  "aesthetic": "Clean shadcn/Radix popover primitive set tuned for feedback forms.",
+  "components_breakdown": [
+    "Popover — Root wrapper forwarding to RadixPrimitive.Root",
+    "PopoverTrigger / PopoverAnchor / PopoverClose — Radix passthroughs",
+    "PopoverContent — Portal-rendered animated content (default w-72)",
+    "PopoverHeader / PopoverTitle / PopoverDescription — labeled top section ('Send feedback')",
+    "PopoverBody — padded area for rating/message inputs",
+    "PopoverFooter — bottom grid for Submit/Cancel buttons"
+  ],
+  "key_features": [
+    "Full Radix Popover primitive passthrough with data-slot attributes",
+    "Built-in open/close animations (fade + zoom-95 + slide from active side)",
+    "Composable header/body/footer structure ideal for feedback forms",
+    "Origin-aware transforms via --radix-popover-content-transform-origin",
+    "Tailwind + shadcn theming tokens (bg-popover, text-popover-foreground)"
+  ],
+  "interactions": [
+    "Trigger opens the popover with animated entrance",
+    "Outside click or PopoverClose dismisses with animated exit",
+    "Footer holds the Submit/Cancel actions rendered by the consumer"
+  ],
+  "when_to_use": [
+    "Inline 'Send feedback' buttons in app headers or help menus",
+    "Quick rating/emoji feedback popovers without leaving the page",
+    "Apps already on shadcn/Radix wanting consistent popover primitives"
+  ],
+  "when_not_to_use": [
+    "Long surveys that need a full modal or dedicated page",
+    "Tooltips or hover-only hints",
+    "Mobile-first contexts where a bottom sheet feels better"
+  ],
+  "accessibility_notes": "Built on Radix Popover, which provides ARIA roles, focus trap, and restore-focus automatically. Use PopoverTitle/PopoverDescription to name the dialog, and ensure form fields have associated label text and the submit button has an accessible name.",
+  "customization_guide": "Place rating buttons and a textarea in PopoverBody, and Submit/Cancel in PopoverFooter. Width, alignment, and sideOffset are configurable on PopoverContent; swap the data-[state=*] Tailwind animation utilities to restyle motion.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-popover"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": ["popover", "radix", "shadcn", "feedback", "form", "overlay", "primitive", "animation", "tailwind", "saas", "dashboard"],
+  "similar_components": ["sshahaider/popover", "sshahaider/smart-popover"]
+}

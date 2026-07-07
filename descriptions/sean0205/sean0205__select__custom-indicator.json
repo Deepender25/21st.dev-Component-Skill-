@@ -1,0 +1,66 @@
+{
+  "uid": "sean0205/components/sean0205/select/custom-indicator",
+  "name": "select",
+  "slug": "select",
+  "author": "sean0205",
+  "source_path": "components/sean0205/select/custom-indicator.tsx",
+  "url": "https://21st.dev/@reui/components/select/custom-indicator",
+  "preview_url": "https://cdn.21st.dev/sean0205/select/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same complete Radix select primitive set as select.tsx, packaged as a demo focused on the custom indicator feature. The Select root accepts an indicator ReactNode that propagates via SelectContext so every SelectItem renders the supplied indicator (any React element) instead of the default lucide Check when an item is selected. This lets consumers swap the selected-state mark for any icon, dot, or custom graphic without forking the SelectItem component.",
+  "design_language": "shadcn/Radix select with hairline borders, shadow-xs trigger, bg-popover content with shadow-md, rounded-md corners, text-sm density. The custom indicator feature is invisible by default — it only swaps what renders inside the ItemIndicator slot.",
+  "aesthetic": "Enterprise SaaS select primitive — custom selected-state indicator.",
+  "components_breakdown": [
+    "Select: Root context provider with indicator/indicatorPosition/indicatorVisibility props",
+    "SelectTrigger: trigger with ChevronDown icon and three size variants",
+    "SelectContent: portal-rendered animated content",
+    "SelectItem: option that renders the custom indicator when supplied, otherwise the default lucide Check",
+    "SelectIndicator: standalone ItemIndicator wrapper for custom indicator placement",
+    "SelectGroup / SelectLabel / SelectSeparator / SelectScrollUpButton / SelectScrollDownButton: supporting primitives"
+  ],
+  "key_features": [
+    "Custom indicator ReactNode propagated via SelectContext",
+    "Default fallback to lucide Check when no custom indicator supplied",
+    "indicatorVisibility toggle to hide the indicator entirely",
+    "indicatorPosition 'left'|'right' to flip indicator side",
+    "All other Radix Select features intact (sizes, animations, keyboard nav)"
+  ],
+  "interactions": [
+    "Click trigger opens the select",
+    "Click item selects and shows the custom indicator",
+    "Hover/focus highlights items",
+    "Arrow keys navigate, type-ahead filter, Esc closes"
+  ],
+  "when_to_use": [
+    "Selects with brand-specific selected-state marks (e.g. a colored dot or custom check)",
+    "Status selects where the indicator doubles as a status icon",
+    "Theme-pick selects with color swatches as the indicator",
+    "Anywhere the default Check doesn't match the design system"
+  ],
+  "when_not_to_use": [
+    "Standard selects where the default Check is fine (just use select.tsx)",
+    "Selects where the indicator should change per-item (use SelectItem's children to render custom marks)"
+  ],
+  "accessibility_notes": "Built on Radix UI Select so items expose role='option' with aria-selected regardless of the indicator graphic. If the custom indicator is purely decorative (an icon), no extra ARIA is needed; if it conveys information (a status dot), add an aria-label or sr-only text on the item.",
+  "customization_guide": "Pass any React element as the indicator prop on the Select root — every SelectItem will render it inside the ItemIndicator slot. Set indicatorPosition='right' to flip the indicator to the right side. Set indicatorVisibility=false to hide the indicator entirely for a cleaner look.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 235,
+  "tags": ["select", "dropdown", "custom-indicator", "radix-ui", "shadcn", "cva", "form", "design-system", "tailwind", "animated", "accessibility", "context"],
+  "similar_components": ["sean0205/select", "sean0205/select/indicator-position", "sean0205/select/icon"]
+}

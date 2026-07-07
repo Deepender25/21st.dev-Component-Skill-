@@ -1,0 +1,81 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/with-dot",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/with-dot.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/with-dot",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 demonstrating the BadgeDot subcomponent. BadgeDot renders a 1.5-unit (6px) circular dot using `bg-[currentColor] opacity-75` — so it automatically inherits the badge's text color and dims slightly for optical balance. Used as a leading status indicator inside a Badge, paired with a text label.",
+  "design_language": "Standard SaaS status-dot pattern — small colored dot at the badge's leading edge, reinforcing the semantic variant color. The currentColor inheritance keeps the dot visually unified with the label, and the 75% opacity prevents the dot from dominating the small badge surface.",
+  "aesthetic": "SaaS status badge with leading dot — common in dashboards and live indicators.",
+  "components_breakdown": [
+    "Badge — host surface (any variant, appearance, size)",
+    "BadgeDot — 6px currentColor dot with 75% opacity",
+    "BadgeButton — optional dismiss affordance",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "BadgeDot: size-1.5 (6px) rounded-full bg-[currentColor]",
+    "75% opacity for optical balance against the badge fill",
+    "currentColor inheritance — dot matches the badge text color automatically",
+    "Customizable via className (override size, color, opacity)",
+    "Works with all variants, appearances, sizes, and shapes"
+  ],
+  "interactions": [
+    "Hover — BadgeButton opacity lifts (if dismiss button present)",
+    "Focus — focus:ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 50% opacity"
+  ],
+  "when_to_use": [
+    "Live status indicators (Online, Pending, Syncing) in dashboards",
+    "Activity feed event labels (Created, Updated, Deleted)",
+    "User presence badges (online, away, busy, offline)",
+    "Pipeline / queue status pills in operations UIs"
+  ],
+  "when_not_to_use": [
+    "Static category tags — the dot adds noise without semantic value",
+    "Badges where the variant color alone is sufficient — dot becomes redundant",
+    "Tiny xs badges — the 6px dot dominates the 16px-tall surface"
+  ],
+  "accessibility_notes": "The dot is decorative — screen readers will read the badge label only. Consumers may add aria-label='Status: <variant>' if the dot's color carries essential meaning that the label doesn't convey.",
+  "customization_guide": "Override the dot's color by adding a text-* or bg-* class to BadgeDot's className. The 75% opacity can be overridden with opacity-100 for stronger presence.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "with-dot",
+    "status-dot",
+    "live-indicator",
+    "presence",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "dashboard"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/with-icon",
+    "sean0205/badge-2/light",
+    "sean0205/badge-2/circle"
+  ]
+}

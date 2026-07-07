@@ -1,0 +1,58 @@
+{
+  "uid": "shugar/components/shugar/modal/control-initial-focus",
+  "name": "modal",
+  "slug": "modal",
+  "author": "shugar",
+  "source_path": "components/shugar/modal/control-initial-focus.tsx",
+  "url": "https://21st.dev/@shugar/components/modal/control-initial-focus",
+  "preview_url": "https://cdn.21st.dev/shugar/modal/default/preview.1752056473033.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 82,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-09T10:21:27.72596",
+  "original_prompt": "Display popup content that requires attention or provides additional information.",
+  "what_it_does": "Same Modal component as the base entry, but the variant preview demonstrates passing an `initialFocusRef` to override the default focus target. When provided, the modal focuses that ref's element on open instead of auto-focusing the first Modal.Action — useful for forms where the first input, not the action button, should receive focus.",
+  "design_language": "Identical Geist/Vercel Material-elevated panel as the base modal; the only difference is the runtime focus target, not the visual treatment.",
+  "aesthetic": "Form-oriented modal with smart initial focus.",
+  "components_breakdown": [
+    "Modal.Modal — root container; uses useLayoutEffect to focus initialFocusRef.current when active",
+    "Modal.Body — scrollable region that typically hosts the focused input",
+    "Modal.Actions — sticky footer; when initialFocusRef is set, the auto-focus clone of the first Action is skipped"
+  ],
+  "key_features": [
+    "initialFocusRef prop overrides the default auto-focus on the first action",
+    "Layout-effect-based focus so the target is focused before paint",
+    "When initialFocusRef is null/empty the component gracefully falls back to the first action",
+    "All base features (Escape, click-outside, responsive Drawer, sticky header/footer) still apply"
+  ],
+  "interactions": [
+    "Open triggers focus on the supplied ref element",
+    "Escape dismisses",
+    "Backdrop click calls onClickOutside",
+    "Modal.Actions rendering is short-circuited when initialFocusRef is set so the cloned ref doesn't compete"
+  ],
+  "when_to_use": [
+    "Modal forms where the user should start typing into the first input immediately",
+    "Confirmation dialogs where the destructive secondary button should be focused first",
+    "Edit flows where focus should land on a specific field rather than the save button"
+  ],
+  "when_not_to_use": [
+    "When the default action-button focus is already correct — adding a ref is unnecessary overhead",
+    "When the focused element is below the modal fold — pair with scrollIntoView to avoid hidden focus"
+  ],
+  "accessibility_notes": "Moving initial focus to a non-action element is good UX for forms, but the component still does not implement a full focus trap; Tab can escape to the background. Combine with a manual focus trap for production a11y.",
+  "customization_guide": "Create a useRef in the parent and pass it as initialFocusRef — the Modal handles the rest. To restore default behavior, simply omit the prop.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["modal", "dialog", "overlay", "focus-management", "accessibility", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/modal", "shugar/drawer", "shugar/textarea"]
+}

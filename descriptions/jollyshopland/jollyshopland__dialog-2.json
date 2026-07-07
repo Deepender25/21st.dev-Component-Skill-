@@ -1,0 +1,84 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/dialog-2",
+  "name": "dialog-2",
+  "slug": "dialog-2",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/dialog-2.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/dialog-2",
+  "preview_url": "https://cdn.21st.dev/larsen66/dialog-2/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Dialog component",
+  "what_it_does": "A primitives library that wraps react-aria-components' Dialog, Modal, ModalOverlay, DialogTrigger, Heading and Button into a shadcn-styled dialog system. DialogContent renders either a centered modal (max-w-lg, fade + zoom + slide animations) or a side-anchored sheet (top/bottom/left/right via the sheetVariants cva) when a side prop is passed. An optional X close button is wired via renderProps.close.",
+  "design_language": "shadcn-style dialog and sheet — fixed z-50 backdrop (bg-black/80) with fade-in/out, centered content with zoom-in-95 + slide animations, side sheets with slide-in-from-{side}. Close button sits absolute top-right with opacity-70 hover-100. DialogHeader/Footer/Title/Description mirror shadcn's layout primitives.",
+  "aesthetic": "Enterprise SaaS modal dialog + side sheet system.",
+  "components_breakdown": [
+    "Dialog: re-export of AriaDialog",
+    "DialogTrigger: re-export of AriaDialogTrigger",
+    "DialogOverlay: AriaModalOverlay with bg-black/80 and fade animations",
+    "DialogContent: AriaModal that switches between centered modal and side sheet via side prop",
+    "DialogHeader: flex-col centered-then-left header layout",
+    "DialogFooter: flex-col-reverse then sm:flex-row justify-end footer",
+    "DialogTitle: AriaHeading slot=title with text-lg font-semibold",
+    "DialogDescription: paragraph with flex-col spacing",
+    "sheetVariants: cva config with top/bottom/left/right side variants"
+  ],
+  "key_features": [
+    "Dual-mode DialogContent: centered modal or side sheet via side prop",
+    "sheetVariants cva supports top, bottom, left, right sheet placement",
+    "Close button auto-rendered with X icon and sr-only label",
+    "Built on react-aria-components for full focus trap and keyboard semantics",
+    "Tailwind data-[entering]/data-[exiting] animation utilities"
+  ],
+  "interactions": [
+    "Backdrop click or Escape closes the dialog (isDismissable default true)",
+    "Close X button calls renderProps.close",
+    "Entering/exiting animations: fade-in/out, zoom-in/out-95, slide-in/out-from-{side}",
+    "Keyboard focus is trapped inside the modal (react-aria)"
+  ],
+  "when_to_use": [
+    "Confirmation dialogs, modals, and side sheets in SaaS apps",
+    "Anywhere a focus-trapped accessible dialog is needed",
+    "Mobile-style bottom sheets or slide-in filters"
+  ],
+  "when_not_to_use": [
+    "Inline popovers (use the popover-1 component instead)",
+    "Apps not using react-aria-components",
+    "Marketing lightboxes that need custom animations"
+  ],
+  "accessibility_notes": "Built on react-aria-components Modal/Dialog, so it provides focus trapping, Escape-to-close, aria-modal, and proper role assignment. The close button includes an sr-only 'Close' label.",
+  "customization_guide": "Pass side=\"left|right|top|bottom\" to DialogContent for a sheet; omit for a centered modal. Toggle the close button via closeButton prop. Add new sheet sides or animations by extending sheetVariants cva.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": [
+    "dialog",
+    "modal",
+    "sheet",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "enterprise",
+    "tailwind"
+  ],
+  "similar_components": [
+    "shadcn/dialog",
+    "shadcn/sheet"
+  ]
+}

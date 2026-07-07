@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/toggle-button/toggle-outline",
+  "name": "toggle-button",
+  "slug": "toggle-button/toggle-outline",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/toggle-button/toggle-outline.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/toggle-button/toggle-outline",
+  "preview_url": "https://cdn.21st.dev/larsen66/toggle-button/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ToggleButton component",
+  "what_it_does": "Variant registry entry for the jollyshopland toggle-button primitive library. The toggle-outline variant highlights the variant=\"outline\" axis of toggleVariants: border border-input bg-transparent that swaps to bg-accent text-accent-foreground on hover or select. The file is byte-identical to toggle-button.tsx (and toggle-group.tsx) and ships the same Toggle, ToggleButtonGroup, toggleVariants exports.",
+  "design_language": "shadcn-style outlined toggle button — hairline border-input, transparent background, hover/selected swaps to bg-accent text-accent-foreground.",
+  "aesthetic": "Outlined segmented control toggle.",
+  "components_breakdown": [
+    "Toggle: aria toggle button with variant=\"outline\" (border border-input)",
+    "ToggleButtonGroup: aria toggle button group",
+    "toggleVariants: cva config with variant: outline"
+  ],
+  "key_features": [
+    "Outlined variant with border border-input bg-transparent",
+    "Hover/selected swaps to bg-accent text-accent-foreground",
+    "Built on react-aria-components for full semantics",
+    "All sizes (default, sm, lg) compatible"
+  ],
+  "interactions": [
+    "Click toggle to select/deselect",
+    "Selected toggle swaps to accent background",
+    "Hover reveals accent background"
+  ],
+  "when_to_use": [
+    "Outlined segmented controls that match other outline-styled buttons",
+    "Toolbar toggle groups with medium emphasis",
+    "Anywhere a bordered toggle is preferred over the transparent default"
+  ],
+  "when_not_to_use": [
+    "Transparent toggle groups (use the default variant)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ToggleButton with proper aria-pressed semantics and focus-visible ring.",
+  "customization_guide": "Pass variant=\"outline\" to Toggle. Combine with any size (default, sm, lg).",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": [
+    "toggle-button",
+    "outline",
+    "segmented-control",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "toolbar"
+  ],
+  "similar_components": [
+    "jollyshopland/toggle-button",
+    "shadcn/toggle"
+  ]
+}

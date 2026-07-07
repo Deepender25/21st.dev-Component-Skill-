@@ -1,0 +1,74 @@
+{
+  "uid": "untitledui/components/untitledui/button-1/secondary-buttons",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1/secondary-buttons.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1/secondary-buttons",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI Button primitive — this entry showcases the `secondary` color variant. A neutral filled button with `bg-primary` (the Untitled UI primary surface), `text-secondary` foreground, `shadow-xs-skeumorphic` depth, and a `ring-1 ring-inset ring-primary` hairline border. On hover the background shifts to `bg-primary_hover` and text to `text-secondary_hover`. Icons use `text-fg-quaternary` at rest and `text-fg-quaternary_hover` on hover.",
+  "design_language": "Untitled UI design system. The secondary button is the workhorse — present in almost every button group as the alternative to a primary brand button. It uses the same skeuomorphic depth (xs shadow + inset ring) as primary but with neutral surface colors. The `before:` inner border highlight is absent on secondary (kept only for primary and primary-destructive).",
+  "aesthetic": "Enterprise SaaS design-system primitive — neutral, balanced, the default 'Cancel' or 'Back' button.",
+  "components_breakdown": [
+    "Button: polymorphic component with secondary as one of nine color variants",
+    "styles: nested object with common, sizes, and nine color variants (including secondary)",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces"
+  ],
+  "key_features": [
+    "secondary variant: bg-primary fill, text-secondary foreground, inset ring + xs skeuomorphic shadow",
+    "Hover backgrounds use bg-primary_hover, text-secondary_hover",
+    "Nine color variants total; four sizes (sm/md/lg/xl)",
+    "Loading state with inline SVG spinner",
+    "Icon-leading/trailing support with fg-quaternary color",
+    "Polymorphic — renders AriaButton or AriaLink based on href"
+  ],
+  "interactions": [
+    "Hover: bg-primary_hover background; text shifts to text-secondary_hover",
+    "Focus-visible: 2px outline in brand color",
+    "Loading: pointer-events-none, spinner, background stays at hover state",
+    "Disabled: muted, ring-disabled_subtle, shadow-xs"
+  ],
+  "when_to_use": [
+    "Cancel or Back buttons paired with primary CTAs",
+    "Secondary actions in forms and toolbars",
+    "Whenever the action is important but not the primary intent"
+  ],
+  "when_not_to_use": [
+    "For the primary action — use primary brand button",
+    "For destructive actions — use a destructive variant",
+    "Outside an Untitled UI Tailwind theme"
+  ],
+  "accessibility_notes": "Built on react-aria-components. The inset ring plus shadow gives clear affordance; focus outline in brand color is visible against the neutral fill. Color contrast relies on text-secondary vs bg-primary tokens.",
+  "customization_guide": "Pass `color=\"secondary\"` to use this variant. Override the background by editing `styles.colors.secondary.root` or remap the `bg-primary` / `bg-primary_hover` tokens. To add the inner border highlight (matching primary), append the `before:` masked pseudo-element classes.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "design-system", "untitledui", "tailwind", "react-aria",
+    "secondary-button", "skeuomorphic", "polymorphic", "saas",
+    "primitive", "neutral"
+  ],
+  "similar_components": [
+    "untitledui/button-1",
+    "untitledui/button-1__tertiary-buttons",
+    "untitledui/button-1__primary-buttons-destructive"
+  ]
+}

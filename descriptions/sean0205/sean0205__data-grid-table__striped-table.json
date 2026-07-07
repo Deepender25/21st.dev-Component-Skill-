@@ -1,0 +1,64 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/striped-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/striped-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/striped-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo that toggles the striped layout. Setting tableLayout.stripped = true applies alternating muted/transparent row backgrounds to improve readability across long lists — useful for financial or audit tables where users scan many rows. A DataGridTableRowSpacer handles the visual rhythm.",
+  "design_language": "Enterprise SaaS data grid with zebra-striped rows — alternating bg-muted and bg-background fills, no row borders (replaced by the stripe), text-sm density throughout.",
+  "aesthetic": "Spreadsheet-style admin grid — striped rows.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBase: <table> with striped-mode classes",
+    "DataGridTableBodyRow: row with alternating muted background",
+    "DataGridTableRowSpacer: spacer row for stripe rhythm",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Alternating row backgrounds (bg-muted / bg-background)",
+    "Stripes replace row borders for cleaner visual rhythm",
+    "tableLayout.stripped boolean toggles the look",
+    "All TanStack features remain available",
+    "Pairs well with dense mode for high-density reading"
+  ],
+  "interactions": [
+    "Hover row for additional tint",
+    "Click header to sort",
+    "Open filter popover to filter values",
+    "Click pagination controls"
+  ],
+  "when_to_use": [
+    "Long financial or audit tables where users scan many rows",
+    "Reports exported from spreadsheets where stripes are familiar",
+    "Tables with many numeric columns where alternating rows aid alignment"
+  ],
+  "when_not_to_use": [
+    "Modern minimalist dashboards (stripes add visual noise)",
+    "Tables with row selection (selection tint conflicts with stripe)"
+  ],
+  "accessibility_notes": "Striped backgrounds must meet WCAG AA contrast against the row text. Built on TanStack Table with proper ARIA roles. Hover tint should not erase the stripe pattern.",
+  "customization_guide": "Toggle via tableLayout.stripped. Override the muted background by editing the bg-muted token in your Tailwind theme. Combine with dense for high-density striped reading.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "striped", "zebra", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table/dense-table", "sean0205/data-grid-table/cell-border-table", "sean0205/data-grid-table"]
+}

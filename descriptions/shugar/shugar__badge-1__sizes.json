@@ -1,0 +1,74 @@
+{
+  "uid": "shugar/components/shugar/badge-1/sizes",
+  "name": "badge-1",
+  "slug": "badge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/badge-1/sizes.tsx",
+  "url": "https://21st.dev/@shugar/components/badge-1/sizes",
+  "preview_url": "https://cdn.21st.dev/shugar/badge-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 144,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A pill badge with color variants, sizes, and optional icon.",
+  "what_it_does": "Same Badge component as the default, demonstrated across all three sizes — sm (h-5, text-[11px], tracking-[0.2px]), md (h-6, text-[12px]), and lg (h-8, text-[14px]). Each size also scales the icon (11/14/16px via injected CSS) and the gap between icon and label (3px / 1 / 1.5).",
+  "design_language": "Vercel/Geist pill badge in three size tiers — heights step from 20px → 24px → 32px, text from 11px → 12px → 14px. The sm size adds tighter letter-spacing (tracking-[0.2px]) for readability at small sizes.",
+  "aesthetic": "SaaS pill badge set with three size variants, Vercel Geist style.",
+  "components_breakdown": [
+    "Badge — exported pill badge component, sizes variant demo",
+    "sizes — map of three size presets"
+  ],
+  "key_features": [
+    "sm: h-5 + text-[11px] + tracking-[0.2px] + 3px gap",
+    "md: h-6 + text-[12px] + normal tracking + 1 gap",
+    "lg: h-8 + text-[14px] + normal tracking + 1.5 gap",
+    "Per-size icon CSS (11/14/16px) injected via <style>",
+    "All 17 color variants work at every size"
+  ],
+  "interactions": [
+    "Display-only — no interaction"
+  ],
+  "when_to_use": [
+    "sm: tiny inline status indicators next to headings",
+    "md: default badge in cards and tables",
+    "lg: prominent badges in marketing sections"
+  ],
+  "when_not_to_use": [
+    "sm with long labels — text may overflow the pill",
+    "lg in dense tables — takes too much vertical space"
+  ],
+  "accessibility_notes": "Same as default — no role/aria added. Smaller sizes may have lower color contrast for subtle variants; verify against WCAG AA.",
+  "customization_guide": "Pass `size=\"sm\" | \"md\" | \"lg\"`. The lookup table is the single source of truth — modify there to add new sizes.",
+  "dependencies": {
+    "runtime": ["clsx", "next"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 94,
+  "tags": [
+    "badge",
+    "pill",
+    "sizes",
+    "small",
+    "medium",
+    "large",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/badge-1",
+    "shugar/switch/sizes",
+    "shadcn/badge"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/yearly-select-nav",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/yearly-select-nav.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/yearly-select-nav",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended for a year-select navigation layout — a styled wrapper around react-day-picker's DayPicker. The default `caption_label` and `nav` slots are styled so consumers can drop in a year dropdown (or year-only nav) in place of the static caption. The shipped source is the generic Calendar; the listing preview shows it configured with a year selector for jumping between years.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. The caption slot is intentionally neutral so it accepts a year-select control without visual conflict.",
+  "aesthetic": "Quiet, professional SaaS calendar with year-dropdown navigation.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — supports `captionLayout=\"dropdown-year\"` for year-only selects",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Outside days shown by default, week number column supported",
+    "Today indicator dot adapts color for selected/disabled states"
+  ],
+  "interactions": [
+    "Click a day cell to select it (delegated to DayPicker mode)",
+    "Change year via the dropdown control in the caption (when configured)",
+    "Click previous/next chevron buttons to navigate months within the selected year",
+    "Keyboard navigation and focus ring provided by DayPicker"
+  ],
+  "when_to_use": [
+    "Birthdate pickers where users may need to jump many years",
+    "Expiry or renewal date entry spanning a long horizon",
+    "Historical data entry where the year is the primary navigation axis"
+  ],
+  "when_not_to_use": [
+    "Short-range date pickers where chevron navigation is sufficient",
+    "Inline date entry where a text input is faster",
+    "Mobile-only contexts where a native date picker is more ergonomic"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles and keyboard navigation; ensure any custom year-select control is itself keyboard-accessible and labelled.",
+  "customization_guide": "Pass `captionLayout=\"dropdown-year\"` (and `fromYear`/`toYear`) to DayPicker to enable the native year dropdown, or override the `caption_label` slot with a custom Select. The `nav` slot can be hidden via classNames if you want the year dropdown to be the sole navigation.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-picker", "react-day-picker", "shadcn", "radix", "tailwind", "form-input", "year-select", "saas", "minimal"],
+  "similar_components": ["originui/calendar", "originui/calendar/monthly-yearly-selects", "originui/calendar/right-navigation", "shadcn/calendar"]
+}

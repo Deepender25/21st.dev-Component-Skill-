@@ -1,0 +1,77 @@
+{
+  "uid": "intentui/components/intentui/button7/intent-button",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7/intent-button.tsx",
+  "url": "https://21st.dev/@intentui/components/button7/intent-button",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Ships the IntentUI Button primitive intended to demonstrate its intent variants. The source defines an accessible Button on react-aria-components ButtonPrimitive with intent (primary/secondary/warning/danger/outline/plain), size, isCircle, isDisabled, and isPending variants, plus dedicated icon and loader slot styling. Each intent sets CSS custom properties (--btn-bg, --btn-fg, --btn-icon, --btn-overlay, --btn-ring) so theming flows from the design tokens.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, focus-visible ring, and dedicated icon and loader slot styling. The primary/secondary/warning/danger intents use solid colored fills; outline uses a transparent bg with an inset-ring border; plain uses transparent bg and ring for ghost-style buttons.",
+  "aesthetic": "Design-system button / react-aria accessible primitive (intent variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Outline and plain intents provide ghost-button styles with transparent backgrounds",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "Dedicated icon and loader slot styling via data-slot=icon / data-slot=loader",
+    "isDisabled and isPending visual states",
+    "Children can be a render prop receiving react-aria button values"
+  ],
+  "interactions": [
+    "Hover swaps to the --btn-overlay background",
+    "Pressed state darkens via pressed:bg-(--btn-overlay)",
+    "Focus-visible shows outline + 2px ring with offset",
+    "Intent changes the fill, text, icon, and ring colors"
+  ],
+  "when_to_use": [
+    "Showcasing the primary/secondary/warning/danger/outline/plain intent scale of the IntentUI Button",
+    "Ghost-style buttons (use outline or plain intent)",
+    "Destructive or warning CTAs (use danger or warning intent)"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Cases needing a custom color outside the IntentUI token system",
+    "Showing the size/disabled/pending variants (use other button7 variants)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so it inherits native button semantics. The danger and warning intents rely on color to convey urgency, so consumers should also use aria-label or surrounding text to make the action unambiguous for users who don't perceive color.",
+  "customization_guide": "Pass intent='primary'|'secondary'|'warning'|'danger'|'outline'|'plain' to pick a variant; override with className (merged last via composeRenderProps). Outline and plain produce ghost buttons with transparent backgrounds.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "intent-variant",
+    "primary",
+    "danger",
+    "outline",
+    "ghost-button",
+    "variants"
+  ],
+  "similar_components": []
+}

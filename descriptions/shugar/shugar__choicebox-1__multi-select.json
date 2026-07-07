@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/choicebox-1/multi-select",
+  "name": "choicebox-1",
+  "slug": "choicebox-1",
+  "author": "shugar",
+  "source_path": "components/shugar/choicebox-1/multi-select.tsx",
+  "url": "https://21st.dev/@shugar/components/choicebox-1/multi-select",
+  "preview_url": "https://cdn.21st.dev/shugar/choicebox-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 78,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A choicebox component for selecting one or more options from a list of titled, described cards.",
+  "what_it_does": "Same Choicebox component as the default, demonstrated in multi-select mode. When the parent passes `type=\"checkbox\"` and `value` as a string[], each Item toggles its membership in the array — clicking an unselected Item adds its value to the array; clicking a selected Item removes it. The checkbox indicator shows a check SVG when selected.",
+  "design_language": "Vercel/Geist multi-select choice card — same flat card aesthetic with blue-100 + blue-600 highlight when selected, but the indicator is a square checkbox with a check SVG (rather than a radio dot). Multiple cards can be selected simultaneously.",
+  "aesthetic": "SaaS multi-select choice cards, Vercel Geist style.",
+  "components_breakdown": [
+    "ChoiceboxGroup — exported parent component, multi-select variant demo (type=\"checkbox\", value=string[])",
+    "ChoiceboxGroup.Item — child item with checkbox indicator and toggle logic"
+  ],
+  "key_features": [
+    "Multi-select via `type=\"checkbox\"` + `value: string[]`",
+    "Clicking an unselected Item appends its value to the array",
+    "Clicking a selected Item removes its value from the array",
+    "Checkbox indicator shows a check SVG (stroke-background) when selected",
+    "All other features (direction, disabled, nested children) still apply"
+  ],
+  "interactions": [
+    "Click to toggle selection",
+    "Selected cards show blue-100 bg + blue-600 border + filled blue-900 checkbox"
+  ],
+  "when_to_use": [
+    "Multi-select preference pickers (choose all that apply)",
+    "Feature opt-in flows where multiple options can be enabled",
+    "Tag / category selectors with multi-select"
+  ],
+  "when_not_to_use": [
+    "Single-select scenarios — use type=\"radio\" instead",
+    "Apps that need a select-all / clear-all control — the component does not provide one"
+  ],
+  "accessibility_notes": "Uses real (visually-hidden) <input type=\"checkbox\"> elements so the controls are keyboard-accessible and announce correctly. Same caveat as the default: the click handler is on the wrapping div, not the input, so keyboard focus may not toggle without additional JS.",
+  "customization_guide": "Pass `type=\"checkbox\"` and `value={[\"a\", \"c\"]}` to ChoiceboxGroup. The onChange callback receives the updated string[] (filter or append based on toggle).",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 170,
+  "tags": [
+    "choicebox",
+    "checkbox-card",
+    "multi-select",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "form",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/choicebox-1",
+    "shugar/choicebox-1/custom-content",
+    "shadcn/checkbox"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/year-picker",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/year-picker.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/year-picker",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The year-picker variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase highlights the year-picker affordance, which lets users jump across years quickly without paging through months. All interaction and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system. The year picker typically appears as a dropdown or grid overlay anchored to the calendar header; selecting a year switches the visible month to that year.",
+  "aesthetic": "HeroUI v3 design-system calendar with prominent year-picker affordance.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, exposes year-picker navigation"
+  ],
+  "key_features": [
+    "Year picker for fast navigation across years",
+    "Controlled state, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "Open the year picker to see a list/grid of years",
+    "Click a year to jump the visible month to January of that year",
+    "Keyboard arrows navigate within the year grid"
+  ],
+  "when_to_use": [
+    "Date-of-birth fields where users often jump decades",
+    "Historical data browsers where the relevant year is far from today",
+    "Settings pages with expiry dates years in the future"
+  ],
+  "when_not_to_use": [
+    "Booking flows within a few months where year navigation is unnecessary",
+    "Mobile-only flows where the year-picker overlay may feel heavy"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the year picker typically exposes `aria-haspopup` and roving-tabindex semantics.",
+  "customization_guide": "Year-picker visibility and behavior are controlled via HeroUI v3 props on `Calendar`; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "year-picker", "navigation", "heroui", "design-system", "scheduling", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__controlled"]
+}

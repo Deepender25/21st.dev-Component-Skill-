@@ -1,0 +1,61 @@
+{
+  "uid": "berlix/components/berlix/split-text/default-1",
+  "name": "split-text",
+  "slug": "split-text",
+  "author": "berlix",
+  "source_path": "components/berlix/split-text/default-1.tsx",
+  "url": "https://21st.dev/@berlix/components/split-text/default-1",
+  "preview_url": "https://cdn.21st.dev/larsen66/split-text/default/preview.1750174629608.png",
+  "video_url": "https://cdn.21st.dev/larsen66/split-text/default/video.1750174629609.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 61,
+  "created_at": "2025-06-17T15:37:18.044672",
+  "original_prompt": "Here is Split Text component",
+  "what_it_does": "Variant entry of the Split Text component — splits a string into per-character vertical stacks where each character is rendered as two motion spans (top and bottom halves). On hover, the halves split apart vertically with a distance-based falloff that ripples through neighboring characters. maxMove and falloff tune the split depth and decay.",
+  "design_language": "Kinetic typography flourish with intentionally bare styling so the motion is the entire effect. Letters are cleaved in half and pushed apart on cursor sweep, in the spirit of editorial portfolio typography.",
+  "aesthetic": "Kinetic typography hover effect, editorial",
+  "components_breakdown": [
+    "TextSplit — wrapper that splits the children string into per-character vertical stacks and tracks hoverIndex",
+    "Top motion.span — upper half of each character, animates y upward by offset%",
+    "Bottom motion.span — lower half with an inner span translated -y-1/2, animates y downward by offset%"
+  ],
+  "key_features": [
+    "Per-character split into top and bottom halves for cleave animation",
+    "Distance-based falloff that ripples displacement to neighboring letters",
+    "Configurable maxMove and falloff props",
+    "Independent topClassName / bottomClassName for differential styling per half"
+  ],
+  "interactions": [
+    "Hovering a character sets hoverIndex and that character splits the most",
+    "Adjacent characters split less based on distance × falloff",
+    "Mouse leave resets hoverIndex and all characters return to rest"
+  ],
+  "when_to_use": [
+    "Hero or section headings where typography is the centerpiece",
+    "Portfolio or studio sites that want playful cursor-reactive text",
+    "Marketing micro-interactions on key headings"
+  ],
+  "when_not_to_use": [
+    "Long paragraphs (every character spawns two motion spans)",
+    "Body copy that must be readable while hovered",
+    "Mobile-only surfaces without hover"
+  ],
+  "accessibility_notes": "Characters are present in the DOM so screen readers can read the text, but there is no aria-label wrapper and prefers-reduced-motion is not honored inside the component.",
+  "customization_guide": "Tune split intensity via maxMove and falloff; style each half via topClassName/bottomClassName. Multi-line wrapping would require restructuring the layout.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 74,
+  "tags": ["text", "typography", "hover-animation", "split-text", "kinetic-typography", "framer-motion", "editorial", "ripple-effect", "interactive", "variant"],
+  "similar_components": ["berlix/split-text", "aceternity/text-split", "magicui/animated-shiny-text"]
+}

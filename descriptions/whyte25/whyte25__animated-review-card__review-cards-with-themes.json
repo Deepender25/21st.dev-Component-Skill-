@@ -1,0 +1,60 @@
+{
+  "uid": "whyte25/components/whyte25/animated-review-card/review-cards-with-themes",
+  "name": "animated-review-card",
+  "slug": "animated-review-card",
+  "author": "whyte25",
+  "source_path": "components/whyte25/animated-review-card/review-cards-with-themes.tsx",
+  "url": "https://21st.dev/@whyte25/components/animated-review-card",
+  "preview_url": "https://cdn.21st.dev/4b8e8d72-d4d2-446e-8a9c-1d48e6d3c3c4/default/preview/1736972387226.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 245,
+  "likes": 12,
+  "bookmarks": 28,
+  "created_at": "2025-01-15T17:39:47.279127",
+  "original_prompt": "Animated review cards with themes",
+  "what_it_does": "A stack of testimonial review cards emphasizing the theme presets — five built-in themes (default, primary, elegant, vibrant, minimal) drive card background, name color, body text color, and star color via CVA variant maps. Cards auto-rotate every 6s or advance on drag/click. The top card has a BorderBeam accent. This file is identical to the other animated-review-card variants — the 'themes' filename highlights the theme prop capability.",
+  "design_language": "CVA-driven theming — vibrant uses fuchsia→pink gradient with white text; elegant uses zinc tones; minimal uses gray; primary uses primary tint. Each theme has matching star colors (active vs inactive). BorderBeam uses default colors except vibrant where it's pure white.",
+  "aesthetic": "themeable stacked review cards with five presets",
+  "components_breakdown": [
+    "AnimatedReviewCards (named export) — main component with theme prop",
+    "cardVariants (cva) — 5 themes × 2 cursor variants (drag/click)",
+    "nameVariants / textVariants / starColorVariants — per-theme color maps",
+    "Avatar (shadcn) + BorderBeam (shadcn) for top card accent"
+  ],
+  "key_features": [
+    "Five theme presets: default, primary, elegant, vibrant, minimal",
+    "Per-theme star colors with active/inactive variants",
+    "BorderBeam color override for vibrant theme (white)",
+    "Stacked card layout with index-based scale/y/x offsets",
+    "Auto-rotate (6s) + drag or click interactions"
+  ],
+  "interactions": [
+    "Auto-rotate top card to bottom every 6s",
+    "Drag vertically (drag mode) to advance",
+    "Click (click mode) to advance",
+    "Hover for cursor change (grab/grabbing/pointer)"
+  ],
+  "when_to_use": [
+    "Showcasing multiple brand themes in a testimonial widget",
+    "Product pages wanting vibrant gradient cards",
+    "Anywhere theme presets matter more than auto-rotation"
+  ],
+  "when_not_to_use": [
+    "Single-theme contexts — the cva machinery is overkill",
+    "Where simple list-style reviews suffice"
+  ],
+  "accessibility_notes": "Cards have title attributes for hover tooltips but lack proper list semantics. Auto-rotation provides no pause control. Theme changes are visual only.",
+  "customization_guide": "Pass `theme: 'default' | 'primary' | 'elegant' | 'vibrant' | 'minimal'`. Override any element via `classNames` prop (container, card, cardContent, header, avatar, name, text, rating, star, activeStarColor, inactiveStarColor).",
+  "dependencies": { "runtime": ["framer-motion", "lucide-react", "class-variance-authority"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 266,
+  "tags": ["review-card", "testimonials", "themes", "cva", "framer-motion", "shadcn", "drag", "click", "stack", "border-beam"],
+  "similar_components": ["waleedkibhen/profile-card", "whyte25/floating-elements", "waleedkibhen/progressive-blur-card"]
+}

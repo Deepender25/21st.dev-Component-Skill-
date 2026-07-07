@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/button-1/link",
+  "name": "button-1",
+  "slug": "button-1/link",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/button-1/link.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/button-1/link",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Variant registry entry for the jollyshopland button primitive library. The link variant highlights the variant=\"link\" axis of buttonVariants, which renders a text-primary button with underline-offset-4 that underlines on hover (no background, no padding fill). The file is byte-identical to button-1.tsx and ships the same Button + buttonVariants exports.",
+  "design_language": "shadcn-style link button — transparent background, primary text color, underline on hover via underline-offset-4. Behaves like a styled link while remaining a real button element.",
+  "aesthetic": "Inline link-styled call-to-action.",
+  "components_breakdown": [
+    "buttonVariants: cva config with variant: link (text-primary underline-on-hover)",
+    "Button: aria button wrapper accepting variant=\"link\""
+  ],
+  "key_features": [
+    "Link-styled button — no background, underline on hover",
+    "Built on react-aria-components Button for press/focus semantics",
+    "All four sizes (default, sm, lg, icon) compatible",
+    "Disabled dims to opacity-50"
+  ],
+  "interactions": [
+    "Hover triggers underline",
+    "Focus-visible ring offset for keyboard users",
+    "Disabled dims to opacity-50"
+  ],
+  "when_to_use": [
+    "Inline secondary actions like 'Forgot password?'",
+    "Tertiary CTAs in card footers",
+    "Anywhere a button should look like a link"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs (use default variant)",
+    "Actual navigation links — use a real <a> with buttonVariants()",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "The link variant is still a button element with proper button semantics; consumers should add aria-label if the text alone is ambiguous.",
+  "customization_guide": "Pass variant=\"link\" to render the link style. Adjust underline-offset-4 or text-primary via Tailwind overrides on Button.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 73,
+  "tags": [
+    "button",
+    "link-button",
+    "cta",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "tailwind",
+    "inline",
+    "saas",
+    "form"
+  ],
+  "similar_components": [
+    "jollyshopland/button-1",
+    "shadcn/button"
+  ]
+}

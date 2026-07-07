@@ -1,0 +1,76 @@
+{
+  "uid": "prebuiltui/prebuiltui/banner-ui",
+  "name": "banner-ui",
+  "slug": "banner-ui",
+  "author": "prebuiltui",
+  "source_path": "components/prebuiltui/banner-ui.tsx",
+  "url": "https://21st.dev/@prebuiltui/components/banner-ui",
+  "preview_url": "https://cdn.21st.dev/larsen66/banner-ui/default/preview.1757091327393.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 16,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-09-05T16:55:53.623251",
+  "original_prompt": "Here is Banner ui component",
+  "what_it_does": "Renders a centered marketing hero banner section: a headline ('Empower Your Sales & Marketing with a Next-Gen AI Workforce'), a thin gradient accent rule, a short subtitle about AI agents, and a white pill 'Get Started' CTA. The whole section is sized to max-w-5xl, padded py-20, and uses a remote background image (image-2.png from the prebuiltui GitHub repo) with bg-cover/bg-center. This is the canonical root banner-ui variant.",
+  "design_language": "Editorial SaaS marketing banner with a full-bleed photo background, white type centred over the image, a 3px gradient underline accent (transparent → white), and a solid white pill CTA. Poppins font is loaded via a Google Fonts @import injected through an inline <style> block.",
+  "aesthetic": "Photographic SaaS marketing hero",
+  "components_breakdown": [
+    "Example (default export): renders the <section> with background image, headline, gradient rule, subtitle, and CTA button, plus an inline <style> block importing Poppins"
+  ],
+  "key_features": [
+    "Full-bleed background image (remote URL) with bg-cover / bg-center / bg-no-repeat",
+    "Max-w-5xl centred content column with py-20 / md:py-24 padding",
+    "Thin gradient underline accent (3px tall, w-32, transparent→white)",
+    "White pill CTA with hover:scale-105 transition",
+    "Poppins font auto-loaded via inline Google Fonts @import",
+    "Client component ('use client' directive)"
+  ],
+  "interactions": [
+    "Hover the 'Get Started' button: scales up to 105% over 300ms",
+    "No other interactive state — the banner is otherwise static"
+  ],
+  "when_to_use": [
+    "Marketing landing page hero for a B2B SaaS product",
+    "Announcement / campaign banner above the fold",
+    "Product launch section where a strong photographic backdrop fits the brand",
+    "Anywhere you need a single hero block with one CTA"
+  ],
+  "when_not_to_use": [
+    "Performance-critical pages — the inline Google Fonts @import is render-blocking and the background image is fetched from a remote GitHub raw URL",
+    "Sections that need text-only backgrounds — the photo is required for the contrast assumptions",
+    "Multi-CTA hero variants — only one button is rendered"
+  ],
+  "accessibility_notes": "The headline and subtitle use semantic <h1> and <p>, but there is no text-shadow or scrim layer behind the text, so contrast against an arbitrary background image cannot be guaranteed. The CTA is a real <button> but has no aria-label beyond the visible text and there's no `alt` for the decorative background image (it's a CSS background, so no alt is applicable).",
+  "customization_guide": "Swap the `bg-[url('...image-2.png')]` for your own asset — keep in mind contrast. Replace the headline / subtitle copy and the 'Get Started' button label. Move the Poppins @import out of the inline <style> into your global CSS to avoid a render-blocking fetch on every mount. To make the CTA a link, swap <button> for <a>.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 28,
+  "tags": [
+    "banner",
+    "hero",
+    "marketing",
+    "cta",
+    "background-image",
+    "poppins",
+    "rounded-2xl",
+    "hover-animation",
+    "saas",
+    "prebuiltui"
+  ],
+  "similar_components": [
+    "prebuiltui/banner-ui/banner-with-3-offers",
+    "prebuiltui/banner-ui/dark-action-banner",
+    "prebuiltui/banner-ui/gradient-action-banner"
+  ]
+}

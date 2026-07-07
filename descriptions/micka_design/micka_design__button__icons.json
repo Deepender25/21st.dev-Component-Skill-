@@ -1,0 +1,79 @@
+{
+  "uid": "micka_design/components/micka_design/button/icons",
+  "name": "Button",
+  "slug": "button",
+  "author": "micka_design",
+  "source_path": "components/micka_design/button/icons.tsx",
+  "url": "https://21st.dev/@micka_design/components/button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "The Button component (showcased in its icon-only sizes). A pill-shaped button with four variants and six sizes including icon-sm, icon, and icon-lg for square icon-only buttons. Supports leading/trailing Lucide icons, a loading state with animated infinity-loop SVG spinner, and asChild composition via Radix Slot. Icons animate stroke-width from 1.5 to 2 on hover.",
+  "design_language": "Pill-shaped minimal button with rounded-full corners, foreground-on-background for primary, accent for secondary, bordered for tertiary, and transparent-with-muted for ghost. Icon-only sizes use square dimensions (h-8 w-8, h-9 w-9, h-10 w-10) with SVG sizing utilities. 80ms transitions throughout.",
+  "aesthetic": "Refined SaaS icon button system with subtle weight shift.",
+  "components_breakdown": [
+    "Button — forwardRef component with variant, size, asChild, loading, leadingIcon, trailingIcon props (icon sizes shown)",
+    "buttonVariants — cva definition with primary/secondary/tertiary/ghost variants and sm/md/lg/icon-sm/icon/icon-lg sizes",
+    "Inline <style> — defines spinner-move and spinner-dash keyframes for the loading animation"
+  ],
+  "key_features": [
+    "Four variants: primary, secondary, tertiary, ghost",
+    "Three icon-only sizes: icon-sm (8x8), icon (9x9), icon-lg (10x10)",
+    "SVG sizing utilities via [&_svg]:h-* and [&_svg]:w-* selectors",
+    "Loading state with animated infinity-loop SVG spinner",
+    "Icon stroke-width morphs from 1.5 to 2 on hover",
+    "asChild composition via Radix Slot",
+    "Focus-visible ring with #6B97FF accent"
+  ],
+  "interactions": [
+    "Hover darkens background (opacity-based) and increases icon stroke-width from 1.5 to 2",
+    "Active state further reduces opacity",
+    "Loading state replaces content with spinner and disables the button",
+    "Focus shows #6B97FF ring"
+  ],
+  "when_to_use": [
+    "Toolbar icon buttons with hover weight feedback",
+    "Action menus needing compact square buttons",
+    "Close/edit/delete affordances in lists",
+    "SaaS UIs wanting consistent icon button styling"
+  ],
+  "when_not_to_use": [
+    "Primary CTAs that need text labels",
+    "Apps needing native button styling",
+    "Apps without Radix Slot, cva, or lucide-react available"
+  ],
+  "accessibility_notes": "Uses native <button> element with disabled state set when loading. Focus-visible ring is implemented. For icon-only buttons, always provide an aria-label prop so screen readers can announce the action.",
+  "customization_guide": "Pass size=\"icon-sm\", \"icon\", or \"icon-lg\" for square icon buttons. Add aria-label for accessibility. Add or modify variants in the buttonVariants cva definition. The spinner keyframes can be tuned in the inline <style> block.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority", "lucide-react", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 149,
+  "tags": [
+    "button",
+    "icon-button",
+    "pill",
+    "variants",
+    "loading-spinner",
+    "radix-slot",
+    "cva",
+    "minimalist",
+    "saas",
+    "toolbar",
+    "hover-animation",
+    "dark-mode"
+  ],
+  "similar_components": []
+}

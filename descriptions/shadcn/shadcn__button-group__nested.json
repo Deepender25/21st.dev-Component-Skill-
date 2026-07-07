@@ -1,0 +1,81 @@
+{
+  "uid": "shadcn/components/shadcn/button-group/nested",
+  "name": "button-group",
+  "slug": "button-group",
+  "author": "shadcn",
+  "source_path": "components/shadcn/button-group/nested.tsx",
+  "url": "https://21st.dev/@shadcn/components/button-group/nested",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-group/default/preview.1760007612702.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 71,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-09T11:00:27.237026",
+  "original_prompt": "Here is Button Group component",
+  "what_it_does": "Variant of the shadcn ButtonGroup intended for nested compositions (a ButtonGroup inside another ButtonGroup). The shipped source is identical to the base button-group module — it exports ButtonGroup, ButtonGroupText, ButtonGroupSeparator, and buttonGroupVariants. The container's CVA includes a has-[>[data-slot=button-group]]:gap-2 rule that adds spacing when a nested button-group is detected, so fused children don't visually collide with the inner group.",
+  "design_language": "shadcn/ui minimal flat. The container uses w-fit items-stretch and CVA orientation variants (horizontal default). Adjacent-sibling border/radius stripping via [*:not(:first-child)] selectors keeps fused children seamless. The nested variant relies on has-[>[data-slot=button-group]]:gap-2 to give inner groups breathing room.",
+  "aesthetic": "Toolbar with nested segmented subgroup, minimal SaaS UI.",
+  "components_breakdown": [
+    "ButtonGroup — container with role=group and orientation variant; adds gap-2 when a nested ButtonGroup is present",
+    "ButtonGroupText — muted bg-muted label/badge with asChild support",
+    "ButtonGroupSeparator — self-stretch divider with bg-input",
+    "buttonGroupVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Nested button-group support via has-[>[data-slot=button-group]]:gap-2",
+    "Horizontal and vertical orientation via CVA",
+    "Adjacent-sibling border/radius stripping via [*:not(:first-child)] selectors",
+    "Focus-visible children auto-elevated via [&>*]:focus-visible:z-10",
+    "Separator can switch to horizontal via orientation prop",
+    "ButtonGroupText supports asChild via Radix Slot"
+  ],
+  "interactions": [
+    "Focus on any child elevates it to z-10 for clean focus rings",
+    "Click on children triggers their own handlers",
+    "Nested group's children inherit their own disabled styles"
+  ],
+  "when_to_use": [
+    "Rich text toolbars with grouped actions (format group + alignment group + list group)",
+    "Image editors with tool palettes grouped by category",
+    "Data tables with action groups split by separator and a nested filter group",
+    "Pagination with a nested page-size selector"
+  ],
+  "when_not_to_use": [
+    "Single-level button groups (use the base button-group without nesting)",
+    "Deeply nested groups (more than 2 levels become confusing)",
+    "Mobile-first designs where width constraints make nesting impractical"
+  ],
+  "accessibility_notes": "Container uses role=\"group\". For toolbar semantics, add role=\"toolbar\" to the outer container and consider aria-label per nested group. Children inherit their own focus and keyboard semantics.",
+  "customization_guide": "The variant shares the base button-group source. To change the nested-group gap, override has-[>[data-slot=button-group]]:gap-2 in buttonGroupVariants. To distinguish nested groups visually, add a border or bg-muted to inner ButtonGroup className.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 83,
+  "tags": [
+    "button-group",
+    "nested",
+    "toolbar",
+    "segmented-control",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "rich-text-toolbar"
+  ],
+  "similar_components": [
+    "shadcn/button-group",
+    "shadcn/button",
+    "shadcn/tabs"
+  ]
+}

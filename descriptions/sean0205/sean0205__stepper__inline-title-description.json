@@ -1,0 +1,86 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/inline-title-description",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/inline-title-description-description.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/inline-title-description",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper demonstrating the inline-title-with-description layout. The StepperTrigger renders StepperIndicator + StepperTitle + StepperDescription in a horizontal flex (gap-3) so the title and description sit inline with the indicator, rather than below it. Used in compact horizontal steppers where vertical space is constrained.",
+  "design_language": "Compact SaaS horizontal stepper — indicator, title, and description all on one row. The trigger's inline-flex gap-3 layout keeps the content tight; the StepperSeparator fills the remaining horizontal space between steps. This layout is denser than the stacked title+description variant.",
+  "aesthetic": "Dense SaaS horizontal stepper — three elements per step, all inline.",
+  "components_breakdown": [
+    "Stepper — root (horizontal orientation)",
+    "StepperItem — wraps indicator + title + description inline",
+    "StepperTrigger — inline-flex gap-3 container",
+    "StepperIndicator — circular indicator (size-6)",
+    "StepperTitle — h3 text-sm font-medium",
+    "StepperDescription — div text-sm text-muted-foreground (inline)",
+    "StepperSeparator — flex-1 line between steps"
+  ],
+  "key_features": [
+    "Inline layout: indicator + title + description on one row",
+    "StepperTrigger inline-flex gap-3 keeps content tight",
+    "Title and description share the row (description muted-foreground)",
+    "StepperSeparator flex-1 fills remaining horizontal space",
+    "All keyboard nav and ARIA semantics preserved"
+  ],
+  "interactions": [
+    "Click trigger — advances active step",
+    "Arrow keys — focus navigation",
+    "Enter/Space — selects step",
+    "Tab — moves to active panel"
+  ],
+  "when_to_use": [
+    "Compact horizontal wizards in modals or side panels",
+    "Onboarding flows where vertical space is constrained",
+    "Checkout flows where the step title + short description fit on one line",
+    "Setup wizards with brief, scannable step descriptions"
+  ],
+  "when_not_to_use": [
+    "Long descriptions — inline layout truncates or wraps awkwardly",
+    "Vertical steppers — the inline pattern is for horizontal layouts",
+    "Mobile — inline title + description crowds narrow viewports"
+  ],
+  "accessibility_notes": "Inline layout preserves all WAI-ARIA tablist semantics. Ensure the title and description are read together by screen readers — the h3 + div structure handles this naturally.",
+  "customization_guide": "Adjust the gap-3 spacing via className on StepperTrigger. Truncate long descriptions with truncate or line-clamp-1 utilities to prevent layout shift.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "inline-title",
+    "inline-description",
+    "horizontal",
+    "compact",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard"
+  ],
+  "similar_components": [
+    "sean0205/stepper/inline-title",
+    "sean0205/stepper/title-description",
+    "sean0205/stepper/title",
+    "sean0205/stepper/vertical-title-description"
+  ]
+}

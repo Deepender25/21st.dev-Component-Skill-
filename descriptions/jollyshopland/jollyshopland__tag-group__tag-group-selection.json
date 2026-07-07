@@ -1,0 +1,78 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/tag-group/tag-group-selection",
+  "name": "tag-group",
+  "slug": "tag-group/tag-group-selection",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/tag-group/tag-group-selection.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/tag-group/tag-group-selection",
+  "preview_url": "https://cdn.21st.dev/larsen66/tag-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TagGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland tag-group primitive library. The tag-group-selection variant highlights the selectionMode prop on TagGroup (single or multiple) and the auto-variant switching on Tag: when selectionMode is not none, unselected tags render as the secondary variant and selected tags swap to the default primary variant. The file is byte-identical to tag-group.tsx and ships the same TagGroup, TagList, Tag, badgeVariants, JollyTagGroup exports.",
+  "design_language": "shadcn-style selectable tag group — unselected tags use the secondary variant (secondary background), selected tags swap to the default primary variant (primary background), giving immediate visual feedback for selection state.",
+  "aesthetic": "Selectable tag filter chips.",
+  "components_breakdown": [
+    "TagGroup: re-export of AriaTagGroup (selectionMode single|multiple passed by consumer)",
+    "TagList: aria tag list with flex-wrap gap-2",
+    "Tag: aria tag with auto-variant switching based on isSelected render prop",
+    "JollyTagGroup: composed component passing selectionMode through"
+  ],
+  "key_features": [
+    "selectionMode prop drives single or multiple tag selection",
+    "Auto-variant switching: unselected = secondary, selected = default primary",
+    "Built on react-aria-components for full selection semantics",
+    "Compatible with label, description, error, renderEmptyState slots"
+  ],
+  "interactions": [
+    "Click tag toggles selected state",
+    "Selected tag swaps to primary fill variant",
+    "Keyboard navigation across tags with focus ring",
+    "Selection state announced to screen readers"
+  ],
+  "when_to_use": [
+    "Filter chips for search or catalog filtering",
+    "Skill or interest selectors with multiple selection",
+    "Anywhere chip-style selection is preferred over checkboxes"
+  ],
+  "when_not_to_use": [
+    "Removable tag inputs (use the tag-group-removing variant)",
+    "Static tag displays (use selectionMode none)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components TagGroup, so selected state, selection mode, and keyboard navigation are properly announced to screen readers.",
+  "customization_guide": "Pass selectionMode=\"single|multiple\" to JollyTagGroup. The variant switching is automatic via renderProps; override with explicit variant on Tag if needed.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 159,
+  "tags": [
+    "tag-group",
+    "chips",
+    "selection",
+    "filter",
+    "multi-select",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/tag-group",
+    "shadcn/badge"
+  ]
+}

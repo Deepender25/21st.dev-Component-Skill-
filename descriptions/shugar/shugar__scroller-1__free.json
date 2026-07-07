@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/scroller-1/free",
+  "name": "scroller-1",
+  "slug": "scroller-1",
+  "author": "shugar",
+  "source_path": "components/shugar/scroller-1/free.tsx",
+  "url": "https://21st.dev/@shugar/components/scroller-1/free",
+  "preview_url": "https://cdn.21st.dev/shugar/scroller-1/default/preview.1752153815553.png",
+  "video_url": "https://cdn.21st.dev/shugar/scroller-1/default/video.1752153815553.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 30,
+  "likes": 0,
+  "bookmarks": 8,
+  "created_at": "2025-07-10T13:23:49.139396",
+  "original_prompt": "Display an overflowing list of items.",
+  "what_it_does": "Source file for the Scroller component shown in the 'free' example — demonstrates the scroller without prev/next buttons, relying on native free-scrolling only. Same underlying implementation as the base Scroller: hidden scrollbar, edge fade overlays that appear based on scroll position, optional snap-to-item after wheel scroll, and overflow modes 'x', 'y', 'both'.",
+  "design_language": "Geist flat scroller — clean overflow container with white-to-transparent (or black/75 in dark mode) gradient overlays at each active edge. The 'free' variant shows the simplest form: no arrow buttons, just the edge fades communicating that more content exists.",
+  "aesthetic": "minimal scroller, edge-fade overflow, SaaS UI",
+  "components_breakdown": [
+    "Scroller — main export taking children/overflow/height/width/withButtons/childrenContainerClassName",
+    "ArrowUp/ArrowDown/ArrowLeft/ArrowRight — inline SVG icons (unused in free mode)",
+    "scrollToIndex/handleButtonClick — helpers (unused when withButtons is off)"
+  ],
+  "key_features": [
+    "Native free scrolling without arrow buttons (withButtons omitted)",
+    "Edge fade gradient overlays on all four sides indicating more content",
+    "Hidden native scrollbar via hide-scrollbar utility",
+    "Three overflow modes: x, y, both",
+    "Optional snap-to-item after wheel scroll (tracked but only used when buttons present)"
+  ],
+  "interactions": [
+    "Wheel or touch scroll inside the container",
+    "Edge overlays fade in/out (300ms) as scroll position changes",
+    "No prev/next button clicks in free mode"
+  ],
+  "when_to_use": [
+    "Continuous scrolling lists where users prefer free scroll over pagination",
+    "Image galleries and content feeds",
+    "Anywhere arrow buttons would clutter the UI",
+    "Touch-friendly scrollers where native momentum scroll is preferred"
+  ],
+  "when_not_to_use": [
+    "Step-through carousels where each item should be focused (use withButtons instead)",
+    "Very short lists that don't overflow",
+    "Situations needing keyboard-only navigation between items"
+  ],
+  "accessibility_notes": "Scroll container is keyboard-scrollable by default. No additional ARIA landmarks; edge overlays are decorative only.",
+  "customization_guide": "Leave withButtons unset to keep the free-scroll behavior. Set overflow to control direction. Children are rendered as flex items in a row (x) or column (y).",
+  "dependencies": {
+    "runtime": ["clsx", "@/components/ui/button-1"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 251,
+  "tags": ["scroller", "free-scroll", "edge-overlay", "horizontal-scroll", "vertical-scroll", "tailwind", "vercel", "design-system", "ui", "overflow", "minimalist", "hidden-scrollbar"],
+  "similar_components": ["shugar/scroller-1", "shugar/scroller-1/horizontal", "shugar/scroller-1/horizontal-with-buttons"]
+}

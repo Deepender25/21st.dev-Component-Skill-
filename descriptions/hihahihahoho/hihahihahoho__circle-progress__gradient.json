@@ -1,0 +1,56 @@
+{
+  "uid": "hihahihahoho/components/hihahihahoho/circle-progress/gradient",
+  "name": "CircleProgress",
+  "slug": "circle-progress",
+  "author": "hihahihahoho",
+  "source_path": "components/hihahihahoho/circle-progress/gradient.tsx",
+  "url": "https://21st.dev/@hihahihahoho/components/circle-progress",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Gradient-named variant of the CircleProgress component — the source is byte-identical to the parent circle-progress.tsx. It renders an animated SVG ring with optional multi-stop linear gradient fill (default stops emerald → amber → red), supports a custom `getColor` function or the default traffic-light scale, and animates between values with easeOutQuad easing. The component auto-generates a unique gradient ID so multiple instances coexist cleanly on the same page.",
+  "design_language": "Flat Tailwind utility colours for the default scale plus a gradient mode that injects an SVG linearGradient definition with `gradientUnits=\"userSpaceOnUse\"`. Round line caps and a 300ms fill transition give a soft, modern look.",
+  "aesthetic": "minimal animated SVG ring with gradient fill mode",
+  "components_breakdown": [
+    "CircleProgress: animated SVG ring with progressbar ARIA role, gradient support, direction toggle, and animation callbacks"
+  ],
+  "key_features": [
+    "Multi-stop linear gradient support via `useGradient` + `gradientColors` array",
+    "Auto-generated unique gradient IDs to avoid SVG def collisions",
+    "requestAnimationFrame animation with easeOutQuad easing",
+    "Counter-clockwise fill direction toggle",
+    "onColorChange / onValueChange callbacks during animation",
+    "Descriptive aria-valuetext fallback for screen readers"
+  ],
+  "interactions": [
+    "Changing the value prop triggers a smooth eased re-fill from the previous value",
+    "Toggling useGradient switches between colour-class stroke and gradient stroke"
+  ],
+  "when_to_use": [
+    "Decorative progress rings where a gradient looks better than flat colour",
+    "Branded dashboards that want to apply the brand palette as a ring fill",
+    "Any context the parent CircleProgress fits but you want a separate gradient-focused variant"
+  ],
+  "when_not_to_use": [
+    "Indeterminate loading (requires a numeric value)",
+    "Status-driven dashboards where the traffic-light scale matters more than aesthetics"
+  ],
+  "accessibility_notes": "Root div has role=\"progressbar\" with aria-valuenow/min/max and a descriptive aria-valuetext fallback that includes the percentage complete.",
+  "customization_guide": "Pass gradientColors as an array of CSS colour strings and set useGradient true. Adjust size, strokeWidth, and animationDuration via props. The default stops (#10b981, #f59e0b, #ef4444) live in the gradientColors prop default — override per instance for custom palettes.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 214,
+  "tags": ["progress", "circular-progress", "svg", "gradient", "animation", "dashboard", "shadcn", "indicator", "variant", "status-color"],
+  "similar_components": ["hihahihahoho/circle-progress"]
+}

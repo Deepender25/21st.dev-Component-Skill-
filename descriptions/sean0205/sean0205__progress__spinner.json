@@ -1,0 +1,60 @@
+{
+  "uid": "sean0205/components/sean0205/progress/spinner",
+  "name": "progress",
+  "slug": "progress",
+  "author": "sean0205",
+  "source_path": "components/sean0205/progress/spinner.tsx",
+  "url": "https://21st.dev/@reui/components/progress/spinner",
+  "preview_url": "https://cdn.21st.dev/sean0205/progress/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same progress trio source as progress.tsx (Progress, ProgressCircle, ProgressRadial), packaged as a demo showing how the ProgressCircle can be repurposed as a small spinner — by giving it a low value (e.g. 25%) and a small size (e.g. 24) it acts as a circular loading indicator. The component itself doesn't ship a 'spinner' mode; consumers drive the loading feel via size/value/animation choices.",
+  "design_language": "Radix + Tailwind progress repurposed as a small circular spinner — small size, partial value, currentColor-driven track/indicator, rounded line-cap strokes for a clean arc.",
+  "aesthetic": "Enterprise SaaS circular loading indicator.",
+  "components_breakdown": [
+    "Progress: linear bar variant (also exported)",
+    "ProgressCircle: full-circle SVG that can be downsized into a spinner",
+    "ProgressRadial: semicircle variant (also exported)"
+  ],
+  "key_features": [
+    "ProgressCircle can be repurposed as a spinner by setting a small size and partial value",
+    "currentColor-driven theming",
+    "transition-all duration-300 ease-in-out",
+    "Configurable size and strokeWidth"
+  ],
+  "interactions": [
+    "Static visual (no spinning animation by default — consumers add a CSS spin keyframe to the parent)",
+    "Indicator offset animates on value change"
+  ],
+  "when_to_use": [
+    "Compact inline loading indicators next to text",
+    "Async button loading state (replace the button icon)",
+    "Table row refresh indicators"
+  ],
+  "when_not_to_use": [
+    "Determinate progress (use the same component with a real value)",
+    "Full-screen loading (use a centered Spinner with backdrop)",
+    "Long-running downloads (use the linear Progress with a percentage)"
+  ],
+  "accessibility_notes": "A spinner without a text label is invisible to screen readers. Wrap with aria-label='Loading' or pair with sr-only text. Add role='progressbar' if determinate, or aria-busy='true' on a parent if indeterminate.",
+  "customization_guide": "Use ProgressCircle with size={20-32}, strokeWidth={3-4}, and value={25} as a starting spinner. Add a CSS spin keyframe (animate-spin utility) to the parent if you want continuous rotation. Recolor via the parent's text-* class (currentColor cascade).",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 224,
+  "tags": ["progress", "spinner", "loading", "circular", "radix-ui", "shadcn", "svg", "design-system", "tailwind", "indicator", "feedback", "inline"],
+  "similar_components": ["sean0205/progress/circle", "sean0205/progress", "sean0205/progress-1/spinner", "sean0205/progress-1/circle"]
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "ibelick/components/ibelick/promt-input-with-actions/prompt-input-with-autocomplete",
+  "name": "PromptInputWithActions",
+  "slug": "promt-input-with-actions",
+  "author": "ibelick",
+  "source_path": "components/ibelick/promt-input-with-actions/prompt-input-with-autocomplete.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/promt-input-with-actions/prompt-input-with-autocomplete",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the PromptInputWithActions composer, identical source to the base. Intended to demo pairing the chat composer with an autocomplete dropdown that suggests prompts as the user types, while keeping the action toolbar (Plus, Search, MoreHorizontal, Mic) and send button.",
+  "design_language": "Same shadcn-style chat composer — rounded-3xl bg-popover container, auto-sizing textarea, tooltip-wrapped action buttons, primary send button with ArrowUp/loading dot. Variant is meant to compose with an external autocomplete dropdown.",
+  "aesthetic": "ChatGPT-style composer with autocomplete, shadcn design system.",
+  "components_breakdown": [
+    "PromptInputWithActions: composer with textarea + action toolbar + send button (paired with external autocomplete in this variant)"
+  ],
+  "key_features": [
+    "Auto-sizing textarea",
+    "Tooltip-wrapped action buttons",
+    "Primary send button with loading state",
+    "Built on shadcn PromptInput primitive",
+    "Simulated API call (1500ms)"
+  ],
+  "interactions": [
+    "Type to update prompt (autocomplete appears externally)",
+    "Enter to submit",
+    "Click send to submit",
+    "Hover action buttons for tooltips"
+  ],
+  "when_to_use": [
+    "AI chat composers with prompt autocomplete",
+    "Search-style composers with suggestions",
+    "Anywhere users benefit from prompt suggestions"
+  ],
+  "when_not_to_use": [
+    "Simple composers — use the base PromptInputWithActions",
+    "Apps not using shadcn/ui"
+  ],
+  "accessibility_notes": "Built on shadcn primitives; ensure the paired autocomplete is keyboard navigable (arrow keys, Enter to select, Esc to dismiss).",
+  "customization_guide": "Compose with an external autocomplete component that listens to the prompt value. Replace the simulated handleSubmit with your real API call.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 106,
+  "tags": ["prompt-input", "chat", "composer", "autocomplete", "shadcn", "actions", "tailwind", "lucide", "ai", "form"],
+  "similar_components": ["ibelick/promt-input-with-actions", "ibelick/prompt-suggestion", "ibelick/prompt-input"]
+}

@@ -1,0 +1,69 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-controls",
+  "name": "MapControls",
+  "slug": "mapcn-map-controls",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-controls.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-controls",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-controls/default/preview.1755259690000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-controls/default/video.1755259690000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 156,
+  "likes": 0,
+  "bookmarks": 256,
+  "created_at": "2025-08-15T11:18:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the mapcn maplibre library with a focus on the MapControls primitive: a React component rendering a vertical or horizontal cluster of zoom, compass, locate, and fullscreen buttons positioned absolutely over the map. Locate uses navigator.geolocation and flies the map to the user's position.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded-md shadowed control cluster with border-b dividers, hover:bg-accent states, focus-visible rings, and size-8 square buttons. Each button has an aria-label and lucide-react icon.",
+  "aesthetic": "polished maplibre control cluster with shadcn tokens",
+  "components_breakdown": [
+    "MapControls — control cluster with position prop, showZoom/showCompass/showLocate/showFullscreen flags, and onLocate callback",
+    "ControlGroup — vertical button container with rounded-md border and shadow",
+    "ControlButton — single size-8 button with aria-label, focus ring, and hover state",
+    "CompassButton — compass icon button that resets bearing and pitch",
+    "Plus full library: Map, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapRoute, MapArc, MapClusterLayer"
+  ],
+  "key_features": [
+    "Zoom in/out via map.zoomTo with 300ms duration",
+    "Compass button resets bearing and pitch via resetNorthPitch",
+    "Locate uses navigator.geolocation and flies to user position at zoom 14",
+    "Fullscreen toggles document.fullscreenElement on the map container",
+    "Loading spinner while waiting for geolocation",
+    "Position prop: top-right | bottom-right | top-left | bottom-left (default bottom-right)",
+    "Per-feature show flags to compose the cluster"
+  ],
+  "interactions": [
+    "Click +/− to zoom in/out by 1 level",
+    "Click compass to reset bearing and pitch",
+    "Click locate to request geolocation and fly to user position",
+    "Click fullscreen to toggle the map container fullscreen",
+    "Hover buttons for bg-accent wash; focus-visible shows ring"
+  ],
+  "when_to_use": [
+    "Maps needing zoom/compass/locate/fullscreen controls beyond maplibre defaults",
+    "Apps wanting shadcn-styled control buttons",
+    "Location-aware features with a 'find me' button",
+    "Custom map UIs replacing default maplibre controls"
+  ],
+  "when_not_to_use": [
+    "Apps satisfied with maplibre-gl's built-in NavigationControl",
+    "Maps where controls would crowd the viewport",
+    "Apps without geolocation permissions for the locate button"
+  ],
+  "accessibility_notes": "Each ControlButton has aria-label and type='button' with focus-visible ring. The locate button shows a Loader2 spinner while waiting. Compass icon implies bearing reset without text; the aria-label clarifies intent.",
+  "customization_guide": "Pass position prop and showZoom/showCompass/showLocate/showFullscreen flags. onLocate fires with the resolved coordinates. Replace icons by editing the ControlButton children. The cluster is absolutely positioned within the Map container.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "controls", "maplibre", "zoom", "compass", "geolocation", "fullscreen", "shadcn", "tailwind", "interactive"],
+  "similar_components": ["mapcn/mapcn-map", "mapcn/mapcn-map-marker"]
+}

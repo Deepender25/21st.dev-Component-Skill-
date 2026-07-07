@@ -1,0 +1,82 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/remove-button",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/remove-button.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/remove-button",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 demonstrating the BadgeButton subcomponent. The BadgeButton renders a 14px (size-3.5) span with role='button' — used as a dismiss / remove affordance inside a Badge. It sits at -me-0.5 (slight inset) and shifts from opacity-60 to opacity-100 on hover via the badgeButtonVariants CVA config.",
+  "design_language": "Standard SaaS dismissible-chip pattern — small X icon, slightly dimmed until hover, right-aligned with a small negative margin to optically center with the badge content. The role='button' attribute signals clickability to assistive tech, while the underlying span keeps the DOM lightweight.",
+  "aesthetic": "Dismissible SaaS filter chip — compact, clear affordance on hover.",
+  "components_breakdown": [
+    "Badge — host surface (any variant, appearance, size)",
+    "BadgeButton — the dismiss affordance (size-3.5, role='button', opacity-60 hover-to-100)",
+    "BadgeDot — optional leading status dot",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "BadgeButton: span with role='button', 14px size, p-0, rounded-md",
+    "Opacity transition from 60% (default) to 100% (hover)",
+    "Negative margin (-me-0.5) optically centers the button inside the badge",
+    "SVG children inherit opacity-100 via [&>svg]:opacity-100!",
+    "Works with all badge variants and appearances",
+    "asChild slot support for custom dismiss elements"
+  ],
+  "interactions": [
+    "Hover — opacity lifts from 60% to 100%",
+    "Focus — focus:ring-2 ring-ring with offset (from Badge base classes)",
+    "Click — calls the consumer-provided onClick handler"
+  ],
+  "when_to_use": [
+    "Dismissible filter chips in search and faceted-navigation UIs",
+    "Tag inputs where each tag has a remove affordance",
+    "Notification badges with a clear / dismiss action",
+    "Selected-option pills in multi-select dropdowns"
+  ],
+  "when_not_to_use": [
+    "Static status badges that should not be dismissible",
+    "Long-running toasts — use a dedicated Alert with a close button instead",
+    "Anywhere the dismiss action needs an icon larger than 14px — BadgeButton is intentionally tiny"
+  ],
+  "accessibility_notes": "BadgeButton sets role='button' but does not include a keyboard handler — consumers MUST add onKeyDown for Enter and Space to be WCAG-compliant. Also add aria-label='Remove' for screen-reader support.",
+  "customization_guide": "Pass any Lucide icon (X, XCircle, Trash) as the BadgeButton child. Adjust the opacity floor by overriding badgeButtonVariants. Use asChild to render as a real <button> for native keyboard support.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "remove-button",
+    "dismiss",
+    "dismissible-chip",
+    "filter-chip",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "tag-input"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/with-icon",
+    "sean0205/badge-2/with-dot",
+    "sean0205/badge-2/size"
+  ]
+}

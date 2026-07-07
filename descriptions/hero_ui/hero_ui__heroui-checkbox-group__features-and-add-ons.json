@@ -1,0 +1,60 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-checkbox-group/features-and-add-ons",
+  "name": "heroui-checkbox-group",
+  "slug": "heroui-checkbox-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-checkbox-group/features-and-add-ons.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-checkbox-group/features-and-add-ons",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-checkbox-group/default/preview.1782930743867.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 CheckboxGroup manages a set of related checkboxes as a single form field with a shared label, description and validation.",
+  "what_it_does": "The features-and-add-ons variant of the hero_ui CheckboxGroup wrapper. The wrapper re-exports `CheckboxGroup` from `@heroui/react`; this showcase renders each checkbox as a rich card-style row (typically with title, description, optional price, and a custom indicator) — the kind of layout used on pricing pages to let users select add-ons. All interaction and form semantics are provided by HeroUI v3.",
+  "design_language": "HeroUI v3 design system composed into premium pricing-card rows. Each row typically pairs a checkbox with a heading, description, and optional price/badge; the Surface variant is often combined to give the group an elevated card backdrop.",
+  "aesthetic": "HeroUI v3 design-system checkbox group rendered as premium add-on cards.",
+  "components_breakdown": [
+    "CheckboxGroup — re-exported from @heroui/react, the grouping container",
+    "Per-row content (title, description, price) — composed by the demo around each Checkbox"
+  ],
+  "key_features": [
+    "Card-style rows pairing a checkbox with title/description/price",
+    "Shared label, description, and validation across the group",
+    "Controlled selection and indeterminate select-all parent",
+    "Custom check indicators, custom render function",
+    "Surface variant for elevated card layout"
+  ],
+  "interactions": [
+    "Click a row or checkbox to toggle the add-on",
+    "Keyboard Space toggles the focused row",
+    "Selected rows receive a highlight treatment"
+  ],
+  "when_to_use": [
+    "Pricing pages where users pick add-ons alongside a base plan",
+    "Settings panels that list premium features the user can enable",
+    "Onboarding flows where the user configures their subscription"
+  ],
+  "when_not_to_use": [
+    "Plain multi-select lists where card rows add visual weight without payoff",
+    "Mobile-only flows where card rows take too much vertical space"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the card rows rely on the underlying checkbox semantics for AT users. Ensure the clickable row label is associated with the checkbox via `htmlFor`/`id`.",
+  "customization_guide": "The card-style rows are composed by the demo around each `Checkbox`; the wrapper only re-exports `CheckboxGroup`. Use the custom-render-function variant for tighter control over the row layout.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["checkbox-group", "features-and-add-ons", "pricing", "card-rows", "heroui", "design-system", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-checkbox-group", "hero_ui/heroui-checkbox-group__in-surface", "hero_ui/heroui-checkbox-group__custom-render-function"]
+}

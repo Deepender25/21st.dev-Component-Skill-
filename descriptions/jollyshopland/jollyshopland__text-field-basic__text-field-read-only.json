@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/text-field-basic/text-field-read-only",
+  "name": "text-field-basic",
+  "slug": "text-field-basic/text-field-read-only",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/text-field-basic/text-field-read-only.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/text-field-basic/text-field-read-only",
+  "preview_url": "https://cdn.21st.dev/larsen66/text-field-basic/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TextField component",
+  "what_it_does": "Variant registry entry for the jollyshopland text-field primitive library. The text-field-read-only variant demonstrates react-aria-components' isReadOnly prop on TextField: the input value is shown but not editable. The file is byte-identical to text-field-basic.tsx and ships the same Label, FormDescription, FieldError, FieldGroup, TextField, Input, TextArea, JollyTextField exports.",
+  "design_language": "shadcn-style form input in read-only mode — same h-10 bordered rounded-md shape as the basic field, with the value displayed but typing blocked.",
+  "aesthetic": "Enterprise SaaS form input, read-only state.",
+  "components_breakdown": [
+    "Label: aria label with disabled/invalid styling",
+    "Input: aria input respecting react-aria's isReadOnly prop",
+    "JollyTextField: composed component passing isReadOnly through"
+  ],
+  "key_features": [
+    "Read-only state via react-aria-components isReadOnly prop",
+    "Value remains visible but typing is blocked",
+    "Built on react-aria for proper readonly semantics",
+    "Compatible with label, description, error slots"
+  ],
+  "interactions": [
+    "Read-only input shows the value but blocks edits",
+    "Keyboard focus still allowed for selection/copy",
+    "No cursor-not-allowed (read-only is distinct from disabled)"
+  ],
+  "when_to_use": [
+    "Audit/history views that display a stored value",
+    "Settings pages where some fields are admin-locked",
+    "Forms that show context but block edits"
+  ],
+  "when_not_to_use": [
+    "Editable fields (use the basic-field variant)",
+    "Truly hidden controls (use conditional rendering)"
+  ],
+  "accessibility_notes": "Read-only inputs inherit react-aria's isReadOnly semantics; the value is announced as read-only to screen readers.",
+  "customization_guide": "Pass isReadOnly to JollyTextField or TextField to activate the read-only state. Add a custom visual cue via className if a stronger affordance is needed.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 194,
+  "tags": [
+    "text-field",
+    "input",
+    "read-only",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "readonly"
+  ],
+  "similar_components": [
+    "jollyshopland/text-field-basic",
+    "shadcn/input"
+  ]
+}

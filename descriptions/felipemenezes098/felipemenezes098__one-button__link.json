@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/link",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/link.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/link",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'link' variant of the one-button registry family, but the actual source code renders only a default shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. The link visual (text-primary underline on hover, no background fill) is not applied; consumers would need to pass variant='link' themselves to realize it.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling. The intended link treatment would use the variant='link' cva variant (text-primary, underline-offset-4, hover:underline) but the source does not select it.",
+  "aesthetic": "Placeholder example file for a link-styled shadcn button.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (no link variant applied)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies link variant, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Link appearance requires passing variant='link' to Button"
+  ],
+  "interactions": [
+    "Click — native button click (no link navigation)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a link-styled button",
+    "When you want the basic Button01 example under a 'link' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a link-styled button — pass variant='link' yourself",
+    "When you need real anchor navigation — use asChild with an <a> or Next.js Link"
+  ],
+  "accessibility_notes": "The source does not set the link variant. If completing this variant, prefer asChild with a real anchor or router Link element to get correct semantics and keyboard behavior.",
+  "customization_guide": "Pass variant='link' to the Button, or use asChild with a Next.js Link or anchor element to make the button behave like a navigation link.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "link", "demo", "variant", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

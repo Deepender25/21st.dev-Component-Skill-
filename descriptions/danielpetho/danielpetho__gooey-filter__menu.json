@@ -1,0 +1,56 @@
+{
+  "uid": "danielpetho/components/danielpetho/gooey-filter/menu",
+  "name": "GooeyFilter",
+  "slug": "gooey-filter",
+  "author": "danielpetho",
+  "source_path": "components/danielpetho/gooey-filter/menu.tsx",
+  "url": "https://21st.dev/@danielpetho/components/gooey-filter/menu",
+  "preview_url": "https://cdn.21st.dev/user_danielpetho/gooey-filter/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": null,
+  "what_it_does": "Variant of the GooeyFilter targeted at menu UI. The source file is a byte-identical copy of the base gooey-filter.tsx — it renders the same hidden SVG filter (feGaussianBlur + feColorMatrix with the canonical 19 -9 alpha-contrast values) that consumers reference via CSS filter: url(#id) to give menu items a sticky, organic metaball look.",
+  "design_language": "Same pure SVG filter primitive as the base variant — hidden SVG with no chrome, configurable filter id and blur strength.",
+  "aesthetic": "Liquid metaball menu where adjacent items morph together on hover.",
+  "components_breakdown": [
+    "GooeyFilter — hidden SVG that defines a #goo-filter filter"
+  ],
+  "key_features": [
+    "Configurable filter id and strength props",
+    "Standard feGaussianBlur + feColorMatrix metaball pipeline",
+    "Zero render footprint via Tailwind 'hidden absolute'"
+  ],
+  "interactions": [
+    "No interaction — apply via CSS filter: url(#id) on menu elements"
+  ],
+  "when_to_use": [
+    "Floating action menus where items morph together",
+    "Bottom navigation bars with sticky hover states",
+    "Hover-reveal menu chips that should bleed into each other"
+  ],
+  "when_not_to_use": [
+    "Static menus that don't benefit from the liquid effect",
+    "Anywhere text legibility matters (the filter blurs content)",
+    "Older browsers without SVG filter support"
+  ],
+  "accessibility_notes": "The SVG is hidden from layout; the gooey effect is decorative and shouldn't be applied to menu text users need to read.",
+  "customization_guide": "Render <GooeyFilter id='goo-filter' /> once, then apply filter: url(#goo-filter) to the menu container so its items merge organically.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 31,
+  "tags": ["svg-filter", "gooey", "metaball", "liquid-menu", "filter-effect", "decorative", "menu", "tailwind"],
+  "similar_components": ["danielpetho/gooey-filter", "deepaksslibra/fluid-menu"]
+}

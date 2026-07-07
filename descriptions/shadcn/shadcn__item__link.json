@@ -1,0 +1,88 @@
+{
+  "uid": "shadcn/components/shadcn/item/link",
+  "name": "item",
+  "slug": "item",
+  "author": "shadcn",
+  "source_path": "components/shadcn/item/link.tsx",
+  "url": "https://21st.dev/@shadcn/components/item/link",
+  "preview_url": "https://cdn.21st.dev/larsen66/item/default/preview.1760074948134.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 41,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T05:42:54.106277",
+  "original_prompt": "Here is Item component",
+  "what_it_does": "Variant of the shadcn Item primitive intended for compositions where the entire Item is a link. The shipped source is identical to the base item module — it exports ItemGroup, ItemSeparator, Item, ItemMedia, ItemContent, ItemTitle, ItemDescription, ItemActions, ItemHeader, and ItemFooter. The link variant is composed by setting asChild on Item and wrapping it with an <a> (or a router Link via Radix Slot). The CVA includes [a]:hover:bg-accent/50 [a]:transition-colors rules so anchor-wrapped items get hover affordance.",
+  "design_language": "shadcn/ui minimal flat. Item uses flex items-center with rounded-md, border, transition-colors. Anchor-wrapped items get [a]:hover:bg-accent/50 [a]:transition-colors so the entire item highlights on hover. Focus-visible ring ensures keyboard users can see which linked item is focused.",
+  "aesthetic": "Editorial SaaS clickable list item, dark-mode ready.",
+  "components_breakdown": [
+    "ItemGroup — role=list flex-col container",
+    "ItemSeparator — horizontal divider",
+    "Item — flex container with asChild=true wrapping an <a> or router Link",
+    "ItemMedia — media slot (icon, image, or avatar)",
+    "ItemContent — flex-1 inner wrapper for title + description",
+    "ItemTitle — small font-medium title",
+    "ItemDescription — muted line-clamp-2 description",
+    "ItemActions — actions slot",
+    "ItemHeader — basis-full header row",
+    "ItemFooter — basis-full footer row"
+  ],
+  "key_features": [
+    "Item supports asChild via Radix Slot for link/button rendering",
+    "Anchor-wrapped items get [a]:hover:bg-accent/50 [a]:transition-colors",
+    "Focus-visible ring on the linked Item for keyboard navigation",
+    "Item supports variant (default/outline/muted) and size (default/sm)",
+    "ItemMedia supports default/icon/image variants",
+    "ItemHeader and ItemFooter use basis-full for full-width rows"
+  ],
+  "interactions": [
+    "Hover on linked Item triggers bg-accent/50",
+    "Focus-visible on linked Item triggers border-ring and ring-[3px]",
+    "Click navigates to the link href (or triggers router navigation)"
+  ],
+  "when_to_use": [
+    "Search-result items that link to detail pages",
+    "Notification items that link to the relevant content",
+    "User lists where each row links to the user profile",
+    "List navigations where each item is a discrete destination"
+  ],
+  "when_not_to_use": [
+    "Items with internal action buttons (use a div Item and handle clicks on buttons)",
+    "Items where the entire row should not be clickable (omit asChild)",
+    "Cases where actions inside the row conflict with the link click"
+  ],
+  "accessibility_notes": "When Item is asChild + Link, the entire item becomes a single focusable anchor. ItemActions buttons inside should call event.preventDefault() or stopPropagation() to avoid triggering the link. The link should have a meaningful accessible name (from the title + description text).",
+  "customization_guide": "Set asChild on Item and pass an <a> or router Link as its child. The CVA automatically applies hover and transition styles to anchor children. To preserve action buttons inside a linked item, wrap them in their own <button> with stopPropagation.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 193,
+  "tags": [
+    "item",
+    "link",
+    "list-item",
+    "clickable",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "radix-slot",
+    "navigation"
+  ],
+  "similar_components": [
+    "shadcn/item",
+    "shadcn/item/avatar",
+    "shadcn/card"
+  ]
+}

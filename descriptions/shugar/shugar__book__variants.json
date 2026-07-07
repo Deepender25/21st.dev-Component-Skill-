@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/book/variants",
+  "name": "book",
+  "slug": "book",
+  "author": "shugar",
+  "source_path": "components/shugar/book/variants.tsx",
+  "url": "https://21st.dev/@shugar/components/book/variants",
+  "preview_url": "https://cdn.21st.dev/shugar/book/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 67,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A 3D book cover component for showcasing titles with cover art.",
+  "what_it_does": "Same Book component as the default, demonstrated across both variants — 'simple' (flat color cover with title and optional illustration on a single panel) and 'stripe' (cover split into top illustration half and bottom title half with a book-bind strip separator). The default is stripe; passing variant='simple' switches to the flat layout.",
+  "design_language": "Vercel/Geist 3D book in two cover variants — 'stripe' uses a 50/50 split with a 8.2%-wide book-bind overlay between the two halves, 'simple' uses a single panel with the title and optional illustration. Both share the same 3D spine and back-face rendering.",
+  "aesthetic": "SaaS / editorial 3D book cover set, two variants.",
+  "components_breakdown": [
+    "Book — exported 3D book cover component, variants variant demo"
+  ],
+  "key_features": [
+    "Two variants: 'simple' (flat single-panel) and 'stripe' (split top/bottom)",
+    "Default color differs: simple uses background-200, stripe uses amber-600",
+    "Stripe variant shows the illustration on the top half + title on the bottom half",
+    "Simple variant shows title with a larger 12cqw font (vs 10.5cqw in stripe)",
+    "Both variants support custom color, illustration, textured, and responsive width"
+  ],
+  "interactions": [
+    "Same hover behavior across both variants (book-rotate CSS class)"
+  ],
+  "when_to_use": [
+    "stripe: classic book cover with separate art and title sections",
+    "simple: minimalist covers with title-led design",
+    "Marketing pages showing multiple book variants side-by-side"
+  ],
+  "when_not_to_use": [
+    "Apps that need a third variant (e.g., 'spiral') — extend the lookup or fork",
+    "Mobile-only apps where the 3D perspective may not render correctly"
+  ],
+  "accessibility_notes": "Same as default — no role or alt text on the book wrapper.",
+  "customization_guide": "Pass `variant=\"simple\"` or `variant=\"stripe\"` (default). The default-color logic (`variant === 'simple' ? background-200 : amber-600`) can be overridden by passing an explicit `color` prop.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 132,
+  "tags": [
+    "book",
+    "3d",
+    "cover",
+    "variants",
+    "simple",
+    "stripe",
+    "marketing",
+    "vercel-geist",
+    "tailwind",
+    "perspective",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/book",
+    "shugar/book/custom-color",
+    "shugar/book/textured"
+  ]
+}

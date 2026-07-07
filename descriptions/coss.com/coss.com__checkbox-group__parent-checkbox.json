@@ -1,0 +1,56 @@
+{
+  "uid": "coss.com/components/coss.com/checkbox-group/parent-checkbox",
+  "name": "CheckboxGroup",
+  "slug": "checkbox-group",
+  "author": "coss.com",
+  "source_path": "components/coss.com/checkbox-group/parent-checkbox.tsx",
+  "url": "https://21st.dev/@coss.com/components/checkbox-group",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a parent-checkbox variant, the source is identical to the base `CheckboxGroup` — a vertical flex column wrapping @base-ui/react CheckboxGroup with `gap-3` spacing. No parent checkbox, no indeterminate logic, and no special layout is included; the consumer must add a parent Checkbox above the group and sync its checked/indeterminate state themselves.",
+  "design_language": "Same bare vertical stack as the base group — gap-3 spacing, no surface or border. Nothing parent-checkbox-specific is shipped.",
+  "aesthetic": "Minimal structural wrapper; parent-checkbox composition left to consumer.",
+  "components_breakdown": [
+    "CheckboxGroup: vertical flex column wrapper around @base-ui/react CheckboxGroup",
+    "CheckboxGroupPrimitive: re-exported base primitive"
+  ],
+  "key_features": [
+    "Vertical flex column with gap-3",
+    "Local cn helper for className merging",
+    "Forwards value/defaultValue/onValueChange to base primitive",
+    "No actual parent-checkbox layout included"
+  ],
+  "interactions": [
+    "Group-level state and keyboard nav via base-ui primitive",
+    "Parent sync logic must be implemented by the consumer"
+  ],
+  "when_to_use": [
+    "When you plan to build a parent-with-children pattern yourself",
+    "Standard multi-select checkbox lists"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made parent-checkbox demo — this file ships only the bare group wrapper"
+  ],
+  "accessibility_notes": "The base primitive handles group semantics; a parent checkbox must be labelled and have indeterminate state driven by the consumer via the Checkbox primitive.",
+  "customization_guide": "Add a parent Checkbox above this group yourself; compute its indeterminate/checked state from the group value array. Use gap overrides to indent the children visually under the parent.",
+  "dependencies": {
+    "runtime": ["@base-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 23,
+  "tags": ["checkbox-group", "form-control", "parent-checkbox", "base-ui", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/checkbox-group", "@coss.com/checkbox"]
+}

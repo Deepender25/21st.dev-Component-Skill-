@@ -1,0 +1,84 @@
+{
+  "uid": "ShadcnStudio/collapsible-1/collapsible-two",
+  "name": "collapsible-1",
+  "slug": "collapsible-1",
+  "author": "ShadcnStudio",
+  "source_path": "components/ShadcnStudio/collapsible-1/collapsible-two.tsx",
+  "url": "https://21st.dev/@ShadcnStudio/components/collapsible-1/collapsible-two",
+  "preview_url": "https://cdn.21st.dev/larsen66/collapsible-1/default/preview.1760514342988.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 4,
+  "likes": 0,
+  "bookmarks": 9,
+  "created_at": "2025-10-15T07:46:01.492303",
+  "original_prompt": "Collapsible",
+  "what_it_does": "Renders a shadcn/ui Collapsible block that shows one repository row by default (e.g. @radix-ui/primitives) and reveals two more rows (@radix-ui/colors, @stitches/react) when the chevron button is toggled. A header line displays the starred-repo count and a ghost icon button drives the expand/collapse. Built entirely on the Radix Collapsible primitive wrapped in a Button trigger.",
+  "design_language": "Clean shadcn minimalist with hairline borders, monospace repo paths, and small rounded-md cards. Uses neutral background, ghost-variant icon button, and consistent padding/typography to feel like a compact GitHub-style widget. No shadows, gradients, or color accents.",
+  "aesthetic": "Developer-tool widget, GitHub stars panel, Swiss-minimal shadcn demo.",
+  "components_breakdown": [
+    "CollapsibleDemo (default export): top-level container wiring trigger + content",
+    "Collapsible: Radix wrapper providing open/close state",
+    "CollapsibleTrigger asChild Button: ghost icon button with ChevronsUpDownIcon",
+    "CollapsibleContent: region rendered when expanded, holds two extra repo rows"
+  ],
+  "key_features": [
+    "Controlled via Radix Collapsible primitive (unmanaged default open=false)",
+    "Accessible sr-only Toggle label on the trigger button",
+    "RTL-aware layout via rtl:space-x-reverse-compatible spacing",
+    "Dark-mode friendly via shadcn tokens (border, background, foreground)",
+    "Max-width 350px container keeps the widget compact"
+  ],
+  "interactions": [
+    "Click chevron button: toggles CollapsibleContent visibility",
+    "Keyboard: Button receives focus; Space/Enter activates the Radix trigger"
+  ],
+  "when_to_use": [
+    "Showing a 'top 3 of N' pattern where one item is always visible",
+    "Collapsing long lists of starred repos, notifications, or activity items",
+    "Anywhere a Radix-based accessible disclosure widget is wanted in a shadcn app",
+    "Compact metadata panels in dashboards or profile sidebars"
+  ],
+  "when_not_to_use": [
+    "When you need many items or virtualized scrolling — use a list + scroll instead",
+    "When content must always be visible (no disclosure behaviour needed)",
+    "When you want rich animation on expand/collapse — Radix adds none by default"
+  ],
+  "accessibility_notes": "Uses Radix Collapsible, which provides proper aria-expanded/aria-controls wiring for free. The trigger includes an sr-only 'Toggle' label. Keyboard users can operate it via the underlying Button; no custom focus management is needed.",
+  "customization_guide": "Swap the hardcoded repo strings for any list. Adjust max-width, gap, and border radius through the className props. For richer animation, wrap CollapsibleContent in a framer-motion AnimatePresence or use Radix data-state attributes with CSS transitions.",
+  "dependencies": {
+    "runtime": [
+      "lucide-react",
+      "@radix-ui/react-collapsible"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 28,
+  "tags": [
+    "collapsible",
+    "accordion",
+    "disclosure",
+    "shadcn",
+    "radix-ui",
+    "lucide-react",
+    "tailwind",
+    "minimal",
+    "list",
+    "ui-primitive",
+    "interactive",
+    "accessibility"
+  ],
+  "similar_components": [
+    "ShadcnStudio/collapsible-1"
+  ]
+}

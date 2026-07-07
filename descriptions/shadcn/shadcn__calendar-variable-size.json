@@ -1,0 +1,56 @@
+{
+  "uid": "shadcn/calendar-variable-size",
+  "name": "calendar-variable-size",
+  "slug": "calendar-variable-size",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-variable-size.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-variable-size",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 3,
+  "likes": 0,
+  "bookmarks": 24,
+  "created_at": "2025-06-14T13:00:39.041165",
+  "original_prompt": "here is shadcn calendar with variable size",
+  "what_it_does": "Renders a minimal counter demo: a centered card with 'Component Example' heading, the current count, and two unlabeled +/- buttons that increment and decrement the count. Despite being named 'calendar-variable-size', the implementation contains no a variable-size calendar — it is a placeholder/starter component using useState for a counter.",
+  "design_language": "Bare-bones Tailwind utility layout — a rounded-lg padded flex-column card with bold 2xl heading, semibold count display and two plain buttons in a row. No design tokens, no shadcn primitives, no theming. Buttons are unstyled beyond browser defaults.",
+  "aesthetic": "minimal starter counter placeholder (does not implement a variable-size calendar)",
+  "components_breakdown": [
+    "Component — default export with a count state and two increment/decrement buttons"
+  ],
+  "key_features": [
+    "useState-driven counter",
+    "Tailwind layout (flex-col items-center gap-4 p-4 rounded-lg)",
+    "Two buttons wired to setCount",
+    "cn helper imported but only used for static className composition"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a starter template to fork into an actual a variable-size calendar component",
+    "Quick local verification that the dev environment renders React state"
+  ],
+  "when_not_to_use": [
+    "Any actual a variable-size calendar use case — this does not implement it",
+    "Production UIs where unstyled buttons and placeholder copy would ship"
+  ],
+  "accessibility_notes": "Buttons are unlabeled (only '+' and '-' text) which is poor for screen readers — they should have aria-labels like 'increment'/'decrement'. The heading hierarchy (h1 then h2) is reasonable. No semantic landmark elements are used.",
+  "customization_guide": "Replace the buttons and count display with actual a variable-size calendar implementation. The cn helper and Tailwind classes can stay for layout. There is nothing here specific to a variable-size calendar — treat it as a blank canvas.",
+  "dependencies": {
+    "runtime": ["react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 18,
+  "tags": ["calendar", "placeholder", "counter", "starter", "tailwind", "minimal", "demo", "use-state"],
+  "similar_components": []
+}

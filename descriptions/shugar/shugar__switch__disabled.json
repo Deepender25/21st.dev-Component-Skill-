@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/switch/disabled",
+  "name": "switch",
+  "slug": "switch",
+  "author": "shugar",
+  "source_path": "components/shugar/switch/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/switch/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/switch/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 132,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A segmented switch / radio group component for selecting one option from a small set.",
+  "what_it_does": "Same Switch component as the default, demonstrated with the `disabled` prop on individual Controls. Disabled Controls get cursor-not-allowed, pointer-events-none, and a muted gray-800 text/fill color. The underlying radio input also receives the native disabled attribute so it is excluded from the focus order.",
+  "design_language": "Vercel/Geist disabled segmented control — disabled segments render with gray-800 text/fill (slightly lighter than the active gray-1000), cursor-not-allowed, and pointer-events-none, signaling they cannot be selected.",
+  "aesthetic": "SaaS segmented switch with disabled segment, Vercel Geist style.",
+  "components_breakdown": [
+    "Switch — exported parent component, disabled variant demo",
+    "Switch.Control — child controls, disabled prop on a single Control"
+  ],
+  "key_features": [
+    "Disabled Controls get gray-800 text/fill + cursor-not-allowed + pointer-events-none",
+    "Native disabled attribute set on the hidden radio input",
+    "Disabled Controls cannot be clicked or focused",
+    "Other Controls in the same Switch remain interactive"
+  ],
+  "interactions": [
+    "Click on a disabled Control does nothing",
+    "Hover on a disabled Control does not change styling",
+    "Other Controls behave normally"
+  ],
+  "when_to_use": [
+    "View-switchers where one view is gated behind permissions",
+    "Pricing toggles where one period is unavailable",
+    "Feature-flagged segments that should appear but not be selectable"
+  ],
+  "when_not_to_use": [
+    "When the disabled segment should be hidden entirely — better to filter it out",
+    "Apps that need a tooltip explaining why the segment is disabled"
+  ],
+  "accessibility_notes": "Native disabled attribute on the radio input correctly excludes the segment from the focus order and announces it as disabled. No additional aria-disabled needed.",
+  "customization_guide": "Pass `disabled` on individual Switch.Control elements. The disabled style is hard-coded (gray-800); tweak in the clsx expression for a different palette.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 99,
+  "tags": [
+    "switch",
+    "segmented-control",
+    "disabled-state",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/switch",
+    "shugar/switch/icon",
+    "shugar/button-1/disabled"
+  ]
+}

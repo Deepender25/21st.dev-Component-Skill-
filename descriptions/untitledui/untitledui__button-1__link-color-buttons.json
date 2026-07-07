@@ -1,0 +1,74 @@
+{
+  "uid": "untitledui/components/untitledui/button-1/link-color-buttons",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "untitledui",
+  "source_path": "components/untitledui/button-1/link-color-buttons.tsx",
+  "url": "https://21st.dev/@untitledui/components/button-1/link-color-buttons",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Untitled UI Button primitive — this entry showcases the `link-color` color variant. The link variants (link-gray, link-color, link-destructive) remove all padding and background, render as inline text with brand-color text, and reveal an underline on hover. The `link-color` variant specifically uses `text-brand-secondary` text and `text-fg-brand-secondary_alt` for any leading/trailing icon.",
+  "design_language": "Untitled UI design system. Link variants collapse the button chrome to text-only with `p-0!` and `justify-normal`, then apply `text-brand-secondary` color. Underlines are always technically present (`*:data-text:underline`) with `decoration-transparent` that animates to `decoration-current` on hover, plus `underline-offset-2`.",
+  "aesthetic": "Enterprise SaaS design-system primitive — inline link styled as a colored call-to-action.",
+  "components_breakdown": [
+    "Button: polymorphic component with link-color as one of nine color variants",
+    "styles: nested object with common, sizes, and nine color variants (including link-gray/link-color/link-destructive)",
+    "cx / sortCx: tailwind-merge wrapper and class-sorting helper",
+    "isReactComponent / isFunctionComponent / isClassComponent / isForwardRefComponent: runtime type guards for icon props",
+    "CommonProps / ButtonProps / LinkProps: TypeScript interfaces"
+  ],
+  "key_features": [
+    "link-color variant: no padding, no background, brand-color text, hover underline",
+    "Text underline animates from transparent to current on hover (decoration-current)",
+    "Link variants suppress noTextPadding automatically",
+    "Nine color variants total; four sizes (sizes apply only the linkRoot spacing for link variants)",
+    "Loading state still supported (spinner replaces icon)",
+    "Polymorphic — renders AriaButton or AriaLink based on href"
+  ],
+  "interactions": [
+    "Hover: text color shifts to brand-secondary_hover; underline fades in (decoration-transparent → decoration-current)",
+    "Focus-visible: 2px outline in brand color",
+    "Disabled: link text muted; href removed for anchors",
+    "Click: native button/anchor behavior"
+  ],
+  "when_to_use": [
+    "Inline CTAs in body copy or footers where a full button would feel heavy",
+    "Secondary actions like 'Learn more' or 'View all'",
+    "When the brand color should signal actionability without chrome"
+  ],
+  "when_not_to_use": [
+    "For primary actions — use a filled button variant",
+    "On dark backgrounds where the brand color may not have enough contrast",
+    "When the link needs to look like navigation rather than an action"
+  ],
+  "accessibility_notes": "Built on react-aria-components. Underline-on-hover is a progressive enhancement — the underline is always technically present via `underline` utility but visually transparent until hover, which can confuse users relying on visual cues. Consider keeping the underline visible at rest for accessibility.",
+  "customization_guide": "Pass `color=\"link-color\"` to use this variant. Override text color by editing the `styles.colors[\"link-color\"].root` class string or remap the Untitled UI `text-brand-secondary` token. To change underline behavior, edit the `*:data-text:underline` and `decoration-transparent` utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 326,
+  "tags": [
+    "button", "link-button", "design-system", "untitledui", "tailwind",
+    "react-aria", "polymorphic", "brand-color", "hover-underline",
+    "saas", "primitive", "accessibility"
+  ],
+  "similar_components": [
+    "untitledui/button-1",
+    "untitledui/button-1__tertiary-buttons",
+    "untitledui/button-1__loading-buttons"
+  ]
+}

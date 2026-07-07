@@ -1,0 +1,83 @@
+{
+  "uid": "sean0205/components/sean0205/avatar/status",
+  "name": "avatar",
+  "slug": "avatar",
+  "author": "sean0205",
+  "source_path": "components/sean0205/avatar/status.tsx",
+  "url": "https://21st.dev/@reui/components/avatar/status",
+  "preview_url": "https://cdn.21st.dev/sean0205/avatar/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/avatar highlighting the AvatarStatus subcomponent. The CVA primitive renders an 8px (size-2) status dot with a 2px border-background ring so it punches cleanly through the avatar's circular edge. Four presence variants are available via the avatarStatusVariants CVA config: online (green-600), offline (zinc-600 / zinc-300 dark), busy (yellow-600), and away (blue-600).",
+  "design_language": "Standard SaaS presence-dot pattern — small colored dot at the avatar's bottom-right, framed by a 2px background-colored ring for clean edge separation. The four variants use semantic colors (green=online, grey=offline, yellow=busy, blue=away) that match Microsoft Teams / Slack conventions.",
+  "aesthetic": "SaaS presence indicator — color-coded status dot at the avatar corner.",
+  "components_breakdown": [
+    "Avatar — host container (typically with AvatarIndicator wrapping AvatarStatus)",
+    "AvatarStatus — 8px status dot (showcased here)",
+    "AvatarImage / AvatarFallback — avatar content",
+    "AvatarIndicator — absolute 24px slot for positioning the status dot",
+    "avatarStatusVariants — exported CVA function with online/offline/busy/away"
+  ],
+  "key_features": [
+    "size-2 (8px) rounded-full presence dot",
+    "border-2 border-background for clean edge overlay on avatar",
+    "Four variants via CVA: online (green-600), offline (zinc-600 / zinc-300 dark), busy (yellow-600), away (blue-600)",
+    "Default variant is 'online'",
+    "Composes naturally with AvatarIndicator (absolute 24px slot) for corner placement"
+  ],
+  "interactions": [
+    "Hover — no built-in hover state (consumer can add via className)",
+    "Focus — no built-in focus state",
+    "Variant change — color updates via the variant prop"
+  ],
+  "when_to_use": [
+    "User avatars in chat and collaboration tools (Slack, Teams, Discord)",
+    "Comment threads showing active participants",
+    "Team dashboards with real-time presence",
+    "Support-agent queues showing availability"
+  ],
+  "when_not_to_use": [
+    "Static user cards where presence is irrelevant",
+    "Marketing testimonials — presence dots imply live activity that doesn't exist",
+    "Anywhere the avatar is too small (24px) — the 8px dot dominates the surface"
+  ],
+  "accessibility_notes": "Status dots are decorative — screen readers won't announce the color. Add aria-label='Status: <variant>' (e.g., 'Status: Online') on the AvatarStatus or its parent for accessibility.",
+  "customization_guide": "Override presence colors by editing avatarStatusVariants. The default variant is 'online' — pass variant='offline' / 'busy' / 'away' to switch. Adjust the dot size via className.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 68,
+  "tags": [
+    "avatar",
+    "status",
+    "presence",
+    "online",
+    "offline",
+    "busy",
+    "away",
+    "cva",
+    "tailwind",
+    "design-system",
+    "saas",
+    "dark-mode"
+  ],
+  "similar_components": [
+    "sean0205/avatar",
+    "sean0205/avatar/indicator",
+    "sean0205/avatar/group",
+    "sean0205/avatar/fallback"
+  ]
+}

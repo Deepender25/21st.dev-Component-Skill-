@@ -1,0 +1,59 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/filter-badge/avatar",
+  "name": "FilterBadge",
+  "slug": "filter-badge",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/filter-badge/avatar.tsx",
+  "url": "https://21st.dev/@serafim/components/filter-badge/avatar",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/filter-badge/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 91,
+  "likes": 4,
+  "bookmarks": 33,
+  "created_at": "2025-01-22T20:18:19.927053",
+  "original_prompt": "Filter Badge inspired by Tremor",
+  "what_it_does": "A Tremor-inspired FilterBadge component that renders a small removable chip representing an active filter. The component supports three cva variants (default rectangular, pill fully-rounded, avatar) — this entry showcases variant='avatar', which renders an avatar image followed by free-form children (typically a name) plus a removable close button using the Remix RiCloseFill icon. The default and pill variants add a label/value structure with a divider; the avatar variant skips that to host an <img> and arbitrary children instead.",
+  "design_language": "Tremor-style filter chip using tailwind-tremor tokens (text-tremor-label, rounded-tremor-small, rounded-tremor-full). The avatar variant uses rounded-tremor-full + a tight px-1 py-1 padding so the avatar sits flush with the chip edges. The remove button is a subtle size-5 circle that highlights on hover via hover:bg-muted + hover:text-foreground.",
+  "aesthetic": "Filter chip with avatar, Tremor-inspired, restrained.",
+  "components_breakdown": [
+    "FilterBadge — main span component with cva variant map (default/pill/avatar)",
+    "Avatar slot — variant='avatar' renders an <img class='size-5 rounded-tremor-full'> from the avatar prop",
+    "Remove button — size-5 ghost button with Remix RiCloseFill, aria-label='Remove', onClick=onRemove",
+    "filterBadgeVariants — exported cva function"
+  ],
+  "key_features": [
+    "variant='avatar' renders an avatar image alongside free-form children",
+    "Three variants: default (rounded-tremor-small), pill (rounded-tremor-full), avatar (rounded-tremor-full + tight padding)",
+    "Removable via onRemove callback — renders a RiCloseFill ghost button",
+    "Default/pill variants include label + divider + value layout; avatar variant omits it"
+  ],
+  "interactions": [
+    "Click the remove button (when onRemove is provided) to dismiss the filter"
+  ],
+  "when_to_use": [
+    "Active-filter chips above a table showing 'Assigned to: @alice [x]'",
+    "Collaborator pickers showing selected users with avatars",
+    "Search refinement bars where each avatar chip represents a person filter"
+  ],
+  "when_not_to_use": [
+    "Static badges that aren't removable (use a plain Badge)",
+    "Filter UIs where you don't need avatars (use variant='default' or 'pill')"
+  ],
+  "accessibility_notes": "The remove button has aria-label='Remove' and the icon is aria-hidden, which is correct. The avatar <img> uses an empty alt='' which marks it as decorative — make sure the children text conveys the user's identity so screen readers can identify the chip.",
+  "customization_guide": "Pass variant='avatar', supply the avatar URL via the avatar prop, and render the name as children. Provide onRemove to enable the dismiss button. The size-5 avatar can be tuned via className override.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "@remixicon/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 89,
+  "tags": ["badge", "filter", "avatar", "chip", "tremor", "cva", "design-system", "removable", "remixicon", "primitive", "filter-bar"],
+  "similar_components": ["serafimcloud/filter-badge", "serafimcloud/filter-badge-pill", "serafimcloud/status-badge"]
+}

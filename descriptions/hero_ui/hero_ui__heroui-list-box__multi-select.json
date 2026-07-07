@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-list-box/multi-select",
+  "name": "heroui-list-box",
+  "slug": "heroui-list-box",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-list-box/multi-select.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-list-box/multi-select",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ListBox — accessible selectable list with controlled/uncontrolled state, multi-select, sections, virtualization, custom icons and render functions.",
+  "what_it_does": "Re-exports HeroUI v3's ListBox and supporting primitives in the multi-select variant, where the user can select more than one item via the selectionMode prop. This is a thin client wrapper that imports HeroUI styles and re-exports ListBox, Label, Description, Header, Separator, Surface, Avatar, Kbd, Virtualizer, and ListLayout.",
+  "design_language": "HeroUI v3 token-driven list styling with multi-selection showing checkmarks on every selected row. Row padding, hover, and selection colors are governed by HeroUI tokens.",
+  "aesthetic": "modern saas multi-select list",
+  "components_breakdown": [
+    "ListBox — HeroUI accessible selectable list primitive (multi-select mode)",
+    "Label — field label element",
+    "Description — secondary description text for list items",
+    "Header — section header element",
+    "Separator — visual divider between sections",
+    "Surface — HeroUI container primitive",
+    "Avatar — HeroUI avatar element for list items",
+    "Kbd — keyboard shortcut indicator element",
+    "Virtualizer — virtualization helper for long lists",
+    "ListLayout — layout helper for list content"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ListBox with multi-select mode",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Includes Virtualizer and ListLayout helpers"
+  ],
+  "interactions": [
+    "Click or Space toggles selection on each item",
+    "Arrow keys navigate; Ctrl/Cmd+Arrow extends selection per WAI-ARIA"
+  ],
+  "when_to_use": [
+    "Filter panels where users pick multiple tags",
+    "Bulk-action lists where several rows can be operated on together",
+    "HeroUI v3 apps needing accessible multi-select"
+  ],
+  "when_not_to_use": [
+    "Single-select scenarios (use the default selectionMode)",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility (listbox role, multi-select semantics, selection announcements) is delegated to the HeroUI ListBox primitive, which follows WAI-ARIA multi-select listbox patterns.",
+  "customization_guide": "selectionMode is set to 'multiple' at the call site; selected keys are tracked via selectedKeys/onSelectionChange. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 29,
+  "tags": ["list-box", "selectable-list", "multi-select", "heroui", "client-component", "ui-primitive", "re-export", "accessible-list"],
+  "similar_components": ["hero_ui/heroui-list-box", "hero_ui/heroui-select"]
+}

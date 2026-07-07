@@ -1,0 +1,82 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/line-chart",
+  "name": "line-chart",
+  "slug": "line-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/line-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/line-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components with dot / line / dashed indicators, and restyles Recharts internals (cartesian grid, tooltip cursors, polar grids, sectors) to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants — the visual differentiation between variants comes from the consumer's chart composition (e.g. a `<LineChart>` from recharts wrapped in `<ChartContainer>`), not from this harness file itself.",
+  "design_language": "Calm shadcn / Tailwind design-token styling. The container injects per-theme CSS variables for each series color (light and `.dark`), uses muted-foreground for axis tick text, softens grid lines to `stroke-border/50`, and renders tooltips in a `bg-background` rounded-lg border card with tabular-nums values.",
+  "aesthetic": "shadcn-style chart-container harness for building line / bar / pie / radar / area charts with consistent theming.",
+  "components_breakdown": [
+    "ChartContainer — wraps a Recharts ResponsiveContainer, generates a unique chart id, and provides the ChartContext for child components",
+    "ChartStyle — injects a per-chart <style> tag mapping ChartConfig keys to --color-<key> CSS variables for light and dark themes",
+    "ChartTooltip — re-export of Recharts' Tooltip primitive",
+    "ChartTooltipContent — shadcn-styled tooltip body with dot/line/dashed indicator, label, icon, and tabular-nums values",
+    "ChartLegend — re-export of Recharts' Legend primitive",
+    "ChartLegendContent — shadcn-styled legend row with optional icon or color swatch",
+    "getPayloadConfigFromPayload — helper that resolves a chart payload back to its ChartConfig entry"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id via React.useId()",
+    "ChartConfig type allows per-key color or per-theme color map (light + .dark)",
+    "ChartStyle component injects CSS variables for each series color",
+    "Tooltip with three indicator styles: dot (square), line (vertical bar), dashed (border-dashed)",
+    "Tooltip supports custom formatter, labelFormatter, nameKey, labelKey, hideLabel, hideIndicator",
+    "Legend supports custom icon (from ChartConfig) or color-swatch fallback",
+    "Restyles Recharts internals: cartesian grid lines, polar grid, tooltip cursors, sector strokes",
+    "Container has aspect-video default layout with text-xs base font"
+  ],
+  "interactions": [
+    "Hover the chart to trigger Recharts' tooltip (ChartTooltipContent renders the active payload)",
+    "Tooltip indicator style (dot/line/dashed) is configurable per ChartTooltipContent invocation",
+    "Legend updates automatically based on the chart's payload"
+  ],
+  "when_to_use": [
+    "Any dashboard / analytics page needing a Recharts chart with shadcn theming",
+    "Apps that want consistent tooltip and legend styling across multiple chart types",
+    "Design systems that need light/dark theme support for chart series colors",
+    "As the base harness for all LegionWebDev line / bar / pie / radar / area chart variants"
+  ],
+  "when_not_to_use": [
+    "Apps that don't use Recharts (the harness wraps Recharts' ResponsiveContainer)",
+    "Use cases needing highly custom tooltips that don't fit the dot/line/dashed indicator model",
+    "Pages where Recharts' bundle size is a concern"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label` describing the chart data, or wrap with a `<figure>` and `<figcaption>`. Recharts tooltips are mouse-driven; pair with a screen-reader-only data table for keyboard users.",
+  "customization_guide": "Pass a `config` prop mapping each series key to `{ label, color }` or `{ label, theme: { light, dark } }`. Override the container's className to change aspect ratio or sizing. Pass custom `formatter`, `labelFormatter`, `indicator`, `nameKey`, or `labelKey` to ChartTooltipContent for tooltip customization. ChartLegendContent accepts a `nameKey` and `hideIcon`.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "line-chart",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "responsive",
+    "tooltip",
+    "legend",
+    "context",
+    "theme"
+  ],
+  "similar_components": ["LegionWebDev/bar-chart", "LegionWebDev/pie-chart", "LegionWebDev/radar-chart", "LegionWebDev/area-chart"]
+}

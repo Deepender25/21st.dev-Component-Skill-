@@ -1,0 +1,54 @@
+{
+  "uid": "shugar/components/shugar/tooltip-1/other",
+  "name": "tooltip-1",
+  "slug": "tooltip-1",
+  "author": "shugar",
+  "source_path": "components/shugar/tooltip-1/other.tsx",
+  "url": "https://21st.dev/@shugar/components/tooltip-1/other",
+  "preview_url": "https://cdn.21st.dev/shugar/tooltip-1/default/preview.1751892199167.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 72,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-07T12:43:33.957713",
+  "original_prompt": "A set of headings, vertically stacked, that each reveal an related section of content. Commonly referred to as an accordion.",
+  "what_it_does": "Same Tooltip component as the base entry; the \"other\" variant preview showcases alternative positioning and styling combinations beyond the default top/center/500ms setup — e.g. tooltips placed left, right, or bottom, with different boxAlign, or with the arrow (tip) turned off for a flat pill shape.",
+  "design_language": "Identical Geist/Vercel tooltip system — the variant previews different prop combinations across the position/boxAlign/tip/center axes. Same 13px font-sans, max-w-52, rounded-lg base and five color types.",
+  "aesthetic": "Tooltip prop-combination showcase.",
+  "components_breakdown": [
+    "Tooltip — root wrapper; props exercised across position, boxAlign, tip, center, type",
+    "types map — same five color tokens"
+  ],
+  "key_features": [
+    "Showcases alternative position/alignment combinations",
+    "Demonstrates tip=false (no arrow) for a flat pill tooltip",
+    "All base Tooltip features (delay, custom content, boxAlign) preserved"
+  ],
+  "interactions": [
+    "Hover for delay (default 500ms) shows the tooltip in the chosen position",
+    "Mouseleave hides the tooltip",
+    "Arrow presence is fixed per-render"
+  ],
+  "when_to_use": [
+    "Picking the right position/alignment for tooltips near screen edges",
+    "Deciding whether your design needs the default arrow or a flat pill",
+    "Reference grid for tooltip styling decisions"
+  ],
+  "when_not_to_use": [
+    "When the default top/center/with-arrow is already correct — no need to deviate"
+  ],
+  "accessibility_notes": "Same as base — relies on react-tooltip's a11y behavior; wrap focusable children for keyboard support.",
+  "customization_guide": "Mix and match position, boxAlign, tip, center, type props to find the right combo. The `tip` prop toggles the arrow via noArrow.",
+  "dependencies": { "runtime": ["react-tooltip", "clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": ["tooltip", "popover", "hover", "positioning", "react-tooltip", "geist", "vercel-style", "tailwind", "progressive-disclosure", "showcase"],
+  "similar_components": ["shugar/tooltip-1", "shugar/tooltip", "shugar/context-card"]
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "appvibed01/components/appvibed01/auth-switch/auth-switch",
+  "name": "auth-switch",
+  "slug": "auth-switch",
+  "author": "appvibed01",
+  "source_path": "components/appvibed01/auth-switch/auth-switch.tsx",
+  "url": "https://21st.dev/@appvibed01/components/auth-switch/auth-switch",
+  "preview_url": "https://cdn.21st.dev/appvibed01/auth-switch/default/preview.1761344359841.png",
+  "video_url": "https://cdn.21st.dev/appvibed01/auth-switch/default/video.1761344359841.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 522,
+  "likes": 0,
+  "bookmarks": 48,
+  "created_at": "2025-10-24T22:19:27.442398",
+  "original_prompt": "A modern animated authentication component with Sign In and Sign Up forms, social login icons, and smooth transitions between modes.",
+  "what_it_does": "Despite the metadata describing an animated auth component with sign in/up forms and social login, the actual source renders a trivial counter demo: a heading 'Component Example', a number display, and two buttons (+/-) that increment and decrement a useState integer. There is no auth UI, no animation, no form, and no social icons in the code. This file is a duplicate of the parent auth-switch.tsx scaffold.",
+  "design_language": "Bare utility layout — flex column, gap-4, padded rounded container with no border, shadow, or color treatment. Typography uses default Tailwind font weights (bold, semibold) with no theming.",
+  "aesthetic": "minimal scaffolding placeholder",
+  "components_breakdown": [
+    "Component (named export) — counter demo with heading, number display, and increment/decrement buttons"
+  ],
+  "key_features": [
+    "useState-based counter",
+    "Increment and decrement buttons",
+    "Uses cn() from @/lib/utils for className composition",
+    "No animation, no form, no auth logic"
+  ],
+  "interactions": [
+    "Click '+' increments the count",
+    "Click '-' decrements the count"
+  ],
+  "when_to_use": [
+    "As a starter scaffold for a new component (not for auth as named)",
+    "Teaching/demo context for useState"
+  ],
+  "when_not_to_use": [
+    "Anywhere you actually need authentication UI (this is not an auth component)",
+    "Production apps — the file does not match its advertised purpose",
+    "Any context expecting the social-login/animated transitions described in the metadata"
+  ],
+  "accessibility_notes": "Buttons are plain <button> elements with no aria-label, and the +/- symbols are not descriptive for screen readers. No form semantics or auth patterns are present.",
+  "customization_guide": "The component is a generic scaffold — replace the counter logic entirely with your auth form. The cn() helper is already imported for className composition. Building the advertised auth-switch UI would require a full rewrite.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "counter",
+    "scaffold",
+    "demo",
+    "useState",
+    "minimalist",
+    "placeholder",
+    "shadcn"
+  ],
+  "similar_components": [
+    "appvibed01/auth-switch"
+  ]
+}

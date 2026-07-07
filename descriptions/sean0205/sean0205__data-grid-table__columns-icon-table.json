@@ -1,0 +1,65 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/columns-icon-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/columns-icon-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/columns-icon-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo where column headers use an icon-triggered column menu. A small lucide-react icon (typically Settings2 or ChevronsUpDown) sits inside the header cell and opens a dropdown exposing sort, pin, hide, and filter actions. All TanStack features remain available.",
+  "design_language": "Enterprise SaaS data grid with icon-driven column menus — header cells use lucide-react icons as menu triggers, keeping the column title visually clean.",
+  "aesthetic": "Linear/Notion-style admin grid — icon-triggered column menus.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTable and family: chrome slots",
+    "DataGridColumnHeader: header cell with embedded icon-trigger dropdown menu",
+    "DataGridColumnVisibility: optional show/hide dropdown",
+    "DataGridPagination: footer pagination",
+    "DataGridTableDnd family: drag-and-drop variants"
+  ],
+  "key_features": [
+    "Icon-triggered column menu in header cell",
+    "Dropdown exposes sort, pin, hide, filter actions per column",
+    "Cleaner header visual hierarchy (icon instead of text button)",
+    "All TanStack features remain available",
+    "Drag-and-drop row/column reordering via @dnd-kit"
+  ],
+  "interactions": [
+    "Click column header icon to open the column menu",
+    "Pick an action from the menu (sort asc/desc, pin, hide, filter)",
+    "Click header title area to sort directly",
+    "Click pagination controls"
+  ],
+  "when_to_use": [
+    "Tables where the column title should be visually clean and the action menu hidden behind an icon",
+    "Power-user grids with many per-column actions (sort, filter, pin, hide, resize)",
+    "Dashboards where header space is tight"
+  ],
+  "when_not_to_use": [
+    "Simple read-only tables (no need for a column menu)",
+    "Tables where users struggle to discover the icon-trigger affordance"
+  ],
+  "accessibility_notes": "Built on Radix DropdownMenu so the icon menu is keyboard-accessible with role='menu'. The icon trigger needs an aria-label like 'Column actions' for screen readers.",
+  "customization_guide": "Swap the icon by importing a different lucide-react icon into DataGridColumnHeader. Toggle which actions appear in the menu via the column definition's meta field. Combine with columnsVisibility, columnsPinnable, columnsResizable layout flags to enable/disable features.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "column-menu", "icon-trigger", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table/column-controls", "sean0205/data-grid-table", "sean0205/data-grid-table/column-visibility-table"]
+}

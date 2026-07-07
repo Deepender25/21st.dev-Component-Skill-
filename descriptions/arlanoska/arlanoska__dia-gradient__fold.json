@@ -1,0 +1,58 @@
+{
+  "uid": "arlanoska/components/arlanoska/dia-gradient/fold",
+  "name": "dia-gradient",
+  "slug": "dia-gradient",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/dia-gradient/fold.tsx",
+  "url": "https://21st.dev/@arlanoska/components/dia-gradient/fold",
+  "preview_url": "https://cdn.21st.dev/larsen66/dia-gradient/fold/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/dia-gradient/fold/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 3,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "Dia Browser's signature aurora glow — a rainbow field anchored to the bottom that rises up on mount via a scaleY transform, unfurling from the floor like an aurora. Zero dependencies, no canvas, no per-frame work. Ships four self-contained renderings of the same idea: DiaGradient (a bell-curve row of tall, heavily-blurred full-rainbow columns — the original footer look), PeakedGradient (stacked smooth bezier peaks, light front to dark back, one soft mountain of colour with a pointiness control and a scroll-driven reveal option), FoldGradient (the bar field on a 3D plane folded away from the viewer via CSS perspective and rotateX, like a glowing floor receding toward a horizon), and DodgeGradient (a vertical black-to-white fade color-dodge-blended over a horizontal rainbow, masked into a dome bloom). Each honours prefers-reduced-motion and is a drop-in background layer.",
+  "what_it_does": "Renders FoldGradient — the Dia bar field laid onto a 3D plane folded away from the viewer using CSS perspective and a rotateX transform, so the rainbow bars recede like a glowing floor toward a horizon. An optional soft CSS blur melts the bars together on the tilted plane. The file also ships DiaGradient, PeakedGradient, and DodgeGradient variants.",
+  "design_language": "Pure CSS 3D — a container with CSS perspective (the `depth`) and an over-tall (175%) child plane rotated around its top edge via rotateX. The bar field lives inside the tilted plane; the blur is applied to the content (not the plane) so the 3D transform is preserved across engines.",
+  "aesthetic": "3D folded floor aurora, perspective rainbow horizon, ambient background layer",
+  "components_breakdown": [
+    "FoldGradient — bar field on a 3D perspective plane folded away from the viewer (the focus of this file)",
+    "DiaGradient — bell-curve row of blurred full-rainbow columns",
+    "PeakedGradient — stacked smooth bezier peaks with scroll-driven reveal option",
+    "DodgeGradient — color-dodge-blended rainbow dome bloom"
+  ],
+  "key_features": [
+    "CSS perspective + rotateX for a folded floor look",
+    "Configurable fold angle, perspective depth, and blur softness",
+    "Accepts custom children or defaults to the DiaGradient bar field",
+    "Zero runtime dependencies",
+    "Sibling variants shipped from the same file"
+  ],
+  "interactions": [
+    "Mount reveal — the inner bar field rises from the bottom",
+    "No hover or pointer interaction; purely decorative"
+  ],
+  "when_to_use": [
+    "Hero or section background needing a 3D-perspective glow floor",
+    "Marketing pages wanting a more spatial aurora than a flat bar field",
+    "Product launches evoking depth and horizon"
+  ],
+  "when_not_to_use": [
+    "Mobile browsers where 3D transforms hurt scroll performance",
+    "Sections where the folded perspective distorts content meaning"
+  ],
+  "accessibility_notes": "The container is aria-hidden so screen readers ignore the decorative gradient. No keyboard interaction; reduced-motion users get the final state via the inner bar field's mount transition.",
+  "customization_guide": "Tune `fold` (rotateX degrees), `depth` (perspective in px), and `softness` (extra blur on the plane) to control the perspective strength. Pass custom `children` to swap the bar field for any other gradient layer.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 378,
+  "tags": ["background-effect", "aurora", "gradient", "3d", "perspective", "rotateX", "rainbow", "ambient", "hero", "no-dependencies"],
+  "similar_components": ["arlanoska/dia-gradient", "arlanoska/dia-gradient__peaked", "arlanoska/dia-gradient__dodge"]
+}

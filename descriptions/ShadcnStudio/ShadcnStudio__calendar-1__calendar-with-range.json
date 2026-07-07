@@ -1,0 +1,77 @@
+{
+  "uid": "ShadcnStudio/components/ShadcnStudio/calendar-1/calendar-with-range",
+  "name": "calendar-1",
+  "slug": "calendar-1",
+  "author": "ShadcnStudio",
+  "source_path": "components/ShadcnStudio/calendar-1/calendar-with-range.tsx",
+  "url": "https://21st.dev/@ShadcnStudio/components/calendar-1/calendar-with-range",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-1/default/preview.1760457561200.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 54,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-14T16:00:24.240598",
+  "original_prompt": "Here is Calendar  component ",
+  "what_it_does": "Renders a single-selection month calendar inside a bordered rounded container, pre-seeded with today's date via React state. A small muted caption labeled 'Default Month' sits beneath the picker. Selecting any day updates the controlled date value through the onSelect handler.",
+  "design_language": "Classic shadcn/ui minimalism: rounded-lg border, monochrome muted-foreground captions, no decorative chrome. Calendar grid follows the default radix-calendar layout with weekday headers and inset day cells. The container reads as utility-first Swiss flat design with hairline borders.",
+  "aesthetic": "Quiet SaaS dashboard form control.",
+  "components_breakdown": [
+    "CalendarDemo (default export): wrapper that owns date state and renders the Calendar with a caption underneath",
+    "Calendar (from @/components/ui/calendar): radix-based month grid in single-select mode"
+  ],
+  "key_features": [
+    "Single-date selection mode",
+    "Default month pre-set to today via useState",
+    "Controlled selected/onSelect wiring",
+    "Bordered rounded-lg container, muted caption",
+    "Built on shadcn Calendar (radix-ui) primitives"
+  ],
+  "interactions": [
+    "Click a day cell to update the selected date",
+    "Use the month navigation arrows to move between months",
+    "Keyboard arrow-key navigation through day cells (via radix)"
+  ],
+  "when_to_use": [
+    "Booking flows that need a single date pick",
+    "Scheduling or reminder forms",
+    "Reports filters with a single date range start",
+    "Anywhere a compact date picker is required inside a shadcn-style UI"
+  ],
+  "when_not_to_use": [
+    "When you need date-range selection (use a range-mode calendar instead)",
+    "When the calendar must be inline inside a popover trigger (this variant renders the grid directly)",
+    "When you need time-of-day selection"
+  ],
+  "accessibility_notes": "Built on radix-ui Calendar, so it inherits keyboard arrow navigation, roving tabindex, and ARIA grid semantics; the caption uses role='region' rather than a real label, which is weak but acceptable for a demo.",
+  "customization_guide": "Swap mode to 'range' or 'multiple' via the Calendar prop, change defaultMonth, or restyle the wrapper with Tailwind classes. Localization (weekStartsOn, locale) requires passing locale props to the underlying radix Calendar.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 21,
+  "tags": [
+    "calendar",
+    "date-picker",
+    "form-control",
+    "shadcn",
+    "radix-ui",
+    "minimal",
+    "single-select",
+    "tailwind",
+    "client-component",
+    "scheduling",
+    "dashboard"
+  ],
+  "similar_components": []
+}

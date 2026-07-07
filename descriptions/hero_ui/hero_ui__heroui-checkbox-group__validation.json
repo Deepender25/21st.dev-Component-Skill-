@@ -1,0 +1,60 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-checkbox-group/validation",
+  "name": "heroui-checkbox-group",
+  "slug": "heroui-checkbox-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-checkbox-group/validation.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-checkbox-group/validation",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-checkbox-group/default/preview.1782930743867.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 CheckboxGroup manages a set of related checkboxes as a single form field with a shared label, description and validation.",
+  "what_it_does": "The validation variant of the hero_ui CheckboxGroup wrapper. The wrapper re-exports `CheckboxGroup` from `@heroui/react`; this showcase pairs the group with HeroUI v3's Form/FieldError primitives so validation failures render a `role=\"alert\"` message under the group. Typical rules include `isRequired` (at least one checkbox must be selected) or custom constraints supplied by the consumer.",
+  "design_language": "Standard HeroUI v3 design system with the validation error style applied. The group's label and the field-error slot use the HeroUI error color token; selected checkboxes keep their default treatment.",
+  "aesthetic": "HeroUI v3 design-system checkbox group with paired validation error.",
+  "components_breakdown": [
+    "CheckboxGroup — re-exported from @heroui/react, accepts isInvalid and integrates with HeroUI v3 Form",
+    "FieldError — HeroUI v3 primitive rendered below the group with `role=\"alert\"`"
+  ],
+  "key_features": [
+    "Validation via HeroUI v3 Form/FieldError integration",
+    "`isRequired` constraint for at least-one-selected rules",
+    "Shared label, description, and validation across child checkboxes",
+    "Controlled selection and indeterminate select-all parent",
+    "Custom check indicators, custom render function"
+  ],
+  "interactions": [
+    "Submit the form to trigger validation",
+    "FieldError appears with `role=\"alert\"` so screen readers announce failures",
+    "Re-toggling a checkbox typically clears the error after re-validation"
+  ],
+  "when_to_use": [
+    "Consent forms where the user must select at least one option",
+    "Settings panels with required feature flags",
+    "Pricing flows that require an add-on selection to proceed"
+  ],
+  "when_not_to_use": [
+    "Optional multi-select lists where validation is unnecessary",
+    "Forms that prefer inline success styling rather than error styling"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the FieldError primitive uses `role=\"alert\"` so screen readers announce validation failures immediately.",
+  "customization_guide": "Validation is wired through HeroUI v3 Form integration; the wrapper itself adds nothing. Use the underlying Form/FieldError primitives to drive validation.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["checkbox-group", "validation", "error-state", "form-validation", "heroui", "design-system", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-checkbox-group", "hero_ui/heroui-checkbox-group__controlled"]
+}

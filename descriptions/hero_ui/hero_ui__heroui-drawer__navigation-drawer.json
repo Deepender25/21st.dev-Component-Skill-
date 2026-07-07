@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-drawer/navigation-drawer",
+  "name": "heroui-drawer",
+  "slug": "heroui-drawer",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-drawer/navigation-drawer.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-drawer/navigation-drawer",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-drawer/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-drawer/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 Drawer — slide-out panel with placements, backdrop variants, non-dismissable, scrollable content, controlled state, forms and a navigation drawer.",
+  "what_it_does": "Re-exports HeroUI v3's Drawer and useOverlayState hook in the navigation-drawer variant, where the slide-out panel hosts app navigation links. This is a thin client wrapper that imports HeroUI styles plus local drawer utility CSS and re-exports the primitives so consumers can build a navigation drawer with HeroUI's overlay behaviour.",
+  "design_language": "HeroUI v3 system design with overlay scrim and token-driven surfaces. As a navigation drawer, the content area would typically hold a vertical list of links styled via HeroUI's List/Link primitives, but the styling is supplied at the call site, not in this file.",
+  "aesthetic": "modern saas sidebar navigation",
+  "components_breakdown": [
+    "Drawer — HeroUI slide-out overlay panel primitive",
+    "useOverlayState — hook managing open/close state for overlays"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 Drawer for navigation use",
+    "Bundles HeroUI base styles plus local drawer utility CSS",
+    "Client component ('use client' directive)",
+    "Includes useOverlayState hook for open/close control"
+  ],
+  "interactions": [
+    "Open/close via React state through useOverlayState",
+    "Backdrop click and Escape dismiss handled by the underlying primitive"
+  ],
+  "when_to_use": [
+    "Mobile/tablet app shells needing a slide-in nav",
+    "Apps where the primary nav is hidden behind a hamburger",
+    "HeroUI v3 apps that want nav and overlays to share state semantics"
+  ],
+  "when_not_to_use": [
+    "Desktop layouts where a persistent sidebar is more appropriate",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility (focus trap, ARIA dialog, keyboard dismiss) is delegated to the HeroUI Drawer primitive. Navigation links placed inside should each be focusable and reachable with Tab/Arrow keys.",
+  "customization_guide": "Styling and nav item rendering happen at the call site; the wrapper only provides the Drawer primitive and useOverlayState hook. Theme tokens control colors, radii, and elevation.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 8,
+  "tags": ["drawer", "navigation", "sidebar", "overlay", "heroui", "slide-out-panel", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-list-box", "hero_ui/heroui-select"]
+}

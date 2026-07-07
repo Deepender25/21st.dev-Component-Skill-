@@ -1,0 +1,87 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/vertical",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/vertical.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/vertical",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper highlighting `orientation='vertical'`. The CVA primitive switches from horizontal flex-row to vertical flex-col via the StepperNav wrapper. The StepperSeparator changes orientation too — from horizontal flex-1 to vertical h-12 w-0.5 — so the connecting lines stack vertically between indicators.",
+  "design_language": "Standard SaaS vertical stepper — indicators stacked top-to-bottom, connected by vertical separator lines (h-12 w-0.5). Used in side-panel wizards, multi-step forms in narrow viewports, and audit-log style progress displays where horizontal space is constrained.",
+  "aesthetic": "SaaS vertical stepper — stacked indicators, vertical separators, sidebar-friendly.",
+  "components_breakdown": [
+    "Stepper — root with orientation='vertical'",
+    "StepperNav — flex-col container (orientation-aware)",
+    "StepperItem — wraps each step (flex-col in vertical mode)",
+    "StepperTrigger — inline-flex gap-3 container",
+    "StepperIndicator — circular indicator (size-6)",
+    "StepperSeparator — vertical line (h-12 w-0.5)",
+    "StepperTitle / StepperDescription — unchanged"
+  ],
+  "key_features": [
+    "orientation='vertical' switches StepperNav to flex-col",
+    "StepperSeparator switches to vertical (h-12 w-0.5)",
+    "StepperItem switches to flex-col layout",
+    "All keyboard nav and ARIA semantics preserved (aria-orientation='vertical')",
+    "Ideal for narrow viewports and side-panel layouts"
+  ],
+  "interactions": [
+    "Click trigger — advances active step",
+    "ArrowDown — focus next trigger",
+    "ArrowUp — focus previous trigger",
+    "Home / End — focus first / last trigger",
+    "Enter/Space — selects step"
+  ],
+  "when_to_use": [
+    "Side-panel wizards in dashboards and settings",
+    "Multi-step forms in narrow viewports (mobile-first)",
+    "Audit-log style progress displays",
+    "Anywhere horizontal space is constrained"
+  ],
+  "when_not_to_use": [
+    "Wide horizontal layouts — horizontal orientation reads better",
+    "Steppers with long step titles that would wrap awkwardly",
+    "Anywhere the vertical stack would push content too far down the page"
+  ],
+  "accessibility_notes": "Vertical orientation sets aria-orientation='vertical' on the tablist. ArrowUp/ArrowDown navigate (instead of ArrowLeft/ArrowRight) — both work in practice, but vertical is the canonical direction.",
+  "customization_guide": "Adjust the separator height via className on StepperSeparator (default h-12). The flex-col layout on StepperNav and StepperItem is orientation-aware — no manual override needed.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "vertical",
+    "sidebar",
+    "stacked",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard",
+    "mobile-first"
+  ],
+  "similar_components": [
+    "sean0205/stepper",
+    "sean0205/stepper/vertical-title",
+    "sean0205/stepper/vertical-title-description",
+    "sean0205/stepper/title"
+  ]
+}

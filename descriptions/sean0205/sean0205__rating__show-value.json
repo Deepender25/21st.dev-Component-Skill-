@@ -1,0 +1,59 @@
+{
+  "uid": "sean0205/components/sean0205/rating/show-value",
+  "name": "rating",
+  "slug": "rating",
+  "author": "sean0205",
+  "source_path": "components/sean0205/rating/show-value.tsx",
+  "url": "https://21st.dev/@reui/components/rating/show-value",
+  "preview_url": "https://cdn.21st.dev/sean0205/rating/default/preview.1757402950989.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-09-09T07:29:31.104624",
+  "original_prompt": "A customizable star rating component that supports read-only display and interactive input modes.",
+  "what_it_does": "Variant page for the show-value flavor of the sean0205 Rating component. The source file mirrors the canonical rating.tsx, exporting the same Rating component with a showValue prop that renders the numeric rating (toFixed(1)) next to the stars. Partial stars use an overflow-hidden overlay driven by the fractional percentage.",
+  "design_language": "Same layered Lucide Star technique as the parent: empty star at text-muted-foreground/30, filled star at text-yellow-400 fill-yellow-400 with width: fillPercentage%. Value text uses text-muted-foreground w-5 with size variants (xs/sm/base).",
+  "aesthetic": "Star rating demo with the numeric value shown beside the stars.",
+  "components_breakdown": [
+    "Rating — main component with rating, maxRating, size, showValue, editable, onRatingChange",
+    "ratingVariants / starVariants / valueVariants — cva configurations for sizing"
+  ],
+  "key_features": [
+    "Optional numeric value display via showValue (toFixed(1))",
+    "Partial star fill via overflow-hidden width percentage",
+    "Three sizes (sm, md, lg) for stars, gaps, and value text",
+    "Editable mode with hover preview"
+  ],
+  "interactions": [
+    "Hover a star in editable mode to preview",
+    "Click a star to commit via onRatingChange",
+    "Mouse leave resets the hover preview"
+  ],
+  "when_to_use": [
+    "Review summaries that need both visual stars and the numeric score",
+    "Product listings with aggregate ratings",
+    "Anywhere the precise number matters as much as the visual"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical rating.tsx)",
+    "Tight layouts where the extra value span doesn't fit"
+  ],
+  "accessibility_notes": "Editable stars use <div> with onClick; not keyboard accessible. The value span has no aria-label; consider adding aria-label={`Rated ${rating} out of ${maxRating}`} on the root.",
+  "customization_guide": "Pass showValue={true} to display the numeric rating. Override value styling via starClassName. Same other props as the parent.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 157,
+  "tags": ["rating", "stars", "show-value", "feedback", "shadcn", "tailwind", "ui-primitive", "lucide", "cva", "variant", "demo"],
+  "similar_components": ["sean0205/rating", "sean0205/rating/decimal", "sean0205/rating/statistics"]
+}

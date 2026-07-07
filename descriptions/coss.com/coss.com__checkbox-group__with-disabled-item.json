@@ -1,0 +1,56 @@
+{
+  "uid": "coss.com/components/coss.com/checkbox-group/with-disabled-item",
+  "name": "CheckboxGroup",
+  "slug": "checkbox-group",
+  "author": "coss.com",
+  "source_path": "components/coss.com/checkbox-group/with-disabled-item.tsx",
+  "url": "https://21st.dev/@coss.com/components/checkbox-group",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a demo with one disabled item, the source is identical to the base `CheckboxGroup` — a vertical flex column wrapping @base-ui/react CheckboxGroup with `gap-3` spacing. No specific item is pre-disabled; the consumer must pass `disabled` to individual child checkboxes (or disable the whole group via the primitive's disabled prop).",
+  "design_language": "Same bare vertical stack as the base group — gap-3 spacing, no surface or border. Nothing disabled-item-specific is shipped.",
+  "aesthetic": "Minimal structural wrapper; disabled-item composition left to consumer.",
+  "components_breakdown": [
+    "CheckboxGroup: vertical flex column wrapper around @base-ui/react CheckboxGroup",
+    "CheckboxGroupPrimitive: re-exported base primitive"
+  ],
+  "key_features": [
+    "Vertical flex column with gap-3",
+    "Local cn helper for className merging",
+    "Forwards group-level disabled prop to base primitive",
+    "No individual item is pre-disabled — consumer must apply disabled per item"
+  ],
+  "interactions": [
+    "Group-level disabled cascades to children via the base primitive",
+    "Individual item disabled state must be set on each child Checkbox"
+  ],
+  "when_to_use": [
+    "Multi-select lists where some options should be unselectable",
+    "Filter panels with conditional availability"
+  ],
+  "when_not_to_use": [
+    "When you expect a ready-made disabled-item demo — only the bare group wrapper ships here"
+  ],
+  "accessibility_notes": "Disabled state is exposed via the base primitive's data-disabled attribute; consumers should pass `disabled` on individual child Checkboxes for per-item disabling.",
+  "customization_guide": "Pass `disabled` to individual child Checkbox components to disable specific items. Group-level `disabled` cascades to all children automatically.",
+  "dependencies": {
+    "runtime": ["@base-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 23,
+  "tags": ["checkbox-group", "form-control", "disabled-item", "base-ui", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/checkbox-group", "@coss.com/checkbox"]
+}

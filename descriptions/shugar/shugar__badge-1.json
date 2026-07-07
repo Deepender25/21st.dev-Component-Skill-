@@ -1,0 +1,82 @@
+{
+  "uid": "shugar/components/shugar/badge-1",
+  "name": "badge-1",
+  "slug": "badge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/badge-1.tsx",
+  "url": "https://21st.dev/@shugar/components/badge-1",
+  "preview_url": "https://cdn.21st.dev/shugar/badge-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 144,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A pill badge with color variants, sizes, and optional icon.",
+  "what_it_does": "Renders a fully-rounded pill Badge with 17 color variants (gray, blue, purple, amber, red, pink, green, teal — each with a 'subtle' alternative — plus inverted, trial, turbo, and pill border variants), three sizes (sm/md/lg), an optional icon, and optional Next.js Link rendering via `as={Link} href`. Auto-capitalizes label text by default. Per-size CSS rules in an injected <style> tag scale any inline SVG icon to 11/14/16px.",
+  "design_language": "Vercel/Geist badge system — fully rounded (rounded-[9999px]) pill with tabular-nums font feature and shrink-0 layout. Variants cover solid + subtle pairs across 8 hues, plus gradient trial/turbo presets and a bordered pill. Icon sizing is enforced via injected CSS scoped to per-size class names.",
+  "aesthetic": "SaaS pill badge set, Vercel Geist style.",
+  "components_breakdown": [
+    "Badge — exported pill badge component",
+    "variants — map of 17 color/fill variants",
+    "sizes — map of three size presets (sm/md/lg)",
+    "Content — internal subcomponent rendering icon + children with per-size icon CSS"
+  ],
+  "key_features": [
+    "17 color variants (8 solid + 8 subtle + inverted + trial + turbo + pill)",
+    "Three sizes (sm: h-5, md: h-6, lg: h-8) with auto-scaled text",
+    "Optional icon prop (ReactNode) with per-size CSS sizing",
+    "Optional Next.js Link rendering via as={Link} + href",
+    "Capitalize transform on by default",
+    "tabular-nums + whitespace-nowrap + shrink-0 for stable layout",
+    "Inline <style> tag injects per-size icon CSS rules"
+  ],
+  "interactions": [
+    "Display-only (no hover/click state on the default div render)",
+    "When rendered as Link, inherits Next.js Link hover/focus behavior"
+  ],
+  "when_to_use": [
+    "Status indicators (Active, Beta, Deprecated) next to titles",
+    "Plan/pricing badges (Trial, Turbo) with gradient fills",
+    "Counters and metrics (with tabular-nums)",
+    "Category tags in card layouts"
+  ],
+  "when_not_to_use": [
+    "Interactive chips that need a remove button — extend the component",
+    "Apps without the gray-700/gray-1000 Geist color tokens",
+    "Scenarios requiring non-pill shapes (square badges)"
+  ],
+  "accessibility_notes": "Renders as a div (or Next.js Link when `as` is set). No role or aria attributes are added. For status badges, ensure the label is self-descriptive (e.g., 'Beta' rather than an icon alone).",
+  "customization_guide": "Variants and sizes live in lookup tables at the top of the file — extend either to add new options. The `as={Link}` + `href` path requires Next.js; for other routers, fork the conditional or wrap the Badge in your own Link.",
+  "dependencies": {
+    "runtime": ["clsx", "next"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 94,
+  "tags": [
+    "badge",
+    "pill",
+    "status",
+    "tag",
+    "vercel-geist",
+    "monochrome",
+    "semantic-variants",
+    "tailwind",
+    "saas",
+    "design-system",
+    "next",
+    "shugar"
+  ],
+  "similar_components": [
+    "shadcn/badge",
+    "shugar/award-badge",
+    "shugar/button-1"
+  ]
+}

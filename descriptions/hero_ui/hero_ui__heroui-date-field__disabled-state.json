@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-date-field/disabled-state",
+  "name": "DateField",
+  "slug": "heroui-date-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-date-field/disabled-state.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-date-field/disabled-state",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/preview.1780280763850.png",
+  "video_url": "https://cdn.21st.dev/reapollo/heroui-date-field/default/video.1780280763850.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "A segmented date input field with keyboard navigation, controlled/uncontrolled state, and accessibility features.",
+  "what_it_does": "A segmented date/time input field highlighting its disabled state. When `isDisabled` is true, the input group is dimmed to 50% opacity, becomes non-interactive (`pointer-events: none`), and each segment exposes `aria-disabled`. As with all variants, the date is split into per-segment spinbuttons (month/day/year, optional hour/minute/second) with arrow-key and digit-buffer entry.",
+  "design_language": "Dark-mode-first design system with injected CSS using `data-slot` selectors. The disabled variant applies `opacity: .5` and `pointer-events: none` to the `[data-disabled=\"true\"]` input group; the same data attribute is mirrored on individual segments. Hairline borders, 12px radius, violet focus ring on the active variant.",
+  "aesthetic": "Modern SaaS dark UI emphasizing the dimmed non-interactive state.",
+  "components_breakdown": [
+    "DateField (DateFieldRoot) — context provider; sets `isDisabled` on the context",
+    "DateField.Group (DateInputGroup) — applies `data-disabled` for CSS dimming",
+    "DateField.Input (DateInput) — segmented input area",
+    "DateField.Segment (DateSegment) — sets `aria-disabled` and skips key handlers when disabled",
+    "DateField.Prefix / Suffix / InputContainer — adornment and layout slots",
+    "Label / Description / FieldError — text slots with required asterisk and alert role",
+    "Surface / Button / Select / ListBox / Tooltip / icons — bundled companions"
+  ],
+  "key_features": [
+    "Disabled state via `isDisabled` prop, applied to root, input group, and individual segments",
+    "Per-segment spinbutton with `aria-disabled` and skipped keyboard handlers when disabled",
+    "Granularity prop (day/hour/minute/second) controls which segments render",
+    "Required asterisk, invalid red ring, and `role=\"alert\"` field-error slot",
+    "Light and dark theme tokens via CSS variables",
+    "Controlled and uncontrolled modes"
+  ],
+  "interactions": [
+    "When disabled, segments ignore digit/arrow/Backspace keys via an early return in `onKeyDown`",
+    "Disabled input groups set `pointer-events: none`, so clicks pass through",
+    "Hover and focus styles are suppressed when `data-disabled` is set"
+  ],
+  "when_to_use": [
+    "Forms with conditional fields that should be visible but not editable",
+    "Read-only summary panels that mirror an existing date value",
+    "Wizard steps where later steps are gated until earlier ones are completed"
+  ],
+  "when_not_to_use": [
+    "Read-only data display where a plain label/value pair would be clearer",
+    "Editable fields — leave `isDisabled` off so users can interact"
+  ],
+  "accessibility_notes": "Disabled state propagates `aria-disabled` on each segment and `data-disabled` on the input group; pointer events are disabled so screen readers and keyboard users can't accidentally focus the segments. The label remains visible for context.",
+  "customization_guide": "To customize the disabled look, override the `[data-disabled=\"true\"]` selectors in your own stylesheet, or change the opacity token used in the injected `<style>` block. Disabled behavior is wired both at the input-group and per-segment level, so most tweaks are purely visual.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 888,
+  "tags": ["date-field", "segmented-input", "disabled-state", "accessibility", "design-system", "heroui", "dark-mode", "form-input", "spinbutton", "keyboard-navigation"],
+  "similar_components": ["hero_ui/heroui-date-field", "hero_ui/heroui-date-field__controlled"]
+}

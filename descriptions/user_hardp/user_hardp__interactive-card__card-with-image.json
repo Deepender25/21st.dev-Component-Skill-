@@ -1,0 +1,71 @@
+{
+  "uid": "user_hardp/components/user_hardp/interactive-card/card-with-image",
+  "name": "interactive-card",
+  "slug": "interactive-card",
+  "author": "user_hardp",
+  "source_path": "components/user_hardp/interactive-card/card-with-image.tsx",
+  "url": "https://21st.dev/@user_hardp/components/interactive-card/card-with-image",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-15T14:37:00.792635",
+  "original_prompt": null,
+  "what_it_does": "Same 3D-tilt InteractiveCard component as the canonical export — this entry showcases the card with an image inside. As the cursor moves across the card, framer-motion's useMotionValue + useSpring smooth the rotation up to ±7.5° on X and Y axes with `transformStyle: preserve-3d`. The image/content layer is lifted 50px on Z for parallax depth, and a primary-colored border outline fades in on hover.",
+  "design_language": "Minimal shadcn-influenced card — `component-card p-6 cursor-pointer`. The 3D rotation is constrained to ±7.5° for subtlety with spring smoothing. Border outline uses `border-primary/50`.",
+  "aesthetic": "3D tilt card with image — premium product showcase or gallery tile.",
+  "components_breakdown": [
+    "InteractiveCard: main component accepting children and className",
+    "Mouse motion values: useMotionValue x/y, useSpring smoothing, useTransform to rotateX/rotateY",
+    "Content layer: motion.div with translateZ(50px) for parallax depth",
+    "Hover border overlay: motion.div with border-2 border-primary/50 that fades in/out on hover"
+  ],
+  "key_features": [
+    "Mouse-position-driven 3D rotation up to ±7.5° on X and Y axes",
+    "Spring smoothing via useSpring on motion values",
+    "Inner content lifted 50px on Z axis for parallax depth — great for product images",
+    "Border outline fades in on hover (primary/50 color)",
+    "whileHover scale 1.02 for subtle press feedback",
+    "transformStyle: preserve-3d enables real 3D layering"
+  ],
+  "interactions": [
+    "Mouse move: card rotates to follow cursor (max ±7.5°)",
+    "Mouse enter: border outline fades in, card scales up 2%",
+    "Mouse leave: rotation resets to 0, border outline fades out"
+  ],
+  "when_to_use": [
+    "Product image cards on e-commerce or gallery pages",
+    "Portfolio showcases where image depth adds dimension",
+    "Hero feature tiles with a central product mockup"
+  ],
+  "when_not_to_use": [
+    "On touch devices where mouse move events don't fire",
+    "In grids of many image cards (the tilt becomes disorienting)",
+    "Where the image already conveys depth (the rotation may conflict)"
+  ],
+  "accessibility_notes": "The 3D effect is mouse-only — keyboard and touch users see a static card. No prefers-reduced-motion check. Image content remains visible at rest.",
+  "customization_guide": "Pass `children` (e.g., an <img> or Next.js Image) and `className` for the card. To tune the rotation amount, edit the useTransform mapping. To change the parallax depth, edit the `translateZ(50px)` value.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 81,
+  "tags": [
+    "card", "3d-tilt", "parallax", "framer-motion", "tailwind",
+    "shadcn", "hover-animation", "mouse-tracking", "image-card",
+    "design-system", "interactive"
+  ],
+  "similar_components": [
+    "user_hardp/interactive-card",
+    "user_hardp/interactive-card__card-with-content"
+  ]
+}

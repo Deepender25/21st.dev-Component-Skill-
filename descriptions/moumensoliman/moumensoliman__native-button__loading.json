@@ -1,0 +1,57 @@
+{
+  "uid": "moumensoliman/components/moumensoliman/native-button/loading",
+  "name": "native-button",
+  "slug": "native-button",
+  "author": "moumensoliman",
+  "source_path": "components/moumensoliman/native-button/loading.tsx",
+  "url": "https://21st.dev/@moumensoliman/components/native-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the NativeButton primitive (same source as native-button.tsx) intended to demonstrate the loading state. When loading=true, a Loader2 icon spins next to the children and the children animate opacity [1,0.5,1] infinitely to suggest pending work. The button is functionally disabled (cursor-not-allowed) and aria-busy is set so assistive tech announces the busy state.",
+  "design_language": "Polished button primitive; loading state pairs a spinning Loader2 with an opacity-pulsing label to indicate async work in progress. The button is visually muted (opacity-50, grayscale, cursor-not-allowed) and spring hover/tap are disabled.",
+  "aesthetic": "Async-submit button for forms and async actions.",
+  "components_breakdown": [
+    "NativeButton — wrapped shadcn Button with loading, glow, disabled props",
+    "Loading spinner — Loader2 with animate-spin shown when loading=true",
+    "Pulsing content — motion.span animating opacity [1,0.5,1] during loading",
+    "aria-busy — set to true on the underlying Button during loading"
+  ],
+  "key_features": [
+    "loading prop shows Loader2 spinner + opacity pulse",
+    "aria-busy=true during loading for assistive tech",
+    "Button functionally disabled while loading (cursor-not-allowed, opacity-50)",
+    "Reduced-motion users get static opacity (no pulse)",
+    "Spring hover/tap disabled while loading"
+  ],
+  "interactions": [
+    "Loading: spinner spins, children pulse opacity, no hover/tap animation",
+    "Idle: spring scale 1.02 hover, 0.98 tap"
+  ],
+  "when_to_use": [
+    "Form submit buttons with async server actions",
+    "Async operations like export, upload, or checkout",
+    "Anywhere a pending state needs to be communicated"
+  ],
+  "when_not_to_use": [
+    "Synchronous buttons that don't need a loading affordance"
+  ],
+  "accessibility_notes": "aria-busy is set during loading and the button is functionally disabled via the disabled prop. The opacity pulse is suppressed for reduced-motion users (they get static opacity).",
+  "customization_guide": "Pass loading to activate the spinner + pulse. The pulse intensity (0.5) and duration (1s) are editable in the transition prop. Swap Loader2 for any spinner icon by editing the import.",
+  "dependencies": { "runtime": ["framer-motion", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 90,
+  "tags": ["button", "loading", "spinner", "async", "framer-motion", "shadcn", "primitive", "microinteraction"],
+  "similar_components": ["moumensoliman/native-button", "moumensoliman/native-button/disabled", "moumensoliman/native-button/glow"]
+}

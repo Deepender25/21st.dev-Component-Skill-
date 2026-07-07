@@ -1,0 +1,53 @@
+{
+  "uid": "shugar/components/shugar/combobox/custom-empty-message",
+  "name": "combobox",
+  "slug": "combobox",
+  "author": "shugar",
+  "source_path": "components/shugar/combobox/custom-empty-message.tsx",
+  "url": "https://21st.dev/@shugar/components/combobox/custom-empty-message",
+  "preview_url": "https://cdn.21st.dev/shugar/combobox/default/preview.1752568679204.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 11,
+  "created_at": "2025-07-15T08:38:17.281849",
+  "original_prompt": "Filters large lists to selectable options based on the matching query.",
+  "what_it_does": "Same Combobox component as the base entry; the variant preview demonstrates the `emptyMessage` prop on Combobox.List. When the filter returns no options, the dropdown renders the supplied message (default \"No results\") in a centered gray-900 row sized to match the parent size prop.",
+  "design_language": "Identical Geist/Vercel combobox dropdown — only the no-results text differs. Same Material-elevated panel, p-2 padding, and gray-900 text-sm/base text styling.",
+  "aesthetic": "Custom no-results combobox state.",
+  "components_breakdown": [
+    "Combobox.List — accepts emptyMessage prop, rendered as a centered <li> when no options match",
+    "Combobox / Input / Option — same compound subcomponents as base"
+  ],
+  "key_features": [
+    "emptyMessage prop customizes the no-results text",
+    "Default is \"No results\" if not supplied",
+    "Empty row sized to match the parent size prop (sm vs base text)",
+    "All base Combobox features (filter, smart-position, clear-X, controlled value, sizes) preserved"
+  ],
+  "interactions": [
+    "Typing a query with no matches shows the empty message",
+    "Click on the empty message does nothing (it's a plain <li>)"
+  ],
+  "when_to_use": [
+    "Searchable pickers where you want a branded empty state (e.g. \"No users found — try a different name\")",
+    "Comboboxes where the empty message should suggest a next action (e.g. \"No results — try adding a new tag\")"
+  ],
+  "when_not_to_use": [
+    "Default \"No results\" is usually fine — only customize when the empty state needs context"
+  ],
+  "accessibility_notes": "The empty message is a plain <li> without role=\"status\" or aria-live; screen readers may not announce the no-results state automatically. Wrap in an aria-live region if announcement is important.",
+  "customization_guide": "Pass any string (or ReactNode if extended) to the emptyMessage prop on Combobox.List. The default is hardcoded in the function signature.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 339,
+  "tags": ["combobox", "autocomplete", "search", "empty-state", "no-results", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/combobox", "shugar/select-1", "shugar/note"]
+}

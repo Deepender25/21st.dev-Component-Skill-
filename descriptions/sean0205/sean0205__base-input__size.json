@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/base-input/size",
+  "name": "base-input",
+  "slug": "base-input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-input/size.tsx",
+  "url": "https://21st.dev/@reui/components/base-input/size",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the size variant of the base-input registry entry. The actual code is the full composable input system built on Base UI's Input primitive. Three size variants (sm: h-7, md: h-8.5, lg: h-10) are exposed via the variant prop, with proportional font sizes, padding, and file-button metrics. Each size also propagates through InputAddon, InputGroup, and InputWrapper via the variant axis.",
+  "design_language": "Tailwind-driven design system with hairline borders, subtle shadows, focus rings, and consistent rounded-md shapes. Sizes follow a strict typographic scale (xs → sm → md → lg).",
+  "aesthetic": "Minimal SaaS form controls with adaptive group composition.",
+  "components_breakdown": [
+    "Input — bare input with three sizes (sm/md/lg), file/readonly/aria-invalid support",
+    "InputAddon — three matching sizes with proportional icon scaling",
+    "InputGroup — auto-collapsing border container",
+    "InputWrapper — three matching sizes for composed layouts"
+  ],
+  "key_features": [
+    "Three sizes (sm: h-7, md: h-8.5, lg: h-10) with proportional padding and font sizes",
+    "Icon size auto-scales per input size via [&_svg:not([class*=size-])] selectors",
+    "File-button metrics scale per size variant",
+    "Auto-collapsing borders in InputGroup"
+  ],
+  "interactions": [
+    "Focus-visible triggers 3px ring + border color change",
+    "Disabled state dims and blocks interaction",
+    "Readonly state shows muted background"
+  ],
+  "when_to_use": [
+    "Dense data tables needing sm inputs",
+    "Default form fields using md",
+    "Hero search or signup forms using lg",
+    "Mixed-density layouts where multiple sizes coexist"
+  ],
+  "when_not_to_use": [
+    "Custom size requirements outside the three presets (extend the CVA variants)",
+    "Mobile-only forms where a single size fits"
+  ],
+  "accessibility_notes": "Smaller sizes may have reduced tap targets; ensure adequate spacing for touch devices.",
+  "customization_guide": "Size variants are configured through the variant prop and propagate across all subcomponents. Adding a new size requires updating inputVariants, inputAddonVariants, and inputWrapperVariants in lockstep.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["input", "form", "size-variant", "design-system", "tailwind", "base-ui", "cva", "addon", "group", "dark-mode", "saas", "minimal"],
+  "similar_components": ["shadcn/input", "reui/input"]
+}

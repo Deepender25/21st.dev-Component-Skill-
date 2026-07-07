@@ -1,0 +1,65 @@
+{
+  "uid": "shugar/components/shugar/gauge-1/arc-priority",
+  "name": "gauge-1",
+  "slug": "gauge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/gauge-1/arc-priority.tsx",
+  "url": "https://21st.dev/@shugar/components/gauge-1/arc-priority",
+  "preview_url": "https://cdn.21st.dev/shugar/gauge-1/default/preview.1751634980606.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 23,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-07-04T13:16:37.789708",
+  "original_prompt": "A circular visual for conveying a percentage.",
+  "what_it_does": "Source file for the Gauge component shown in the 'arc priority' example — demonstrates the arcPriority='equal' mode where the primary and secondary arcs split the available arc equally (each gets half of the circumference minus the gap), creating a 50/50 visual even when the value is small. Same underlying SVG gauge as the base Gauge: four sizes (tiny/small/medium/large), threshold-based color mapping, optional center value label, and indeterminate mode.",
+  "design_language": "Geist-style SVG circular gauge — two concentric arcs with rounded line-caps, hairline gray-alpha for the secondary track, a saturated color for the primary arc, and a small gap between them. The arcPriority='equal' mode centers the arcs symmetrically rather than biasing the primary arc length to the value.",
+  "aesthetic": "circular progress gauge, SaaS dashboard metric",
+  "components_breakdown": [
+    "Gauge — main export taking size/value/colors/showValue/arcPriority/indeterminate",
+    "defaultColors — threshold map {0:'#e2162a', 34:'#ffae00', 68:'#00ac3a'} for red/amber/green scaling",
+    "rotate map — per-size, per-arcPriority rotation classes for primary and secondary circles",
+    "gapPercent map — per-size gap percentages between the two arcs"
+  ],
+  "key_features": [
+    "arcPriority='equal' mode splits arc 50/50 between primary and secondary",
+    "Four sizes: tiny (20px), small (32px), medium (64px), large (128px)",
+    "Threshold-based color mapping (default red→amber→green at 0/34/68)",
+    "Optional custom colors map with optional secondary color",
+    "Optional center value label (hidden for tiny size)",
+    "Indeterminate mode with a heartbeat-style icon",
+    "role='progressbar' with aria-valuemin/max/now"
+  ],
+  "interactions": [
+    "Value change → arc length and color update",
+    "Purely presentational — no user interaction"
+  ],
+  "when_to_use": [
+    "Health/completeness metrics where a 50/50 split is meaningful",
+    "Comparison gauges (primary vs reference)",
+    "Small KPI tiles on dashboards",
+    "Anywhere a circular progress visual communicates better than a bar"
+  ],
+  "when_not_to_use": [
+    "When the primary arc length should reflect the actual value (use arcPriority='default')",
+    "Linear progress indicators (use Progress instead)",
+    "Anywhere precise numeric reading is critical (the arc is approximate)"
+  ],
+  "accessibility_notes": "Wrapper div has role='progressbar' with aria-valuemin=0, aria-valuemax=100, aria-valuenow=value — good for screen readers. The SVG itself is aria-hidden. The center value label is also aria-hidden; screen readers get the value via aria-valuenow.",
+  "customization_guide": "Pass arcPriority='equal' for the 50/50 split behavior, or 'default' (default) for value-proportional primary arc. Pass a custom colors object to override the threshold map; pass colors.secondary to color the secondary arc.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 157,
+  "tags": ["gauge", "circular-progress", "svg", "indicators", "tailwind", "vercel", "design-system", "ui", "kpi", "arc-priority", "accessible", "dashboard"],
+  "similar_components": ["shugar/gauge-1", "shugar/gauge-1/custom-secondary-color", "shugar/progress/dynamic-colors"]
+}

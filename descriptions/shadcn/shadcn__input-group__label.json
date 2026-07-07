@@ -1,0 +1,65 @@
+{
+  "uid": "shadcn/components/shadcn/input-group/label",
+  "name": "input-group",
+  "slug": "input-group",
+  "author": "shadcn",
+  "source_path": "components/shadcn/input-group/label.tsx",
+  "url": "https://21st.dev/@shadcn/components/input-group/label",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/input-group.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Exports the same shadcn InputGroup primitive set (InputGroup, InputGroupAddon, InputGroupButton, InputGroupText, InputGroupInput, InputGroupTextarea) used by the `label` demo. The root is a 36px-tall flex container with a hairline border; InputGroupAddon supports four alignments via `cva`; InputGroupText renders a muted-foreground span for inline labels/hints. The label-augmented composition lives in the preview demo; this source contains only the primitives.",
+  "design_language": "shadcn flat input-group — `border-input` rounded-md container with shadow-xs, focus state lights up the border with `ring-ring/50 ring-[3px]`, and `aria-invalid=true` children turn the border destructive. Addons use muted-foreground text and align their content via the `align` cva variant.",
+  "aesthetic": "Clean SaaS input with attached inline labels or hints.",
+  "components_breakdown": [
+    "InputGroup: flex-row container with border, shadow, focus/error state propagation",
+    "InputGroupAddon (cva): aligned addon slot that focuses the input on click (skipping clicks on buttons)",
+    "InputGroupButton (cva): ghost-variant Button with size variants tuned for inside-group use",
+    "InputGroupText: muted-foreground span for inline labels/hints (used by the `label` demo)",
+    "InputGroupInput: transparent borderless Input that fills remaining space",
+    "InputGroupTextarea: transparent borderless Textarea variant for multi-line groups"
+  ],
+  "key_features": [
+    "Four addon alignments via cva: inline-start, inline-end, block-start, block-end",
+    "Click on an addon focuses the inner input — unless the click target is a button",
+    "Focus state propagates from input to group border via `has-[*:focus-visible]:` selectors",
+    "Error state propagates from any `[aria-invalid=true]` child to the group's border and ring",
+    "InputGroupText provides a styled muted-foreground span for inline labels",
+    "InputGroupInput and InputGroupTextarea strip their own borders/shadows to inherit the group's"
+  ],
+  "interactions": [
+    "Click an addon area to focus the contained input",
+    "Keyboard focus on the input lights up the entire group's border + ring",
+    "Inline label text in InputGroupText is non-interactive (decorative)"
+  ],
+  "when_to_use": [
+    "Inputs with a leading inline label (e.g. '$' or 'kg')",
+    "URL inputs with a 'https://' prefix label",
+    "Anywhere an inline textual label fits naturally inside the input"
+  ],
+  "when_not_to_use": [
+    "Inputs that need a separate visible label above (use a Label + Input pattern)",
+    "Mobile forms where a single full-width input is sufficient"
+  ],
+  "accessibility_notes": "The group uses `role=\"group\"` on both root and addon. Inline label text is decorative; pair with an aria-label on the input or a separate visible Label element for screen readers.",
+  "customization_guide": "Addon alignment and label styling are cva/Tailwind-driven and easy to extend. Focus/error state colors come from shadcn tokens (ring-ring, border-destructive).",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 170,
+  "tags": ["input-group", "input", "addon", "form-control", "shadcn", "tailwind", "cva", "ui-primitive", "accessible", "label"],
+  "similar_components": ["shadcn/input-group", "shadcn/label"]
+}

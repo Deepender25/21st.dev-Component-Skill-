@@ -1,0 +1,72 @@
+{
+  "uid": "larsen66/components/larsen66/marquee-effect/marquee-effect-reverse",
+  "name": "marquee-effect",
+  "slug": "marquee-effect",
+  "author": "larsen66",
+  "source_path": "components/larsen66/marquee-effect/marquee-effect-reverse.tsx",
+  "url": "https://21st.dev/@reapollo/components/marquee-effect",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-14T14:45:47.750704",
+  "original_prompt": null,
+  "what_it_does": "Identical source to marquee-effect.tsx — renders an infinite marquee slider that duplicates children and animates them with configurable speed, gap, direction, and reverse. Designed as a 'reverse' variant stub; consumers enable reverse scrolling by passing reverse={true} which flips the animation from/to endpoints so content moves in the opposite direction.",
+  "design_language": "Utility-first infinite marquee primitive with overflow-hidden container and flex w-max inner track.",
+  "aesthetic": "Motion-driven infinite marquee primitive, reverse variant.",
+  "components_breakdown": [
+    "MarqueeEffect — Main export accepting children, gap, speed, speedOnHover, direction, reverse, className",
+    "useMeasure ref — Measures content width/height for duration calculation",
+    "translation motion value — useMotionValue animated with linear easing and Infinity repeat",
+    "isTransitioning state — Triggers smooth speed transition on hover via key bump"
+  ],
+  "key_features": [
+    "Infinite linear marquee via motion/react animate with Infinity repeat",
+    "Horizontal and vertical direction support",
+    "Configurable speed, gap, and reverse direction",
+    "speedOnHover smoothly transitions to new speed on hover",
+    "Content duplication for seamless loop"
+  ],
+  "interactions": [
+    "Hover (when speedOnHover set) transitions to hover speed and back",
+    "Animation runs continuously"
+  ],
+  "when_to_use": [
+    "Reverse-direction marquee demos paired with a forward marquee",
+    "Logo walls or testimonial strips needing opposite scroll direction",
+    "Reserved variant slot in the marquee collection"
+  ],
+  "when_not_to_use": [
+    "When you need a distinct implementation — this file is byte-identical to marquee-effect.tsx",
+    "Pages where prefers-reduced-motion must be strictly honored (no built-in guard)",
+    "Snap-scrolling carousels"
+  ],
+  "accessibility_notes": "No prefers-reduced-motion guard. Duplicated children may confuse screen readers.",
+  "customization_guide": "Pass reverse={true} to flip direction. All other props match the base marquee primitive.",
+  "dependencies": {
+    "runtime": ["motion", "react-use-measure"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 114,
+  "tags": [
+    "marquee",
+    "infinite-scroll",
+    "motion",
+    "slider",
+    "reverse",
+    "horizontal",
+    "vertical",
+    "animation",
+    "marketing"
+  ],
+  "similar_components": ["larsen66/marquee-effect", "larsen66/marquee-effect-vertical"]
+}

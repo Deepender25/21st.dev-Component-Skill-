@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/toggle-group/toggle-group-multiple",
+  "name": "toggle-group",
+  "slug": "toggle-group/toggle-group-multiple",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/toggle-group/toggle-group-multiple.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/toggle-group/toggle-group-multiple",
+  "preview_url": "https://cdn.21st.dev/larsen66/toggle-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ToggleGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland toggle-group primitive library. The toggle-group-multiple variant highlights the selectionMode=\"multiple\" prop on ToggleButtonGroup, which allows multiple toggles to be selected simultaneously (each Toggle independently toggles aria-pressed). The file is byte-identical to toggle-group.tsx and ships the same Toggle, ToggleButtonGroup, toggleVariants exports.",
+  "design_language": "shadcn-style multi-select toggle group — same flex row of rounded-md toggles, but multiple can hold the accent background simultaneously when selectionMode is multiple.",
+  "aesthetic": "Multi-select segmented control.",
+  "components_breakdown": [
+    "Toggle: aria toggle button (aria-pressed per toggle)",
+    "ToggleButtonGroup: aria group with selectionMode=\"multiple\"",
+    "toggleVariants: cva config"
+  ],
+  "key_features": [
+    "selectionMode=\"multiple\" allows multiple toggles selected",
+    "Each Toggle independently toggles aria-pressed",
+    "Built on react-aria-components for full multi-selection semantics",
+    "All variant/size options still available"
+  ],
+  "interactions": [
+    "Click toggle to toggle its selected state independently",
+    "Multiple toggles can hold accent background simultaneously",
+    "Keyboard navigation across the group"
+  ],
+  "when_to_use": [
+    "Multi-select filters (e.g., select multiple formatting options)",
+    "Toolbar with toggleable independent actions",
+    "Anywhere multiple toggles can be active simultaneously"
+  ],
+  "when_not_to_use": [
+    "Single-select segmented controls (use selectionMode=\"single\")",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ToggleButtonGroup with selectionMode=\"multiple\", so each toggle exposes aria-pressed independently for screen readers.",
+  "customization_guide": "Pass selectionMode=\"multiple\" to ToggleButtonGroup. Manage the selected values array via the value/onChange props.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": [
+    "toggle-group",
+    "multiple",
+    "multi-select",
+    "segmented-control",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind"
+  ],
+  "similar_components": [
+    "jollyshopland/toggle-group",
+    "shadcn/toggle-group"
+  ]
+}

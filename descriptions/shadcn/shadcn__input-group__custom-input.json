@@ -1,0 +1,85 @@
+{
+  "uid": "shadcn/components/shadcn/input-group/custom-input",
+  "name": "input-group",
+  "slug": "input-group",
+  "author": "shadcn",
+  "source_path": "components/shadcn/input-group/custom-input.tsx",
+  "url": "https://21st.dev/@shadcn/components/input-group/custom-input",
+  "preview_url": "https://cdn.21st.dev/larsen66/input-group/default/preview.1760074177742.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 79,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-10-10T05:30:02.730893",
+  "original_prompt": "Here is Input Group component ",
+  "what_it_does": "Renders a composable input group container (InputGroup) that wraps an Input or Textarea with aligned addons (text, icon, kbd, or button) on the inline-start, inline-end, block-start, or block-end edges. The variant file ships the same base primitive set used to compose a custom input with leading or trailing addons. Addon clicks focus the inner input unless the click lands on a nested button. Focus and error states are surfaced through the parent container via has-[...] selectors.",
+  "design_language": "shadcn/ui design system: minimal flat surfaces with hairline borders, subtle shadow-xs depth, and CSS-variable-driven tokens (border-input, ring-ring, bg-input/30). The container uses rounded-md, h-9 single-row layout that auto-grows when a textarea or block-aligned addon is present. CVA variant prop drives alignment without inline conditionals.",
+  "aesthetic": "Swiss-minimal SaaS form control, dark-mode ready, monochrome with destructive error accents.",
+  "components_breakdown": [
+    "InputGroup — outer border container with focus/error state via has-[...] selectors",
+    "InputGroupAddon — addon wrapper with align variants (inline-start/end, block-start/end)",
+    "InputGroupButton — ghost button sized xs/sm/icon-xs/icon-sm for in-group actions",
+    "InputGroupText — muted span for icons or label fragments",
+    "InputGroupInput — borderless Input marked data-slot=input-group-control",
+    "InputGroupTextarea — borderless resize-none Textarea variant"
+  ],
+  "key_features": [
+    "Four alignment variants via CVA (inline-start, inline-end, block-start, block-end)",
+    "Container-driven focus ring and error ring without prop drilling",
+    "Clicking an addon focuses the input (unless a nested button is clicked)",
+    "Disabled state propagated via group-data-[disabled=true]/input-group:opacity-50",
+    "Dark mode classes baked in (dark:bg-input/30, dark:bg-transparent)",
+    "Slot-based architecture (data-slot) for parent-child styling hooks"
+  ],
+  "interactions": [
+    "Click on addon (non-button) focuses the contained input",
+    "Focus-visible on the control applies ring-[3px] and border-ring to the group",
+    "aria-invalid on any child triggers destructive border/ring on the group"
+  ],
+  "when_to_use": [
+    "Search inputs with leading magnifier icon and trailing clear button",
+    "Currency or unit inputs with prefix/suffix text addons",
+    "Password fields with show/hide toggle button",
+    "Textarea with label and helper text above (block-start) and actions below (block-end)"
+  ],
+  "when_not_to_use": [
+    "Standalone inputs without addons (just use Input directly)",
+    "Dense mobile forms where addon padding eats usable width",
+    "Cases requiring custom focus outlines outside the shadcn token system"
+  ],
+  "accessibility_notes": "Container uses role=\"group\" and addon uses role=\"group\"; clicking non-button addon focuses the input for mouse users. Real accessibility (label association, aria-describedby) is delegated to consumers via the Field primitive, not provided here.",
+  "customization_guide": "Pass any className to override spacing, height, or color tokens. Addon alignment is controlled by the align prop on InputGroupAddon. Button sizes come from the inputGroupButtonVariants CVA — add new size keys there to extend. Adding brand colors requires overriding --ring / --border-input CSS variables.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 171,
+  "tags": [
+    "input",
+    "form",
+    "input-group",
+    "addon",
+    "shadcn",
+    "cva",
+    "tailwind",
+    "accessibility",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "search-input",
+    "currency-input"
+  ],
+  "similar_components": [
+    "shadcn/input-group",
+    "shadcn/field-1",
+    "shadcn/kbd"
+  ]
+}

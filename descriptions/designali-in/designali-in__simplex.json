@@ -1,0 +1,55 @@
+{
+  "uid": "designali-in/components/designali-in/simplex",
+  "name": "simplex",
+  "slug": "simplex",
+  "author": "designali-in",
+  "source_path": "components/designali-in/simplex.tsx",
+  "url": "https://21st.dev/@aliimam/components/simplex",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 36,
+  "likes": 0,
+  "bookmarks": 132,
+  "created_at": "2025-09-17T17:17:41.135851",
+  "original_prompt": "This appears to be a sophisticated dithering shader with various animated shapes and effects.",
+  "what_it_does": "Despite its name and original prompt mentioning a dithering shader, the actual source is a tiny React counter demo: a heading 'Component Example', a number display, and two unstyled +/- buttons that increment and decrement a useState count. There is no shader, canvas, or animation in this file.",
+  "design_language": "Bare-bones demo — default-styled buttons and centered text in a flex column. No visual styling beyond a rounded-lg padding wrapper.",
+  "aesthetic": "Minimal counter demo with default-styled buttons.",
+  "components_breakdown": [
+    "Component: default export with a useState count and two buttons (- and +)"
+  ],
+  "key_features": [
+    "Local useState counter",
+    "Two buttons for decrement/increment",
+    "Centered flex column layout"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a starter template for learning React state",
+    "As a placeholder for a future shader component"
+  ],
+  "when_not_to_use": [
+    "Anywhere a real simplex-noise or dithering shader is expected — the source doesn't implement one",
+    "Production UI — buttons are unstyled and heading is generic"
+  ],
+  "accessibility_notes": "Buttons are native <button> elements with text labels; no ARIA needed but text labels are bare ('-' and '+') — adding aria-label='decrement' / 'increment' would help screen readers.",
+  "customization_guide": "Replace the buttons and heading copy; the useState count is the only state. To build the dithering shader the name suggests, this file would need to be rewritten from scratch.",
+  "dependencies": {
+    "runtime": ["react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "demo", "starter", "tailwind", "trivial"],
+  "similar_components": []
+}

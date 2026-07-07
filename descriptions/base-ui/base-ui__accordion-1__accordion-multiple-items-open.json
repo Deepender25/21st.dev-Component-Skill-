@@ -1,0 +1,74 @@
+{
+  "uid": "base-ui/components/base-ui/accordion-1/accordion-multiple-items-open",
+  "name": "accordion-1",
+  "slug": "accordion-1",
+  "author": "base-ui",
+  "source_path": "components/base-ui/accordion-1/accordion-multiple-items-open.tsx",
+  "url": "https://21st.dev/@base-ui/components/accordion-1/accordion-multiple-items-open",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": null,
+  "what_it_does": "An accordion demo with three sections (Product Information, Shipping Details, Return Policy) intended to showcase multiple open items. Source uses openMultiple={false} with the first item default-open; built on shadcn/ui Accordion primitives. Identical source to the parent accordion-1 demo.",
+  "design_language": "Minimal flat shadcn accordion — max-w-sm centered column with default AccordionTrigger styling and gap-4 content.",
+  "aesthetic": "E-commerce FAQ / product details accordion demo.",
+  "components_breakdown": [
+    "AccordionDemo (default) — Accordion with defaultValue=['item-1']",
+    "Accordion / AccordionItem / AccordionTrigger / AccordionContent — shadcn primitives",
+    "Three items: Product Information, Shipping Details, Return Policy"
+  ],
+  "key_features": [
+    "Currently single-open (openMultiple={false}) — flip to true for multi-open",
+    "Default open first item",
+    "Centered max-w-sm column layout",
+    "Multi-paragraph content with gap-4 spacing"
+  ],
+  "interactions": [
+    "Click trigger to expand/collapse its panel",
+    "Opening one item closes the previous (toggle openMultiple for multi)",
+    "Keyboard support via shadcn primitive"
+  ],
+  "when_to_use": [
+    "Demonstrating multi-open accordion behavior",
+    "Product detail / FAQ pages",
+    "Progressive disclosure patterns"
+  ],
+  "when_not_to_use": [
+    "Single-section content (just render it)",
+    "Where single-open mode is preferred for focus"
+  ],
+  "accessibility_notes": "shadcn Accordion renders proper button/heading and region ARIA roles with full keyboard support.",
+  "customization_guide": "Set openMultiple={true} to allow multiple items open simultaneously. Add more items via AccordionItem blocks with unique values.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 60,
+  "tags": [
+    "accordion",
+    "multi-open",
+    "faq",
+    "shadcn",
+    "minimal",
+    "tailwind",
+    "demo",
+    "ecommerce",
+    "disclosure"
+  ],
+  "similar_components": [
+    "base-ui/accordion-1",
+    "base-ui/accordion-1__accordion-tabs",
+    "base-ui/accordion-1__accordion-with-icons"
+  ]
+}

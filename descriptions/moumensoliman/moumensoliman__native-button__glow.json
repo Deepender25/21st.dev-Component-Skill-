@@ -1,0 +1,60 @@
+{
+  "uid": "moumensoliman/components/moumensoliman/native-button/glow",
+  "name": "native-button",
+  "slug": "native-button",
+  "author": "moumensoliman",
+  "source_path": "components/moumensoliman/native-button/glow.tsx",
+  "url": "https://21st.dev/@moumensoliman/components/native-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the NativeButton primitive (same source as native-button.tsx) intended to be used with the glow prop enabled. The glow prop adds a primary-tinted blur-xl halo behind the button that fades in on hover. When loading, a Loader2 spinner appears and children pulse opacity; spring scale (1.02 hover, 0.98 tap) provides tactile feedback.",
+  "design_language": "Polished button primitive with optional primary glow halo, shadow-lg primary/20 base escalating to shadow-primary/40 on hover, and reduced-motion awareness. The demo file ships the full NativeButton component so consumers can pass glow={true}.",
+  "aesthetic": "Glowing CTA button for hero sections and primary actions.",
+  "components_breakdown": [
+    "NativeButton — wrapped shadcn Button supporting loading, glow, and disabled props",
+    "Glow halo — absolute primary-tinted blur-xl that fades in on hover when glow=true",
+    "Loading spinner + pulsing content — Loader2 with opacity pulse during loading",
+    "Spring hover/tap — motion.div with scale 1.02/0.98"
+  ],
+  "key_features": [
+    "glow prop adds primary blur-xl halo behind button",
+    "loading state with spinner + opacity pulse",
+    "Spring hover/tap scale (stiffness 400)",
+    "Disabled/loading state with opacity-50, grayscale, cursor-not-allowed",
+    "useReducedMotion honored",
+    "aria-busy set when loading"
+  ],
+  "interactions": [
+    "Hover: spring scale 1.02, glow halo fades in",
+    "Tap: spring scale 0.98",
+    "Loading: spinner spins and children pulse"
+  ],
+  "when_to_use": [
+    "Hero CTA buttons wanting a glow halo",
+    "Primary actions needing visual emphasis",
+    "Forms with async submit + loading state"
+  ],
+  "when_not_to_use": [
+    "Quiet secondary buttons where the glow would compete",
+    "Text links or inline actions"
+  ],
+  "accessibility_notes": "aria-busy set during loading; glow halo is decorative. Standard shadcn Button semantics inherited.",
+  "customization_guide": "Use <NativeButton glow> to activate the halo. Tune the glow color via bg-primary/20 and the hover intensity via hover:opacity-100. Spring stiffness is editable in the transition prop.",
+  "dependencies": { "runtime": ["framer-motion", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 90,
+  "tags": ["button", "glow", "halo", "framer-motion", "shadcn", "cta", "spring-animation", "primitive"],
+  "similar_components": ["moumensoliman/native-button", "muhammad-binsalman/shiny-button", "muhammad-binsalman/rainbow-borders-button"]
+}

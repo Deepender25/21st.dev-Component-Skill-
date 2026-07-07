@@ -1,0 +1,88 @@
+{
+  "uid": "originui/components/originui/tabs/rounded-with-icons",
+  "name": "Tabs",
+  "slug": "tabs",
+  "author": "originui",
+  "source_path": "components/originui/tabs/rounded-with-icons.tsx",
+  "url": "https://21st.dev/@originui/components/tabs/rounded-with-icons",
+  "preview_url": "https://cdn.21st.dev/user_originui/tabs/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 905,
+  "likes": 20,
+  "bookmarks": 47,
+  "created_at": "2025-01-21T16:22:20.931478",
+  "original_prompt": "Enchanced shadcn/ui tabs",
+  "what_it_does": "Composable Tabs primitive built on Radix UI that renders a pill-style TabsList container with rounded-md TabsTrigger buttons and a TabsContent panel slot. The active trigger switches to the foreground background color with a soft shadow, while inactive triggers sit in a muted background — pure CSS state styling, no JavaScript animation.",
+  "design_language": "shadcn/ui pill-tab style — rounded-lg muted background container with rounded-md active triggers lifted onto the page background via bg-background + shadow-sm. Hover dims text to muted, focus uses a 2px outline-ring, and all transitions are CSS-only.",
+  "aesthetic": "Calm minimal SaaS tab bar — Notion/Vercel control-panel restraint.",
+  "components_breakdown": [
+    "Tabs — Radix Root (value/orientation state container)",
+    "TabsList — inline-flex rounded-lg muted container with p-0.5 inset",
+    "TabsTrigger — rounded-md pill button with active state styling via data-[state=active]",
+    "TabsContent — content panel with mt-2 spacing and visible focus outline"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tabs for accessible roving-tabindex behavior",
+    "Active state styled via data-[state=active] (background + shadow + foreground color)",
+    "Focus-visible outline-ring for keyboard users",
+    "Disabled triggers honor pointer-events-none and opacity-50",
+    "Forwarded refs and Tailwind utility class composition",
+    "Horizontal layout by default — pass orientation='vertical' to Radix for vertical variants"
+  ],
+  "interactions": [
+    "Click a trigger to activate its panel",
+    "Arrow Left/Right moves focus between horizontal triggers (Radix default)",
+    "Hover dims inactive trigger text to muted",
+    "Focus shows a 2px outline-ring on the active trigger"
+  ],
+  "when_to_use": [
+    "Switching between sections of a single page (settings panels, dashboards)",
+    "Code editors or file explorers (file-tabs variant)",
+    "Vertical side navigation in narrow layouts",
+    "Anywhere a segmented control would be too prominent"
+  ],
+  "when_not_to_use": [
+    "Top-level site navigation — use a real nav bar",
+    "Wizards with required sequential order — use a Stepper",
+    "Long lists of tabs that overflow horizontally without scroll handling"
+  ],
+  "accessibility_notes": "Inherits Radix's tablist/tab/tabpanel ARIA roles and roving-tabindex keyboard model. The component does not announce panel changes — wrap in a live region if needed.",
+  "customization_guide": "Recolor by overriding bg-muted/bg-background/shadow-sm classes, change pill corner radius by editing rounded-md/rounded-lg, or swap to a line indicator by replacing the active state with a bottom-border utility. Vertical, scrollable, and badge variants require adding extra Tailwind utilities around the base primitive.",
+  "complexity": "simple",
+  "lines_of_code": 55,
+  "tags": [
+    "tabs",
+    "tab-bar",
+    "radix",
+    "shadcn",
+    "tailwind",
+    "segmented-control",
+    "pill-tabs",
+    "accessible",
+    "horizontal",
+    "minimalist",
+    "rounded",
+    "icons"
+  ],
+  "similar_components": [
+    "shadcn/ui/tabs",
+    "originui/tabs",
+    "originui/accordion"
+  ],
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-tabs"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false
+}

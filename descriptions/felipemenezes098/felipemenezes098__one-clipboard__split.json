@@ -1,0 +1,61 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-clipboard/split",
+  "name": "one-clipboard",
+  "slug": "one-clipboard",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-clipboard/split.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-clipboard/split",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/preview.1780057333827.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/one-clipboard/default/video.1780057333827.mp4",
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-29T12:23:07.268272",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'split' variant of the one-clipboard registry family — likely a split-button dropdown with a primary action button and a secondary trigger that opens the dropdown menu. However, the actual source code is identical to the base one-clipboard.tsx: a complete shadcn DropdownMenu primitive family built on @radix-ui/react-dropdown-menu. No split-button layout is composed; consumers must wire up an inline-flex group with a Button + DropdownMenuTrigger themselves.",
+  "design_language": "Standard shadcn/ui dropdown-menu aesthetic: small rounded-md popover panels with bg-popover tokens, hairline border, shadow-md/lg, and px-2 py-1.5 menu items with focus:bg-accent. The intended split treatment would render a primary Button next to a DropdownMenuTrigger-as-Button with a chevron icon, but the source does not include it.",
+  "aesthetic": "Shadcn design-system dropdown menu — flat, monochrome, keyboard-friendly popover with slide-in animations.",
+  "components_breakdown": [
+    "DropdownMenu — re-export of Radix Root",
+    "DropdownMenuTrigger / Group / Portal / Sub / RadioGroup — Radix re-exports",
+    "DropdownMenuSubTrigger / SubContent / Content / Item / CheckboxItem / RadioItem / Label / Separator / Shortcut — forwardRef'd styled wrappers"
+  ],
+  "key_features": [
+    "Full shadcn DropdownMenu primitive family (15 exports)",
+    "Built on @radix-ui/react-dropdown-menu for keyboard and focus management",
+    "DropdownMenuTrigger supports asChild for wrapping a Button in a split-button layout",
+    "Variant filename implies a split-button demo, but source is the base primitive file",
+    "Direction-aware slide-in animations via data-[side] selectors"
+  ],
+  "interactions": [
+    "Click trigger — opens the dropdown",
+    "Hover / arrow-key — focus:bg-accent item navigation",
+    "Enter/Space — activates item",
+    "Esc / outside click — closes menu"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a split-button demo",
+    "When you need the underlying DropdownMenu primitives to compose your own split button"
+  ],
+  "when_not_to_use": [
+    "When you actually need a clipboard utility — the registry name is misleading; the source is a dropdown menu primitive",
+    "When you need a pre-composed split button — compose it yourself with Button + DropdownMenuTrigger asChild"
+  ],
+  "accessibility_notes": "Radix provides ARIA roles, keyboard navigation, and focus trap. If you wire a split button, ensure the primary action button and the dropdown trigger button have distinct accessible names.",
+  "customization_guide": "Compose a split-button demo by wrapping an inline-flex group: a primary Button with the main action label, then a DropdownMenuTrigger asChild wrapping a Button (size='icon') with a ChevronDown icon.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dropdown-menu", "lucide-react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 199,
+  "tags": ["dropdown-menu", "radix-ui", "shadcn", "split-button", "menu", "popover", "primitive", "ui", "design-system", "action"],
+  "similar_components": ["felipemenezes098/one-clipboard", "shadcn/ui/dropdown-menu"]
+}

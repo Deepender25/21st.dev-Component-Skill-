@@ -1,0 +1,55 @@
+{
+  "uid": "cnippet.dev/components/cnippet.dev/flow-hero-1",
+  "name": "flow-hero-1",
+  "slug": "flow-hero-1",
+  "author": "cnippet.dev",
+  "source_path": "components/cnippet.dev/flow-hero-1.tsx",
+  "url": "https://21st.dev/@cnippet_dev/components/flow-hero-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 30,
+  "created_at": "2026-03-23T18:58:17.512681",
+  "original_prompt": "Animated hero section with carousel.",
+  "what_it_does": "Renders a minimal placeholder counter component — a centered column with a 'Component Example' heading, the current count, and two buttons (+/-) that increment or decrement the count. Despite the slug 'flow-hero-1' and the original prompt describing an animated hero with carousel, the source contains no hero markup, no carousel logic, and no animation; it appears to be a template stub rather than the intended component.",
+  "design_language": "Bare-bones Tailwind utility layout — flex-col items-center, gap-4, p-4, rounded-lg. No styling beyond the default browser button appearance and standard font weights. No theme, no animation, no decoration.",
+  "aesthetic": "Generic counter stub — does not match the promised carousel-hero aesthetic.",
+  "components_breakdown": [
+    "Component — single named export, renders heading + count + two buttons"
+  ],
+  "key_features": [
+    "useState counter (increment / decrement)",
+    "cn() class merge utility usage",
+    "Tailwind flex-col layout"
+  ],
+  "interactions": [
+    "Click + to increment count",
+    "Click - to decrement count"
+  ],
+  "when_to_use": [
+    "As a placeholder or starter template for a real hero",
+    "Testing that a component pipeline renders"
+  ],
+  "when_not_to_use": [
+    "Any production hero section — this is not a hero",
+    "Pages needing the carousel described in the prompt"
+  ],
+  "accessibility_notes": "The buttons have no aria-label or visible text beyond '+/-', which screen readers may announce poorly. The heading hierarchy (h1 then h2) is reasonable.",
+  "customization_guide": "Replace the entire component body with the intended hero markup. The cn import from @/lib/utils and React useState are already in place. To match the original prompt, you would need to add a carousel implementation.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["hero", "placeholder", "counter", "stub", "template", "minimal", "cnippet", "tailwind"],
+  "similar_components": ["cnippet.dev/hero", "cnippet.dev/davincho-hero-1", "cnippet.dev/aero-hero-1"]
+}

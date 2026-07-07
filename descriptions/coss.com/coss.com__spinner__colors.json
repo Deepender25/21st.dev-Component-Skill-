@@ -1,0 +1,56 @@
+{
+  "uid": "coss.com/components/coss.com/spinner/colors",
+  "name": "Spinner",
+  "slug": "spinner",
+  "author": "coss.com",
+  "source_path": "components/coss.com/spinner/colors.tsx",
+  "url": "https://21st.dev/@coss.com/components/spinner",
+  "preview_url": "https://cdn.21st.dev/coss.com/spinner/default/preview.1774356688951.png",
+  "video_url": "https://cdn.21st.dev/coss.com/spinner/default/video.1774356688951.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Despite the filename implying a colors variant showcase, the actual source is identical to the base `Spinner` — a single Loader2Icon with `animate-spin`, `role=\"status\"`, and `aria-label=\"Loading\"`. There is no color palette demo or color prop variant; color customization is left to the consumer through the forwarded className prop.",
+  "design_language": "Same minimal lucide-react spinner as the base component — monochrome currentColor icon with continuous CSS rotation, no built-in color variants.",
+  "aesthetic": "Quiet utility spinner; the variant name is aspirational rather than implemented.",
+  "components_breakdown": [
+    "Spinner: Loader2Icon with animate-spin, role=status, and aria-label=Loading"
+  ],
+  "key_features": [
+    "Indeterminate rotation via Tailwind animate-spin",
+    "ARIA status role and aria-label for screen readers",
+    "Color theming left entirely to consumer via className (since currentColor inherits)",
+    "No actual color presets shipped despite the file name"
+  ],
+  "interactions": [
+    "Visual only — spins continuously while mounted"
+  ],
+  "when_to_use": [
+    "Inline loading indicators where you want to drive the color from the parent",
+    "Anywhere a tiny indeterminate loader fits",
+    "When you can supply your own text-* color classes per usage"
+  ],
+  "when_not_to_use": [
+    "When you expect prebuilt color variants out of the box — they aren't here",
+    "Determinate progress UIs"
+  ],
+  "accessibility_notes": "Includes aria-label and role=status so assistive tech announces it as a loading state; consumers must mount/unmount it tied to real loading state.",
+  "customization_guide": "Apply color via `className=\"text-blue-500\"` or any text-color utility — the icon inherits currentColor. The file ships no preset color list despite the name.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["spinner", "loader", "indeterminate", "lucide-react", "tailwind", "color-theming", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/spinner"]
+}

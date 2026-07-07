@@ -1,0 +1,76 @@
+{
+  "uid": "prebuiltui/prebuiltui/button-ui/premium-buttons",
+  "name": "button-ui",
+  "slug": "button-ui",
+  "author": "prebuiltui",
+  "source_path": "components/prebuiltui/button-ui/premium-buttons.tsx",
+  "url": "https://21st.dev/@prebuiltui/components/button-ui/premium-buttons",
+  "preview_url": "https://cdn.21st.dev/larsen66/button-ui/default/preview.1757093042393.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 20,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-09-05T17:24:46.733297",
+  "original_prompt": "Here is Button Ui components",
+  "what_it_does": "Renders a single rounded-full 'Click Me' CTA wrapped in a `.rainbow` container. A blurred pseudo-element behind the button continuously rotates 360° on a 4-second linear loop, while the wrapper scales to 105% on hover and snaps back to 100% on active. The button fill is a translucent gray-900/80 with backdrop-blur sitting on a white/15 base layer.",
+  "design_language": "Soft-glow pill CTA built entirely from CSS — a rotated blurred halo behind a translucent dark button, rounded-full pill shape, white text on translucent dark fill, and a 300ms scale spring on hover/active. The halo is driven by an inline `@keyframes rotate` loop, not a JS animation library.",
+  "aesthetic": "Glowing animated CTA button",
+  "components_breakdown": [
+    "Example (default export): renders the `.rainbow` wrapper div + inner <button> and inlines a <style> block defining the @keyframes rotate and .rainbow::before rules"
+  ],
+  "key_features": [
+    "Single rounded-full 'Click Me' button with translucent gray-900/80 backdrop-blur fill",
+    "Rotating blurred pseudo-element halo (`.rainbow::before`) on a 4s linear infinite loop",
+    "Hover scales wrapper to 105%, active scales back to 100%, 300ms transition",
+    "Client component ('use client' directive)",
+    "CSS-only animation — no framer-motion or rAF loop"
+  ],
+  "interactions": [
+    "Hover the button: wrapper scales up to 105% over 300ms",
+    "Active (mouse-down) the button: wrapper scales back to 100%",
+    "Ambient: blurred halo continuously rotates 360° every 4 seconds"
+  ],
+  "when_to_use": [
+    "Primary CTA on hero / landing sections that needs an eye-catching glow",
+    "Demo or showcase of CSS-only button animations",
+    "Dark-background sections where a soft white halo reads well",
+    "Anywhere a single decorative CTA fits"
+  ],
+  "when_not_to_use": [
+    "When you need an actual rainbow / multi-colour gradient — the pseudo is white-only despite the class name",
+    "Multi-variant button systems — only one button is rendered",
+    "Pages where the always-on rotating animation would distract or trigger motion-sensitive users"
+  ],
+  "accessibility_notes": "The button is a real <button> element so it's keyboard-operable, but the always-on 4s rotation animation may be a vestibular trigger for motion-sensitive users — there is no prefers-reduced-motion guard. The blurred halo is decorative and sits behind the button (z-index -2) so it doesn't interfere with the label.",
+  "customization_guide": "Swap the 'Click Me' label and the gray-900 / white-15 colour tokens for your brand. The halo colour is set via `background-image: linear-gradient(#FFF)` in the inline <style> — change that to a real gradient to get an actual rainbow. To support multiple button variants you would extract the markup into a component with a `variant` prop and move the inline <style> to a global stylesheet.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 38,
+  "tags": [
+    "button",
+    "cta",
+    "glow",
+    "rotating-animation",
+    "css-animation",
+    "hover-animation",
+    "rounded-full",
+    "backdrop-blur",
+    "marketing",
+    "prebuiltui"
+  ],
+  "similar_components": [
+    "prebuiltui/button-ui",
+    "prebuiltui/button-ui/glowing-button-with-hover-effect",
+    "prebuiltui/button-ui/button-with-colorful-border-animation"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/size",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/size.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 demonstrating all four size options side-by-side. The CVA primitive supports xs (16px), sm (20px), md (24px default), and lg (28px) — each with tuned padding, gap, font-size, and child-SVG sizing via [&_svg]:size-*. This entry previews the size ramp so consumers can pick the right density for their context.",
+  "design_language": "Dense SaaS size ramp — xs for inline running text, sm for table-row indicators, md for default UI labels, lg for marketing callouts and dashboard KPIs. All sizes share the same variant surface so they compose cleanly in mixed-density UIs. Size-aware radius (rounded-md for lg/md, rounded-sm for sm/xs) keeps proportions optically balanced.",
+  "aesthetic": "SaaS size scale — same badge, four densities, one design system.",
+  "components_breakdown": [
+    "Badge — CVA primitive showcased across xs / sm / md / lg sizes",
+    "BadgeButton — dismiss icon (auto-resizes via [&_svg]:size-* rules)",
+    "BadgeDot — status dot (auto-scales visually with badge size)",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "xs: h-4, px-0.25, text-[0.625rem], svg size-3 (inline running text)",
+    "sm: h-5, px-0.325, text-[0.6875rem], svg size-3 (table rows)",
+    "md: h-6, px-0.45, text-xs, svg size-3.5 (default UI labels)",
+    "lg: h-7, px-0.5, text-xs, svg size-3.5 (marketing callouts)",
+    "min-w-* equal to height for circular count badges"
+  ],
+  "interactions": [
+    "Hover — BadgeButton opacity lifts from 60% to 100%",
+    "Focus — focus:ring-2 ring-ring with offset (preserved across sizes)",
+    "Disabled — pointer-events-none, 50% opacity"
+  ],
+  "when_to_use": [
+    "xs — inline status indicators next to text (e.g., 'New' next to a list item)",
+    "sm — table-row status pills, dense filter chip rows",
+    "md — default UI labels (cards, headers, dialogs)",
+    "lg — dashboard KPI badges, marketing callouts, hero pills"
+  ],
+  "when_not_to_use": [
+    "Custom sizes outside the ramp — extend the CVA config instead of hacking className",
+    "xs for primary status indicators — too small to read at a glance",
+    "lg for dense data tables — overshadows neighbouring content"
+  ],
+  "accessibility_notes": "xs and sm badges use text-[0.625rem] (10px) and text-[0.6875rem] (11px), which are below the 12px minimum for body text. Use these only for short, scannable labels (1-2 words).",
+  "customization_guide": "Add a new size by extending the size variant map in badgeVariants. The min-w-* utilities ensure count badges stay circular when paired with shape='circle'.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "size",
+    "density",
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/circle",
+    "sean0205/badge-2/square",
+    "sean0205/badge-2/with-icon"
+  ]
+}

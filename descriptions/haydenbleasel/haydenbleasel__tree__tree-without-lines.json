@@ -1,0 +1,61 @@
+{
+  "uid": "haydenbleasel/components/haydenbleasel/tree/tree-without-lines",
+  "name": "tree",
+  "slug": "tree",
+  "author": "haydenbleasel",
+  "source_path": "components/haydenbleasel/tree/tree-without-lines.tsx",
+  "url": "https://21st.dev/@haydenbleasel/components/tree",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Tree-without-lines variant of the tree component — identical source to tree.tsx, intended to be used with showLines=false to omit the vertical guide lines. A composable file-tree with expand/collapse, multi-select, animated expand, optional guide lines, and default lucide folder/file icons.",
+  "design_language": "VS Code-style file tree (without guide lines) — rounded-md hover:bg-accent/50 rows, bg-accent/80 selected state, chevron-right expander rotating 90deg, lucide FolderOpen/Folder/File icons. No vertical/horizontal connector lines when showLines=false.",
+  "aesthetic": "IDE file-tree (no-lines variant copy)",
+  "components_breakdown": [
+    "TreeProvider: Context with showLines option to disable guide lines",
+    "TreeView / TreeNode / TreeNodeTrigger / TreeLines / TreeNodeContent / TreeExpander / TreeIcon / TreeLabel: Composable tree primitives",
+    "TreeLines: Returns null when showLines is false"
+  ],
+  "key_features": [
+    "Expand/collapse with framer-motion AnimatePresence",
+    "showLines=false (consumed by the variant) disables guide lines",
+    "Multi-select with Ctrl/Cmd-click",
+    "Configurable indent and animateExpand",
+    "Identical source to tree.tsx"
+  ],
+  "interactions": [
+    "Click a node row toggles expand and selects",
+    "Click expander chevron toggles expand only",
+    "Hover row tints bg-accent/50",
+    "Selected row shows bg-accent/80"
+  ],
+  "when_to_use": [
+    "File-tree UIs that prefer a clean look without guide lines",
+    "Modern flat-list-style hierarchical navigation"
+  ],
+  "when_not_to_use": [
+    "Apps without motion/react installed",
+    "Apps where guide lines aid usability"
+  ],
+  "accessibility_notes": "Tree nodes lack role=treeitem and aria-expanded. No keyboard arrow navigation. Source identical to tree.tsx.",
+  "customization_guide": "Pass showLines={false} to TreeProvider to disable guide lines (the variant's intended usage). Source is identical to the parent tree.tsx.",
+  "dependencies": {
+    "runtime": ["lucide-react", "motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 445,
+  "tags": ["tree", "file-tree", "framer-motion", "motion", "shadcn", "lucide", "minimal", "compound-component"],
+  "similar_components": ["haydenbleasel/tree"]
+}

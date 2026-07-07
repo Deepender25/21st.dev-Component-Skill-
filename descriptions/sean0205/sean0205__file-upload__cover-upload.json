@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/file-upload/cover-upload",
+  "name": "file-upload",
+  "slug": "file-upload",
+  "author": "sean0205",
+  "source_path": "components/sean0205/file-upload/cover-upload.tsx",
+  "url": "https://21st.dev/@reui/components/file-upload/cover-upload",
+  "preview_url": "https://cdn.21st.dev/sean0205/file-upload/default/preview.1753469683048.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant page for the cover-upload flavor of the sean0205 file-upload hook. The source file is identical to the canonical useFileUpload hook, exposing drag-and-drop, validation, preview, and lifecycle APIs. Intended to back a wide cover-image uploader (e.g. profile banner, blog hero image) in single-file image mode.",
+  "design_language": "Headless logic; the consuming cover UI typically uses a wide aspect-ratio container with the image as background and a hover overlay showing a replace action.",
+  "aesthetic": "Banner/cover image upload UX built on the file-upload hook.",
+  "components_breakdown": [
+    "useFileUpload — main hook returning [state, actions]",
+    "FileMetadata / FileWithPreview — file type wrappers",
+    "FileUploadOptions / FileUploadState / FileUploadActions — types",
+    "formatBytes — byte-to-human-readable helper"
+  ],
+  "key_features": [
+    "Same drag-and-drop and validation logic as parent hook",
+    "Single-file image mode for cover replacement",
+    "Preview via URL.createObjectURL with proper revocation",
+    "Accepts image/* MIME rules"
+  ],
+  "interactions": [
+    "Drag an image onto the cover area to preview it",
+    "Click the cover to open the native file picker",
+    "Removing the cover clears the preview"
+  ],
+  "when_to_use": [
+    "Profile banner uploads",
+    "Blog post hero image picker",
+    "Workspace or org cover images"
+  ],
+  "when_not_to_use": [
+    "Avatar uploads (use avatar-upload)",
+    "Multi-image galleries (use gallery-upload)"
+  ],
+  "accessibility_notes": "Headless; a11y depends on the wrapper. Provide a button overlay for keyboard users to trigger the file picker.",
+  "customization_guide": "Configure { multiple: false, accept: 'image/*' }. Render state.files[0]?.preview as a background-image on a wide aspect-ratio container.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 387,
+  "tags": ["file-upload", "cover", "banner", "drag-and-drop", "hook", "headless", "form", "image", "react", "ui-primitive"],
+  "similar_components": ["sean0205/file-upload", "sean0205/file-upload/avatar-upload", "sean0205/file-upload/gallery-upload"]
+}

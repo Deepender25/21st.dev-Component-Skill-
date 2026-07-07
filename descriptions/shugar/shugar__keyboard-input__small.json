@@ -1,0 +1,60 @@
+{
+  "uid": "shugar/components/shugar/keyboard-input/small",
+  "name": "keyboard-input",
+  "slug": "keyboard-input",
+  "author": "shugar",
+  "source_path": "components/shugar/keyboard-input/small.tsx",
+  "url": "https://21st.dev/@shugar/components/keyboard-input/small",
+  "preview_url": "https://cdn.21st.dev/shugar/keyboard-input/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a keyboard input / hotkey indicator (e.g. ⌘+K).",
+  "what_it_does": "Source file for the Kbd component shown in the 'small' example — demonstrates the small=true variant which renders a 12px-text Kbd with 20×20 minimum dimensions (vs the default 14px / 24×24). Same underlying implementation as the base keyboard-input.",
+  "design_language": "Geist-style small keyboard key indicator — same hairline gray-alpha border and rounded corners as the default Kbd, but with 12px text (.75rem), min-w-5/min-h-5 (20px), and px-1 padding. Useful for dense layouts like menu items or table rows.",
+  "aesthetic": "compact keyboard shortcut indicator, dense SaaS UI",
+  "components_breakdown": [
+    "Kbd — main export taking meta/shift/alt/ctrl/small/children"
+  ],
+  "key_features": [
+    "small=true variant: 12px text, 20×20 min size, px-1 padding",
+    "Same modifier glyph support as default (⌘ ⇧ ⌥ ⌃)",
+    "Hairline gray-alpha border with rounded corners",
+    "Compact for use in menus, table rows, or dense layouts",
+    "Semantic <kbd> element"
+  ],
+  "interactions": [
+    "Purely presentational — no built-in interactions",
+    "Visual indicator only"
+  ],
+  "when_to_use": [
+    "Keyboard shortcut hints in dense menus",
+    "Hotkey indicators in table rows or list items",
+    "Anywhere space is tight but a hotkey needs to be shown",
+    "Mobile UIs where the default size would be too large"
+  ],
+  "when_not_to_use": [
+    "Default-size contexts (omit small prop)",
+    "Hero displays where a larger key indicator would communicate better",
+    "Where the small size makes modifier glyphs hard to read"
+  ],
+  "accessibility_notes": "Semantic <kbd> element. The 12px text may be small for low-vision users — consider the default size for accessibility-critical contexts. Modifier glyphs may be read literally by screen readers.",
+  "customization_guide": "Pass small=true for the compact variant. All other props (meta, shift, alt, ctrl, children) work the same as the default Kbd.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 26,
+  "tags": ["kbd", "keyboard-input", "hotkey", "shortcut", "small", "compact", "tailwind", "vercel", "design-system", "ui", "minimalist", "accessible"],
+  "similar_components": ["shugar/keyboard-input", "shugar/keyboard-input/combination", "shugar/snippet"]
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/input/file",
+  "name": "input",
+  "slug": "input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/input/file.tsx",
+  "url": "https://21st.dev/@reui/components/input/file",
+  "preview_url": "https://cdn.21st.dev/sean0205/input/default/preview.1751535692156.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-03T09:41:59.067106",
+  "original_prompt": "Displays a form input field, input groups, number input spinners, date input, date time input, time inputs, etc.",
+  "what_it_does": "Variant page for the file flavor of the sean0205 input system. The source file mirrors the canonical input.tsx, exporting Input, InputAddon, InputGroup, and InputWrapper. This variant showcases a <Input type='file'> with the custom-styled ::file-selector-button baked into inputVariants (file:border-solid file:border-input file:bg-transparent file:font-medium file:text-foreground file:p-0 file:border-0 file:border-e).",
+  "design_language": "Same shadcn token system as the parent. File inputs get a custom-styled selector button with a right border divider (file:border-e) so the filename area reads as a separate region. Sizes (sm/md/lg) adjust file:pe/me padding on the selector button.",
+  "aesthetic": "File picker input with custom-styled selector button for shadcn-style forms.",
+  "components_breakdown": [
+    "Input — styled <input type='file'> with custom file: selector-button styles",
+    "InputAddon / InputGroup / InputWrapper — supporting primitives",
+    "inputVariants / inputAddonVariants / inputGroupVariants / inputWrapperVariants — cva exports"
+  ],
+  "key_features": [
+    "Custom-styled ::file-selector-button with border-e divider",
+    "Three coordinated sizes (sm/md/lg) including file:pe and file:me per size",
+    "Full disabled/readonly/aria-invalid styling",
+    "Same composable primitive set as the parent"
+  ],
+  "interactions": [
+    "Click the selector button to open the native file picker",
+    "Selected filename appears in the trailing region",
+    "Border-e divider visually separates button from filename"
+  ],
+  "when_to_use": [
+    "Simple single-file upload forms",
+    "Avatar or document pickers needing shadcn styling",
+    "Anywhere a styled native file input is enough"
+  ],
+  "when_not_to_use": [
+    "Drag-and-drop upload UIs (use sean0205/file-upload)",
+    "Multi-file batch uploads with previews (use sean0205/file-upload/gallery-upload)",
+    "As a separate import (prefer the canonical input.tsx)"
+  ],
+  "accessibility_notes": "Native <input type='file'> is used so screen readers announce it as a file picker. Pair with a <label> for explicit labeling.",
+  "customization_guide": "Pass type='file' on <Input>. The selector button uses file: prefix classes; override by passing file:* classes via className. Sizes (sm/md/lg) cascade to the file button padding.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 155,
+  "tags": ["input", "file", "upload", "form", "shadcn", "tailwind", "ui-primitive", "cva", "variant", "demo"],
+  "similar_components": ["sean0205/input", "sean0205/input/addon", "sean0205/file-upload"]
+}

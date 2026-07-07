@@ -1,0 +1,60 @@
+{
+  "uid": "shugar/components/shugar/loading-dots/with-text",
+  "name": "loading-dots",
+  "slug": "loading-dots",
+  "author": "shugar",
+  "source_path": "components/shugar/loading-dots/with-text.tsx",
+  "url": "https://21st.dev/@shugar/components/loading-dots/with-text",
+  "preview_url": "https://cdn.21st.dev/shugar/loading-dots/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 31,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display an animated loading indicator with three dots.",
+  "what_it_does": "Source file for the LoadingDots component shown in the 'with text' example — demonstrates passing children (e.g. a 'Loading...' string) that renders before the three animated dots with an mr-3 gap. Same underlying implementation as the base loading-dots: three 2px dots with staggered 0/0.2/0.4s animation delays using the 'animate-loading' keyframe.",
+  "design_language": "Geist-style labeled loading dots — text label in a span followed by three pulsing 2px gray-900 dots, mr-3 gap between them. Reads as 'Loading… • • •' with the wave animation indicating active work.",
+  "aesthetic": "labeled loading indicator, inline SaaS UI",
+  "components_breakdown": [
+    "LoadingDots — main export taking size (default 2) and children (the text label)"
+  ],
+  "key_features": [
+    "Optional children rendered before the dots with mr-3 gap",
+    "Three-dot loading indicator with staggered 0/0.2/0.4s animation delays",
+    "Configurable dot size (default 2px)",
+    "Inline-flex layout for use in buttons, cards, or inline text",
+    "Animate-loading keyframe driven (defined externally)"
+  ],
+  "interactions": [
+    "Purely presentational — animation runs continuously",
+    "No user interaction"
+  ],
+  "when_to_use": [
+    "Inline loading indicators with text labels (e.g. 'Saving...')",
+    "Async button states (e.g. 'Submitting...')",
+    "Chat typing indicators with context",
+    "Anywhere a labeled loading state fits inline"
+  ],
+  "when_not_to_use": [
+    "Page-level loading states (use a centered spinner or skeleton)",
+    "Where the text would clutter the UI (use dots-only variant)",
+    "When 'animate-loading' keyframe isn't defined in your Tailwind config"
+  ],
+  "accessibility_notes": "The text label provides some screen-reader context, but the dots themselves are decorative. Consider an aria-live region around the component to announce loading state changes.",
+  "customization_guide": "Pass children (e.g. 'Loading') as the text label. Pass size to scale the dots. The animation comes from the 'animate-loading' Tailwind utility — define this keyframe in your tailwind.config.js.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 26,
+  "tags": ["loading-dots", "loading", "indicator", "labeled", "animation", "tailwind", "vercel", "design-system", "ui", "minimalist", "inline", "feedback"],
+  "similar_components": ["shugar/loading-dots", "shugar/gauge-1/indeterminate", "shugar/status-dot"]
+}

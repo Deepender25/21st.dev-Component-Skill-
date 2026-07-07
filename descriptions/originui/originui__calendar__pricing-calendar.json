@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/pricing-calendar",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/pricing-calendar.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/pricing-calendar",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended for a pricing-calendar use case — a styled wrapper around react-day-picker's DayPicker. The default theme styles day cells with rounded-lg, accent-on-hover background, primary-tinted selected state and a today dot indicator; consumers typically pass a custom `components.DayButton` to render a price inside each cell. The shipped source is the generic Calendar; the listing preview demonstrates it augmented with per-day pricing content.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. The flexible `components` override makes it easy to embed secondary content (e.g. a price) inside each day cell without disturbing the surrounding grid.",
+  "aesthetic": "Quiet, professional SaaS calendar with content-rich day cells.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — `components.DayButton` override supports custom per-day content",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Outside days shown by default, week number column supported",
+    "Today indicator dot adapts color for selected/disabled states"
+  ],
+  "interactions": [
+    "Click a day cell to select it (delegated to DayPicker mode)",
+    "Hover a day cell to lift background to accent colour",
+    "Click previous/next chevron buttons to navigate months",
+    "Keyboard navigation and focus ring provided by DayPicker"
+  ],
+  "when_to_use": [
+    "Booking pages that show nightly prices inside each calendar day",
+    "Event-ticketing flows where seat/price availability varies per day",
+    "Subscription or rental pricing dashboards that map cost to dates"
+  ],
+  "when_not_to_use": [
+    "Plain date pickers that do not need per-day secondary content",
+    "Inline date entry where a text input is faster",
+    "Mobile-only contexts where a native date picker is more ergonomic"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles, keyboard arrow navigation and focus management; ensure any custom DayButton content remains keyboard-accessible.",
+  "customization_guide": "Pass a custom `components.DayButton` (or `Day` slot) to render price labels inside each cell — the override is merged with the default `day_button` classNames. Pass `classNames` to retune the grid layout. The day cell height (size-9) is a sensible default; widen via the `day` and `day_button` slots if you need more vertical room.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-picker", "pricing", "react-day-picker", "shadcn", "radix", "tailwind", "form-input", "booking", "saas"],
+  "similar_components": ["originui/calendar", "originui/calendar/date-picker", "originui/calendar/with-button", "shadcn/calendar"]
+}

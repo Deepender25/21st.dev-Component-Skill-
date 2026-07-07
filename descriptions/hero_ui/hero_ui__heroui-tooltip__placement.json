@@ -1,0 +1,79 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-tooltip/placement",
+  "name": "heroui-tooltip",
+  "slug": "heroui-tooltip",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-tooltip/placement.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-tooltip/placement",
+  "preview_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/preview.1782315701961.png",
+  "video_url": "https://cdn.21st.dev/hero_ui/heroui-tooltip/default/video.1782315701961.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-04T22:59:33.102116",
+  "original_prompt": "Accessible tooltip built on React Aria, from HeroUI v3. Shows informative text when users hover over or focus an element. Supports an optional arrow indicator, four placements (top/bottom/left/right), custom open/close delays, controlled offset, a disabled state, custom non-button triggers (avatars, chips, icons), custom-styled content, and a render-prop escape hatch. Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow, with delay, closeDelay, trigger, isDisabled, showArrow, offset and placement props.",
+  "what_it_does": "Same style-bundling re-export as the base Tooltip wrapper — the placement variant sets the `placement` prop (top/bottom/left/right) on the underlying Tooltip at the call site. The file pulls `@heroui/styles/css` plus a co-located `index.css`, then re-exports Tooltip, Button, Avatar, and Chip from `@heroui/react`. Placement controls which side of the trigger the tooltip anchors to, with the library handling flip and collision avoidance.",
+  "design_language": "Pure HeroUI v3 BEM-CSS tooltip look with the bundled `index.css` carrying the accent override. The wrapper adds no styling of its own — placement is purely positional, appearance comes from the library.",
+  "aesthetic": "HeroUI-native tooltip in four positions, light/dark aware.",
+  "components_breakdown": [
+    "Tooltip — re-exported HeroUI primitive, invoked with placement prop",
+    "Button / Avatar / Chip — re-exported, available as trigger building blocks",
+    "Bundled @heroui/styles/css + heroui-tooltip-utils/index.css — supplies BEM classes and accent"
+  ],
+  "key_features": [
+    "Single-purpose CSS-bundling wrapper around @heroui/react Tooltip",
+    "Demonstrates the four placements (top/bottom/left/right)",
+    "Compound API: Tooltip / Tooltip.Trigger / Tooltip.Content / Tooltip.Arrow",
+    "Light and dark mode out of the box"
+  ],
+  "interactions": [
+    "Tooltip anchors to the chosen side of the trigger on hover/focus",
+    "Library handles flip/collision so the tooltip stays on-screen",
+    "Keyboard focus open behavior is preserved across all placements"
+  ],
+  "when_to_use": [
+    "Tooltips below buttons in a top toolbar (so they don't clip off-screen)",
+    "Tooltips to the side of vertically-stacked list items",
+    "Forms where hints should appear above fields to avoid covering validation messages"
+  ],
+  "when_not_to_use": [
+    "Apps not on HeroUI — the wrapper adds nothing without the library",
+    "Cases where the default `top` placement already works — extra prop is just noise",
+    "Critical info that must always be visible (tooltips hide by default)"
+  ],
+  "accessibility_notes": "Accessibility is delegated to HeroUI/React Aria — placement does not affect focus or ARIA behavior; screen-reader users perceive the tooltip regardless of its visual position.",
+  "customization_guide": "Tune the accent color in the bundled `heroui-tooltip-utils/index.css`. Placement is set at the call site via the `placement` prop (\"top\" | \"bottom\" | \"left\" | \"right\") on Tooltip; combine with `offset` to fine-tune distance from the trigger.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 14,
+  "tags": [
+    "tooltip",
+    "heroui",
+    "react-aria",
+    "wrapper",
+    "ui-primitive",
+    "placement",
+    "positioning",
+    "compound-api",
+    "client-component",
+    "react",
+    "bem-css",
+    "accessibility"
+  ],
+  "similar_components": [
+    "hero_ui/heroui-tooltip",
+    "hero_ui/heroui-tooltip/with-arrow",
+    "hero_ui/heroui-tooltip/delay",
+    "shadcn/tooltip"
+  ]
+}

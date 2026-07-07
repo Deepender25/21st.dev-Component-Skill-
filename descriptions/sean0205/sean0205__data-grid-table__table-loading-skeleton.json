@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/table-loading-skeleton",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/table-loading-skeleton.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/table-loading-skeleton",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on the skeleton loading state. Setting loadingMode='skeleton' renders N skeleton rows (matching pageSize) where each cell uses a per-column skeleton ReactNode from column meta, giving users a content-shaped placeholder while the data loads. The grid also supports loadingMode='spinner' for a centered spinner overlay.",
+  "design_language": "Enterprise SaaS data grid with shadcn Skeleton-based loading state — pulsing bg-muted rectangles mimicking the shape of real cell content, sized per-column via the meta.skeleton field.",
+  "aesthetic": "Linear/Notion-style admin grid — skeleton loading.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableBodyRowSkeleton: skeleton row with the same column layout as real rows",
+    "DataGridTableBodyRowSkeletonCell: skeleton cell that renders column.meta.skeleton or a default Skeleton",
+    "DataGridTableLoader: optional spinner overlay loader",
+    "DataGridTableBody / Row / Cell: real rows when not loading"
+  ],
+  "key_features": [
+    "Skeleton loading mode with N rows matching pageSize",
+    "Per-column skeleton content via column.meta.skeleton ReactNode",
+    "Spinner loading mode alternative via loadingMode='spinner'",
+    "isLoading prop drives loading state",
+    "Custom loadingMessage and emptyMessage ReactNode slots"
+  ],
+  "interactions": [
+    "No interactions during loading (skeleton is non-interactive)",
+    "Once isLoading=false, real rows render and become interactive"
+  ],
+  "when_to_use": [
+    "Server-side data grids where initial fetch takes >300ms",
+    "Paginated tables where each page change triggers a brief loading state",
+    "Any data view where a blank state would feel broken",
+    "Filter/sort workflows that re-fetch data"
+  ],
+  "when_not_to_use": [
+    "Static client-side tables that never load (no skeleton needed)",
+    "Tiny tables where loading is instant"
+  ],
+  "accessibility_notes": "The skeleton rows are decorative — add aria-busy='true' on the table container so screen readers announce the loading state. Avoid aria-live regions for skeleton updates to prevent spammy announcements.",
+  "customization_guide": "Set loadingMode='skeleton' to enable skeleton rows. Provide per-column skeleton content via column.meta.skeleton — pass any ReactNode (Skeleton, Spinner, custom shape). Set isLoading=true during data fetches. Override the default Skeleton via the Skeleton import.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "skeleton", "loading", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting"],
+  "similar_components": ["sean0205/data-grid-table", "sean0205/data-grid-table/sticky-header", "sean0205/data-grid-table/striped-table"]
+}

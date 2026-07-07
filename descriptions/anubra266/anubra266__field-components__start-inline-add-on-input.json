@@ -1,0 +1,79 @@
+{
+  "uid": "anubra266/components/anubra266/field-components/start-inline-add-on-input",
+  "name": "Field Components",
+  "slug": "field-components",
+  "author": "anubra266",
+  "source_path": "components/anubra266/field-components/start-inline-add-on-input.tsx",
+  "url": "https://21st.dev/@anubra266/components/field-components/start-inline-add-on-input",
+  "preview_url": "https://cdn.21st.dev/larsen66/field-components/default/preview.1756339627539.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 4,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-08-28T00:08:15.552364",
+  "original_prompt": "Here is Field Components ",
+  "what_it_does": "Renders a labeled email input using Ark UI's Field primitive — a 'Personal Email' label above a rounded border text field with placeholder 'john.doe@example.com'. Despite the 'start inline add-on' filename suggesting a prefix segment (like '$' or 'https://') attached to the input, the source is identical across every Field Components variant: a plain labeled input with no add-on. Focus swaps the neutral border for a high-contrast dark ring.",
+  "design_language": "Minimalist flat form field with hairline 1px borders, neutral gray palette, and full dark-mode parity via Tailwind dark: utilities. Uses rounded-lg corners, sm body text, and a focus ring that flips the border to gray-900 (or gray-100 in dark mode).",
+  "aesthetic": "SaaS settings panel or auth form input.",
+  "components_breakdown": [
+    "Field.Root: Ark UI container that associates the label and input",
+    "Field.Label: 'Personal Email' text label rendered above the input",
+    "Field.Input: email type input with placeholder and focus-driven border styles"
+  ],
+  "key_features": [
+    "Built on Ark UI's accessible Field primitive (label-input association handled)",
+    "Full dark mode support via dark: Tailwind utilities",
+    "Focus state changes border color and adds a 1px ring",
+    "Constrained to max-w-sm for compact form layouts"
+  ],
+  "interactions": [
+    "Focus the input: border switches to gray-900 (or gray-100 in dark) and a 1px ring appears",
+    "Blur: returns to the neutral gray border",
+    "Type: standard email input behavior, no client-side validation"
+  ],
+  "when_to_use": [
+    "Sign-up or login forms needing a simple labeled email field",
+    "Settings panels with a compact form layout",
+    "Demos of the Ark UI Field primitive for React",
+    "Prototypes where label-input wiring should be handled for free"
+  ],
+  "when_not_to_use": [
+    "When the 'start inline add-on' prefix segment is actually needed — the source has no add-on",
+    "Forms needing inline validation, helper text, or character counters",
+    "Forms requiring inline buttons or icons inside the input"
+  ],
+  "accessibility_notes": "Ark UI's Field primitive automatically wires the label to the input via htmlFor/id, so screen readers announce the field correctly. The visible label is preserved (placeholder is supplementary, not a substitute).",
+  "customization_guide": "Edit the label text, input type, and placeholder directly in JSX. All visual styling lives in Tailwind utility classes on Field.Input and Field.Label, so colors and border radii are trivial to retheme. To add the filename-suggested prefix add-on, you would need to render a sibling span inside a relative wrapper and pad the input — none of that is present in this source.",
+  "dependencies": {
+    "runtime": ["@ark-ui/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 16,
+  "tags": [
+    "form",
+    "input",
+    "email",
+    "label",
+    "ark-ui",
+    "tailwind",
+    "dark-mode",
+    "minimalist",
+    "neutral-palette",
+    "field-primitive",
+    "settings-form",
+    "react"
+  ],
+  "similar_components": [
+    "anubra266/field-components/loader-input",
+    "anubra266/field-components/start-select-input",
+    "shadcn/ui/input"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "lina.sameer/components/lina.sameer/scroll-area-1",
+  "name": "scroll-area-1",
+  "slug": "scroll-area-1",
+  "author": "lina.sameer",
+  "source_path": "components/lina.sameer/scroll-area-1.tsx",
+  "url": "https://21st.dev/@lina.sameer/components/scroll-area-1",
+  "preview_url": "https://cdn.21st.dev/larsen66/scroll-area-1/default/preview.1756365537905.png",
+  "video_url": "https://cdn.21st.dev/larsen66/scroll-area-1/default/video.1756365537905.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 19,
+  "likes": 0,
+  "bookmarks": 38,
+  "created_at": "2025-08-28T07:19:35.776055",
+  "original_prompt": "Here is Scroll Area component",
+  "what_it_does": "A minimal shadcn ScrollArea demo rendering a fixed 72-height, 48-width bordered box with a 'Tags' header and 50 descending version-tag strings (v1.2.0-beta.50 down to v1.2.0-beta.1), each separated by a hairline Separator.",
+  "design_language": "Classic shadcn ScrollArea demo — bg-background, rounded-md border, h-72 w-48 fixed size, text-sm tag rows, my-2 Separator between rows. No animation, no theming beyond shadcn tokens.",
+  "aesthetic": "Minimal shadcn scroll area demo with tag list",
+  "components_breakdown": [
+    "ScrollAreaDemo: default-exported demo rendering shadcn ScrollArea with header and 50 tag rows"
+  ],
+  "key_features": [
+    "shadcn ScrollArea primitive with fixed h-72 w-48 dimensions",
+    "50 generated tag strings (v1.2.0-beta.N)",
+    "Hairline Separator between rows",
+    "bg-background with rounded-md border",
+    "No props — purely a demo"
+  ],
+  "interactions": [
+    "Scroll: shadcn ScrollArea handles vertical scrolling within the fixed-height container"
+  ],
+  "when_to_use": [
+    "As a starting point for shadcn ScrollArea usage",
+    "Quick demo or documentation example",
+    "Anywhere a tiny scrollable tag list fits"
+  ],
+  "when_not_to_use": [
+    "Production lists needing real data and props",
+    "Horizontal scroll (this is vertical only)",
+    "Apps not using shadcn ScrollArea"
+  ],
+  "accessibility_notes": "shadcn ScrollArea provides keyboard-scrollable region with appropriate ARIA. The 'Tags' header uses h4 but lacks id/aria-labelledby linkage to the scroll region. Tags are plain text divs.",
+  "customization_guide": "This is a hardcoded demo with no props. To repurpose, replace the tags array and adjust dimensions (h-72 w-48). For real use, accept items as a prop.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 23,
+  "tags": ["scroll-area", "shadcn", "demo", "list", "tailwind", "minimal", "tags"],
+  "similar_components": ["lina.sameer/scroll-area-1", "ln-dev7/member-list"]
+}

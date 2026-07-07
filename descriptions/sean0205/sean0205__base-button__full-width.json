@@ -1,0 +1,84 @@
+{
+  "uid": "sean0205/components/sean0205/base-button/full-width",
+  "name": "base-button",
+  "slug": "base-button",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-button/full-width.tsx",
+  "url": "https://21st.dev/@reui/components/base-button/full-width",
+  "preview_url": "https://cdn.21st.dev/sean0205/base-button/default/preview.1758790671324.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 38,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-09-25T08:58:31.987703",
+  "original_prompt": "Renders a clickable button or an element styled as a button",
+  "what_it_does": "Variant page for the full-width flavor of the sean0205 base-button. The source file mirrors the canonical base-button.tsx, exporting the same polymorphic Button (built on @base-ui-components/react useRender + mergeProps with an extensive cva), ButtonArrow, and buttonVariants. This variant intended to demo a full-width button. The Button accepts a className that adds w-full (since the cva base doesn't hardcode width), so the consumer typically wraps with w-full to span the parent.",
+  "design_language": "Same token-driven shadcn aesthetic as the parent \u2014 shadow-xs shadow-black/5 on solid variants, focus-visible:ring-2 ring-ring ring-offset-2, hover:bg-{variant}/90 transitions, and per-mode icon opacity rules. The full cva matrix (10 variants \u00d7 4 sizes \u00d7 5 modes) is intact.",
+  "aesthetic": "Polymorphic button demo highlighting the full-width variant/mode/shape combination.",
+  "components_breakdown": [
+    "Button \u2014 polymorphic button using useRender + mergeProps with asChild support",
+    "ButtonArrow \u2014 trailing chevron slot (defaults to ChevronDown)",
+    "buttonVariants \u2014 cva with variants, compoundVariants, and defaultVariants",
+    "ButtonProps \u2014 extends useRender.ComponentProps<'button'> and VariantProps"
+  ],
+  "key_features": [
+    "Same polymorphic Button as the parent \u2014 asChild + useRender",
+    "10 variant \u00d7 4 size \u00d7 5 mode cva matrix preserved",
+    "selected prop sets data-state=open for menu triggers",
+    "Per-mode icon opacity and shadow rules intact"
+  ],
+  "interactions": [
+    "Hover to apply bg-{variant}/90 (or bg-accent for outline/ghost/dashed)",
+    "Focus to show ring-2 ring-ring ring-offset-2",
+    "Disabled buttons get pointer-events-none opacity-60"
+  ],
+  "when_to_use": [
+    "Demoing or importing the full-width button variant",
+    "Reference implementation matching the canonical base-button.tsx API",
+    "Anywhere the specific prop combination shown here is the desired outcome"
+  ],
+  "when_not_to_use": [
+    "As a separate import (prefer the canonical base-button.tsx)",
+    "Projects not already using @base-ui-components/react"
+  ],
+  "accessibility_notes": "Uses native <button> by default; asChild preserves child semantics. Focus ring is visible on focus-visible. Always provide aria-label for icon-only buttons.",
+  "customization_guide": "Pass className='w-full' (or wrap in a flex container) to make the button span its parent. The cva base uses inline-flex so width is consumer-controlled. Same cva-driven variant API as the parent base-button.",
+  "dependencies": {
+    "runtime": [
+      "@base-ui-components/react",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 432,
+  "tags": [
+    "button",
+    "polymorphic",
+    "base-ui",
+    "shadcn",
+    "tailwind",
+    "cva",
+    "ui-primitive",
+    "variant",
+    "demo",
+    "full-width",
+    "block",
+    "stretch"
+  ],
+  "similar_components": [
+    "sean0205/base-button",
+    "sean0205/base-button/size"
+  ]
+}

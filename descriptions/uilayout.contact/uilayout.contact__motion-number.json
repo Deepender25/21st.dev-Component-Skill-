@@ -1,0 +1,58 @@
+{
+  "uid": "uilayout.contact/components/uilayout.contact/motion-number",
+  "name": "motion-number",
+  "slug": "motion-number",
+  "author": "uilayout.contact",
+  "source_path": "components/uilayout.contact/motion-number.tsx",
+  "url": "https://21st.dev/@ui-layouts/components/motion-number",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "A minimal counter demo with two buttons (+ and −) that increment and decrement a number. Despite the name, this component does not actually animate the number — it just renders the raw count as an <h2>.",
+  "design_language": "Minimal demo: centered flex column with a title, the count and a two-button row. No decoration beyond rounded-lg, p-4 and gap-4 utilities.",
+  "aesthetic": "minimal counter demo (non-animated)",
+  "components_breakdown": [
+    "Component (named export): owns a useState count; renders the title, count and +/− buttons"
+  ],
+  "key_features": [
+    "useState-driven counter",
+    "+ and − buttons increment and decrement",
+    "Centered flex layout with rounded-lg container",
+    "No animation — the count updates instantly despite the 'motion-number' name"
+  ],
+  "interactions": [
+    "Click + to increment the count",
+    "Click − to decrement the count"
+  ],
+  "when_to_use": [
+    "Quick counter demo or starter component",
+    "Apps wanting a minimal useState example",
+    "Cases where the non-animated count is acceptable"
+  ],
+  "when_not_to_use": [
+    "Cases expecting an animated number tween (despite the name) — use @number-flow/react or motion's animate() instead",
+    "Production counters needing accessibility labels on the buttons",
+    "Apps where the buttons need real styling"
+  ],
+  "accessibility_notes": "The + and − buttons are real <button> elements, which is good. However, they have no aria-label, so screen readers will announce only '+' and '−'. The count is rendered as an <h2> with no label association. Consider adding aria-label='Increment'/'Decrement' to the buttons.",
+  "customization_guide": "Change the title 'Component Example' by editing the <h1> text. Adjust the layout via the className on the wrapper div. To make the number actually animate, replace the <h2>{count}</h2> with a NumberFlow or motion.animate-driven element.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 18,
+  "tags": ["counter", "demo", "minimal", "useState", "button", "number", "trivial"],
+  "similar_components": []
+}

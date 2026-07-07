@@ -1,0 +1,65 @@
+{
+  "uid": "molecule-lab-rushil/components/molecule-lab-rushil/expandable-button",
+  "name": "expandable-button",
+  "slug": "expandable-button",
+  "author": "molecule-lab-rushil",
+  "source_path": "components/molecule-lab-rushil/expandable-button.tsx",
+  "url": "https://21st.dev/@molecule-lab-rushil/components/expandable-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Renders a primary button that toggles between a collapsed icon-only state (maxWidth 3rem) and an expanded state (maxWidth 100%, flexGrow 1) on click, with a spring transition. The expanded state reveals the icon (animated from scale 1.2→1) and the children text (animated from x:-5→0). Supports controlled (expanded + onExpandedChange) or uncontrolled state.",
+  "design_language": "Polished expandable button built on motion/react with layout animations. Collapsed state is a 3rem square icon button; expanded state grows to fill available space (flexGrow 1, maxWidth 100%) revealing the icon and children text. Spring (stiffness 300, damping 30) for the width animation; opacity + scale transitions for the icon and text swap.",
+  "aesthetic": "Expandable icon-to-text button with spring layout animation",
+  "components_breakdown": [
+    "ExpandableButton (named export) — motion.button with layout, expanded state, spring maxWidth + flexGrow animation",
+    "AnimatePresence mode='wait' — swaps between collapsed (icon-only) and expanded (icon + text) layers"
+  ],
+  "key_features": [
+    "Controlled (expanded + onExpandedChange) or uncontrolled state",
+    "Spring layout animation (stiffness 300, damping 30) on maxWidth + flexGrow",
+    "Collapsed: maxWidth 3rem (icon-only)",
+    "Expanded: maxWidth 100%, flexGrow 1 (icon + children)",
+    "Icon scale 1.2→1 on expand",
+    "Children text x:-5→0 + opacity 0→1 on expand",
+    "AnimatePresence mode='wait' for clean state transitions",
+    "bg-primary + text-primary-foreground theme tokens"
+  ],
+  "interactions": [
+    "Click button -> toggles expanded state with spring animation",
+    "Collapsed -> expands, revealing icon (scale-in) + text (slide-in)",
+    "Expanded -> collapses, hiding text + icon swap"
+  ],
+  "when_to_use": [
+    "Toolbar / action bar buttons that expand to reveal labels",
+    "FAB-style buttons that morph into larger CTAs",
+    "Anywhere a tactile icon-to-text expansion fits",
+    "Apps using motion/react for layout animations"
+  ],
+  "when_not_to_use": [
+    "Apps without motion/react (layout animation is integral)",
+    "Reduced-motion contexts (no fallback for the spring expansion)",
+    "Simple buttons where a static label would suffice"
+  ],
+  "accessibility_notes": "Uses a real <button> element with onClick handler; the expanded state is not announced via aria-expanded. Consider adding aria-expanded={expanded} and aria-label when collapsed (since only the icon is visible).",
+  "customization_guide": "Pass expanded + onExpandedChange for controlled mode, or leave uncontrolled. Pass an icon (ReactNode) and children (text). The spring (stiffness 300, damping 30) and maxWidth (3rem ↔ 100%) are in the animate prop.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 121,
+  "tags": ["button", "expandable", "framer-motion", "motion", "spring-animation", "layout-animation", "icon", "cta", "interactive", "tailwind"],
+  "similar_components": []
+}

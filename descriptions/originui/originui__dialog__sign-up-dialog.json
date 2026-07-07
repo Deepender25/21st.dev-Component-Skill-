@@ -1,0 +1,67 @@
+{
+  "uid": "originui/components/originui/dialog/sign-up-dialog",
+  "name": "Dialog",
+  "slug": "dialog",
+  "author": "originui",
+  "source_path": "components/originui/dialog/sign-up-dialog.tsx",
+  "url": "https://21st.dev/@originui/components/dialog/sign-up-dialog",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Dialog",
+  "what_it_does": "Ships the originui Dialog primitive intended to host a sign-up form — a Radix Dialog with centered translate animation, scrollable content area, built-in Cross2Icon close button, black/80 backdrop overlay, and standard header/footer/title/description helpers. The shipped source is the generic Dialog; the listing preview composes it with name/email/password inputs, terms checkbox and a Sign up button inside.",
+  "design_language": "Swiss-minimal shadcn-derived design with a centered modal card, subtle border, soft shadow (shadow-lg shadow-black/5), and rounded-xl corners on sm+ screens. The narrow default max-width (sm:max-w-[400px]) suits the compact sign-up form.",
+  "aesthetic": "Quiet, professional SaaS modal suited to registration flows.",
+  "components_breakdown": [
+    "Dialog: Radix Dialog Root — controlled/uncontrolled open state container",
+    "DialogTrigger: button-like trigger that opens the dialog",
+    "DialogPortal: portals content to document.body",
+    "DialogClose: programmatic close control",
+    "DialogOverlay: full-screen black/80 backdrop with fade in/out",
+    "DialogContent: centered modal card with Cross2Icon close button, scrollable, animated",
+    "DialogHeader: vertical-flex container for title/description",
+    "DialogFooter: responsive flex (column on mobile, row on sm+) for action buttons",
+    "DialogTitle: lg font-semibold heading",
+    "DialogDescription: muted-foreground small supporting text"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-dialog — accessible focus trap, escape-to-close, scroll-lock",
+    "DialogContent scrolls vertically when content exceeds viewport",
+    "Built-in Cross2Icon close button with sr-only label for screen readers",
+    "Enter/exit animations: fade + zoom-in-95 + slide-from-center via Tailwind data-state variants",
+    "Narrow default max-width (sm:max-w-[400px]) suits compact sign-up forms"
+  ],
+  "interactions": [
+    "Click trigger to open; click overlay or close button (or press Escape) to close",
+    "Focus is trapped inside the dialog content (Radix behaviour)",
+    "Tab cycles between form inputs, terms checkbox, and Sign up button",
+    "Close button opacity ramps from 60% to 100% on hover"
+  ],
+  "when_to_use": [
+    "Registration prompts triggered from gated content or trial sign-up",
+    "Lead-capture flows that should not navigate away from the current page",
+    "Newsletter sign-up with full account creation"
+  ],
+  "when_not_to_use": [
+    "Dedicated /register pages where a full route is more appropriate",
+    "Inline sign-up forms that fit a popover or side panel",
+    "Mobile-only flows where a bottom-sheet is more ergonomic"
+  ],
+  "accessibility_notes": "Built on Radix Dialog which provides focus trapping, escape handling, scroll lock and ARIA dialog role; the close button has an sr-only \"Close\" label. Ensure form inputs have proper labels, autocomplete attributes (email, new-password), and the terms checkbox is keyboard-operable.",
+  "customization_guide": "Compose DialogHeader/Title/Description for the sign-up prompt, drop name/email/password inputs and a terms checkbox into the body, and place Sign up/Cancel buttons in DialogFooter. Override DialogContent's max-width via className to widen the form.",
+  "dependencies": { "runtime": ["@radix-ui/react-dialog", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 110,
+  "tags": ["dialog", "modal", "sign-up", "register", "auth", "shadcn", "radix", "tailwind", "overlay", "saas"],
+  "similar_components": ["originui/dialog", "originui/dialog/sign-in-dialog", "originui/dialog/newsletter-dialog", "shadcn/dialog"]
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "originui/originui/input/search-input-with-icon-and-button",
+  "name": "Input",
+  "slug": "input",
+  "author": "originui",
+  "source_path": "components/originui/input/search-input-with-icon-and-button.tsx",
+  "url": "https://21st.dev/@originui/components/input/search-input-with-icon-and-button",
+  "preview_url": "https://cdn.21st.dev/user_originui/input/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 3278,
+  "likes": 32,
+  "bookmarks": 19,
+  "created_at": "2025-01-20T12:39:28.971868",
+  "original_prompt": "Upgaraded shadcn/ui Input",
+  "what_it_does": "A forwardRef text input rendered as a single rounded-lg bordered field (h-9) with a subtle shadow, transition-shadow, muted placeholder, and a 3px focus ring plus ring-coloured border on focus-visible. It branches the className by type: type='search' strips native WebKit decorations, and type='file' restyles the file picker button with a flush border-right. Catalog variant combining a leading search icon and a trailing submit button inside one field, forming a complete search bar. The source primitive is the raw <input type='search'>; icon and button are layered in.",
+  "design_language": "Clean shadcn-style minimalism: thin border-input outline, bg-background fill, muted-foreground placeholder at 70% opacity, and a soft 5% black shadow under the field. Focus state layers a ring/20 tint over a ring border for a calm, accessible affordance.",
+  "aesthetic": "SaaS-form minimalism, neutral and themeable.",
+  "components_breakdown": [
+    "Input — forwardRef<HTMLInputElement> wrapping a native <input> with type-conditional className merging via cn()"
+  ],
+  "key_features": [
+    "forwardRef so it can be passed to react-hook-form or other ref consumers",
+    "Native <input> semantics preserved (autocomplete, spellcheck, inputmode all pass through)",
+    "Conditional styling for type='search' and type='file'",
+    "Disabled state styling (cursor-not-allowed + 50% opacity)",
+    "Dark-mode ready via Tailwind theme tokens (border-input, bg-background, ring-ring)"
+  ],
+  "interactions": [
+    "Focus/blur triggers a 3px ring and ring-coloured border transition",
+    "Disabled inputs become non-interactive with reduced opacity",
+    "File-type inputs expose the native file picker through a styled button"
+  ],
+  "when_to_use": [
+    "Header search bars with a magnifier prefix and a Search submit button",
+    "Documentation site search that submits on button click",
+    "E-commerce category search with an explicit submit affordance"
+  ],
+  "when_not_to_use": [
+    "Compact toolbars where the button can't fit — use the icon-only search variant",
+    "Auto-submitting search (debounced) — drop the explicit button"
+  ],
+  "accessibility_notes": "Renders a native <input> so semantics, label association, and keyboard behaviour are inherited from the platform. No ARIA is set on the element itself; labels and helper text must be wired up by the consumer.",
+  "customization_guide": "All visual styling lives in the className string and is overridable via the className prop (merged with cn()). Adjust height, radius, or border colour by passing utility classes; the search/file branches can be removed by deleting the conditional className lines.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 25,
+  "tags": [
+    "input",
+    "search",
+    "icon",
+    "button",
+    "submit",
+    "shadcn",
+    "tailwind",
+    "minimalist",
+    "saas",
+    "header",
+    "search-bar"
+  ],
+  "similar_components": []
+}

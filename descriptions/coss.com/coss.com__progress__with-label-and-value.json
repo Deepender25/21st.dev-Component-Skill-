@@ -1,0 +1,54 @@
+{
+  "uid": "coss.com/components/coss.com/progress/with-label-and-value",
+  "name": "progress",
+  "slug": "progress",
+  "author": "coss.com",
+  "source_path": "components/coss.com/progress/with-label-and-value.tsx",
+  "url": "https://21st.dev/@coss.com/components/progress",
+  "preview_url": "https://cdn.21st.dev/larsen66/progress/default/preview.1750564134208.png",
+  "video_url": "https://cdn.21st.dev/larsen66/progress/default/video.1750564134208.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 5,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-06-22T03:48:57.853369",
+  "original_prompt": "Here is Progress component",
+  "what_it_does": "Despite the filename suggesting a progress bar with label and value, the source code is identical to the base placeholder: a useState counter with `+` / `-` buttons and a heading. There is no label, no value display tied to a progress element, and no progress visualization.",
+  "design_language": "Unstyled Tailwind column with a bold heading, semibold numeric value, and two side-by-side native buttons. Nothing in the styling relates to a labeled progress display.",
+  "aesthetic": "Generic placeholder, not a real labeled progress variant.",
+  "components_breakdown": [
+    "Component: default export that renders a counter demo with heading and +/- buttons"
+  ],
+  "key_features": [
+    "useState counter",
+    "Tailwind utility layout",
+    "No actual label/value progress rendering present"
+  ],
+  "interactions": [
+    "Click `+` increments the counter",
+    "Click `-` decrements the counter"
+  ],
+  "when_to_use": [
+    "Not suitable for a labeled progress display — file is mislabeled placeholder code"
+  ],
+  "when_not_to_use": [
+    "Any UI where you actually need a labeled progress bar",
+    "Production environments without rewriting the body"
+  ],
+  "accessibility_notes": "Native buttons give keyboard access, but `-`/`+` labels are not descriptive and the layout lacks proper labeling for the count value.",
+  "customization_guide": "To deliver the implied label-and-value progress display, replace the component body entirely; no existing scaffolding supports that variation.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "demo", "usestate", "tailwind", "placeholder", "mislabeled", "minimal", "form-control"],
+  "similar_components": ["@coss.com/progress"]
+}

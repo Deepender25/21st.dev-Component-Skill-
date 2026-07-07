@@ -1,0 +1,81 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/table/table-resizable",
+  "name": "table",
+  "slug": "table/table-resizable",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/table/table-resizable.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/table/table-resizable",
+  "preview_url": "https://cdn.21st.dev/larsen66/table/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Table component",
+  "what_it_does": "Variant registry entry for the jollyshopland table primitive library that ships the same Table, TableHeader, Column, TableBody, Row, Cell and ResizableTableContainer exports as the base table component. The resizable variant specifically highlights the isResizable column flag and ColumnResizer handle built into the Column primitive, letting users drag column borders to adjust widths. The file is byte-identical to table.tsx and demonstrates the resizer capability of the shared primitives.",
+  "design_language": "shadcn-style hairline borders, h-12 muted-foreground column headers, rounded-md interactive header groups, and a thin ColumnResizer bar that thickens and turns primary while dragging.",
+  "aesthetic": "SaaS dashboard data table with resizable columns.",
+  "components_breakdown": [
+    "Table: aria table wrapper with focus-visible outline ring",
+    "TableHeader: header group with bottom-border rows",
+    "Column: column with isResizable flag mounting a draggable ColumnResizer",
+    "TableBody: body group with empty-state centering",
+    "Row: hover/selected muted-background rows",
+    "Cell: padded cell adapting to checkbox children",
+    "ResizableTableContainer: re-export of AriaResizableTableContainer"
+  ],
+  "key_features": [
+    "Per-column resizing driven by isResizable prop on Column",
+    "ColumnResizer shows resizing state with widened primary-colored bar",
+    "Built on react-aria-components for keyboard + screen reader support",
+    "Sortable columns still show ArrowUpDown indicator when allowsSorting",
+    "Tailwind data-attribute styling for hover/selected/focus-visible"
+  ],
+  "interactions": [
+    "Drag a column's right border to resize its width",
+    "Focus-visible ring on the resizer handle for keyboard users",
+    "Hover and selected row backgrounds via data attributes"
+  ],
+  "when_to_use": [
+    "Data tables where users need to expand narrow columns to read content",
+    "Admin panels with long text columns that benefit from manual resizing",
+    "Anywhere the shared jollyshopland table primitives are already imported"
+  ],
+  "when_not_to_use": [
+    "Apps that need a fixed-layout table with no column resizing",
+    "Projects not using react-aria-components",
+    "Marketing pages where a plain HTML table suffices"
+  ],
+  "accessibility_notes": "The resizer handle is keyboard-focusable with a visible focus ring, and react-aria-components manages arrow-key width adjustments and screen reader announcements.",
+  "customization_guide": "Toggle resizing per column via the isResizable prop. Adjust resizer thickness, color, and drag state styling in the ColumnResizer className. All other primitives accept className overrides composed via composeRenderProps.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 138,
+  "tags": [
+    "table",
+    "data-table",
+    "resizable-columns",
+    "react-aria",
+    "shadcn",
+    "drag-and-drop",
+    "dashboard",
+    "enterprise",
+    "form",
+    "minimalist",
+    "tailwind"
+  ],
+  "similar_components": [
+    "jollyshopland/table",
+    "shadcn/table"
+  ]
+}

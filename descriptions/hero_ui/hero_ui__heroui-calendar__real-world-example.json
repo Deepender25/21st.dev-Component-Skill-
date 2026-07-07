@@ -1,0 +1,59 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/real-world-example",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/real-world-example.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/real-world-example",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The real-world-example variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase combines several features — typically controlled state, unavailable dates, cell indicators, and a summary panel — into a realistic booking UI. All interaction and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system composed into a realistic booking layout. The calendar is paired with side panels or summary text that react to the current selection.",
+  "aesthetic": "HeroUI v3 design-system calendar inside a production-shaped booking layout.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, the central interactive element",
+    "Side panel / summary — composed around the calendar by the demo, not the wrapper"
+  ],
+  "key_features": [
+    "Composed real-world booking layout combining multiple HeroUI v3 features",
+    "Year picker, controlled state, week/day views, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "Pick a date to drive a summary panel",
+    "Unavailable dates are skipped during navigation",
+    "Selection is reflected in side panels"
+  ],
+  "when_to_use": [
+    "Reference implementation for a production booking flow",
+    "Starting point for designing a hotel, restaurant, or appointment booking UI",
+    "Demo of how HeroUI v3 Calendar composes with surrounding widgets"
+  ],
+  "when_not_to_use": [
+    "Standalone date pickers where the booking layout is unnecessary",
+    "Forms that don't need unavailable dates or cell indicators"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the surrounding panel must be made accessible independently of the calendar.",
+  "customization_guide": "The wrapper only re-exports `Calendar`; the surrounding layout is owned by the demo. Use this variant as a recipe rather than a drop-in.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "real-world-example", "booking", "heroui", "design-system", "scheduling", "reference-implementation", "wrapper"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__unavailable-dates"]
+}

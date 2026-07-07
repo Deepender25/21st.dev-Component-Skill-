@@ -1,0 +1,77 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/tag-group/tag-group-links",
+  "name": "tag-group",
+  "slug": "tag-group/tag-group-links",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/tag-group/tag-group-links.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/tag-group/tag-group-links",
+  "preview_url": "https://cdn.21st.dev/larsen66/tag-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is TagGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland tag-group primitive library. The tag-group-links variant demonstrates using TagGroup with selectionMode=\"none\" so tags behave as link-style chips (each Tag can host a router Link as its child). The badgeVariants default variant is auto-applied when selectionMode is none. The file is byte-identical to tag-group.tsx and ships the same TagGroup, TagList, Tag, badgeVariants, JollyTagGroup exports.",
+  "design_language": "shadcn-style tag list used as link chips — rounded-full primary-filled pills with hover dimming, each hosting a Link child rather than a selectable label.",
+  "aesthetic": "Tag-style link list / chip navigation.",
+  "components_breakdown": [
+    "TagGroup: re-export of AriaTagGroup with selectionMode=\"none\"",
+    "TagList: aria tag list with flex-wrap gap-2",
+    "Tag: aria tag with badgeVariants default applied for selectionMode none",
+    "JollyTagGroup: composed component accepting Link children"
+  ],
+  "key_features": [
+    "selectionMode=\"none\" treats tags as non-selectable link chips",
+    "Auto-applies default badge variant when selectionMode is none",
+    "Built on react-aria-components for full link-tag semantics",
+    "Compatible with label, description, error slots"
+  ],
+  "interactions": [
+    "Click tag navigates via the inner Link (router or anchor)",
+    "No selected state toggling (selectionMode none)",
+    "Hover dims background to bg-primary/80"
+  ],
+  "when_to_use": [
+    "Topic or category link lists",
+    "Related-tags navigation panels",
+    "Anywhere chips should act as navigation rather than selection"
+  ],
+  "when_not_to_use": [
+    "Selectable tag filters (use the tag-group-selection variant)",
+    "Removable tag chips (use the tag-group-removing variant)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components TagGroup with selectionMode=\"none\"; consumers should ensure each Link child has a meaningful accessible name.",
+  "customization_guide": "Pass selectionMode=\"none\" to JollyTagGroup and nest Link children inside each Tag. Style via badgeVariants or className overrides.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 159,
+  "tags": [
+    "tag-group",
+    "chips",
+    "links",
+    "navigation",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter",
+    "topic"
+  ],
+  "similar_components": [
+    "jollyshopland/tag-group",
+    "shadcn/badge"
+  ]
+}

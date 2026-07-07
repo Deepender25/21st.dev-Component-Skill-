@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/toast/with-jsx",
+  "name": "toast",
+  "slug": "toast",
+  "author": "shugar",
+  "source_path": "components/shugar/toast/with-jsx.tsx",
+  "url": "https://21st.dev/@shugar/components/toast/with-jsx",
+  "preview_url": "https://cdn.21st.dev/shugar/toast/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 198,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Show transient toast notifications.",
+  "what_it_does": "Same Toast component as the default, demonstrated by passing a ReactNode (JSX) as the text payload instead of a plain string. The Toast type explicitly types `text: string | ReactNode`, so any JSX — including inline links, badges, or icons — renders inside the toast body.",
+  "design_language": "Vercel/Geist toast with rich JSX content — same 420px-wide card with shadow-menu elevation; the body content is whatever JSX the consumer passes, styled by the consumer.",
+  "aesthetic": "SaaS notification with rich content, Vercel Geist style.",
+  "components_breakdown": [
+    "useToasts — exported hook (with-jsx demo)",
+    "ToastContainer — internal portal-mounted stack component"
+  ],
+  "key_features": [
+    "Accepts any ReactNode as text (icons, links, badges, custom layouts)",
+    "Consumer JSX is responsible for its own styling",
+    "All other features (auto-dismiss, action, undo, preserve) work with JSX content",
+    "Pairs well with shugar's Badge component for inline status pills"
+  ],
+  "interactions": [
+    "Same hover/click/auto-dismiss as the default",
+    "Interactive JSX children (links, buttons) work normally"
+  ],
+  "when_to_use": [
+    "Notifications that need an inline link ('Click here to view')",
+    "Toasts with embedded status badges or icons",
+    "Multi-element messages that plain strings can't express"
+  ],
+  "when_not_to_use": [
+    "Simple string messages — adds unnecessary JSX noise",
+    "Long-form content with complex layouts — use a side panel"
+  ],
+  "accessibility_notes": "Same as default — no aria-live region. Ensure any interactive JSX children have proper focus management and labels.",
+  "customization_guide": "Call `message({text: <>Saved <a href=\"/x\">view</a></>})`. The toast body is a flex row with gap-4 between text and close button, so plan your JSX layout accordingly.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 321,
+  "tags": [
+    "toast",
+    "notification",
+    "jsx-content",
+    "rich-content",
+    "snackbar",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/toast",
+    "shugar/toast/with-a-link",
+    "shugar/toast/multi-line"
+  ]
+}

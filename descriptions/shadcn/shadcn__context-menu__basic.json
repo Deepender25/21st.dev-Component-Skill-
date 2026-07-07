@@ -1,0 +1,89 @@
+{
+  "uid": "shadcn/components/shadcn/context-menu/basic",
+  "name": "ContextMenu",
+  "slug": "context-menu",
+  "author": "shadcn",
+  "source_path": "components/shadcn/context-menu/basic.tsx",
+  "url": "https://21st.dev/@shadcn/components/context-menu/basic",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/context-menu.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 78,
+  "likes": 1,
+  "bookmarks": 2,
+  "created_at": "2024-10-09T16:21:03.87175",
+  "original_prompt": "Displays a menu to the user — such as a set of actions or functions — triggered by a button.",
+  "what_it_does": "Minimal variant of the shadcn ContextMenu. The shipped source is identical to the base context-menu module and exports the full Radix-based primitive set (ContextMenu, Trigger, Content, Item, CheckboxItem, RadioItem, Label, Separator, Shortcut, Sub) themed with bg-popover and per-side slide animations. The basic variant is composed by the consumer as a flat list of ContextMenuItem rows without submenus or rich indicators.",
+  "design_language": "shadcn/ui popover aesthetic: bg-popover surface with shadow-md, border, p-1, min-w-[8rem]. Animations use data-[state=open/closed] with fade-in-80, zoom-in-95, and per-side slide-in-from-* utilities. Items use rounded-sm with focus:bg-accent for hover.",
+  "aesthetic": "Minimal desktop-style context menu, OS-adjacent, dark-mode ready.",
+  "components_breakdown": [
+    "ContextMenu — Root primitive",
+    "ContextMenuTrigger — element the user right-clicks",
+    "ContextMenuContent — themed panel with side-aware slide animations",
+    "ContextMenuItem — basic action with focus bg-accent and inset support",
+    "ContextMenuCheckboxItem — checkmark item via ItemIndicator",
+    "ContextMenuRadioItem — radio dot item via ItemIndicator",
+    "ContextMenuLabel — non-interactive header",
+    "ContextMenuSeparator — hairline divider",
+    "ContextMenuShortcut — right-aligned muted kbd hint span",
+    "ContextMenuSub / SubTrigger / SubContent — nested submenu primitives"
+  ],
+  "key_features": [
+    "Flat list of items with optional labels and separators",
+    "Per-side slide-in animations on open",
+    "Disabled items via data-[disabled]:pointer-events-none",
+    "Inset prop for indented grouped items",
+    "ChevronRight auto-appended to submenu triggers",
+    "Themed with shadcn bg-popover / text-popover-foreground tokens"
+  ],
+  "interactions": [
+    "Right-click on trigger opens the menu",
+    "Click selects an item",
+    "Arrow keys navigate items (Radix default)",
+    "Escape closes the menu"
+  ],
+  "when_to_use": [
+    "Simple right-click menus with 3-7 actions (cut/copy/paste, duplicate, delete)",
+    "List rows with quick actions that don't need submenus",
+    "Toolbox or canvas context menus",
+    "Anywhere a dropdown would be too prominent"
+  ],
+  "when_not_to_use": [
+    "Long action lists that need grouping (use submenus)",
+    "Touch-first surfaces (use a long-press menu)",
+    "Primary navigation (use a nav menu)"
+  ],
+  "accessibility_notes": "Built on Radix primitives, so keyboard navigation (Shift+F10 to open, arrow keys, Escape), focus trapping, and proper ARIA roles are inherited. Items are real buttons with role=menuitem.",
+  "customization_guide": "The variant shares the base context-menu source. Customize by overriding cn() class strings to change surface color, padding, or animation timing. The basic variant is meant to be composed with just ContextMenuItem rows and optional ContextMenuLabel/Separator.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-context-menu", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 200,
+  "tags": [
+    "context-menu",
+    "menu",
+    "basic",
+    "radix",
+    "shadcn",
+    "tailwind",
+    "accessibility",
+    "dark-mode",
+    "popover",
+    "right-click",
+    "ui-primitive",
+    "minimal"
+  ],
+  "similar_components": [
+    "shadcn/context-menu",
+    "shadcn/dropdown-menu",
+    "shadcn/popover"
+  ]
+}

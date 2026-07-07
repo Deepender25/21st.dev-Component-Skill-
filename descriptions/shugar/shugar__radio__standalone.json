@@ -1,0 +1,64 @@
+{
+  "uid": "shugar/components/shugar/radio/standalone",
+  "name": "radio",
+  "slug": "radio",
+  "author": "shugar",
+  "source_path": "components/shugar/radio/standalone.tsx",
+  "url": "https://21st.dev/@shugar/components/radio/standalone",
+  "preview_url": "https://cdn.21st.dev/shugar/radio/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Display a radio input for single-choice selection.",
+  "what_it_does": "Source file for the radio module shown in the 'standalone' example — demonstrates using the standalone Radio component (not RadioGroup.Item) where each radio manages its own checked state via the checked prop, with a useEffect sync to keep internal state aligned. Same underlying implementation as the base radio module.",
+  "design_language": "Geist standalone radio — same 16×16 circular indicator with hairline gray-700 border, 8×8 gray-1000 inner dot when checked, gray-200 hover ring on unchecked. Standalone mode skips the RadioGroup context and relies on direct checked/onChange props.",
+  "aesthetic": "standalone radio input, single radio button, SaaS form",
+  "components_breakdown": [
+    "Radio — standalone component with checked/disabled/required/onChange/value props",
+    "RadioGroup / RadioGroup.Item — also exported (for group usage)",
+    "useRadio — hook for headless integration"
+  ],
+  "key_features": [
+    "Standalone Radio without RadioGroup context wrapper",
+    "Controlled checked prop with internal state sync via useEffect",
+    "Same visual styling as group-context items",
+    "Supports disabled and required props",
+    "Hover effect on unchecked state",
+    "Useful for one-off radios not part of a group"
+  ],
+  "interactions": [
+    "Click radio → fires onChange with the value",
+    "Hover on unchecked radio → ring shows gray-200 background",
+    "Checked radio shows 8×8 gray-1000 inner dot"
+  ],
+  "when_to_use": [
+    "One-off radio buttons not part of a group",
+    "Custom layouts where RadioGroup's context doesn't fit",
+    "Forms where radios are scattered across the layout",
+    "Anywhere a single yes/no-style radio is needed"
+  ],
+  "when_not_to_use": [
+    "Grouped single-choice lists (use RadioGroup + RadioGroup.Item)",
+    "Boolean toggles (use Toggle)",
+    "Where the context-driven approach is cleaner"
+  ],
+  "accessibility_notes": "Hidden native <input type='radio'> handles screen-reader announcement. Without a shared name attribute (standalone mode still uses name='radio-group' hardcoded), multiple standalone Radios won't behave as a true radio group — consider passing unique names if they're unrelated, or ensure they share the same name if they should be exclusive.",
+  "customization_guide": "Pass checked (boolean) and onChange (value => void) for controlled usage. The internal _checked state syncs via useEffect when the checked prop changes. Add a label by wrapping in a <label> or passing children.",
+  "dependencies": {
+    "runtime": ["clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 132,
+  "tags": ["radio", "standalone", "controlled", "form", "single-choice", "tailwind", "vercel", "design-system", "ui", "accessible", "settings", "one-off"],
+  "similar_components": ["shugar/radio", "shugar/radio/headless", "shugar/choicebox/choicebox"]
+}

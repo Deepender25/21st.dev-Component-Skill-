@@ -1,0 +1,73 @@
+{
+  "uid": "sean0205/components/sean0205/file-upload",
+  "name": "file-upload",
+  "slug": "file-upload",
+  "author": "sean0205",
+  "source_path": "components/sean0205/file-upload.tsx",
+  "url": "https://21st.dev/@reui/components/file-upload",
+  "preview_url": "https://cdn.21st.dev/sean0205/file-upload/default/preview.1753469683048.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 9,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "A headless React hook (useFileUpload) that manages drag-and-drop file uploads with validation, preview generation, and lifecycle callbacks. Tracks files, dragging state, and errors; supports single/multiple mode, max file count, max size, and MIME/extension accept rules. Auto-revokes object URLs on removal and clear to avoid memory leaks, and generates unique IDs for each uploaded file.",
+  "design_language": "Pure logic — no UI styling. Returns a [state, actions] tuple that any visual component can wire up. File previews use URL.createObjectURL for File instances and pass through url for pre-existing FileMetadata.",
+  "aesthetic": "Headless primitive; visual style is whatever the consuming component provides.",
+  "components_breakdown": [
+    "useFileUpload — main hook returning [state, actions]",
+    "FileMetadata — type for pre-existing remote files (name, size, type, url, id)",
+    "FileWithPreview — type wrapping a File or FileMetadata with id and optional preview URL",
+    "FileUploadOptions — config type (maxFiles, maxSize, accept, multiple, initialFiles, callbacks)",
+    "FileUploadState — state shape (files, isDragging, errors)",
+    "FileUploadActions — actions API (addFiles, removeFile, clearFiles, clearErrors, drag handlers, openFileDialog, getInputProps)",
+    "formatBytes — helper that converts byte counts into human-readable strings (Bytes..YB)"
+  ],
+  "key_features": [
+    "Drag-and-drop handlers (enter/leave/over/drop) with proper relatedTarget checks",
+    "Accepts MIME types, extension lists (.pdf), and wildcards (image/*)",
+    "Single-file mode clears existing files; multiple mode supports maxFiles cap",
+    "Duplicate detection by name+size in multiple mode (silently skipped)",
+    "Memory-safe: revokes object URLs on remove and clear",
+    "Callbacks: onFilesChange (any change) and onFilesAdded (newly added valid files)",
+    "getInputProps helper spreads correct type/accept/multiple/ref onto <input type=file>",
+    "Respects input disabled state during drop"
+  ],
+  "interactions": [
+    "Drag files over the drop zone to set isDragging true",
+    "Drop files to validate and add (or push errors)",
+    "Click trigger / openFileDialog to invoke the native file picker",
+    "removeFile(id) to remove a single file by ID",
+    "clearFiles() to wipe everything and revoke object URLs",
+    "clearErrors() to dismiss validation messages"
+  ],
+  "when_to_use": [
+    "Avatar, cover, gallery, or document upload UIs needing shared logic",
+    "Forms with multi-file attachments and per-file validation",
+    "Drag-and-drop zones needing accurate drag enter/leave tracking",
+    "Apps that mix pre-existing remote files with newly-uploaded File objects"
+  ],
+  "when_not_to_use": [
+    "If you need resumable/chunked uploads to S3 or similar (use uploader libraries)",
+    "If you need server-side validation only (this is client-side)",
+    "When you want a batteries-included visual component (this is headless)"
+  ],
+  "accessibility_notes": "The hook itself is headless; a11y depends on the consuming UI. getInputProps returns proper type=file and accepts arbitrary aria-* props via spread.",
+  "customization_guide": "Pass options { maxFiles, maxSize, accept, multiple, initialFiles, onFilesChange, onFilesAdded } to useFileUpload. Wire state.isDragging to a visual dropzone className, render state.files for the file list, and use getInputProps() on a hidden input plus openFileDialog from a button. Add custom validation by wrapping validateFile.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 387,
+  "tags": ["file-upload", "drag-and-drop", "hook", "headless", "form", "validation", "preview", "react", "ui-primitive", "input"],
+  "similar_components": ["sean0205/file-upload/avatar-upload", "sean0205/file-upload/compact-upload", "sean0205/file-upload/card-upload"]
+}

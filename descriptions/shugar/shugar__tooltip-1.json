@@ -1,0 +1,62 @@
+{
+  "uid": "shugar/components/shugar/tooltip-1",
+  "name": "tooltip-1",
+  "slug": "tooltip-1",
+  "author": "shugar",
+  "source_path": "components/shugar/tooltip-1.tsx",
+  "url": "https://21st.dev/@shugar/components/tooltip-1",
+  "preview_url": "https://cdn.21st.dev/shugar/tooltip-1/default/preview.1751892199167.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 72,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-07T12:43:33.957713",
+  "original_prompt": "A set of headings, vertically stacked, that each reveal an related section of content. Commonly referred to as an accordion.",
+  "what_it_does": "Renders a Tooltip wrapper around any child element using react-tooltip under the hood. Generates a random 6-char anchor id, attaches the child to that id, and renders a ReactTooltip with configurable position (top/bottom/left/right), boxAlign (left/center/right), delay (500ms default), type (default/success/warning/error/violet), and tip toggle (arrow on/off). The default preview shows the tooltip positioned above a button with a 500ms hover delay.",
+  "design_language": "Geist/Vercel tooltip — 13px font-sans, max-w-52, rounded-lg, with five type-based background colors (geist-foreground, success, warning, error, violet). Arrow on by default. Strong opacity (1) and clean text alignment.",
+  "aesthetic": "Calm SaaS-grade tooltip.",
+  "components_breakdown": [
+    "Tooltip — root wrapper that generates an anchor id and renders the child plus a ReactTooltip",
+    "types map — five color tokens (default/success/warning/error/violet)",
+    "ReactTooltip — underlying third-party tooltip from react-tooltip"
+  ],
+  "key_features": [
+    "Random 6-char anchor id isolates each tooltip instance",
+    "Four positions (top/bottom/left/right) with left/right/center boxAlign",
+    "500ms hover delay by default; pass `delay={false}` for instant show",
+    "Five color types: default, success, warning, error, violet",
+    "Optional arrow (tip prop) and center/start text alignment",
+    "Max width 52 (13rem) with rounded-lg and 13px text"
+  ],
+  "interactions": [
+    "Hover the wrapped element for 500ms (or 0 if delay=false) shows the tooltip",
+    "Moving mouse away hides the tooltip",
+    "Position and alignment are static per-render",
+    "All interactions are delegated to react-tooltip"
+  ],
+  "when_to_use": [
+    "Labeling icon-only buttons with their action",
+    "Showing keyboard shortcuts on hover over toolbar items",
+    "Adding context to truncated text in tables",
+    "Status-colored hints (success/warning/error) for inline indicators"
+  ],
+  "when_not_to_use": [
+    "When the tip must stay visible while interacting with its content — tooltips dismiss on mouseleave",
+    "For essential information — tooltips are progressive disclosure, not primary content",
+    "On touch-only targets — react-tooltip needs hover, which mobile lacks"
+  ],
+  "accessibility_notes": "Relies on react-tooltip's own a11y behavior; the wrapper itself does not set aria-describedby or role. Children that are non-focusable (e.g. plain divs) will not surface the tooltip to keyboard users — wrap focusable elements.",
+  "customization_guide": "Color types live in the `types` map — swap Tailwind tokens to retheme. Position and boxAlign are props, easy to swap per use. The 6-char id generator uses useMemo with empty deps so it's stable across renders.",
+  "dependencies": { "runtime": ["react-tooltip", "clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 62,
+  "tags": ["tooltip", "popover", "hover", "react-tooltip", "geist", "vercel-style", "tailwind", "progressive-disclosure", "label", "callout"],
+  "similar_components": ["shugar/tooltip", "shugar/context-card", "shugar/note"]
+}

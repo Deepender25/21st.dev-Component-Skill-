@@ -1,0 +1,61 @@
+{
+  "uid": "lepikhinb/components/lepikhinb/sparkles/with-progressive-blur-and-slider",
+  "name": "Sparkles",
+  "slug": "sparkles",
+  "author": "lepikhinb",
+  "source_path": "components/lepikhinb/sparkles/with-progressive-blur-and-slider.tsx",
+  "url": "https://21st.dev/@linarui/components/sparkles/with-progressive-blur-and-slider",
+  "preview_url": "https://cdn.21st.dev/user_lepikhinb/sparkles/default/preview.1740995638535.png",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1181,
+  "likes": 0,
+  "bookmarks": 621,
+  "created_at": "2025-03-03T09:35:45.207959",
+  "original_prompt": "Animated floating particles component.",
+  "what_it_does": "Identical source to lepikhinb/sparkles.tsx — initializes the tsparticles slim engine and renders a configurable floating particle field. Despite the variant filename promising progressive blur and a slider, the actual code exposes only the standard sparkles props (density, speed, size, opacity, color, background, options). Renders nothing until the engine is ready.",
+  "design_language": "Pure decorative particle field via @tsparticles/react + slim bundle. Same defaults as the base sparkles: white particles, transparent background, 120 fps cap, retina detection, animated opacity, free-direction movement.",
+  "aesthetic": "Ambient particle/sparkle background effect (variant copy)",
+  "components_breakdown": [
+    "Sparkles: exported function component initializing tsparticles engine and rendering Particles canvas",
+    "defaultOptions: internal tsparticles config object"
+  ],
+  "key_features": [
+    "Uses @tsparticles/react + @tsparticles/slim",
+    "Configurable density, speed, size, opacity, color, background",
+    "120 fps cap and retina detection",
+    "Animated particle opacity (sync: false)",
+    "useId for unique canvas id",
+    "Renders nothing until engine ready"
+  ],
+  "interactions": [
+    "Mount: initializes tsparticles engine, then renders particles when ready",
+    "Particles animate continuously"
+  ],
+  "when_to_use": [
+    "Dark hero sections needing ambient sparkle",
+    "Marketing landing backgrounds",
+    "Anywhere a subtle particle field fits"
+  ],
+  "when_not_to_use": [
+    "Light backgrounds (default white particles won't show)",
+    "Apps avoiding tsparticles",
+    "Cases actually needing progressive blur or a slider (not present in code)"
+  ],
+  "accessibility_notes": "Pure decorative canvas with no semantic content and no reduced-motion guard. Caller should hide via aria-hidden if used as background.",
+  "customization_guide": "All visual params are props; pass a custom options object to override defaults. The variant filename suggests progressive blur and a slider, but neither is implemented in this code — to add them, extend the component.",
+  "dependencies": {
+    "runtime": ["@tsparticles/react", "@tsparticles/slim"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 83,
+  "tags": ["background-effect", "particles", "sparkles", "tsparticles", "animation", "use-client", "canvas", "decorative", "marketing", "variant"],
+  "similar_components": ["lepikhinb/Sparkles"]
+}

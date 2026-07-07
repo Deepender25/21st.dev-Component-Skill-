@@ -1,0 +1,88 @@
+{
+  "uid": "anubra266/pin-input/pin-input-custom-placeholder",
+  "name": "pin-input",
+  "slug": "pin-input",
+  "author": "anubra266",
+  "source_path": "components/anubra266/pin-input/pin-input-custom-placeholder.tsx",
+  "url": "https://21st.dev/@anubra266/components/pin-input/pin-input-custom-placeholder",
+  "preview_url": "https://cdn.21st.dev/larsen66/pin-input/default/preview.1756242175982.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 26,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-26T21:03:33.802142",
+  "original_prompt": "Here is Pin Input component",
+  "what_it_does": "Filename suggests a PIN input with custom placeholder — a 4-digit PIN entry widget built on Ark UI's PinInput primitive. Renders an 'Enter PIN' label, four w-12 h-12 bordered input cells in a flex row, and a hidden input for form submission; logs the completed value via onValueComplete.",
+  "design_language": "Minimalist shadcn / Ark UI styling — white card with rounded-xl, gray-200 bordered cells with rounded-lg, blue-500 focus ring + border on focus, large centered mono-ish text-lg font-medium digits, full dark mode via gray-900 cell backgrounds.",
+  "aesthetic": "Clean OTP / PIN entry, monochrome with blue focus accent.",
+  "components_breakdown": [
+    "Basic (default export) — full PIN input widget",
+    "PinInput.Root — state context with onValueComplete console.log",
+    "PinInput.Label — 'Enter PIN' caption",
+    "PinInput.Control — flex gap-2 container",
+    "PinInput.Input ×4 — individual digit cells (index 0–3)",
+    "PinInput.HiddenInput — accessible form input"
+  ],
+  "key_features": [
+    "Ark UI PinInput state machine (auto-advance on type, backspace nav)",
+    "onValueComplete callback when all digits are entered",
+    "Blue-500 focus ring + border",
+    "Dark mode variant classes",
+    "Hidden input for form submission",
+    "Fixed 4-digit length"
+  ],
+  "interactions": [
+    "Type a digit → auto-advances to next cell",
+    "Backspace on empty cell → moves to previous cell",
+    "Paste a 4-digit string fills all cells",
+    "Focus ring appears on the active cell"
+  ],
+  "when_to_use": [
+    "OTP / SMS verification flows",
+    "PIN entry on auth screens",
+    "Two-factor authentication code entry (filename variants)",
+    "Any short fixed-length numeric code input"
+  ],
+  "when_not_to_use": [
+    "When you need variable-length codes (use a regular input)",
+    "When you need masked dots (the pin-masked filename variant is the same stub)",
+    "When you need an alphanumeric code"
+  ],
+  "accessibility_notes": "Ark UI wires aria-label, auto-advance, paste handling, and keyboard navigation across the cells; the hidden input ensures form-reader compatibility.",
+  "customization_guide": "Change the array length (currently [0,1,2,3]) for more or fewer cells, swap 'Enter PIN' label and placeholder text. Filename variants (custom-placeholder, masked, two-factor, verification, with-field) ship byte-identical code, so producing those looks requires forking the file.",
+  "dependencies": {
+    "runtime": [
+      "@ark-ui/react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 27,
+  "tags": [
+    "pin-input",
+    "otp",
+    "ark-ui",
+    "tailwind",
+    "dark-mode",
+    "form-input",
+    "controlled-component",
+    "minimalist",
+    "auth",
+    "react",
+    "custom-placeholder"
+  ],
+  "similar_components": [
+    "anubra266/password-input",
+    "anubra266/number-input"
+  ]
+}

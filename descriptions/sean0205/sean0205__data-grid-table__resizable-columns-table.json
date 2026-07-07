@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/data-grid-table/resizable-columns-table",
+  "name": "data-grid-table",
+  "slug": "data-grid-table",
+  "author": "sean0205",
+  "source_path": "components/sean0205/data-grid-table/resizable-columns-table.tsx",
+  "url": "https://21st.dev/@reui/components/data-grid-table/resizable-columns-table",
+  "preview_url": "https://cdn.21st.dev/sean0205/data-grid-table/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same enterprise TanStack + dnd-kit data grid source as the base data-grid-table.tsx, packaged as a demo focused on column resizing. Setting tableLayout.columnsResizable = true renders a DataGridTableHeadRowCellResize handle on the right edge of each header cell. Dragging the handle updates TanStack's columnSizing state so column widths persist across re-renders and can be synced to the backend.",
+  "design_language": "Enterprise SaaS data grid with column resize handles — a thin drag handle on the right edge of each header cell, cursor-col-resize feedback, live width updates as the user drags.",
+  "aesthetic": "Linear/Notion-style admin grid — resizable columns.",
+  "components_breakdown": [
+    "DataGrid / DataGridProvider / useDataGrid: context and hook",
+    "DataGridTableHeadRowCell: header cell with embedded resize handle",
+    "DataGridTableHeadRowCellResize: thin drag handle on right edge of header cell",
+    "DataGridTableBody / Row / Cell: body cells with width synced to columnSizing state",
+    "DataGridPagination: footer pagination"
+  ],
+  "key_features": [
+    "Column resizing via TanStack columnSizing state",
+    "Thin resize handle on the right edge of each header cell",
+    "Live width updates during drag",
+    "Width persists across re-renders",
+    "All TanStack features remain available"
+  ],
+  "interactions": [
+    "Drag resize handle to change column width",
+    "Release handle to finalize width",
+    "Sort/filter/pagination still work after resize"
+  ],
+  "when_to_use": [
+    "Tables with heterogeneous content widths where users need to widen columns to read long values",
+    "Customizable report tables where users persist their preferred column widths",
+    "Admin tables where some columns (notes, descriptions) need more room than others"
+  ],
+  "when_not_to_use": [
+    "Fixed-schema tables where column widths are determined by content type",
+    "Mobile tables (resize conflicts with horizontal scroll)"
+  ],
+  "accessibility_notes": "The resize handle should be a real button with aria-label like 'Resize column' and keyboard arrow-key support (TanStack supports this out of the box). The handle's hit area must meet minimum touch target guidelines.",
+  "customization_guide": "Toggle via tableLayout.columnsResizable. Drive width via TanStack's columnSizing state and setColumnSizing — persist to localStorage or backend. Set per-column min/max widths via the TanStack column definition's minSize/maxSize fields. Override the handle's hit area by editing the cn() class string in DataGridTableHeadRowCellResize.",
+  "dependencies": {
+    "runtime": ["@tanstack/react-table", "@dnd-kit/core", "@dnd-kit/modifiers", "@dnd-kit/sortable", "@dnd-kit/utilities", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1625,
+  "tags": ["data-grid", "table", "resizable-columns", "tanstack-table", "shadcn", "enterprise", "dashboard", "design-system", "tailwind", "filtering", "sorting", "customizable"],
+  "similar_components": ["sean0205/data-grid-table/draggable-columns-table", "sean0205/data-grid-table", "sean0205/data-grid-table/pinnable-columns-table"]
+}

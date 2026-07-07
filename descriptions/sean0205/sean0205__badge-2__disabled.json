@@ -1,0 +1,79 @@
+{
+  "uid": "sean0205/components/sean0205/badge-2/disabled",
+  "name": "badge-2",
+  "slug": "badge-2",
+  "author": "sean0205",
+  "source_path": "components/sean0205/badge-2/disabled.tsx",
+  "url": "https://21st.dev/@reui/components/badge-2/disabled",
+  "preview_url": "https://cdn.21st.dev/sean0205/badge-2/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/badge-2 demonstrating the `disabled` prop. The underlying CVA primitive applies `opacity-50 pointer-events-none` via a disabled variant entry when the prop is true. This entry previews the dimmed, non-interactive look consumers get when passing `disabled` to a Badge.",
+  "design_language": "Same flat SaaS badge system as the parent; the disabled state is intentionally restrained — opacity-dimmed to 50% rather than greyed-out, preserving the variant color so users still recognise which status is unavailable. Pointer events are disabled to prevent hover-state confusion.",
+  "aesthetic": "Calm SaaS disabled badge — dim without colour shift.",
+  "components_breakdown": [
+    "Badge — same CVA primitive, showcased with disabled prop",
+    "BadgeButton — dismiss icon (also dimmed when parent is disabled)",
+    "BadgeDot — status dot (also dimmed when parent is disabled)",
+    "badgeVariants — exported CVA function"
+  ],
+  "key_features": [
+    "disabled variant: opacity-50 pointer-events-none",
+    "Available across all variants, appearances, sizes, and shapes",
+    "Disabled Badges inside Badges also inherit the dim",
+    "Inherits focus:ring-2 styles from base classes but cannot be clicked"
+  ],
+  "interactions": [
+    "Hover — no response (pointer-events disabled)",
+    "Focus — focus ring still applies if programmatically focused",
+    "Click — no-op"
+  ],
+  "when_to_use": [
+    "Status badges for inactive or archived items",
+    "Disabled filter chips in a search UI",
+    "Locked / unavailable plan features in pricing tables",
+    "Read-only category tags in audit logs"
+  ],
+  "when_not_to_use": [
+    "Marketing badges — disabled state kills conversion; prefer an 'unavailable' label",
+    "Loading states — use a spinner or skeleton instead",
+    "Badges that should remain hoverable for tooltip explanations"
+  ],
+  "accessibility_notes": "Badge renders as <span> with no native disabled attribute, so the dim is purely visual. Add aria-disabled='true' for screen-reader support.",
+  "customization_guide": "Adjust the dim opacity by overriding the disabled variant entry in badgeVariants. Remove pointer-events-none if you need hover tooltips on disabled badges.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 230,
+  "tags": [
+    "badge",
+    "disabled-state",
+    "non-interactive",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "accessibility",
+    "dimmed"
+  ],
+  "similar_components": [
+    "sean0205/badge-2",
+    "sean0205/badge-2/light",
+    "sean0205/badge-2/outline",
+    "sean0205/badge-2/with-icon"
+  ]
+}

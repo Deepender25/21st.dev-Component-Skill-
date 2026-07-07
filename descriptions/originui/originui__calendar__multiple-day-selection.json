@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/multiple-day-selection",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/multiple-day-selection.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/multiple-day-selection",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended for multiple-day selection — a styled wrapper around react-day-picker's DayPicker. The default theme styles selected days with a primary-tinted background and primary-foreground text so each picked day is clearly highlighted. The shipped source is the generic Calendar; the listing preview demonstrates it configured with `mode=\"multiple\"` for picking several non-contiguous dates.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. The today indicator is a tiny 3px dot anchored to the bottom of the day cell.",
+  "aesthetic": "Quiet, professional SaaS date picker suited to multi-select workflows.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — supports multiple selection mode via props",
+    "Each selected day gets primary background and primary-foreground text",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Outside days shown by default, week number column supported"
+  ],
+  "interactions": [
+    "Click a day cell to toggle its selection (delegated to DayPicker mode)",
+    "Hover a day cell to lift background to accent colour",
+    "Click previous/next chevron buttons to navigate months",
+    "Keyboard navigation and focus ring provided by DayPicker"
+  ],
+  "when_to_use": [
+    "Event schedulers where users pick several meeting dates",
+    "Attendance or holiday pickers in HR dashboards",
+    "Availability forms where multiple non-contiguous dates are valid"
+  ],
+  "when_not_to_use": [
+    "Single-date entry where a simpler date picker suffices",
+    "Continuous range selection where range mode is more appropriate",
+    "Inline date entry where a text input is faster"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles, keyboard arrow navigation and focus management; chevron icons are marked aria-hidden.",
+  "customization_guide": "Pass `classNames` to override individual slots — they are merged via cn(). Compose this Calendar inside a Popover and pass `mode=\"multiple\"` plus `selected`/`onSelect` to enable multi-day selection. Override the `day_button` slot to change selected-state styling.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-picker", "react-day-picker", "shadcn", "radix", "tailwind", "form-input", "multi-select", "saas", "minimal"],
+  "similar_components": ["originui/calendar", "originui/calendar/date-picker", "originui/calendar/advanced-selection", "shadcn/calendar"]
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/the-input/with-currency-select",
+  "name": "the-input",
+  "slug": "the-input",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/the-input/with-currency-select.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/the-input/with-currency-select",
+  "preview_url": "https://cdn.21st.dev/larsen66/the-input/default/preview.1780003626696.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T21:27:49.891687",
+  "original_prompt": "Here is The Input component",
+  "what_it_does": "Intended as the 'with-currency-select' variant of the the-input registry family — an Input paired with a currency dropdown selector (e.g. USD, EUR, GBP). However, the actual source code renders only a default shadcn Input with placeholder 'Shadcn' capped at max-w-sm — identical to the base the-input.tsx. No currency dropdown, no select primitive, no inline-flex layout is composed; consumers would need to add a shadcn Select next to the Input themselves.",
+  "design_language": "Same shadcn minimalism as the base the-input: a single rounded-md input rendered with default styling and max-w-sm width. The intended with-currency-select treatment typically pairs the Input with a shadcn Select in an inline-flex group with shared rounded border, but the source does not include it.",
+  "aesthetic": "Placeholder example file for an input with an attached currency selector.",
+  "components_breakdown": [
+    "Input01 — renders a default shadcn Input with placeholder 'Shadcn' (no currency selector rendered)"
+  ],
+  "key_features": [
+    "Single shadcn Input re-exported as Input01",
+    "Variant filename implies currency select, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Currency select requires manually composing with shadcn Select in an inline-flex group"
+  ],
+  "interactions": [
+    "Type — native text input behavior (no currency selector rendered)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a currency-select input demo",
+    "When you want the basic Input01 example under a 'with-currency-select' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a currency selector — compose the Input with a shadcn Select in an inline-flex group yourself",
+    "When you need a simple numeric input without currency context"
+  ],
+  "accessibility_notes": "The currency Select and the amount Input should each have an accessible name (e.g. aria-label='Currency' and aria-label='Amount') so screen readers can disambiguate them.",
+  "customization_guide": "Compose a with-currency-select demo by rendering an inline-flex group with a shadcn Select (USD, EUR, GBP options) on the left and the Input on the right, sharing a single rounded border via flex layout and rounded-l-none / rounded-r-none utilities.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["input", "shadcn", "currency", "select", "demo", "variant", "placeholder", "minimal", "ui", "example"],
+  "similar_components": ["felipemenezes098/the-input"]
+}

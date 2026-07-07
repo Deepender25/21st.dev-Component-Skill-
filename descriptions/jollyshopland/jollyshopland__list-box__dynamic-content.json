@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/dynamic-content",
+  "name": "list-box",
+  "slug": "list-box/dynamic-content",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/dynamic-content.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/dynamic-content",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The dynamic-content variant demonstrates using the items prop on ListBox with a render-prop child to render items from an iterable (dynamic data) instead of static JSX children. The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style listbox driven by dynamic data — items iterable is passed to ListBox, and a render-prop child returns a ListBoxItem per item. Visual styling is identical to the static variant.",
+  "aesthetic": "Data-driven list panel.",
+  "components_breakdown": [
+    "ListBox: aria listbox accepting items iterable",
+    "ListBoxItem: aria item rendered via render-prop child from items",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "items iterable prop on ListBox for dynamic data",
+    "Render-prop child returns a ListBoxItem per item",
+    "Built on react-aria-components for full dynamic collection semantics",
+    "Compatible with sections, headers, and nested collections"
+  ],
+  "interactions": [
+    "Items render from the iterable; selecting updates the underlying state",
+    "Hover/focus/selection visuals apply per item",
+    "Keyboard navigation across dynamically rendered items"
+  ],
+  "when_to_use": [
+    "Lists backed by API data",
+    "Search results rendered into a listbox",
+    "Anywhere the list items are dynamic or async-loaded"
+  ],
+  "when_not_to_use": [
+    "Static lists with fixed items (use plain JSX children)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ListBox, which manages dynamic collection semantics including aria-activedescendant updates as items change.",
+  "customization_guide": "Pass items={iterable} to ListBox and provide a render-prop child (item) => <ListBoxItem ...>. Use id field on items for stable selection keys.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "dynamic",
+    "data-driven",
+    "selection",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "async"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "shadcn/command"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "uid": "shugar/components/shugar/combobox/errored",
+  "name": "combobox",
+  "slug": "combobox",
+  "author": "shugar",
+  "source_path": "components/shugar/combobox/errored.tsx",
+  "url": "https://21st.dev/@shugar/components/combobox/errored",
+  "preview_url": "https://cdn.21st.dev/shugar/combobox/default/preview.1752568679204.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-15T08:38:17.281849",
+  "original_prompt": "Filters large lists to selectable options based on the matching query.",
+  "what_it_does": "Same Combobox component as the base entry; the variant preview demonstrates the `errored` prop on the root Combobox. When set, the Input shows red-900 text, the close icon becomes red-900, and the underlying Input receives error=true styling (red ring/border). The errored state resets temporarily on focus and restores on blur.",
+  "design_language": "Geist/Vercel combobox shifted to error state — Input text and clear icon recolored to red-900, with the underlying Input's error styling (red ring/border). The chevron suffix remains neutral.",
+  "aesthetic": "Errored combobox state.",
+  "components_breakdown": [
+    "Combobox — root provider; errored prop flows through context",
+    "Combobox.Input — tracks errored in local state, resets on focus, restores on blur; applies red-900 to text and close icon",
+    "Combobox.List / Option — same compound subcomponents as base"
+  ],
+  "key_features": [
+    "errored prop triggers red-900 text on Input and close icon",
+    "Underlying Input receives error=true for red ring/border",
+    "Error state resets on focus and restores on blur (so the user can interact)",
+    "All base Combobox features (filter, smart-position, clear-X, sizes, disabled) preserved"
+  ],
+  "interactions": [
+    "Focus temporarily clears the error visual so the user can type",
+    "Blur restores the error visual if errored is still true",
+    "Click the clear-X resets input and value but doesn't clear errored (parent-controlled)"
+  ],
+  "when_to_use": [
+    "Required-field validation that should highlight a missing or invalid selection",
+    "Server-side validation responses surfaced inline",
+    "Form submission that blocks until a valid option is picked"
+  ],
+  "when_not_to_use": [
+    "For non-blocking hints — use a tooltip or Note component instead",
+    "When the error needs to auto-clear on selection — wire that through onChange yourself"
+  ],
+  "accessibility_notes": "Visual error is strong but the underlying Input lacks aria-invalid; the error styling alone doesn't communicate the failure to screen readers. Add aria-invalid and aria-describedby for full a11y.",
+  "customization_guide": "Pass `errored` to the root Combobox; it flows through context. The error styling comes from the shared Input component plus the red-900 text/close-icon classes — adjust there to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 339,
+  "tags": ["combobox", "autocomplete", "search", "error-state", "validation", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/combobox", "shugar/select-1", "shugar/textarea"]
+}

@@ -1,0 +1,62 @@
+{
+  "uid": "ibelick/components/ibelick/code-block",
+  "name": "CodeBlock",
+  "slug": "code-block",
+  "author": "ibelick",
+  "source_path": "components/ibelick/code-block.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/code-block",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Compound code block component that uses shiki for server-style syntax highlighting on the client. Renders a plain <pre><code> fallback on first paint (SSR-safe), then async-highlights the code via codeToHtml and injects the highlighted HTML. The container supports a header row (CodeBlockGroup) for filename + controls and a code body (CodeBlockCode).",
+  "design_language": "shadcn-style compound component using CSS variable tokens — rounded-xl border with bg-card/text-card-foreground, overflow-clip, 13px font, 4px pre padding. Default theme is github-light; consumer can swap to any shiki theme via the theme prop.",
+  "aesthetic": "Editorial code block, shadcn design system.",
+  "components_breakdown": [
+    "CodeBlock: outer container with border + rounded-xl",
+    "CodeBlockCode: shiki-highlighted code renderer with SSR fallback",
+    "CodeBlockGroup: header row (filename + controls) using flex justify-between"
+  ],
+  "key_features": [
+    "shiki-based async syntax highlighting",
+    "SSR fallback: renders plain code before hydration",
+    "Configurable language (default tsx) and theme (default github-light)",
+    "Header row composable via CodeBlockGroup",
+    "Overflow-x-auto for long lines",
+    "not-prose class avoids Tailwind typography conflicts"
+  ],
+  "interactions": [
+    "No direct interaction in this component (consumers add copy buttons etc. in CodeBlockGroup)"
+  ],
+  "when_to_use": [
+    "Documentation sites with code samples",
+    "Tutorial/blog content with syntax-highlighted snippets",
+    "Marketing/dev pages showcasing code",
+    "Anywhere SSR-safe highlighting is needed"
+  ],
+  "when_not_to_use": [
+    "Apps without shiki installed",
+    "Static code without syntax highlighting — overkill",
+    "Performance-tight pages with many simultaneous shiki calls"
+  ],
+  "accessibility_notes": "Code renders as semantic <pre><code> via shiki; ensure any added controls (copy button etc.) in CodeBlockGroup have accessible names.",
+  "customization_guide": "Compose CodeBlock > (optional CodeBlockGroup for header) + CodeBlockCode. Pass language and theme to CodeBlockCode. Override styling via className on any subcomponent.",
+  "dependencies": {
+    "runtime": ["shiki"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 94,
+  "tags": ["code-block", "syntax-highlighting", "shiki", "shadcn", "compound-component", "tailwind", "documentation", "developer", "marketing", "ssr"],
+  "similar_components": ["shadcn/code-block", "ibelick/code-block/with-header", "ibelick/code-block/different-themes"]
+}

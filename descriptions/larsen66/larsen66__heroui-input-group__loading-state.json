@@ -1,0 +1,75 @@
+{
+  "uid": "larsen66/larsen66/heroui-input-group/loading-state",
+  "name": "heroui-input-group",
+  "slug": "heroui-input-group",
+  "author": "larsen66",
+  "source_path": "components/larsen66/heroui-input-group/loading-state.tsx",
+  "url": "https://21st.dev/@reapollo/components/heroui-input-group/loading-state",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-input-group/default/preview.1782926808590.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-input-group/default/video.1782926808590.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-01T17:18:56.263112",
+  "original_prompt": "HeroUI v3 InputGroup — inputs with prefix/suffix addons: icons, text, copy button, password toggle, keyboard shortcut, loading state, variants and textarea.",
+  "what_it_does": "Thin client-component wrapper that re-exports the InputGroup primitive from @heroui/react as both a named and default export. Showcase entry point for an input rendering a spinner/loading indicator in an addon slot. The file itself contains no JSX, props, or styling — consumers must configure the addon slots (Input.LeftSection, Input.RightSection, etc.) at the call site. Pulls in @heroui/styles/css so the bundled HeroUI design system ships with the component.",
+  "design_language": "Defers entirely to HeroUI v3's design system — rounded borders, surface-aware tokens, and consistent focus rings are defined inside the @heroui/react package, not in this file. The wrapper layer is invisible: no overrides, no custom palette, no extra className. Visual variants (filled, underlined, bordered) and the size scale come from the library's slot-based theming.",
+  "aesthetic": "HeroUI design-system showcase fragment — no independent visual identity.",
+  "components_breakdown": [
+    "InputGroup: named re-export of HeroUI v3's InputGroup primitive"
+  ],
+  "key_features": [
+    "Re-exports HeroUI InputGroup as both default and named export",
+    "Marks the module as a client component via 'use client'",
+    "Imports the bundled HeroUI stylesheet (@heroui/styles/css)",
+    "Slot-based addon architecture (prefix/suffix) lives in the library"
+  ],
+  "interactions": [
+    "No interactions defined in this file — behavior is delegated to the HeroUI InputGroup primitive"
+  ],
+  "when_to_use": [
+    "When you want a stable import path for HeroUI's InputGroup showcase",
+    "As a building block for HeroUI v3 form patterns that need prefix/suffix addons",
+    "When wiring addon demos (icons, copy buttons, password toggles) without bundling the demo JSX itself"
+  ],
+  "when_not_to_use": [
+    "If you need a custom-styled or non-HeroUI input group — this file adds nothing of its own",
+    "When you want copy-paste-ready demo JSX for the variant — this is a re-export only"
+  ],
+  "accessibility_notes": "No a11y behavior is defined in this file; keyboard, focus, and ARIA handling all come from the underlying HeroUI InputGroup primitive.",
+  "customization_guide": "This file is intentionally a pure pass-through — to change look or behavior, configure props on InputGroup at the call site or override HeroUI's theme tokens. Adding variant-specific JSX here would require restructuring the file into a real demo component.",
+  "dependencies": {
+    "runtime": [
+      "@heroui/react",
+      "@heroui/styles"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": [
+    "input-group",
+    "form",
+    "heroui",
+    "ui-primitive",
+    "re-export",
+    "client-component",
+    "addon-input",
+    "showcase-variant",
+    "loading-state"
+  ],
+  "similar_components": [
+    "larsen66/heroui-input",
+    "larsen66/heroui-input-otp"
+  ]
+}

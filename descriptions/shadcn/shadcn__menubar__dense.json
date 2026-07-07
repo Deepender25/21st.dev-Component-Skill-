@@ -1,0 +1,73 @@
+{
+  "uid": "shadcn/components/shadcn/menubar/dense",
+  "name": "Menubar",
+  "slug": "menubar",
+  "author": "shadcn",
+  "source_path": "components/shadcn/menubar/dense.tsx",
+  "url": "https://21st.dev/@shadcn/components/menubar/dense",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/menubar.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Exports the same shadcn Menubar primitive set (Menubar, MenubarMenu, MenubarTrigger, MenubarContent, MenubarItem, MenubarCheckboxItem, MenubarRadioItem, MenubarRadioGroup, MenubarSub, MenubarSubTrigger, MenubarSubContent, MenubarLabel, MenubarSeparator, MenubarShortcut, MenubarGroup, MenubarPortal) used by the `dense` demo. The root is a `h-10` bordered pill; items show hover/focus accent backgrounds; submenus cascade right with chevrons. The dense composition lives in the preview demo; this source contains only the primitives.",
+  "design_language": "shadcn flat menubar — `h-10 rounded-md border bg-background p-1` horizontal container, `text-sm` items with `rounded-sm` and `focus:bg-accent` tints. Submenu triggers carry a ChevronRight on the right edge.",
+  "aesthetic": "Clean desktop-app-style top menubar with cascading submenus.",
+  "components_breakdown": [
+    "Menubar (forwardRef): h-10 bordered pill root",
+    "MenubarMenu: alias for Radix Menu",
+    "MenubarTrigger (forwardRef): menu trigger button with open-state styling",
+    "MenubarContent (forwardRef): popover content with min-w-[12rem], shadow, slide-in animation",
+    "MenubarItem (forwardRef): menu item with focus/disabled states, optional `inset`",
+    "MenubarCheckboxItem (forwardRef): checkable item with a Check icon indicator",
+    "MenubarRadioItem (forwardRef): radio item with a Circle icon indicator",
+    "MenubarRadioGroup, MenubarSub, MenubarGroup, MenubarPortal: Radix aliases",
+    "MenubarSubTrigger (forwardRef): submenu trigger with ChevronRight indicator",
+    "MenubarSubContent (forwardRef): cascading submenu content",
+    "MenubarLabel (forwardRef): non-interactive label, optional `inset`",
+    "MenubarSeparator (forwardRef): hairline divider",
+    "MenubarShortcut: right-aligned muted-foreground shortcut hint span"
+  ],
+  "key_features": [
+    "Complete menubar primitive set covering items, checkboxes, radios, submenus, labels, separators, shortcuts",
+    "Cascading submenus via MenubarSub + SubTrigger + SubContent",
+    "Animated content open/close via Tailwind `data-[state]` + slide-in-from-side utilities",
+    "Checkbox and radio items show Check / Circle indicators via Radix ItemIndicator",
+    "Keyboard navigation (arrow keys, Enter, Escape) provided by Radix",
+    "Optional `inset` prop on Item/Label/SubTrigger for indented layouts"
+  ],
+  "interactions": [
+    "Click a trigger to open its menu",
+    "Hover/click items to highlight; click to invoke",
+    "Arrow keys navigate between items",
+    "Submenu opens on hover/click of a SubTrigger"
+  ],
+  "when_to_use": [
+    "Dense desktop-style application toolbars",
+    "Anywhere a horizontal menu bar with cascading submenus is needed",
+    "Settings or filter menus with checkboxes/radios"
+  ],
+  "when_not_to_use": [
+    "Mobile-first designs (use a Sheet/Drawer menu instead)",
+    "Single-action dropdowns (a DropdownMenu is lighter weight)"
+  ],
+  "accessibility_notes": "Radix Menubar provides full keyboard navigation, roving tabindex, and ARIA menu semantics. Provide descriptive text on each trigger and item.",
+  "customization_guide": "Item padding, hover tint, and content shadow are all Tailwind classes per primitive. The dense look is composed by the consumer via tighter spacing on items.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-menubar", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 236,
+  "tags": ["menubar", "menu", "dropdown", "shadcn", "radix-ui", "tailwind", "lucide-react", "ui-primitive", "accessible", "dense"],
+  "similar_components": ["shadcn/menubar", "shadcn/dropdown-menu"]
+}

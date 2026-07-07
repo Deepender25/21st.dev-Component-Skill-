@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/avatar/square",
+  "name": "Avatar",
+  "slug": "avatar",
+  "author": "originui",
+  "source_path": "components/originui/avatar/square.tsx",
+  "url": "https://21st.dev/@originui/components/avatar/square",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Avatar",
+  "what_it_does": "Ships the originui Avatar primitive intended for a square variant — a styled Radix Avatar where callers override the default `rounded-full` with `rounded-lg` (or `rounded-none`) via className. The base source ships with rounded-full but is otherwise identical: 10×10 size, overflow-hidden, AvatarImage and AvatarFallback with bg-secondary text-xs fallback.",
+  "design_language": "Swiss-minimal shadcn-derived design with a 10×10 image container that the consumer renders as a rounded square (e.g. rounded-lg) instead of a circle. The fallback inherits the border radius via `rounded-[inherit]`.",
+  "aesthetic": "Quiet, professional SaaS avatar presented as a rounded square for a different visual rhythm.",
+  "components_breakdown": [
+    "Avatar: forwardRef wrapper around Radix AvatarPrimitive.Root — relative, h-10 w-10, rounded-full (override via className), overflow-hidden",
+    "AvatarImage: forwardRef wrapper around Radix AvatarPrimitive.Image — aspect-square, full width/height",
+    "AvatarFallback: forwardRef wrapper around Radix AvatarPrimitive.Fallback — centered, bg-secondary, text-xs, inherits border radius"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-avatar — automatic fallback rendering when image fails to load",
+    "Default 10×10 size; shape is overridable via className (use rounded-lg for square)",
+    "AvatarFallback uses bg-secondary and text-xs for a neutral initials placeholder",
+    "Border radius inherits via `rounded-[inherit]` so the fallback matches the overridden root shape",
+    "All subcomponents forward refs and accept className overrides"
+  ],
+  "interactions": [
+    "Image loads → AvatarImage is visible",
+    "Image fails or is still loading → AvatarFallback is shown (Radix behaviour)",
+    "Hover/focus styling is left to the consumer — the component is presentation-only"
+  ],
+  "when_to_use": [
+    "Brand or logo grids where circular cropping would cut off important content",
+    "Image-heavy cards where square avatars align with the grid",
+    "Design systems that prefer rounded-square user images for visual consistency"
+  ],
+  "when_not_to_use": [
+    "Traditional user-profile contexts where circular avatars are expected",
+    "Highly decorative images that benefit from circular cropping",
+    "Mobile contexts where circular avatars feel more native"
+  ],
+  "accessibility_notes": "Built on Radix Avatar which renders the fallback with appropriate ARIA when the image is unavailable. Always provide a meaningful AvatarFallback (e.g. initials) so screen readers have a textual alternative.",
+  "customization_guide": "Pass `className=\"rounded-lg\"` (or `rounded-none`, `rounded-md`) to Avatar to change the shape. AvatarFallback will inherit the new radius via `rounded-[inherit]`. Override size with `h-12 w-12` etc.",
+  "dependencies": { "runtime": ["@radix-ui/react-avatar"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 48,
+  "tags": ["avatar", "square", "shadcn", "radix", "tailwind", "image", "fallback", "user", "saas", "minimal"],
+  "similar_components": ["originui/avatar", "originui/avatar/avatar-online", "originui/avatar/with-badge", "shadcn/avatar"]
+}

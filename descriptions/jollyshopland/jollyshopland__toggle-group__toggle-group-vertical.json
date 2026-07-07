@@ -1,0 +1,76 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/toggle-group/toggle-group-vertical",
+  "name": "toggle-group",
+  "slug": "toggle-group/toggle-group-vertical",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/toggle-group/toggle-group-vertical.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/toggle-group/toggle-group-vertical",
+  "preview_url": "https://cdn.21st.dev/larsen66/toggle-group/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ToggleGroup component",
+  "what_it_does": "Variant registry entry for the jollyshopland toggle-group primitive library. The toggle-group-vertical variant highlights the orientation=\"vertical\" prop on ToggleButtonGroup, which flips the flex container to flex-col and makes each Toggle take full width via group-data-[orientation=vertical]/togglegroup:w-full. The file is byte-identical to toggle-group.tsx and ships the same Toggle, ToggleButtonGroup, toggleVariants exports.",
+  "design_language": "shadcn-style vertical toggle group — flex-col container with full-width toggles stacked vertically, preserving the rounded-md accent-on-selected visual language.",
+  "aesthetic": "Vertical segmented control.",
+  "components_breakdown": [
+    "Toggle: aria toggle button with group-data-[orientation=vertical]:w-full",
+    "ToggleButtonGroup: aria group with data-[orientation=vertical]:flex-col",
+    "toggleVariants: cva config"
+  ],
+  "key_features": [
+    "Vertical orientation via orientation=\"vertical\" prop",
+    "Toggles expand to full width in vertical mode",
+    "Built on react-aria-components for full orientation semantics",
+    "All variant/size options still available"
+  ],
+  "interactions": [
+    "Click toggle to select/deselect",
+    "Selected toggle swaps to accent background",
+    "Keyboard navigation respects vertical orientation",
+    "Hover dims to muted background"
+  ],
+  "when_to_use": [
+    "Sidebar-style segmented controls (e.g., view mode selectors)",
+    "Anywhere horizontal space is constrained but vertical space is available",
+    "Vertical toolbars"
+  ],
+  "when_not_to_use": [
+    "Horizontal segmented controls (omit orientation prop)",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Built on react-aria-components ToggleButtonGroup, so orientation is announced to assistive tech and arrow-key navigation matches the visual layout.",
+  "customization_guide": "Pass orientation=\"vertical\" to ToggleButtonGroup. The full-width behavior is wired via group-data-[orientation=vertical] utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 88,
+  "tags": [
+    "toggle-group",
+    "vertical",
+    "segmented-control",
+    "form",
+    "react-aria",
+    "shadcn",
+    "cva",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "sidebar"
+  ],
+  "similar_components": [
+    "jollyshopland/toggle-group",
+    "shadcn/toggle-group"
+  ]
+}

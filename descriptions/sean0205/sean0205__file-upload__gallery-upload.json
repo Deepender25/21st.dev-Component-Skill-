@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/file-upload/gallery-upload",
+  "name": "file-upload",
+  "slug": "file-upload",
+  "author": "sean0205",
+  "source_path": "components/sean0205/file-upload/gallery-upload.tsx",
+  "url": "https://21st.dev/@reui/components/file-upload/gallery-upload",
+  "preview_url": "https://cdn.21st.dev/sean0205/file-upload/default/preview.1753469683048.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant page for the gallery-upload flavor of the sean0205 file-upload hook. The source file is identical to the canonical useFileUpload hook, exposing drag-and-drop, validation, preview, and lifecycle APIs. Intended to back a multi-image gallery UI in multiple mode with image previews shown in a grid.",
+  "design_language": "Headless logic; the consuming gallery UI typically renders image previews in a responsive grid with hover-to-remove actions and an add tile.",
+  "aesthetic": "Multi-image gallery upload UX built on the file-upload hook.",
+  "components_breakdown": [
+    "useFileUpload — main hook returning [state, actions]",
+    "FileMetadata / FileWithPreview — file type wrappers",
+    "FileUploadOptions / FileUploadState / FileUploadActions — types",
+    "formatBytes — byte-to-human-readable helper"
+  ],
+  "key_features": [
+    "Same drag-and-drop and validation logic as parent hook",
+    "Multiple mode with maxFiles cap",
+    "Duplicate detection (silently skips same name+size)",
+    "Per-file preview with object URL revocation on removal"
+  ],
+  "interactions": [
+    "Drag multiple images into the gallery to add them",
+    "Click an add tile to open the native picker",
+    "Hover an image to reveal a remove action"
+  ],
+  "when_to_use": [
+    "Product image galleries",
+    "Portfolio upload screens",
+    "Photo album builders"
+  ],
+  "when_not_to_use": [
+    "Single avatar or cover uploads (use those variants)",
+    "Document-only uploads (use card-upload)"
+  ],
+  "accessibility_notes": "Headless; a11y depends on the wrapper. Provide alt text on preview images and keyboard-accessible remove buttons.",
+  "customization_guide": "Configure { multiple: true, accept: 'image/*', maxFiles: N }. Render state.files in a CSS grid; each tile uses file.preview as img src.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 387,
+  "tags": ["file-upload", "gallery", "image-grid", "drag-and-drop", "hook", "headless", "form", "react", "ui-primitive", "multi-file"],
+  "similar_components": ["sean0205/file-upload", "sean0205/file-upload/card-upload", "sean0205/file-upload/avatar-upload"]
+}

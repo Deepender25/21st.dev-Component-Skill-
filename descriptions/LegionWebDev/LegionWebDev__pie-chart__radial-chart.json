@@ -1,0 +1,73 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/pie-chart/radial-chart",
+  "name": "pie-chart",
+  "slug": "pie-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/pie-chart/radial-chart.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/pie-chart/radial-chart",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual Recharts `<RadialBarChart>` (concentric bars / progress rings) on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; the radial bar fill colors are supplied via ChartConfig. Per-theme CSS variables for series colors, muted-foreground axis text, softened polar grid lines, radial bar background sectors filled with `fill-muted`, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — radial-bar (concentric progress) chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark)",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts radial-bar-background-sector to fill-muted",
+    "Designed to be composed with Recharts' `<RadialBarChart>` and `<RadialBar>` components"
+  ],
+  "interactions": [
+    "Hover a radial bar to trigger the shadcn-styled tooltip",
+    "Legend updates automatically based on the chart's payload"
+  ],
+  "when_to_use": [
+    "Goal / KPI progress visualizations with multiple concentric rings",
+    "Dashboards showing percentage completion across multiple metrics",
+    "Anywhere a radial gauge aesthetic fits better than a pie chart"
+  ],
+  "when_not_to_use": [
+    "Composition / share-of-whole visualizations (use a regular pie chart)",
+    "Apps that don't use Recharts"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Radial bars encode value via arc length, which is hard to read for some users; pair with text labels showing the actual values.",
+  "customization_guide": "Pass a `config` prop mapping each ring key to its label and color. Compose with a Recharts `<RadialBarChart>` and one `<RadialBar dataKey=\"...\">` per ring. The container's `bg-muted` restyle on `recharts-radial-bar-background-sector` provides the unfilled track styling.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "radial",
+    "radial-bar",
+    "pie-chart",
+    "progress",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dashboard",
+    "kpi"
+  ],
+  "similar_components": ["LegionWebDev/pie-chart", "LegionWebDev/pie-chart/sized-pie-chart"]
+}

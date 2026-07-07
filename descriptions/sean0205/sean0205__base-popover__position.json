@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/base-popover/position",
+  "name": "base-popover",
+  "slug": "base-popover",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-popover/position.tsx",
+  "url": "https://21st.dev/@reui/components/base-popover/position",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the position variant of the base-popover registry entry. The actual code is the full Base UI Popover wrapper exposing PopoverContent with align ('center'/'start'/'end'), side ('top'/'bottom'/'left'/'right'), sideOffset (default 8), and alignOffset (default 0) props. The position variant demonstrates these placement options, with the arrow auto-rotating/repositioning based on the chosen side via data-[side=...] selectors.",
+  "design_language": "Tailwind-driven popover with full placement control. The arrow SVG uses data-[side=bottom]:top-[-8px], data-[side=left]:right-[-13px]:rotate-90, etc., to position itself relative to the popover panel.",
+  "aesthetic": "Clean SaaS popover with configurable placement and auto-positioned arrow.",
+  "components_breakdown": [
+    "Popover — Base UI Popover.Root wrapper",
+    "PopoverTrigger — Base UI Popover.Trigger wrapper",
+    "PopoverPositioner — handles side, sideOffset, align, alignOffset positioning",
+    "PopoverContent — Popup panel with align/side/sideOffset/alignOffset/showArrow props",
+    "PopoverArrow — auto-positioned arrow indicator with side-aware rotation"
+  ],
+  "key_features": [
+    "Full placement control via align, side, sideOffset, alignOffset props",
+    "Auto-positioned arrow that rotates based on side",
+    "Fade + zoom + directional slide animations",
+    "Token-based colors (popover, popover-foreground, border)",
+    "Default side=bottom, align=center, sideOffset=8"
+  ],
+  "interactions": [
+    "Click trigger to open popover at the configured position",
+    "Click outside or press Esc to dismiss",
+    "Directional slide-in animation adapts to placement side"
+  ],
+  "when_to_use": [
+    "Tooltips that need precise placement control",
+    "Pickers launched from icons (top/bottom/left/right)",
+    "Inline editors positioned next to their target"
+  ],
+  "when_not_to_use": [
+    "Centered modals (use Dialog)",
+    "Hover-triggered content (use HoverCard)"
+  ],
+  "accessibility_notes": "Base UI Popover provides WAI-ARIA semantics and dismissal handling. Position changes do not affect accessibility behavior.",
+  "customization_guide": "Pass align, side, sideOffset, and alignOffset props to PopoverContent. Disable the arrow via showArrow=false. The arrow's positioning CSS is in PopoverArrow and can be tweaked per side.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 99,
+  "tags": ["popover", "overlay", "positioning", "base-ui", "design-system", "tailwind", "animation", "arrow", "saas", "minimal", "placement", "dropdown"],
+  "similar_components": ["shadcn/popover", "reui/popover", "21st/base-popover"]
+}

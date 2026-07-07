@@ -1,0 +1,63 @@
+{
+  "uid": "sean0205/components/sean0205/rating",
+  "name": "rating",
+  "slug": "rating",
+  "author": "sean0205",
+  "source_path": "components/sean0205/rating.tsx",
+  "url": "https://21st.dev/@reui/components/rating",
+  "preview_url": "https://cdn.21st.dev/sean0205/rating/default/preview.1757402950989.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-09-09T07:29:31.104624",
+  "original_prompt": "A customizable star rating component that supports read-only display and interactive input modes.",
+  "what_it_does": "A star rating component with support for decimal (partial) star fills, three sizes (sm/md/lg), an optional numeric value display, and an editable mode with hover preview. Renders empty stars overlaid with a clipped filled star (yellow-400) whose width is set from the rating's fractional percentage.",
+  "design_language": "Lucide Star icons layered with absolute-positioned overflow-hidden fills to render partial stars precisely. Empty stars use text-muted-foreground/30; filled stars use text-yellow-400 fill-yellow-400. Sizes range from w-4 h-4 (sm) to w-6 h-6 (lg).",
+  "aesthetic": "Clean shadcn-style star rating with hover-preview interaction.",
+  "components_breakdown": [
+    "Rating — main component with rating, maxRating, size, showValue, editable, onRatingChange props",
+    "ratingVariants — cva for the container's gap per size",
+    "starVariants — cva for star icon sizes",
+    "valueVariants — cva for the numeric value text size"
+  ],
+  "key_features": [
+    "Partial star fill via overflow-hidden width percentage",
+    "Editable mode with hover preview (hoveredRating supersedes rating)",
+    "Three sizes (sm, md, lg) for stars, gaps, and value text",
+    "Optional numeric value display with toFixed(1)",
+    "Controlled via onRatingChange callback"
+  ],
+  "interactions": [
+    "Hover a star in editable mode to preview that rating",
+    "Click a star to commit the rating via onRatingChange",
+    "Mouse leave resets the hover preview"
+  ],
+  "when_to_use": [
+    "Product or review ratings display",
+    "User-submitted star ratings in forms",
+    "Aggregate rating summaries with decimal values (e.g. 4.3)"
+  ],
+  "when_not_to_use": [
+    "Non-star rating scales (use a slider or thumbs up/down)",
+    "Ratings needing half-step precision input (click rounds to whole stars)",
+    "Very compact UIs (the value span takes additional width)"
+  ],
+  "accessibility_notes": "Editable stars are <div> with onClick and cursor-pointer — not real buttons, so keyboard users cannot interact. Consider wrapping in role='slider' or using actual buttons for a11y.",
+  "customization_guide": "Pass rating (number, supports decimals), maxRating (default 5), size ('sm'|'md'|'lg'), editable, showValue, and onRatingChange. Override star color via starClassName or by replacing the yellow-400 fill classes. The empty/fill overlay technique stays the same.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 157,
+  "tags": ["rating", "stars", "feedback", "shadcn", "tailwind", "ui-primitive", "lucide", "cva", "form", "interactive"],
+  "similar_components": ["sean0205/rating/decimal", "sean0205/rating/editable", "sean0205/rating/show-value"]
+}

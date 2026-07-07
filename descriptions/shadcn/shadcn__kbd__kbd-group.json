@@ -1,0 +1,79 @@
+{
+  "uid": "shadcn/components/shadcn/kbd/kbd-group",
+  "name": "kbd",
+  "slug": "kbd",
+  "author": "shadcn",
+  "source_path": "components/shadcn/kbd/kbd-group.tsx",
+  "url": "https://21st.dev/@shadcn/components/kbd/kbd-group",
+  "preview_url": "https://cdn.21st.dev/larsen66/kbd/default/preview.1760078868967.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 26,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-10-10T06:48:03.046174",
+  "original_prompt": "Here is Kbd  component",
+  "what_it_does": "Variant of the shadcn Kbd primitive that emphasizes the KbdGroup container for rendering multi-key combinations. The shipped source is identical to the base kbd module — it exports Kbd and KbdGroup. The kbd-group variant is composed by wrapping multiple Kbd elements inside KbdGroup, which renders them inline-flex with gap-1 so combinations like ⌘+Shift+K display as a clean row of distinct keys.",
+  "design_language": "shadcn/ui minimal flat. KbdGroup uses inline-flex items-center gap-1 so multiple Kbd elements sit in a row with a small gap between them. Each Kbd uses bg-muted text-muted-foreground rounded-sm h-5 min-w-5 px-1 text-xs. Tooltip-nested variant auto-applies bg-background/20 when inside a tooltip.",
+  "aesthetic": "Minimal SaaS multi-key shortcut indicator, dark-mode ready.",
+  "components_breakdown": [
+    "Kbd — semantic <kbd> element with bg-muted text-muted-foreground badge styling",
+    "KbdGroup — inline-flex items-center gap-1 container for multi-key combinations"
+  ],
+  "key_features": [
+    "KbdGroup renders multiple Kbd elements inline-flex with gap-1",
+    "Each Kbd uses semantic <kbd> HTML",
+    "bg-muted text-muted-foreground with rounded-sm h-5 min-w-5 px-1",
+    "pointer-events-none and select-none on Kbd",
+    "Tooltip-nested variant: bg-background/20 text-background for inverse contrast",
+    "Nested svgs auto-size via [&_svg:not([class*='size-'])]:size-3"
+  ],
+  "interactions": [
+    "Kbd is non-interactive (pointer-events-none)",
+    "KbdGroup is a layout container (no interaction)"
+  ],
+  "when_to_use": [
+    "Multi-key shortcut hints (Cmd+Shift+K, Ctrl+Alt+Delete)",
+    "Documentation showing complex keyboard shortcuts",
+    "Menu items with chord shortcuts",
+    "Onboarding tooltips showing multi-key combinations"
+  ],
+  "when_not_to_use": [
+    "Single-key shortcuts (use a single Kbd without KbdGroup)",
+    "Click-to-copy key sequences (the kbd is non-interactive)",
+    "Long combinations that overflow the layout"
+  ],
+  "accessibility_notes": "Uses semantic <kbd> HTML so screen readers can identify each key. For combinations like \"Cmd+K\", consider adding aria-label=\"Command K\" on the KbdGroup so screen readers pronounce the combination correctly rather than reading each character.",
+  "customization_guide": "Wrap multiple Kbd elements inside KbdGroup to render them in a row. Override gap-1 on KbdGroup to change spacing. To use a separator like + or →, render it as text between Kbd elements or as part of the Kbd text content.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 28,
+  "tags": [
+    "kbd",
+    "kbd-group",
+    "keyboard-shortcut",
+    "multi-key",
+    "shadcn",
+    "tailwind",
+    "dark-mode",
+    "minimal",
+    "ui-primitive",
+    "accessibility",
+    "semantic-html",
+    "documentation"
+  ],
+  "similar_components": [
+    "shadcn/kbd",
+    "shadcn/kbd/kbd-button",
+    "shadcn/kbd/kbd-tooltip"
+  ]
+}

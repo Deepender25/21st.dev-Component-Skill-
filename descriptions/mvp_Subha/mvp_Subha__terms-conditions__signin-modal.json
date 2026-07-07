@@ -1,0 +1,57 @@
+{
+  "uid": "mvp_Subha/components/mvp_Subha/terms-conditions/signin-modal",
+  "name": "terms-conditions",
+  "slug": "terms-conditions",
+  "author": "mvp_Subha",
+  "source_path": "components/mvp_Subha/terms-conditions/signin-modal.tsx",
+  "url": "https://21st.dev/@mvp_Subha/components/terms-conditions",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the same TocDialog component as terms-conditions.tsx (shadcn Dialog with 'Terms & Conditions' trigger, 8 T&C sections, scroll-progress gate at 99% to enable 'I agree'). The 'signin-modal' variant name suggests intended customization for sign-in flows; the base code is the T&C dialog.",
+  "design_language": "Clean shadcn Dialog — identical to terms-conditions.tsx. The 'signin-modal' name suggests intended customization to a sign-in form dialog; the base code is the T&C pattern.",
+  "aesthetic": "Compliance dialog (intended for sign-in customization).",
+  "components_breakdown": [
+    "TocDialog — default export (same as terms-conditions.tsx)",
+    "DialogTrigger, DialogContent, DialogHeader, DialogFooter — shadcn primitives",
+    "handleScroll — 99% scroll gate",
+    "8 T&C sections with strong headings"
+  ],
+  "key_features": [
+    "Same T&C dialog as terms-conditions.tsx",
+    "shadcn Dialog primitives",
+    "Scroll-progress gate at 99%",
+    "DialogClose for Cancel and I agree"
+  ],
+  "interactions": [
+    "Click trigger: opens dialog",
+    "Scroll to 99%: enables 'I agree'",
+    "Click Cancel/I agree: closes dialog"
+  ],
+  "when_to_use": [
+    "Dialog patterns intended for sign-in customization",
+    "Same use cases as the base terms-conditions dialog"
+  ],
+  "when_not_to_use": [
+    "Apps already using the base terms-conditions (this is identical code)",
+    "Actual sign-in flows needing form inputs (not in base code)"
+  ],
+  "accessibility_notes": "Same as terms-conditions.tsx — shadcn Dialog provides focus trapping and ARIA wiring.",
+  "customization_guide": "Replace the T&C content with sign-in form fields (email, password, submit). The dialog structure (header, content, footer) is reusable.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 177,
+  "tags": ["dialog", "modal", "shadcn", "terms", "signin", "auth", "compliance"],
+  "similar_components": ["mvp_Subha/terms-conditions", "mvp_Subha/terms-conditions/delete-project-dialog", "mvp_Subha/terms-conditions/signup-modal"]
+}

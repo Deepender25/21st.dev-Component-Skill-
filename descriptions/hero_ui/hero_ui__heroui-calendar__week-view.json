@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-calendar/week-view",
+  "name": "heroui-calendar",
+  "slug": "heroui-calendar",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-calendar/week-view.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-calendar/week-view",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-calendar/default/preview.1783013515225.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "HeroUI v3 Calendar — date calendar with year picker, controlled state, week/day views, min/max, unavailable dates, multiple selection, read-only, focused value, cell indicators, multiple months, booking example and custom styles.",
+  "what_it_does": "The week-view variant of the hero_ui Calendar wrapper. The wrapper re-exports `Calendar` from `@heroui/react`; this showcase sets the calendar to week-view granularity so the visible grid covers a single week (7 days) — useful for shorter scheduling windows. All interaction, navigation, and date logic is provided by HeroUI v3.",
+  "design_language": "Standard HeroUI v3 design system rendered in week-view mode. The grid collapses from a month matrix to a single 7-day row, often with hourly rows beneath each day for scheduling scenarios.",
+  "aesthetic": "HeroUI v3 design-system calendar in single-week scheduling mode.",
+  "components_breakdown": [
+    "Calendar — re-exported from @heroui/react, accepts granularity/view prop"
+  ],
+  "key_features": [
+    "Week-view granularity that focuses the grid on a single 7-day row",
+    "Year picker, controlled state, min/max, unavailable dates",
+    "Multiple selection, read-only mode, focused value",
+    "Cell indicators, multiple-month layout"
+  ],
+  "interactions": [
+    "Click a day cell to select it",
+    "Navigation arrows move to the previous/next week",
+    "Keyboard arrows move the focused day"
+  ],
+  "when_to_use": [
+    "Weekly planners and to-do apps",
+    "Booking flows where the user picks a time slot within a week",
+    "Calendar apps with a weekly agenda view"
+  ],
+  "when_not_to_use": [
+    "Date-of-birth or simple date selection where month view is sufficient",
+    "Reports where the user picks a date range across months"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the week view typically exposes the same ARIA grid semantics as the month view.",
+  "customization_guide": "The view prop on `Calendar` toggles between month, week, and day granularities; the wrapper itself adds nothing.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["calendar", "week-view", "scheduling", "heroui", "design-system", "weekly-planner", "wrapper", "re-export"],
+  "similar_components": ["hero_ui/heroui-calendar", "hero_ui/heroui-calendar__day-view"]
+}

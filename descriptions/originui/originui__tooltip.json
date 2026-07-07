@@ -1,0 +1,61 @@
+{
+  "uid": "originui/components/originui/tooltip",
+  "name": "Tooltip",
+  "slug": "tooltip",
+  "author": "originui",
+  "source_path": "components/originui/tooltip.tsx",
+  "url": "https://21st.dev/@originui/components/tooltip",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Tooltip",
+  "what_it_does": "Exports a styled Radix Tooltip primitive set with a `showArrow` opt-in. TooltipContent is portaled, max-w-[280px], rounded-lg, bordered, popover-background, and animates with fade-in + zoom-in-95 plus a directional slide based on which side it appears. Side offset defaults to 4px. The optional arrow uses the popover fill colour with a hairline border-coloured drop-shadow.",
+  "design_language": "Swiss-minimal shadcn-derived design with a tight bordered popover (rounded-lg, border-border, bg-popover) and small text. Animation is restrained: 95% zoom + 2px directional slide + fade. The arrow (when enabled) inherits the popover fill and gets a 1px border-coloured drop-shadow so it visually attaches to the body.",
+  "aesthetic": "Quiet, professional SaaS tooltip with optional directional arrow.",
+  "components_breakdown": [
+    "TooltipProvider: Radix tooltip provider — wraps the app to enable tooltips",
+    "Tooltip: Radix tooltip root — controlled/uncontrolled open state container",
+    "TooltipTrigger: the element that triggers the tooltip on hover/focus",
+    "TooltipContent: portaled, styled tooltip body with optional arrow, max-w-[280px], sideOffset=4 default"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-tooltip — accessible hover/focus trigger, keyboard dismiss, collision aware",
+    "Optional `showArrow` prop renders a Radix Tooltip.Arrow with popover fill and border drop-shadow",
+    "Max-width 280px prevents overly wide tooltip content",
+    "Direction-aware animation: slide-in-from-top/bottom/left/right based on the side the tooltip appears",
+    "Side offset defaults to 4px to keep the tooltip visually separated from the trigger"
+  ],
+  "interactions": [
+    "Hover the trigger to reveal the tooltip after Radix's default delay",
+    "Focus the trigger via keyboard to reveal the tooltip",
+    "Press Escape or move focus away to dismiss",
+    "Tooltip repositions to avoid viewport edges (Radix collision detection)"
+  ],
+  "when_to_use": [
+    "Icon-only buttons that need an explanatory label",
+    "Form fields that benefit from inline hints without crowding the UI",
+    "Toolbar controls where space is constrained and short labels suffice on hover"
+  ],
+  "when_not_to_use": [
+    "Critical information that must always be visible (use a label or helper text instead)",
+    "Mobile-only contexts where hover is unavailable",
+    "Long-form content that exceeds the 280px max-width (use a Popover instead)"
+  ],
+  "accessibility_notes": "Built on Radix Tooltip which provides keyboard focus and hover triggers, escape-to-dismiss, and ARIA tooltip semantics. Tooltip content should supplement, not replace, accessible labels on the trigger.",
+  "customization_guide": "Pass `showArrow` to render the directional arrow. Override styles via the `className` prop on TooltipContent — common tweaks include background colour (e.g. `bg-primary text-primary-foreground` for a dark tooltip) and max-width. The `sideOffset` prop controls gap between trigger and tooltip.",
+  "dependencies": { "runtime": ["@radix-ui/react-tooltip"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 40,
+  "tags": ["tooltip", "shadcn", "radix", "tailwind", "overlay", "accessibility", "hover", "focus", "saas", "minimal"],
+  "similar_components": ["originui/tooltip/tooltip-with-arrow", "originui/tooltip/dark-tooltip", "originui/tooltip/tooltip-with-title", "shadcn/tooltip"]
+}

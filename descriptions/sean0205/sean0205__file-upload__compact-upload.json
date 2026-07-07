@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/file-upload/compact-upload",
+  "name": "file-upload",
+  "slug": "file-upload",
+  "author": "sean0205",
+  "source_path": "components/sean0205/file-upload/compact-upload.tsx",
+  "url": "https://21st.dev/@reui/components/file-upload/compact-upload",
+  "preview_url": "https://cdn.21st.dev/sean0205/file-upload/default/preview.1753469683048.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 65,
+  "likes": 0,
+  "bookmarks": 13,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant page for the compact-upload flavor of the sean0205 file-upload hook. Source file is identical to the canonical useFileUpload hook, exposing drag-and-drop, validation, preview, and lifecycle APIs. Designed to be wired into a small, inline upload trigger (e.g. an icon button + filename label) rather than a large dropzone.",
+  "design_language": "Headless logic with no UI styling; compact visual treatment is rendered by the consuming component (typically a small inline button with the selected filename beside it).",
+  "aesthetic": "Minimal single-line file picker UX built on the file-upload hook.",
+  "components_breakdown": [
+    "useFileUpload — main hook returning [state, actions]",
+    "FileMetadata / FileWithPreview — file type wrappers",
+    "FileUploadOptions / FileUploadState / FileUploadActions — types",
+    "formatBytes — byte-to-human-readable helper"
+  ],
+  "key_features": [
+    "Same drag-and-drop and validation logic as parent hook",
+    "Suitable for inline compact trigger UIs",
+    "Single or multiple file mode configurable",
+    "Memory-safe object URL revocation"
+  ],
+  "interactions": [
+    "Click compact trigger to open native file picker",
+    "Drag files onto the trigger area to add them",
+    "Selected filename renders inline next to the trigger"
+  ],
+  "when_to_use": [
+    "Inline form fields needing a small file picker",
+    "Settings panels with limited horizontal space",
+    "Quick document attachment UX"
+  ],
+  "when_not_to_use": [
+    "Large drag-and-drop zones (use card-upload)",
+    "Multi-file galleries (use gallery-upload)"
+  ],
+  "accessibility_notes": "Headless; a11y depends on the wrapper. Use a labeled button for the trigger.",
+  "customization_guide": "Configure multiple/accept/maxSize as needed. Render a compact button + filename label using state.files.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 387,
+  "tags": ["file-upload", "compact", "drag-and-drop", "hook", "headless", "form", "react", "ui-primitive", "input"],
+  "similar_components": ["sean0205/file-upload", "sean0205/file-upload/avatar-upload", "sean0205/file-upload/card-upload"]
+}

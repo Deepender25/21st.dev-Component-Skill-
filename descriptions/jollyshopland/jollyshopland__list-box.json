@@ -1,0 +1,82 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box",
+  "name": "list-box",
+  "slug": "list-box",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "A primitives library that wraps react-aria-components' ListBox, ListBoxItem, Header, Section and Collection into shadcn-styled list panels. ListBox renders a rounded-md bordered bg-popover panel with shadow-md and empty-state centering; ListBoxItem shows a Check icon when selected (in selection mode), with hovered/focused accent backgrounds and disabled dimming. Headers and Sections are re-exported for grouping.",
+  "design_language": "shadcn-style listbox — rounded-md border bg-popover shadow-md panel, sm-text items with rounded-sm hover/focus accent backgrounds, pl-8 left padding in selection mode to host the absolute-positioned Check icon, and a muted empty-state copy.",
+  "aesthetic": "Enterprise SaaS list panel / dropdown content.",
+  "components_breakdown": [
+    "ListBox: aria listbox with rounded-md border bg-popover shadow-md and empty-state styling",
+    "ListBoxItem: aria item with Check icon when selected, hover/focus accent, disabled dimming",
+    "ListBoxHeader: aria header with py-1.5 pl-8 pr-2 text-sm font-semibold",
+    "ListBoxSection: re-export of AriaListBoxSection for grouping",
+    "ListBoxCollection: re-export of AriaCollection for nested dynamic collections"
+  ],
+  "key_features": [
+    "Built on react-aria-components ListBox for full selection + keyboard semantics",
+    "Auto-rendered Check icon when an item is selected (selection mode)",
+    "Hover and focus accent backgrounds via data attributes",
+    "Empty-state centering via data-[empty] Tailwind variants",
+    "Section + Header + Collection re-exports for grouped/nested data"
+  ],
+  "interactions": [
+    "Click item toggles selection (in selection mode)",
+    "Hover/focus highlights with accent background",
+    "Selected item shows a Check icon at left",
+    "Keyboard arrow navigation across items (react-aria)",
+    "Disabled items dim to opacity-50 and block interaction"
+  ],
+  "when_to_use": [
+    "Dropdown list content for Select, Menu, or ComboBox",
+    "Standalone selectable list panels (e.g., filter facets)",
+    "Anywhere accessible list selection is required",
+    "Grouped/nested collections via Section + Header"
+  ],
+  "when_not_to_use": [
+    "Inline flat lists with no selection (use a plain <ul>)",
+    "Apps not using react-aria-components",
+    "Tables with columns (use the table component)"
+  ],
+  "accessibility_notes": "Built on react-aria-components ListBox, so it exposes proper listbox/option roles, selection state, and full keyboard navigation for screen readers.",
+  "customization_guide": "Override className on any primitive. Toggle selection mode via the selectionMode prop on ListBox. Use Section + Header for grouped lists, and Collection for nested dynamic data.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "dropdown",
+    "selection",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "shadcn/command",
+    "jollyshopland/select-1"
+  ]
+}

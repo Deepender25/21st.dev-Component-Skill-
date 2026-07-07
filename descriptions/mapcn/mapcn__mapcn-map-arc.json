@@ -1,0 +1,64 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-map-arc",
+  "name": "MapArc",
+  "slug": "mapcn-map-arc",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-map-arc.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-map-arc",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-map-arc/default/preview.1755259640000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-map-arc/default/video.1755259640000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 178,
+  "likes": 0,
+  "bookmarks": 289,
+  "created_at": "2025-08-15T11:13:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles the mapcn maplibre library with a focus on the MapArc primitive: a React component that adds a curved great-circle-style line layer between pairs of points, with merged base/hover paint properties, an invisible wider hit layer for easier interaction, and onClick/onHover callbacks. The arc curvature and sample count are tunable.",
+  "design_language": "Same shadcn-flavoured maplibre token system: rounded control buttons, theme-aware styles, and shadcn design tokens for marker/popup content. Arcs use MapLibreGL line paint properties with sensible defaults (color, width, opacity).",
+  "aesthetic": "arc-flow maplibre wrapper for connection visualisations",
+  "components_breakdown": [
+    "MapArc<T> — adds a geojson source + visible line layer + invisible wider hit layer for arcs, with onClick/onHover handlers and merged base+hover paint",
+    "Plus full library: Map, MapMarker, MarkerContent, MarkerPopup, MarkerTooltip, MarkerLabel, MapPopup, MapControls, MapRoute, MapClusterLayer"
+  ],
+  "key_features": [
+    "Curved arc coordinates via buildArcCoordinates (curvature + samples tunable)",
+    "Separate visible line layer and invisible hit layer for easier mouse targeting",
+    "Merged base + hover paint properties",
+    "Click and hover handlers wired through refs to avoid stale closures",
+    "beforeId support for layer ordering",
+    "Auto-generated or explicit id for source/layer naming",
+    "Generic over T extends MapArcDatum"
+  ],
+  "interactions": [
+    "Hover an arc to apply hoverPaint and fire onHover",
+    "Click an arc to fire onClick with the source datum",
+    "Mouse leave to revert to base paint"
+  ],
+  "when_to_use": [
+    "Visualising connections between cities (flight paths, trade routes)",
+    "Network topology maps with hub-to-hub arcs",
+    "Migration or flow visualisations",
+    "Dashboards showing relationships between geographic points"
+  ],
+  "when_not_to_use": [
+    "Static route maps where a straight line is clearer",
+    "Apps without maplibre-gl installed",
+    "Tiny maps where arc curvature is invisible"
+  ],
+  "accessibility_notes": "Arc hit areas are invisible wider lines; they are not keyboard-focusable. Arc interactions are pointer-only. Provide a tabular list of connections for keyboard users.",
+  "customization_guide": "Pass data: { from: [lng,lat], to: [lng,lat], ...properties }[]. Tune curvature (default 0.5) and samples (default 64). Provide paint and hoverPaint with MapLibreGL line paint properties. Use beforeId to control layer ordering. Set interactive=false for non-interactive arcs.",
+  "dependencies": {
+    "runtime": ["maplibre-gl", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 1846,
+  "tags": ["map", "arc", "maplibre", "geospatial", "flight-paths", "connections", "hover-animation", "interactive", "dark-mode", "shadcn", "tailwind"],
+  "similar_components": ["mapcn/mapcn-map", "mapcn/mapcn-map-route", "mapcn/mapcn-map-arc/interactive-arcs"]
+}

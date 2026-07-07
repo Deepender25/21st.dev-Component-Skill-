@@ -1,0 +1,97 @@
+{
+  "uid": "originui/components/originui/select",
+  "name": "Select",
+  "slug": "select",
+  "author": "originui",
+  "source_path": "components/originui/select.tsx",
+  "url": "https://21st.dev/@originui/components/select",
+  "preview_url": "https://cdn.21st.dev/user_originui/select/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 865,
+  "likes": 12,
+  "bookmarks": 50,
+  "created_at": "2025-01-20T16:56:54.478619",
+  "original_prompt": "Enhanced shadcn/ui select",
+  "what_it_does": "A Radix UI select wrapper that exports Select, SelectTrigger, SelectContent, SelectItem, SelectGroup, SelectLabel, SelectValue, SelectSeparator, and SelectScrollUp/DownButton \u2014 the variant name '' describes the demo presentation on 21st.dev. The trigger is a 9-unit-tall bordered control with a chevron, the popper content has fade/zoom/slide enter-exit animations, the active item shows a CheckIcon indicator, and long lists get scroll-up/down buttons.",
+  "design_language": "shadcn/ui form-control aesthetic: hairline border-input, rounded-lg corners, shadow-sm with shadow-black/5 depth, muted-foreground placeholders, focus-visible 3px ring at 20% opacity, and popper-positioned content that matches the trigger width via --radix-select-trigger-width.",
+  "aesthetic": "Crisp enterprise form select \u2014 neutral, dense, SaaS-grade.",
+  "components_breakdown": [
+    "Select \u2014 Radix Root (value/onValueChange, controlled or uncontrolled)",
+    "SelectGroup \u2014 logical grouping for options",
+    "SelectValue \u2014 placeholder/selected-value renderer",
+    "SelectTrigger \u2014 h-9 bordered button with chevron icon",
+    "SelectContent \u2014 portal-rendered popper with animations and scroll buttons",
+    "SelectItem \u2014 option row with absolute-positioned CheckIcon indicator",
+    "SelectLabel \u2014 muted group label inside the content",
+    "SelectSeparator \u2014 hairline divider between groups",
+    "SelectScrollUpButton / SelectScrollDownButton \u2014 chevron buttons for long lists"
+  ],
+  "key_features": [
+    "Popper positioning with side/align slide-in animations",
+    "Active-item check indicator (CheckIcon, 16px)",
+    "Built-in scroll-up/down buttons for long option lists",
+    "Disabled state styling via data-[disabled] selectors",
+    "Max-height clamped to available viewport height",
+    "Ref-forwarding components with displayName set",
+    "Composable with shadcn/ui tokens (--input, --popover, --ring)"
+  ],
+  "interactions": [
+    "Click trigger opens the popper content",
+    "Click an item to select it and close the popper",
+    "Hover and keyboard focus highlight items with bg-accent",
+    "Type-ahead filtering and arrow-key navigation (via Radix)",
+    "Escape closes the popper and returns focus to the trigger"
+  ],
+  "when_to_use": [
+    "Picking one value from a small-to-medium list of known options",
+    "Form fields where a native <select> feels too crude",
+    "Settings and filter panels",
+    "Anywhere you need grouped, separated, or icon-prefixed options"
+  ],
+  "when_not_to_use": [
+    "Long searchable lists (use a Combobox or command palette)",
+    "Multi-select (use checkboxes or a multi-select primitive)",
+    "When native mobile picker UX is preferred"
+  ],
+  "accessibility_notes": "Radix select exposes correct listbox semantics, roving tabindex, type-ahead, and keyboard navigation out of the box. Always supply an aria-label or visible label via SelectLabel for screen-reader users.",
+  "customization_guide": "Pass className to any subcomponent \u2014 cn() merges with defaults. Swap the trigger height, border color, or shadow via Tailwind utilities. To build variant demos (avatar options, error states, etc.) compose SelectItem children with your own icon/avatar/text \u2014 the primitive does not hard-code them.",
+  "dependencies": {
+    "runtime": [
+      "@radix-ui/react-select",
+      "@radix-ui/react-icons"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 149,
+  "tags": [
+    "select",
+    "dropdown",
+    "radix-ui",
+    "shadcn",
+    "form-control",
+    "tailwind",
+    "popper",
+    "react",
+    "ui-primitive",
+    "combo-box",
+    "menu",
+    "accessibility"
+  ],
+  "similar_components": [
+    "originui/select",
+    "shadcn/ui/select",
+    "originui/select__select-with-placeholder",
+    "originui/select__options-with-avatar"
+  ]
+}

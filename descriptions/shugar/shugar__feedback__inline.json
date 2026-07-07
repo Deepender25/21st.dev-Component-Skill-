@@ -1,0 +1,79 @@
+{
+  "uid": "shugar/components/shugar/feedback/inline",
+  "name": "feedback",
+  "slug": "feedback",
+  "author": "shugar",
+  "source_path": "components/shugar/feedback/inline.tsx",
+  "url": "https://21st.dev/@shugar/components/feedback/inline",
+  "preview_url": "https://cdn.21st.dev/shugar/feedback/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 56,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A feedback widget for collecting user sentiment and free-form comments.",
+  "what_it_does": "Same Feedback component as the default, demonstrated with `type=\"inline\"`. The inline variant renders as a pill-shaped bar (rounded-[30px]) containing the label and four emoji buttons; clicking an emoji expands the pill vertically (max-h-12 → max-h-[243px] with rounded-xl) to reveal a Textarea + Send form. Clicking outside collapses the pill and clears the selected emoji.",
+  "design_language": "Vercel/Geist inline feedback pill — collapsed state is a 30px-radius pill with shadow-border-small; expanded state swaps to rounded-xl and grows vertically with a smooth max-h + opacity transition. The form body uses the same Textarea + emoji-row layout as the default variant.",
+  "aesthetic": "SaaS inline feedback pill, Vercel Geist style.",
+  "components_breakdown": [
+    "Feedback — exported component, inline variant demo (type=\"inline\")",
+    "Inline — internal pill component with expand-on-emoji-click behavior"
+  ],
+  "key_features": [
+    "Collapsed state: 30px-radius pill with label + four emoji buttons",
+    "Expanded state: rounded-xl, max-h-[243px], reveals Textarea + Send",
+    "Smooth max-h + opacity transitions (300ms)",
+    "Click-outside collapses the pill and clears the emoji selection",
+    "Selected emoji state highlights with blue-300 + blue-900",
+    "Textareas auto-focus when expanded"
+  ],
+  "interactions": [
+    "Click an emoji to expand the pill and reveal the form",
+    "Click the same emoji again to collapse (deselect)",
+    "Click outside to collapse and clear",
+    "Click Send (no handler wired — consumer responsibility)"
+  ],
+  "when_to_use": [
+    "Inline feedback prompts at the end of articles / docs",
+    "Compact spaces where a popover would overflow",
+    "Sidebar feedback widgets that should expand on interaction"
+  ],
+  "when_not_to_use": [
+    "When a popover (default mode) reads better — inline expansion can shift surrounding layout",
+    "Apps where the pill must always be expanded — the component starts collapsed"
+  ],
+  "accessibility_notes": "Same as default — no role=\"dialog\" or aria-expanded on the pill container. Emoji buttons lack aria-labels. The Textarea has no visible label. Add these at the call site for production a11y.",
+  "customization_guide": "Pass `type=\"inline\"` and a `label`. The max-h-[243px] expanded height is hard-coded — adjust if your Textarea needs more room. The collapse-on-outside-click behavior is built-in via useClickOutside.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 365,
+  "tags": [
+    "feedback",
+    "widget",
+    "inline",
+    "pill",
+    "expandable",
+    "sentiment",
+    "emoji",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/feedback",
+    "shugar/toast",
+    "shugar/material-1"
+  ]
+}

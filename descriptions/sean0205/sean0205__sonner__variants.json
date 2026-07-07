@@ -1,0 +1,62 @@
+{
+  "uid": "sean0205/components/sean0205/sonner/variants",
+  "name": "sonner",
+  "slug": "sonner",
+  "author": "sean0205",
+  "source_path": "components/sean0205/sonner/variants.tsx",
+  "url": "https://21st.dev/@reui/components/sonner/variants",
+  "preview_url": "https://cdn.21st.dev/sean0205/sonner/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": null,
+  "what_it_does": "Same Sonner wrapper source as sonner.tsx, packaged as a demo focused on the per-data-type variant colors. The Toaster injects CSS selectors that recolor success (text-success), info (text-info), and error (text-destructive) toasts via the parent .toaster group — both the icon and the title get the semantic color. Like the base sonner.tsx, the wrapper syncs theme via next-themes and applies shadcn classNames to every part of the toast.",
+  "design_language": "shadcn-themed Sonner toaster with semantic variant colors — success/info/error toasts get their icon and title tinted, while the body stays bg-background with text-foreground and text-muted-foreground description. Action buttons get bg-primary, cancel buttons get bg-secondary.",
+  "aesthetic": "Enterprise SaaS toast system — variant-colored notifications.",
+  "components_breakdown": [
+    "Toaster: default export wrapping Sonner's Toaster with useTheme and shadcn classNames, exposing per-data-type color selectors"
+  ],
+  "key_features": [
+    "Per-data-type semantic colors (success, info, error) on icon and title",
+    "Theme sync with next-themes (defaults to 'system')",
+    "Customizable toastOptions.classNames for toast body, description, action, cancel",
+    "Detects nested [role=alert] and strips toast chrome",
+    "Pass-through props for all Sonner Toaster options"
+  ],
+  "interactions": [
+    "Toasts appear in the configured position",
+    "Hover to highlight, click to dismiss",
+    "Action button triggers toastOptions.action",
+    "Cancel button dismisses the toast"
+  ],
+  "when_to_use": [
+    "Toast systems where success/info/error visual distinction is critical",
+    "Forms with semantic feedback (green success, red error)",
+    "Background job notifications with semantic states",
+    "Anywhere you want shadcn-themed variant-colored toasts"
+  ],
+  "when_not_to_use": [
+    "Custom toast UIs that don't use Sonner",
+    "Inline alert banners (use the alert-1 family)",
+    "Modal-style blocking dialogs (use Dialog)"
+  ],
+  "accessibility_notes": "Sonner toasts are announced via role='status' with aria-live='polite' by default. Color is not the sole signal — each variant has an icon (success check, info i, error x). Verify semantic colors meet WCAG AA contrast.",
+  "customization_guide": "Override the per-data-type className selectors for custom semantic palettes. Swap icon sets via Sonner's built-in icon props. Position toasts via the position prop on Toaster.",
+  "dependencies": {
+    "runtime": ["sonner", "next-themes"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 31,
+  "tags": ["sonner", "toast", "notification", "shadcn", "semantic-colors", "success", "error", "info", "design-system", "tailwind", "feedback", "dark-mode"],
+  "similar_components": ["sean0205/sonner", "sean0205/alert-1/mono", "sean0205/alert-1/light"]
+}

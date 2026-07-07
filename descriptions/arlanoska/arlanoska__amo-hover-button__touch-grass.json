@@ -1,0 +1,58 @@
+{
+  "uid": "arlanoska/components/arlanoska/amo-hover-button/touch-grass",
+  "name": "amo-hover-button",
+  "slug": "amo-hover-button",
+  "author": "arlanoska",
+  "source_path": "components/arlanoska/amo-hover-button/touch-grass.tsx",
+  "url": "https://21st.dev/@arlanoska/components/amo-hover-button/touch-grass",
+  "preview_url": "https://cdn.21st.dev/larsen66/amo-hover-button/touch-grass/preview.1783012679824.png",
+  "video_url": "https://cdn.21st.dev/larsen66/amo-hover-button/touch-grass/video.1783012679824.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 2,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-07-02T16:36:30.629588",
+  "original_prompt": "A small pill button that reveals a short video on hover, where the word puffs up into glossy 3D letters (as seen on amo.co). The puffy part is only a video: the button plays it forward on hover and plays a reversed clip on leave. Extras from the original: a magnetic pointer drift, a springy press squish, a wobbly playback-rate curve, tiny WebAudio hover/click sounds, and haptic taps. Zero dependencies.",
+  "what_it_does": "Renders the amo HoverVideoButton configured with the 'touch grass' label and its corresponding puff-up video — a tongue-in-cheek CTA whose hover reveals the word inflating into glossy 3D letters and whose press squishes with a spring. The same engine (magnetic drift, WebAudio blips, haptics, reverse-deflate clip on leave) applies; only the label and source clip differ.",
+  "design_language": "Soft neumorphic pill with inner highlights, gradient body, and inset bevels. Same three-variant material system as the base button (light/blue/dark), with the natural-green light variant as the showcase.",
+  "aesthetic": "playful SaaS marketing button, cheeky 'touch grass' CTA, glossy puffy 3D word reveal",
+  "components_breakdown": [
+    "HoverVideoButton — the main pill component (previewed with the 'touch grass' label)",
+    "Sources — internal helper rendering the codec ladder (av1/vp9 webm + mp4, or VP9-alpha webm + HEVC-alpha mp4)",
+    "variantParts — internal helper returning className/style/overlays for the variants",
+    "blip/buttonHover/buttonClick — internal WebAudio synth helpers"
+  ],
+  "key_features": [
+    "Forward puff-up video on hover, reverse deflate video on leave",
+    "Magnetic pointer drift, spring press squish, wobbly playback rate",
+    "WebAudio synth with balloon/water/earth timbres + haptic taps",
+    "Three material variants: light, blue, dark",
+    "Honours prefers-reduced-motion and pointer-fine media queries"
+  ],
+  "interactions": [
+    "Hover plays the forward puff-up clip",
+    "Leave plays the reverse deflate clip",
+    "Press triggers a spring squish impulse and a click sound"
+  ],
+  "when_to_use": [
+    "Playful marketing CTAs that benefit from a 'touch grass' vibe",
+    "Hero sections inspired by amo.co's puffy hover treatment"
+  ],
+  "when_not_to_use": [
+    "Serious transactional flows where cheeky copy undermines trust",
+    "Pages without prepared alpha-channel video clips"
+  ],
+  "accessibility_notes": "The button is a real <button type=\"button\"> so it remains keyboard-accessible. Reduced-motion users skip the video playback. Haptics and audio respect a localStorage ui-muted flag.",
+  "customization_guide": "Point `video` and `reverseVideo` at the 'touch grass' clip base paths and set `alpha` to true. Tune `variant` and `sound` to change material and audio timbre.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 504,
+  "tags": ["button", "hover-animation", "video", "magnetic", "spring", "webaudio", "haptics", "micro-interaction", "pill", "marketing", "playful"],
+  "similar_components": ["arlanoska/amo-hover-button", "arlanoska/amo-hover-button__do-not-press", "arlanoska/color-depth"]
+}

@@ -1,0 +1,66 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-list-box/controlled",
+  "name": "heroui-list-box",
+  "slug": "heroui-list-box",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-list-box/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-list-box/controlled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-list-box/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 ListBox — accessible selectable list with controlled/uncontrolled state, multi-select, sections, virtualization, custom icons and render functions.",
+  "what_it_does": "Re-exports HeroUI v3's ListBox and supporting primitives in the controlled variant, where the selected key(s) are driven by React state. This is a thin client wrapper that imports HeroUI styles and re-exports ListBox, Label, Description, Header, Separator, Surface, Avatar, Kbd, Virtualizer, and ListLayout for use in controlled-selection list scenarios.",
+  "design_language": "HeroUI v3 token-driven list styling — clean rows with consistent padding, hover and selection states, and optional section headers/separators. Theming is inherited from the HeroUI design tokens.",
+  "aesthetic": "modern saas selectable list",
+  "components_breakdown": [
+    "ListBox — HeroUI accessible selectable list primitive",
+    "Label — field label element",
+    "Description — secondary description text for list items",
+    "Header — section header element",
+    "Separator — visual divider between sections",
+    "Surface — HeroUI container primitive",
+    "Avatar — HeroUI avatar element for list items",
+    "Kbd — keyboard shortcut indicator element",
+    "Virtualizer — virtualization helper for long lists",
+    "ListLayout — layout helper for list content"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 ListBox with controlled selection",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Includes Virtualizer and ListLayout helpers for long lists"
+  ],
+  "interactions": [
+    "Selection driven by React state via selectedKey/onChange props",
+    "Keyboard navigation (Arrow keys, Enter, Space) handled by the primitive"
+  ],
+  "when_to_use": [
+    "Lists where the parent must read or validate the current selection",
+    "Settings panels with selectable options",
+    "HeroUI v3 apps needing accessible single- or multi-select lists"
+  ],
+  "when_not_to_use": [
+    "Uncontrolled lists that don't need parent state",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility (listbox role, option semantics, keyboard navigation, selection announcements) is delegated to the HeroUI ListBox primitive, which follows WAI-ARIA listbox patterns.",
+  "customization_guide": "Items, selection, and rendering are configured at the call site; theme tokens control row padding, hover, and selection colors. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 29,
+  "tags": ["list-box", "selectable-list", "controlled", "heroui", "client-component", "ui-primitive", "re-export", "accessible-list"],
+  "similar_components": ["hero_ui/heroui-select", "hero_ui/heroui-radio-group"]
+}

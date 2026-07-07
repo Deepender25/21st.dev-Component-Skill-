@@ -1,0 +1,76 @@
+{
+  "uid": "base-ui/components/base-ui/dialog-2",
+  "name": "dialog-2",
+  "slug": "dialog-2",
+  "author": "base-ui",
+  "source_path": "components/base-ui/dialog-2.tsx",
+  "url": "https://21st.dev/@base-ui/components/dialog-2",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": null,
+  "what_it_does": "A centered modal dialog opened by a 'View notifications' button, showing a title, description, and a Close action. Built on Base UI's Dialog primitives with a semi-transparent backdrop, scale/opacity enter/exit transitions, and a 150ms duration.",
+  "design_language": "Minimal flat — gray-50 button with gray-200 border, gray-50 popup with hairline outline and soft shadow. Backdrop is 20% black (70% in dark mode). Centered with translate(-50%, -50%) and a slight -mt-8 offset.",
+  "aesthetic": "Notifications dialog demo, restrained and editorial.",
+  "components_breakdown": [
+    "ExampleDialog (default) — Dialog.Root with trigger",
+    "Dialog.Trigger — 'View notifications' button",
+    "Dialog.Portal / Backdrop / Popup — floating layer with backdrop",
+    "Dialog.Title / Description — heading and body text",
+    "Dialog.Close — 'Close' button"
+  ],
+  "key_features": [
+    "20% black backdrop (70% dark mode)",
+    "Scale + opacity enter/exit transitions (150ms)",
+    "Max-width responsive (calc(100vw-3rem))",
+    "Centered with translate offset",
+    "Focus-visible outline ring (blue-800)"
+  ],
+  "interactions": [
+    "Click 'View notifications' to open",
+    "Click 'Close' or backdrop or Escape to close",
+    "Popup scales in from 0.9 with fade"
+  ],
+  "when_to_use": [
+    "Modal confirmations and notifications",
+    "Any focused task requiring user attention",
+    "Forms that benefit from modal context"
+  ],
+  "when_not_to_use": [
+    "Quick info (use a popover or tooltip)",
+    "Critical alerts needing interrupt (use alertdialog variant)"
+  ],
+  "accessibility_notes": "Base UI Dialog handles focus trap, Escape to close, and ARIA dialog semantics. Title and Description are properly associated via Dialog.Title / Dialog.Description.",
+  "customization_guide": "Replace the dialog content. Adjust popup width (w-96) and max-width. Backdrop opacity is on Dialog.Backdrop — increase for more overlay. Transition duration (150ms) is in the className.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 28,
+  "tags": [
+    "dialog",
+    "modal",
+    "base-ui",
+    "minimal",
+    "tailwind",
+    "demo",
+    "notification",
+    "accessibility"
+  ],
+  "similar_components": [
+    "base-ui/dialog-2__alert-dialog",
+    "shadcn/dialog",
+    "21stdev/dialog"
+  ]
+}

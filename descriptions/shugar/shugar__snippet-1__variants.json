@@ -1,0 +1,58 @@
+{
+  "uid": "shugar/components/shugar/snippet-1/variants",
+  "name": "snippet-1",
+  "slug": "snippet-1",
+  "author": "shugar",
+  "source_path": "components/shugar/snippet-1/variants.tsx",
+  "url": "https://21st.dev/@shugar/components/snippet-1/variants",
+  "preview_url": "https://cdn.21st.dev/shugar/snippet-1/default/preview.1752151862320.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 81,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T12:51:18.861907",
+  "original_prompt": "Display a snippet of copyable code for the command line.",
+  "what_it_does": "Same Snippet component as the base entry; the variant preview showcases the full set of color variants side by side — default (neutral), success (blue), warning (amber), and error (red). Each uses the same monospaced CLI layout but swaps the background, text, and icon fill tokens to communicate status.",
+  "design_language": "Geist/Vercel status-colored snippet palette: success uses bg-blue-100/text-blue-900, warning uses bg-amber-100/text-amber-900, error uses bg-red-100/text-red-900, and default uses bg-background-100/text-gray-1000. All share the same hairline border, rounded-md shape, and 13px monospaced text.",
+  "aesthetic": "Status-aware CLI snippet gallery.",
+  "components_breakdown": [
+    "Snippet — root container with type-driven color resolution via getVariant()",
+    "variant map — default/success/warning/error/inverted token triplets",
+    "Copy + Check SVGs — recolored per-variant via the inherited fill class"
+  ],
+  "key_features": [
+    "Four status color variants (default, success, warning, error) plus inverted",
+    "Each variant swaps background, text, and fill tokens atomically",
+    "All base Snippet features (multi-line, prompt, onCopy, width) preserved",
+    "Variants communicate outcome — useful for diagnostic copy blocks"
+  ],
+  "interactions": [
+    "Click copy writes to clipboard",
+    "Icon swap copy → check for ~2s",
+    "Variant color persists through the animation"
+  ],
+  "when_to_use": [
+    "Success pages with a copyable confirmation command",
+    "Error pages surfacing a diagnostic command in red",
+    "Warning banners pairing a snippet with an amber callout",
+    "Any context where the snippet's status should match surrounding UI"
+  ],
+  "when_not_to_use": [
+    "When the snippet is purely informational — default neutral reads cleaner",
+    "When variant colors clash with your brand palette — override the variant map"
+  ],
+  "accessibility_notes": "Status color is reinforced by surrounding context (page section, icon), not color alone — good practice. The copy icon's keyboard/label caveat still applies.",
+  "customization_guide": "Edit the `variant` map in the source to swap status colors; each entry is a {background, text, fill} triplet of Tailwind classes. Adding a new type means extending both the variant map and the TSnippetType union.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": ["snippet", "code-block", "copy-to-clipboard", "variants", "status", "geist", "vercel-style", "tailwind", "terminal", "callout"],
+  "similar_components": ["shugar/snippet-1", "shugar/note", "shugar/snippet-1/inverted"]
+}

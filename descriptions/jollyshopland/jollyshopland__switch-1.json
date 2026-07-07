@@ -1,0 +1,79 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/switch-1",
+  "name": "switch-1",
+  "slug": "switch-1",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/switch-1.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/switch-1",
+  "preview_url": "https://cdn.21st.dev/larsen66/switch-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Switch component",
+  "what_it_does": "A primitives library that wraps react-aria-components' Switch into a shadcn-styled toggle. It renders a h-6 w-11 pill track with a size-5 circular thumb that slides from translate-x-0 to translate-x-5 when selected. The track shows bg-input when off and bg-primary when on, supports disabled and readonly states via data attributes, and exposes a focus-visible ring on the group.",
+  "design_language": "shadcn-style toggle switch — rounded-full pill track, soft shadow on the thumb, transition-colors on the track, and transition-transform on the thumb. Selected state uses the primary token, disabled dims opacity to 50, and readonly forces cursor-default.",
+  "aesthetic": "Enterprise SaaS form toggle, minimal shadcn aesthetic.",
+  "components_breakdown": [
+    "Switch: aria switch wrapper with group + child track and thumb",
+    "Track div: h-6 w-11 rounded-full pill with bg-input/bg-primary states",
+    "Thumb div: size-5 rounded-full bg-background shadow-lg that translates on select",
+    "Children: optional label text rendered after the switch"
+  ],
+  "key_features": [
+    "Built on react-aria-components Switch for full semantics",
+    "Selected/disabled/readonly states via Tailwind data-attribute variants",
+    "Smooth thumb translate transition",
+    "Focus-visible ring offset for keyboard users",
+    "Composable children slot for inline labels"
+  ],
+  "interactions": [
+    "Click the switch toggles selected state",
+    "Keyboard Space/Enter toggles via react-aria",
+    "Selected thumb slides right (translate-x-5)",
+    "Disabled switch dims opacity and shows not-allowed cursor",
+    "Readonly switch keeps default cursor and blocks toggle"
+  ],
+  "when_to_use": [
+    "Settings panels for binary preferences",
+    "Form fields representing on/off flags",
+    "Anywhere a lightweight accessible toggle is needed"
+  ],
+  "when_not_to_use": [
+    "Multi-state options (use a Select or RadioGroup)",
+    "Apps not using react-aria-components",
+    "Marketing hero switches where custom animation is required"
+  ],
+  "accessibility_notes": "Built on react-aria-components Switch, so it exposes proper role=switch, aria-checked, keyboard activation, and focus-visible ring for screen readers.",
+  "customization_guide": "Adjust track dimensions via the inner track div className. Swap primary/input tokens via Tailwind CSS variables for theming. Children render inline as a label after the switch.",
+  "dependencies": {
+    "runtime": ["react-aria-components"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 53,
+  "tags": [
+    "switch",
+    "toggle",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "enterprise",
+    "tailwind",
+    "saas",
+    "input"
+  ],
+  "similar_components": [
+    "shadcn/switch"
+  ]
+}

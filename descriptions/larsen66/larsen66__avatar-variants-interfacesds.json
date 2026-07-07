@@ -1,0 +1,60 @@
+{
+  "uid": "larsen66/components/larsen66/avatar-variants-interfacesds",
+  "name": "avatar-variants-interfacesds",
+  "slug": "avatar-variants-interfacesds",
+  "author": "larsen66",
+  "source_path": "components/larsen66/avatar-variants-interfacesds.tsx",
+  "url": "https://21st.dev/@reapollo/components/avatar-variants-interfacesds",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 53,
+  "created_at": "2025-09-12T14:10:10.468629",
+  "original_prompt": "Here is expand on hover ",
+  "what_it_does": "A shadcn-style Avatar primitive set built on `@radix-ui/react-avatar`. Exports Avatar (root), AvatarImage and AvatarFallback. The root is an 8-unit (size-8) rounded-full overflow-hidden container; the image is aspect-square size-full; the fallback is centered with bg-muted.",
+  "design_language": "Default shadcn/ui Avatar: minimal size-8 rounded-full container, aspect-square image, muted-background fallback. Identical to the standard shadcn Avatar primitive so it slots into any shadcn project.",
+  "aesthetic": "Default shadcn/ui Avatar primitive.",
+  "components_breakdown": [
+    "Avatar — Radix Root wrapper with size-8 rounded-full overflow-hidden",
+    "AvatarImage — Radix Image with aspect-square size-full",
+    "AvatarFallback — Radix Fallback with bg-muted centered"
+  ],
+  "key_features": [
+    "Built on Radix UI Avatar primitive",
+    "data-slot attributes for theming hooks",
+    "Size-8 default with rounded-full",
+    "Muted-background fallback for when the image fails to load",
+    "Aspect-square image to prevent layout shift"
+  ],
+  "interactions": [
+    "If the image loads, AvatarFallback is hidden by Radix",
+    "If the image fails, AvatarFallback appears automatically"
+  ],
+  "when_to_use": [
+    "User profile avatars in shadcn/ui apps",
+    "Anywhere you'd use the standard shadcn Avatar primitive",
+    "Comment or list rows showing user images with graceful fallback"
+  ],
+  "when_not_to_use": [
+    "Apps not using Radix UI or shadcn",
+    "Cases needing custom avatar shapes (square, ringed)"
+  ],
+  "accessibility_notes": "Radix Avatar provides proper alt-text handling via AvatarImage and ensures the fallback is announced correctly. Always pass an alt prop to AvatarImage.",
+  "customization_guide": "Override sizes via the className prop (default size-8). The fallback uses bg-muted by default — swap for a colored background or initials style.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-avatar"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 54,
+  "tags": ["avatar", "shadcn", "radix-ui", "primitive", "minimal", "image", "fallback", "user", "accessible"],
+  "similar_components": []
+}

@@ -1,0 +1,81 @@
+{
+  "uid": "coss.com/components/coss.com/field/textarea",
+  "name": "Field",
+  "slug": "field",
+  "author": "coss.com",
+  "source_path": "components/coss.com/field/textarea.tsx",
+  "url": "https://21st.dev/@coss.com/components/field/textarea",
+  "preview_url": "https://cdn.21st.dev/coss.com/field/default/preview.1774281231358.png",
+  "video_url": "https://cdn.21st.dev/coss.com/field/default/video.1774281231358.mp4",
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 14,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-03-20T18:05:17.634753",
+  "original_prompt": "A form field wrapper that provides labeling, description, and validation messaging for any input control. Supports required fields, disabled states, error messages, and real-time validity tracking via Base UI primitives.",
+  "what_it_does": "Ships the shared Field primitives wrapper used to build a labeled Textarea field: a vertical Field container with FieldLabel, FieldDescription, FieldControl, and FieldError slots that a Textarea control plugs into. The same source file backs every Field demo in the registry.",
+  "design_language": "shadcn-flavored Swiss minimalism with hairline borders, monochrome token-driven palette (foreground, muted-foreground, destructive), and generous gap-based vertical rhythm. Uses Base UI primitives under the hood and a small set of utility classes for typography and color.",
+  "aesthetic": "SaaS form library, clean developer-grade UI primitives.",
+  "components_breakdown": [
+    "Field — root wrapper rendering a vertical flex column that groups label, control, description, and error",
+    "FieldLabel — medium-weight label bound to its control via Base UI's label association",
+    "FieldItem — flex row container for inline field layouts",
+    "FieldDescription — small muted helper text shown under the control",
+    "FieldError — small destructive-colored validation message rendered when invalid",
+    "FieldControl — re-exported Base UI Control for wiring native inputs",
+    "FieldValidity — re-exported Base UI Validity primitive for real-time validity state tracking"
+  ],
+  "key_features": [
+    "Built on Base UI Field primitives for accessible label-control association",
+    "Token-driven colors via Tailwind (foreground, muted-foreground, destructive-foreground)",
+    "Composable: any input control can be wrapped",
+    "Real-time validity tracking via FieldValidity primitive",
+    "data-slot attributes for stable styling hooks"
+  ],
+  "interactions": [
+    "Native input focus propagates label highlighting through Base UI association",
+    "Invalid state triggers FieldError rendering and aria-invalid on the control",
+    "Disabled fields reduce opacity via data-disabled selectors"
+  ],
+  "when_to_use": [
+    "Wrapping a Textarea with label, description, and validation messaging",
+    "Long-form inputs like bios, comments, or notes",
+    "Reusable form-field scaffold across many input types"
+  ],
+  "when_not_to_use": [
+    "Standalone textareas without a label or validation",
+    "Bespoke field layouts that don't fit a vertical stack"
+  ],
+  "accessibility_notes": "Leverages Base UI's accessible label-control association and uses semantic destructive-foreground color for errors. The wrapper itself adds no keyboard handlers; a11y depends on the wrapped control.",
+  "customization_guide": "Colors and spacing are surfaced through Tailwind tokens — swap the destructive/muted/foreground CSS variables to retheme. The composition (label-on-top, error-below) is fixed; alternative layouts would require restructuring the JSX.",
+  "dependencies": {
+    "runtime": [
+      "@base-ui/react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 81,
+  "tags": [
+    "form",
+    "field",
+    "textarea",
+    "label",
+    "validation",
+    "base-ui",
+    "shadcn",
+    "tailwind",
+    "accessible",
+    "react"
+  ],
+  "similar_components": []
+}

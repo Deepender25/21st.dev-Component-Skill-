@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/avatar",
+  "name": "Avatar",
+  "slug": "avatar",
+  "author": "originui",
+  "source_path": "components/originui/avatar.tsx",
+  "url": "https://21st.dev/@originui/components/avatar",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Avatar",
+  "what_it_does": "Exports a styled Radix Avatar primitive set. Avatar is a 10×10 (h-10 w-10) rounded-full overflow-hidden container; AvatarImage is an aspect-square full-size img; AvatarFallback is a centered secondary-background span with text-xs that displays initials (or any fallback content) when the image fails to load or while it loads.",
+  "design_language": "Swiss-minimal shadcn-derived design with a perfectly circular cropped image container and a muted secondary background fallback. The default size (h-10 w-10) and rounded-full clip ensure consistent avatar presentation across the design system.",
+  "aesthetic": "Quiet, professional SaaS avatar with graceful image-loading fallback.",
+  "components_breakdown": [
+    "Avatar: forwardRef wrapper around Radix AvatarPrimitive.Root — relative, h-10 w-10, rounded-full, overflow-hidden",
+    "AvatarImage: forwardRef wrapper around Radix AvatarPrimitive.Image — aspect-square, full width/height",
+    "AvatarFallback: forwardRef wrapper around Radix AvatarPrimitive.Fallback — centered, bg-secondary, text-xs, inherits border radius"
+  ],
+  "key_features": [
+    "Built on @radix-ui/react-avatar — automatic fallback rendering when image fails to load",
+    "Default 10×10 size with rounded-full clip for consistent circular avatars",
+    "AvatarFallback uses bg-secondary and text-xs for a neutral initials placeholder",
+    "Border radius inherits via `rounded-[inherit]` so the fallback matches the root shape",
+    "All subcomponents forward refs and accept className overrides"
+  ],
+  "interactions": [
+    "Image loads → AvatarImage is visible",
+    "Image fails or is still loading → AvatarFallback is shown (Radix behaviour)",
+    "Hover/focus styling is left to the consumer — the component is presentation-only"
+  ],
+  "when_to_use": [
+    "User profile cards, comment threads, navigation menus",
+    "Anywhere you need to display a user's photo with graceful initials fallback",
+    "Testimonial or team-member grids where circular avatars anchor each entry"
+  ],
+  "when_not_to_use": [
+    "Non-circular image presentations (use a plain img with custom aspect ratio)",
+    "Icon-only badges that don't represent a person (use a Badge or Icon component)",
+    "Highly decorative profile images where the fallback would look out of place"
+  ],
+  "accessibility_notes": "Built on Radix Avatar which renders the fallback with appropriate ARIA when the image is unavailable. Always provide a meaningful AvatarFallback (e.g. user initials) so screen readers have a textual alternative.",
+  "customization_guide": "Pass a `className` to Avatar to change size (e.g. `h-12 w-12`) or shape (e.g. `rounded-none` for square). AvatarImage accepts className for object-fit adjustments. AvatarFallback className can override the background and text styling.",
+  "dependencies": { "runtime": ["@radix-ui/react-avatar"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 48,
+  "tags": ["avatar", "shadcn", "radix", "tailwind", "image", "fallback", "user", "profile", "saas", "minimal"],
+  "similar_components": ["originui/avatar/avatar-online", "originui/avatar/square", "originui/avatar/group-of-avatars", "shadcn/avatar"]
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "danielpetho/components/danielpetho/text-rotate/quote-card",
+  "name": "TextRotate",
+  "slug": "text-rotate",
+  "author": "danielpetho",
+  "source_path": "components/danielpetho/text-rotate/quote-card.tsx",
+  "url": "https://21st.dev/@danielpetho/components/text-rotate/quote-card",
+  "preview_url": "https://cdn.21st.dev/user_danielpetho/text-rotate/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1474,
+  "likes": 105,
+  "bookmarks": 0,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "A text component that switches the rendered text from a list.",
+  "what_it_does": "Variant of TextRotate positioned for quote-card use. The source file is a byte-identical copy of the base text-rotate.tsx, so the actual quote card layout lives at the consumer level. The component rotates through an array of strings (e.g. quotes) on a configurable interval, splitting each into characters/words/lines and revealing them with a staggered spring slide.",
+  "design_language": "Same pure-typography motion component: spring physics (damping 25, stiffness 300), no chrome, whitespace-pre-wrap wrapping, and inherited font styling from the surrounding card.",
+  "aesthetic": "Editorial quote-card carousel with light typographic motion.",
+  "components_breakdown": [
+    "TextRotate (forwardRef) — rotating-text container managing index state, splitting, auto-advance",
+    "TextRotateRef — imperative handle exposing next/previous/jumpTo/reset"
+  ],
+  "key_features": [
+    "Auto-rotation with loop toggle and configurable rotationInterval",
+    "Grapheme-safe splitting (characters, words, lines, custom) via Intl.Segmenter",
+    "Staggered entrance from first/last/center/random/numeric origin",
+    "Configurable motion variants and AnimatePresence mode",
+    "sr-only span preserves active text for screen readers"
+  ],
+  "interactions": [
+    "Automatic timed rotation (default 2000ms)",
+    "Imperative next/previous/jumpTo/reset via ref",
+    "onNext(index) callback on index change"
+  ],
+  "when_to_use": [
+    "Testimonial or quote carousels inside a card",
+    "Editorial pages that cycle through pull quotes",
+    "Marketing sections that emphasize one quote at a time"
+  ],
+  "when_not_to_use": [
+    "When you need full card chrome rather than just rotating text",
+    "Server components (declares \"use client\")",
+    "Quote pages where motion would distract from long-form reading"
+  ],
+  "accessibility_notes": "Includes an sr-only span with the active text and marks the animated copy aria-hidden. The surrounding card needs its own landmark semantics.",
+  "customization_guide": "Pass texts (your quotes), rotationInterval, splitBy, and staggerFrom to control behavior. Wrap inside your own quote card markup — the component only renders the rotating string.",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 252,
+  "tags": ["text-animation", "typewriter", "quote-card", "testimonial", "framer-motion", "spring-physics", "staggered-animation", "text-rotate", "character-split", "unicode-safe"],
+  "similar_components": ["danielpetho/text-rotate", "danielpetho/typewriter"]
+}

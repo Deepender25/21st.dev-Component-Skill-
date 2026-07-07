@@ -1,0 +1,56 @@
+{
+  "uid": "moumensoliman/components/moumensoliman/native-button/disabled",
+  "name": "native-button",
+  "slug": "native-button",
+  "author": "moumensoliman",
+  "source_path": "components/moumensoliman/native-button/disabled.tsx",
+  "url": "https://21st.dev/@moumensoliman/components/native-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the NativeButton primitive (same source as native-button.tsx) intended to demonstrate the disabled state. When disabled=true, the button applies opacity-50, grayscale, and cursor-not-allowed, and disables all hover/tap spring animations. The component still supports loading and glow props but the disabled demo focuses on the muted non-interactive state.",
+  "design_language": "Polished button primitive; disabled state renders with reduced opacity, grayscale filter, and not-allowed cursor — visually communicating non-interaction without removing the button from layout.",
+  "aesthetic": "Disabled CTA button for forms and multi-step flows.",
+  "components_breakdown": [
+    "NativeButton — wrapped shadcn Button with disabled, loading, and glow props",
+    "Disabled styling — opacity-50, grayscale, cursor-not-allowed applied via cn()",
+    "Hover/tap suppression — springs disabled when disabled or loading"
+  ],
+  "key_features": [
+    "disabled prop mutes the button (opacity-50, grayscale, cursor-not-allowed)",
+    "Hover/tap animations suppressed when disabled",
+    "Passes disabled through to underlying shadcn Button",
+    "Still composes with loading and glow props",
+    "useReducedMotion honored"
+  ],
+  "interactions": [
+    "Disabled: no hover/tap animation, not clickable",
+    "Enabled: spring scale 1.02 hover, 0.98 tap"
+  ],
+  "when_to_use": [
+    "Form submit buttons disabled until required fields are filled",
+    "Multi-step flows where the next action is gated",
+    "Demoing the visual difference between enabled and disabled states"
+  ],
+  "when_not_to_use": [
+    "Always-enabled buttons (use the base native-button instead)"
+  ],
+  "accessibility_notes": "The disabled prop is passed to the underlying shadcn Button which sets aria-disabled and prevents click handlers. Visual cues (opacity, grayscale) reinforce the disabled state for sighted users.",
+  "customization_guide": "Pass disabled to disable the button. The disabled styling is in the glassmorphismClassName conditional; tune opacity-50 and grayscale to match your design system.",
+  "dependencies": { "runtime": ["framer-motion", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 90,
+  "tags": ["button", "disabled", "form", "framer-motion", "shadcn", "primitive", "microinteraction"],
+  "similar_components": ["moumensoliman/native-button", "moumensoliman/native-button/loading", "moumensoliman/native-button/outline"]
+}

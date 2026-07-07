@@ -1,0 +1,55 @@
+{
+  "uid": "designali-in/components/designali-in/swirl",
+  "name": "swirl",
+  "slug": "swirl",
+  "author": "designali-in",
+  "source_path": "components/designali-in/swirl.tsx",
+  "url": "https://21st.dev/@aliimam/components/swirl",
+  "preview_url": "https://cdn.21st.dev/designali-in/swirl/default/preview.1755486352951.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 1456,
+  "created_at": "2025-08-18T03:06:02.3659",
+  "original_prompt": null,
+  "what_it_does": "A trivial useState counter component that increments or decrements an integer and displays it in a styled card with heading 'Component Example' and +/- buttons. Despite the 'swirl' name, there is no swirl animation in this file.",
+  "design_language": "Plain Tailwind utility card — flex-col items-center gap-4 p-4 rounded-lg with bold heading and +/- buttons.",
+  "aesthetic": "Generic starter placeholder card.",
+  "components_breakdown": [
+    "Component: default export with useState count, + and - buttons, h1 + h2 + flex gap-2 layout."
+  ],
+  "key_features": [
+    "useState counter",
+    "Tailwind utility layout",
+    "cn() helper for conditional classnames"
+  ],
+  "interactions": [
+    "Click +: setCount(prev => prev + 1)",
+    "Click -: setCount(prev => prev - 1)"
+  ],
+  "when_to_use": [
+    "As a starter scaffold for new component files",
+    "Demonstrating cn() helper usage"
+  ],
+  "when_not_to_use": [
+    "Production — this is a boilerplate placeholder",
+    "Anywhere a swirl animation is expected (the name is misleading)"
+  ],
+  "accessibility_notes": "Buttons have no aria-label or visible text — only '+' and '-' characters. Consider adding aria-label='Increment' / 'Decrement'.",
+  "customization_guide": "Replace the heading and counter logic with the intended component. The cn() helper and Tailwind layout can be reused.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": ["counter", "placeholder", "usestate", "starter", "designali-in"],
+  "similar_components": ["designali-in/wave-1", "designali-in/sphere"]
+}

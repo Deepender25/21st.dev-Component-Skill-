@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-with-link",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-with-link.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/alert-with-link",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 3,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Alert primitive in its action-slot configuration, intended for an alert with an embedded link. The forwardRef div carries role='alert', cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification floating mode, and a layout prop ('row' or 'complex'). Pass an anchor or shadcn Button-as-link into the action prop — it renders as a shrink-0 trailing element on the alert's right edge.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders and 50%-opacity semantic color borders. The action slot uses flex shrink-0 to keep the link tappable without wrapping. Row layout keeps the link inline; complex layout docks it to the upper-right.",
+  "aesthetic": "Inline alert with link CTA, design-system grade.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with action slot for the link",
+    "AlertTitle — h5 text-sm font-medium",
+    "AlertDescription — muted-foreground supporting text",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Action slot renders any ReactNode (typically a Next/link or anchor) at the trailing edge",
+    "Five semantic variants and two sizes via CVA",
+    "isNotification floating mode for elevated link alerts",
+    "Row and complex layouts fit short or multi-line copy"
+  ],
+  "interactions": [
+    "Click on the action node (an anchor, Button-as-link, or router Link) to navigate"
+  ],
+  "when_to_use": [
+    "Release notes / changelog pointers ('We shipped X — Read more')",
+    "Privacy or terms update prompts ('See the updated policy')",
+    "Inline alerts where the user should learn more before acting"
+  ],
+  "when_not_to_use": [
+    "Actionable confirm/dismiss pairs (use alert-with-multiple-actions)",
+    "Inline form errors (no navigation needed)"
+  ],
+  "accessibility_notes": "If the link is an icon-only button, give it an aria-label. role='alert' announces on mount, so ensure the link text reads sensibly when paired with the alert copy.",
+  "customization_guide": "Pass any link element via the action prop; for icon links use the complex layout to avoid baseline misalignment. Retheme by swapping the 50%-opacity border tokens inside alertVariants.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "link", "shadcn", "cva", "design-system", "notification", "cta", "semantic-colors", "forwardref", "primitive"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-with-action", "serafimcloud/alert-with-multiple-actions"]
+}

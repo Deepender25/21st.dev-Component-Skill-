@@ -1,0 +1,71 @@
+{
+  "uid": "shadcnspace/components/shadcnspace/accordion-space",
+  "name": "accordion-space",
+  "slug": "accordion-space",
+  "author": "shadcnspace",
+  "source_path": "components/shadcnspace/accordion-space.tsx",
+  "url": "https://21st.dev/@shadcnspace/components/accordion-space",
+  "preview_url": "https://cdn.21st.dev/lyanchouss/accordion-space/default/preview.1772631277914.png",
+  "video_url": "https://cdn.21st.dev/lyanchouss/accordion-space/default/video.1772631277914.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 2,
+  "likes": 0,
+  "bookmarks": 63,
+  "created_at": "2026-03-04T13:34:45.950361",
+  "original_prompt": "Here is Accordion component",
+  "what_it_does": "Renders a single-level shadcn Accordion with four sections (Documents, Projects, Settings, Team Members). Each trigger has a colored icon chip, a title, and a subtitle; clicking expands a panel with a paragraph of muted-foreground content. The first item is open by default. Identical to the default and shadcn-accordion demos.",
+  "design_language": "Stacked card-style accordion with color-coded icon chips (blue/orange/teal/red). Borders collapse via -space-y-px; only first/last items are rounded. Uses shadcn Accordion primitives and lucide icons.",
+  "aesthetic": "SaaS documentation / settings accordion with icon chips.",
+  "components_breakdown": [
+    "data — static array of four items with title, subtitle, content, icon, color tokens",
+    "AccordionDemo — default export rendering shadcn Accordion from the data array"
+  ],
+  "key_features": [
+    "Four-section accordion with color-coded icon chips",
+    "Title + subtitle on each trigger",
+    "First item open by default",
+    "Stacked card aesthetic with shared borders"
+  ],
+  "interactions": [
+    "Click trigger — toggles panel with shadcn height animation"
+  ],
+  "when_to_use": [
+    "Documentation or help pages",
+    "Settings panels with grouped sections",
+    "Feature lists with icon + title + subtitle pattern"
+  ],
+  "when_not_to_use": [
+    "Where you need nested collapsibles (see accordion-multi-level)",
+    "When a different item should be open by default"
+  ],
+  "accessibility_notes": "Built on Radix-based shadcn Accordion — arrow-key navigation, focus management, and aria-controls/state are handled automatically.",
+  "customization_guide": "Replace the `data` array — each item expects value, title, subtitle, content, icon, textColor, bgColor. Color tokens are Tailwind utilities applied via cn().",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 105,
+  "tags": [
+    "accordion",
+    "shadcn",
+    "radix",
+    "icon",
+    "color-coded",
+    "documentation",
+    "settings",
+    "tailwind",
+    "expand-collapse"
+  ],
+  "similar_components": [
+    "shadcnspace/shadcn-accordion",
+    "shadcnspace/default",
+    "shadcnspace/accordion-multi-level"
+  ]
+}

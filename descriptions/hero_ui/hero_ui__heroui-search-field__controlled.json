@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-search-field/controlled",
+  "name": "heroui-search-field",
+  "slug": "heroui-search-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-search-field/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-search-field/controlled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 SearchField — search input with built-in search icon, custom icons, controlled state, validation, variants, full-width, and disabled state.",
+  "what_it_does": "Re-exports HeroUI v3's SearchField primitive in the controlled variant, where the search value is driven by React state via the value/onChange props. This is a thin client wrapper that imports HeroUI styles and re-exports SearchField.",
+  "design_language": "HeroUI v3 token-driven form-field styling with a leading search icon, bordered/filled variants, and consistent focus rings. The controlled pattern is purely a prop convention; visual treatment is identical to other SearchField variants.",
+  "aesthetic": "minimalist controlled search input",
+  "components_breakdown": [
+    "SearchField — HeroUI accessible search input primitive, controlled mode"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 SearchField with controlled-state support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Value flows from React state via value/onChange props"
+  ],
+  "interactions": [
+    "Text entry updates the controlled value",
+    "Optional clear button calls onChange with an empty value"
+  ],
+  "when_to_use": [
+    "Search-as-you-type inputs where the parent reads the value live",
+    "Filter panels that re-query as the user types",
+    "HeroUI v3 apps wanting controlled-state search inputs"
+  ],
+  "when_not_to_use": [
+    "Simple uncontrolled search inputs that don't need parent state",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI SearchField primitive (searchbox role, clear button). Controlled state does not change a11y behaviour.",
+  "customization_guide": "Value, onChange handler, and field props are configured at the call site; theme tokens control visual treatment. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["search-field", "search-input", "controlled", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-search-field", "hero_ui/heroui-input__controlled"]
+}

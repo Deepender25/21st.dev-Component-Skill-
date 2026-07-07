@@ -1,0 +1,82 @@
+{
+  "uid": "sean0205/components/sean0205/stepper/controlled",
+  "name": "stepper",
+  "slug": "stepper",
+  "author": "sean0205",
+  "source_path": "components/sean0205/stepper/controlled.tsx",
+  "url": "https://21st.dev/@reui/components/stepper/controlled",
+  "preview_url": "https://cdn.21st.dev/sean0205/stepper/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "Registry showcase variant of sean0205/stepper demonstrating controlled usage. The underlying Stepper primitive accepts both `value` + `onValueChange` (controlled) and `defaultValue` (uncontrolled) — when value is provided, the parent owns the active-step state and receives change callbacks. This entry previews the controlled pattern where step navigation is driven by external state.",
+  "design_language": "Same calm SaaS stepper system as the parent; the controlled pattern is invisible to the user — it simply changes who owns the active-step state. Used when the parent needs to enforce ordering (e.g., prevent skipping ahead), validate before advancing, or persist progress across page reloads.",
+  "aesthetic": "SaaS controlled stepper — same look, externally-driven state.",
+  "components_breakdown": [
+    "Stepper — root showcased with value + onValueChange props",
+    "StepperItem / StepperTrigger / StepperIndicator / StepperSeparator — unchanged",
+    "StepperTitle / StepperDescription / StepperNav / StepperPanel / StepperContent — unchanged"
+  ],
+  "key_features": [
+    "Controlled state via value + onValueChange props",
+    "Parent owns active-step state (Stepper becomes stateless display)",
+    "Parent can validate, prevent navigation, or persist progress",
+    "Falls back to uncontrolled (defaultValue) when value is undefined",
+    "All keyboard nav and ARIA semantics still work"
+  ],
+  "interactions": [
+    "Click trigger — calls onValueChange(step) instead of internal setActiveStep",
+    "Arrow keys — focus navigation only (parent decides whether to advance)",
+    "Enter/Space — calls onValueChange(step)",
+    "Tab — moves between tablist and active panel"
+  ],
+  "when_to_use": [
+    "Forms requiring server-side validation before advancing",
+    "Wizards where the parent persists progress (localStorage, URL, server)",
+    "Multi-step flows where the parent controls ordering (prevent skipping)",
+    "Any flow where the active step is derived from external state"
+  ],
+  "when_not_to_use": [
+    "Simple linear wizards — uncontrolled (defaultValue) is simpler",
+    "Static progress displays — just pass defaultValue and never update",
+    "Anywhere the parent doesn't actually need to know the active step"
+  ],
+  "accessibility_notes": "Controlled usage does not change the ARIA semantics — role='tablist' and role='tab' are preserved. Ensure the parent updates value synchronously to avoid focus-management glitches.",
+  "customization_guide": "Pass value={activeStep} and onValueChange={setActiveStep} from the parent's useState. To prevent navigation, simply ignore certain onValueChange calls (e.g., reject if step > currentStep + 1).",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 410,
+  "tags": [
+    "stepper",
+    "controlled",
+    "state-management",
+    "validation",
+    "wai-aria",
+    "keyboard-nav",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "wizard",
+    "onboarding"
+  ],
+  "similar_components": [
+    "sean0205/stepper",
+    "sean0205/stepper/states",
+    "sean0205/stepper/vertical",
+    "sean0205/stepper/title"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "sean0205/components/sean0205/checkbox-1/size",
+  "name": "checkbox-1",
+  "slug": "checkbox-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/checkbox-1/size.tsx",
+  "url": "https://21st.dev/@reui/components/checkbox-1/size",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the size variant of the checkbox-1 registry entry. The actual code is the full Radix Checkbox wrapper. Three sizes are exposed via the size prop: sm (size-4.5 with [&_svg]:size-3), md (size-5 with [&_svg]:size-3.5, default), and lg (size-5.5 with [&_svg]:size-4). Icon scaling is automatic per size variant.",
+  "design_language": "Tailwind-driven shadcn-style checkbox with three sizes following a strict scale. Icon size auto-applies per checkbox size via [&_svg]:size-* utilities.",
+  "aesthetic": "Clean SaaS checkbox in three sizes.",
+  "components_breakdown": [
+    "Checkbox — Radix Checkbox.Root with size variants (sm/md/lg)",
+    "checkboxVariants — exported CVA function with size axis"
+  ],
+  "key_features": [
+    "Three sizes: sm (size-4.5), md (size-5, default), lg (size-5.5)",
+    "Proportional icon scaling via [&_svg]:size-3/3.5/4 utilities",
+    "Indeterminate state with Minus icon swap",
+    "aria-invalid styling with destructive tokens",
+    "Rounded-md shape"
+  ],
+  "interactions": [
+    "Click to toggle",
+    "Keyboard space to toggle",
+    "Disabled state dims and blocks interaction"
+  ],
+  "when_to_use": [
+    "Dense data tables needing sm checkboxes",
+    "Default form fields using md",
+    "Mobile-friendly checkboxes using lg for larger tap targets"
+  ],
+  "when_not_to_use": [
+    "Custom size requirements outside the three presets (extend the CVA)",
+    "Forms where a single size fits all"
+  ],
+  "accessibility_notes": "Smaller sizes have reduced tap targets; ensure adequate spacing for touch devices. Radix Checkbox provides full WAI-ARIA semantics regardless of size.",
+  "customization_guide": "Set the size prop on Checkbox to choose sm/md/lg. Adding a new size requires updating the checkboxVariants size axis and matching icon scale.",
+  "dependencies": {
+    "runtime": ["radix-ui", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 47,
+  "tags": ["checkbox", "form", "size-variant", "radix", "design-system", "tailwind", "cva", "variants", "indeterminate", "lucide", "saas", "minimal"],
+  "similar_components": ["shadcn/checkbox", "reui/checkbox"]
+}

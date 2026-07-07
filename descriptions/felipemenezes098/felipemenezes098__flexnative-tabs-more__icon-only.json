@@ -1,0 +1,92 @@
+{
+  "uid": "felipemenezes098/felipemenezes098/flexnative-tabs-more/icon-only",
+  "name": "flexnative-tabs-more",
+  "slug": "flexnative-tabs-more",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/flexnative-tabs-more/icon-only.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/flexnative-tabs-more/icon-only",
+  "preview_url": "https://cdn.21st.dev/larsen66/flexnative-tabs-more/default/preview.1780069636172.png",
+  "video_url": "https://cdn.21st.dev/larsen66/flexnative-tabs-more/default/video.1780069636172.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 2,
+  "likes": 0,
+  "bookmarks": 14,
+  "created_at": "2026-05-29T15:44:52.726603",
+  "original_prompt": "Additional tab patterns from the Flexnative UI registry, companion to flexnative-tabs: an account/password settings form in a card, vertical icon-with-title triggers, and a compact icon-only view switcher. Same tabs primitive (no Radix dependency).",
+  "what_it_does": "A composable Tabs primitive built on React context that manages its own controlled/uncontrolled state and orientation. TabsList renders a role=\"tablist\" container with two visual variants (default pill background or transparent line), TabsTrigger acts as a role=\"tab\" button with aria-selected, roving tabindex, arrow-key navigation, and an animated underline indicator. TabsContent only mounts when its value matches the active tab, exposing role=\"tabpanel\". This catalog entry is published as the 'icon-only' variant; the shipped .tsx file contains the same shared primitive code as the base component.",
+  "design_language": "Shadcn-style flat material with hairline borders, neutral muted backgrounds, and a subtle shadow on the active default-variant trigger. The line variant swaps the filled pill for a transparent background plus a 2px foreground-colored underline that fades in on selection. Dark-mode tokens (bg-input/30, border-input) keep contrast consistent.",
+  "aesthetic": "Minimal SaaS design system primitive, calm and utilitarian, suited to dashboards and documentation.",
+  "components_breakdown": [
+    "Tabs: root context provider with value/defaultValue/onValueChange and horizontal/vertical orientation",
+    "TabsList: role=tablist container with default (bg-muted pill) and line (transparent) variants, handles roving arrow-key navigation",
+    "TabsTrigger: role=tab button with aria-selected, tabIndex roving, disabled support, animated underline indicator via ::after",
+    "TabsContent: role=tabpanel that renders only when its value matches the active tab",
+    "tabsListVariants: cva variant helper exposing the default/line variants"
+  ],
+  "key_features": [
+    "Controlled and uncontrolled modes via value/defaultValue/onValueChange",
+    "Horizontal and vertical orientation with arrow-key-aware navigation (ArrowRight/Left vs ArrowUp/Down)",
+    "Roving tabindex with focus+click on arrow navigation between enabled triggers",
+    "Two visual variants: default (filled pill) and line (transparent with animated underline)",
+    "Disabled trigger support that excludes the trigger from keyboard nav",
+    "Built with class-variance-authority for variant composition",
+    "Full ARIA tab semantics (role=tablist/tab/tabpanel, aria-selected, aria-orientation)",
+    "Tailwind v4 group/data-attribute styling using group-data-[variant]/tabs-list selectors"
+  ],
+  "interactions": [
+    "Click a trigger to activate the corresponding tab panel",
+    "ArrowRight/ArrowLeft (horizontal) or ArrowDown/ArrowUp (vertical) move focus and activation between enabled triggers, wrapping at the ends",
+    "Hover lightens the trigger text color via text-foreground/60 to hover:text-foreground",
+    "Focus-visible shows a 3px ring and 1px outline for keyboard users",
+    "Disabled triggers are pointer-events-none and excluded from keyboard navigation"
+  ],
+  "when_to_use": [
+    "Switching between related views inside a single page (preview/code, account sections, settings panes)",
+    "Documentation sites that need an underline-style tab strip",
+    "Vertical sidebar navigation that benefits from arrow-key support",
+    "Pricing or billing toggles where a small pill segmented control fits"
+  ],
+  "when_not_to_use": [
+    "Top-level page navigation that should live in a navbar rather than inline tabs",
+    "Mobile-only layouts where a segmented control with larger touch targets is more appropriate",
+    "Wizards/steppers that need enforced ordering — tabs allow free navigation"
+  ],
+  "accessibility_notes": "Implements the WAI-ARIA tabs pattern with role=tablist/tab/tabpanel, aria-selected, aria-orientation, and roving tabindex. Arrow-key navigation is implemented manually in TabsList handleKeyDown and skips disabled triggers. Focus-visible rings are present; no manual aria-controls linkage from trigger to panel is wired in the primitive.",
+  "customization_guide": "Pass a className to any subcomponent to override spacing, sizing, or colors. Switch the visual style with <TabsList variant=\"line\"> and the orientation with <Tabs orientation=\"vertical\">. The active indicator, dark-mode tokens, and cva variants live in tabsListVariants — restructure those if you need a fundamentally different look (e.g. segmented control without an underline).",
+  "dependencies": {
+    "runtime": [
+      "class-variance-authority",
+      "react"
+    ],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 180,
+  "tags": [
+    "tabs",
+    "navigation",
+    "primitive",
+    "radix-style",
+    "shadcn",
+    "accessibility",
+    "aria-tabs",
+    "keyboard-navigation",
+    "roving-tabindex",
+    "tailwind",
+    "design-system",
+    "cva"
+  ],
+  "similar_components": [
+    "felipemenezes098/flexnative-tabs-more",
+    "felipemenezes098/flexnative-select"
+  ]
+}

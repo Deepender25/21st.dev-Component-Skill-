@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/user-mention-alert",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/user-mention-alert.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/user-mention-alert",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 27,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Packages the shadcn-style Alert primitive for a user-mention notification — e.g. '@alice mentioned you in #design'. The forwardRef div carries role='alert', cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification floating mode (z-[100], max-w-[400px], shadow), and a layout prop ('row' or 'complex'). The icon slot is intended for an avatar/mention icon and the action slot for a 'View' or 'Reply' link; the isNotification mode gives it the floating toast feel typical of mention notifications.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders and 50%-opacity semantic color borders. The isNotification mode (max-w-[400px], shadow-lg) constrains the mention to a floating-card surface; the complex layout stacks the avatar/icon against the body text + actions for a chat-app notification feel.",
+  "aesthetic": "Social mention notification, design-system grade, restrained.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with icon and action slots",
+    "AlertTitle — h5 text-sm font-medium for the mention headline",
+    "AlertDescription — muted-foreground supporting text for the snippet",
+    "AlertContent — space-y-1 grouped content wrapper",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "isNotification floating mode for a mention-style toast surface",
+    "Icon slot ready for an avatar (or any mention icon)",
+    "Action slot for a 'View' / 'Reply' CTA",
+    "Five semantic variants, two sizes, row/complex layouts"
+  ],
+  "interactions": [
+    "Click the action element (typically a link to the comment/thread) to navigate to the mention source"
+  ],
+  "when_to_use": [
+    "Real-time mention notifications in a chat or collaboration tool",
+    "Inbox-style activity feed items summarising a mention",
+    "Notification toasts triggered by webhook events"
+  ],
+  "when_not_to_use": [
+    "Inline form errors (the floating mode is too prominent)",
+    "Persistent page-level banners (use the Banner primitive instead)"
+  ],
+  "accessibility_notes": "role='alert' will announce the mention assertively on mount; for a notification stack consider role='status' to avoid overwhelming screen reader users. Ensure the mention text and CTA link label are clearly distinct.",
+  "customization_guide": "Pass an avatar (img or shadcn Avatar) into the icon slot and a link into the action slot. The 400px max-width and shadow can be tuned via the className prop or by editing alertVariants.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "mention", "notification", "social", "shadcn", "cva", "design-system", "semantic-colors", "forwardref", "primitive", "avatar"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-notification", "serafimcloud/alert-for-event"]
+}

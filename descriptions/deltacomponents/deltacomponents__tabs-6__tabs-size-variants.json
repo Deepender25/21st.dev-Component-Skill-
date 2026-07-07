@@ -1,0 +1,64 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/tabs-6/tabs-size-variants",
+  "name": "tabs-6",
+  "slug": "tabs-6",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/tabs-6/tabs-size-variants.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/tabs-6/tabs-size-variants",
+  "preview_url": "https://cdn.21st.dev/larsen66/tabs-6/default/preview.1756867366316.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 27,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Tabs Component",
+  "what_it_does": "Size-variants demo of the tabs-6 component. The source file is a byte-identical copy of the base tabs-6.tsx — the same composable Tabs/TabsList/TabsTrigger/TabsContent system that supports three sizes (sm 32px, md 40px, lg 48px). Consumers select a size by passing size='sm'|'md'|'lg' to TabsList.",
+  "design_language": "Same shadcn-style tokens and indicator transitions as the base variant. The size prop scales tab height (32/40/48px) and font size (sm/md/lg text).",
+  "aesthetic": "SaaS tabs component demonstrated at small, medium, and large sizes for different contexts.",
+  "components_breakdown": [
+    "Tabs — root component managing activeValue",
+    "TabsList — tab container with size prop (sm/md/lg)",
+    "TabsTrigger — single tab trigger",
+    "TabsContent — panel that renders only when its value matches activeValue",
+    "XScrollable (inline helper) — horizontal scroll container"
+  ],
+  "key_features": [
+    "Three sizes: sm (h-32px text-sm), md (h-40px text-base), lg (h-48px text-lg)",
+    "Three variants (default, pills, underlined)",
+    "Sliding hover indicator and auto-scroll-to-center",
+    "Optional bottom border, stretch mode, and active indicator position",
+    "ARIA tab semantics with roving tabindex"
+  ],
+  "interactions": [
+    "Click a tab to activate it",
+    "Hover slides the hover indicator",
+    "Drag or wheel inside the list scrolls horizontally"
+  ],
+  "when_to_use": [
+    "Compact UIs that need the sm size",
+    "Standard dashboards with md size",
+    "Marketing pages that want the lg size for emphasis"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Projects without Tailwind + shadcn tokens",
+    "Tabs that need a fixed custom height not covered by sm/md/lg"
+  ],
+  "accessibility_notes": "Implements role='tablist', role='tab' with aria-selected, aria-controls, aria-disabled, and roving tabindex. TabsContent sets role='tabpanel' with aria-labelledby.",
+  "customization_guide": "Compose Tabs > TabsList size='sm'|'md'|'lg' > TabsTrigger + TabsContent. Combine size with variant ('default'|'pills'|'underlined') for the desired look.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 543,
+  "tags": ["tabs", "size-variants", "shadcn", "variants", "accessibility", "scroll-to-center", "hover-indicator", "saas", "context-api"],
+  "similar_components": ["deltacomponents/tabs-6", "deltacomponents/tabs-6/tabs-pills-variant"]
+}

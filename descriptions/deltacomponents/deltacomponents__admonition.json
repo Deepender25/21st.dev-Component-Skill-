@@ -1,0 +1,59 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/admonition",
+  "name": "admonition",
+  "slug": "admonition",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/admonition.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/admonition",
+  "preview_url": "https://cdn.21st.dev/larsen66/admonition/default/preview.1756838970222.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 11,
+  "likes": 0,
+  "bookmarks": 4,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Admonition component",
+  "what_it_does": "A documentation-style callout/admonition component with seven built-in types (note, tip, info, warning, danger, success, caution), each with its own background, border, text, and icon color in both light and dark modes. Accepts an optional title, an optional custom icon (overrides the default lucide icon for the type), and any children. Uses Tailwind color tokens (bg-*-50 dark:bg-*-950/30, border-*-200 dark:border-*-800, text-*-700 dark:text-*-300).",
+  "design_language": "rounded-lg border p-4 card with a flex layout: icon on the left (text-*-600 dark:text-*-400, flex-shrink-0), title (font-semibold text-sm mb-1) and body (text-sm leading-relaxed) on the right. Each type maps to a lucide icon: note→Info, tip→Lightbulb, info→Info, warning→AlertTriangle, danger→XCircle, success→CheckCircle, caution→AlertCircle.",
+  "aesthetic": "Docs-site callout block (Docusaurus/Starlight-style) for notes, warnings, tips, and other asides.",
+  "components_breakdown": [
+    "Admonition — single component with type, title, children, icon, and className props",
+    "admonitionConfig — internal config mapping each type to bg, border, text, icon color, and lucide icon"
+  ],
+  "key_features": [
+    "Seven built-in types: note, tip, info, warning, danger, success, caution",
+    "Light and dark mode color tokens for each type",
+    "Default lucide icon per type (Info, Lightbulb, AlertTriangle, XCircle, CheckCircle, AlertCircle)",
+    "Optional custom icon override via the icon prop",
+    "Optional title above the body content"
+  ],
+  "interactions": [
+    "Purely presentational — no interactive state"
+  ],
+  "when_to_use": [
+    "Documentation sites (Docusaurus, Starlight, Nextra) needing callouts",
+    "Tutorial articles with notes, warnings, tips, and cautions",
+    "Product changelogs with success/danger states"
+  ],
+  "when_not_to_use": [
+    "Projects without Tailwind dark mode configured",
+    "Apps that need interactive (dismissible) alerts — wrap with your own dismiss logic",
+    "Critical toast notifications (use a toast library instead)"
+  ],
+  "accessibility_notes": "The icon is decorative (no aria-hidden); consider adding aria-hidden='true' to the icon for screen-reader cleanliness. The title and body are plain text, so they're accessible by default. Add role='note' or role='alert' for stricter semantics if needed.",
+  "customization_guide": "Pass type ('note'|'tip'|'info'|'warning'|'danger'|'success'|'caution'), title (optional), children, icon (optional custom component), and className. The colors are hardcoded per type — fork the admonitionConfig to add new types or change palettes.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 112,
+  "tags": ["admonition", "callout", "documentation", "alert", "tailwind", "lucide-react", "dark-mode", "note", "warning", "tip"],
+  "similar_components": ["deltacomponents/code-snippets-3", "decodewithdeepak/modem-animated-footer"]
+}

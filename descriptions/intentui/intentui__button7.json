@@ -1,0 +1,79 @@
+{
+  "uid": "intentui/components/intentui/button7",
+  "name": "button7",
+  "slug": "button7",
+  "author": "intentui",
+  "source_path": "components/intentui/button7.tsx",
+  "url": "https://21st.dev/@intentui/components/button7",
+  "preview_url": "https://cdn.21st.dev/larsen66/button7/default/preview.1756779195599.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 10,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:13:44.975995",
+  "original_prompt": "Here is Button component",
+  "what_it_does": "Renders an accessible Button built on react-aria-components ButtonPrimitive with a tailwind-variants style definition. It exposes intent (primary/secondary/warning/danger/outline/plain), size (xs/sm/md/lg plus four square sizes sq-xs through sq-lg), isCircle (rounded-full vs rounded-lg), isDisabled, and isPending variants. The styling uses CSS custom properties (--btn-bg, --btn-fg, --btn-icon, --btn-overlay, --btn-ring) driven by intent, with focus-visible ring, inset ring for depth, icon and loader slot styling via data-slot attributes, and forced-colors fallbacks.",
+  "design_language": "IntentUI design-system button using CSS custom properties driven by intent variants, with inset ring for depth, ring + offset on focus-visible, dedicated icon and loader slot styling via *:data-[slot=icon] and *:data-[slot=loader], and forced-colors overrides for Windows high-contrast mode. Eight sizes span linear and square (icon-only) layouts; isCircle toggles between rounded-lg and rounded-full.",
+  "aesthetic": "Design-system button / react-aria accessible primitive",
+  "components_breakdown": [
+    "buttonStyles: tailwind-variants tv() definition with base, intent, size (incl. square sizes), isCircle, isDisabled, isPending variants",
+    "ButtonProps: extends ButtonPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "Button: wraps ButtonPrimitive, composes render props to apply buttonStyles with react-aria's render-state values"
+  ],
+  "key_features": [
+    "Six intent variants tied to design tokens (primary, secondary, warning, danger, outline, plain)",
+    "Eight sizes: four linear (xs/sm/md/lg) and four square icon-only (sq-xs/sq-sm/sq-md/sq-lg)",
+    "isCircle toggle for rounded-lg vs rounded-full",
+    "Dedicated icon and loader slot styling via data-slot=icon / data-slot=loader",
+    "isDisabled and isPending visual states (opacity-50 + forced-colors GrayText)",
+    "focus-visible outline, ring, and ring-offset for keyboard users",
+    "Children can be a render prop receiving react-aria button values"
+  ],
+  "interactions": [
+    "Hover swaps to the --btn-overlay background and brightens the icon",
+    "Pressed state darkens via pressed:bg-(--btn-overlay) and switches icon color",
+    "Focus-visible shows outline + 2px ring with offset",
+    "Forced-colors mode remaps text to ButtonText/GrayText for OS high-contrast themes"
+  ],
+  "when_to_use": [
+    "Primary, secondary, danger, or warning CTAs in an IntentUI app",
+    "Icon-only buttons using sq-* sizes with an icon data-slot child",
+    "Pending-state buttons that swap their icon for a Loader data-slot",
+    "Forms that need real react-aria button semantics with disabled/pending states"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Cases needing a fully bespoke button visual that fights the IntentUI token system",
+    "Plain links styled as buttons (use an anchor variant instead)"
+  ],
+  "accessibility_notes": "Built on react-aria ButtonPrimitive so it inherits native button semantics, proper disabled handling, and focus management. Forced-colors overrides ensure Windows high-contrast theme compatibility, and the focus-visible ring gives keyboard users a clear indicator.",
+  "customization_guide": "Pass intent/size/isCircle props to pick a variant; override with className (merged last via composeRenderProps). For loading UI use isPending and pass a Loader with data-slot='loader' as a child; icons should carry data-slot='icon' to pick up slot-specific sizing.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 113,
+  "tags": [
+    "button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "variants",
+    "intent",
+    "forced-colors",
+    "focus-visible",
+    "icon-slot",
+    "loader-slot"
+  ],
+  "similar_components": []
+}

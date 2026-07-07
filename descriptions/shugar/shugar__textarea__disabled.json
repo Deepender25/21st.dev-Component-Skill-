@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/textarea/disabled",
+  "name": "textarea",
+  "slug": "textarea",
+  "author": "shugar",
+  "source_path": "components/shugar/textarea/disabled.tsx",
+  "url": "https://21st.dev/@shugar/components/textarea/disabled",
+  "preview_url": "https://cdn.21st.dev/shugar/textarea/default/preview.1751441799389.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 59,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-02T07:36:50.854467",
+  "original_prompt": "Retrieve multi-line user input.",
+  "what_it_does": "Same Textarea component as the base entry; the variant preview demonstrates the `disabled` prop. When set, the textarea gets a gray-100 background, gray-700 text, gray-700 placeholder at 50% opacity, and a not-allowed cursor. All other styling (rounded-md, border, focus ring) is preserved but the field is non-interactive.",
+  "design_language": "Geist/Vercel textarea shifted to disabled state — bg-gray-100, text-gray-700, placeholder muted, cursor-not-allowed. The hairline border and rounded-md shape remain.",
+  "aesthetic": "Read-only or locked-textarea SaaS state.",
+  "components_breakdown": [
+    "Textarea — single export; disabled prop toggles the muted gray styling",
+    "Error — still rendered when error prop is set (independent of disabled)"
+  ],
+  "key_features": [
+    "Disabled state with bg-gray-100 and text-gray-700",
+    "Placeholder muted to 50% opacity",
+    "not-allowed cursor",
+    "Field is non-interactive but still selectable for screen readers via the native disabled attribute"
+  ],
+  "interactions": [
+    "Click/focus is blocked by the native disabled attribute",
+    "Hover does not change border (no hover styling when disabled)",
+    "No focus ring when disabled"
+  ],
+  "when_to_use": [
+    "Read-only contexts where the textarea shows historical text the user cannot edit",
+    "Form fields disabled while a parent form is submitting",
+    "Locked or permission-gated inputs"
+  ],
+  "when_not_to_use": [
+    "When the user should be able to copy the text — disabled fields can be hard to select in some browsers",
+    "When you want read-only-but-selectable — use readOnly attribute instead"
+  ],
+  "accessibility_notes": "Native disabled attribute blocks focus and interaction; screen readers will announce the field as unavailable. If you want the text readable but not editable, prefer readOnly.",
+  "customization_guide": "Pass `disabled` to enable the state. The disabled styling is a single clsx branch — swap gray-100/gray-700 tokens to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 64,
+  "tags": ["textarea", "form-control", "disabled-state", "geist", "vercel-style", "tailwind", "shadcn-pattern", "input", "multi-line", "read-only"],
+  "similar_components": ["shugar/textarea", "shugar/select-1", "shugar/combobox"]
+}

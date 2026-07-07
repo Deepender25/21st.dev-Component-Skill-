@@ -1,0 +1,78 @@
+{
+  "uid": "dqnamo/components/dqnamo/dynamic-button/processing-secondary",
+  "name": "dynamic-button",
+  "slug": "dynamic-button",
+  "author": "dqnamo",
+  "source_path": "components/dqnamo/dynamic-button/processing-secondary.tsx",
+  "url": "https://21st.dev/@dqnamo/components/dynamic-button/processing-secondary",
+  "preview_url": "https://cdn.21st.dev/larsen66/dynamic-button/default/preview.1782928203077.png",
+  "video_url": "https://cdn.21st.dev/larsen66/dynamic-button/default/video.1782928203077.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 2,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-07-01T14:46:57.07722",
+  "original_prompt": "An animated button that smoothly resizes its width to fit new content and crossfades its label and icon whenever the action or state changes. Built with motion/react, it uses a spring width transition, a coordinated vertical fade for content swaps, and an active-press scale. Supports primary and secondary variants, an optional icon, content or full width, and respects reduced-motion preferences.",
+  "what_it_does": "Registered preset of the DynamicButton component for a Processing/submitting action rendered in the secondary (white with neutral-200 border) variant. When the children string or icon swaps — e.g., 'Submit' to a spinner glyph plus 'Processing…' — the old label slides out and the new one slides in while the button width springs to fit. All transforms collapse to opacity-only fades under prefers-reduced-motion.",
+  "design_language": "Minimalist SaaS button system in the Linear/Vercel mold — small (h-7) rounded-lg borders, neutral-950 fills for primary, white with neutral-200 borders for secondary. The width transitions use a spring (0.26s, bounce 0) and content uses an ease-out cubic-bezier. Tailwind utility-driven theming with overflow-hidden so the animated content never escapes the rounded corners.",
+  "aesthetic": "refined SaaS micro-interaction button, content-aware morphing control",
+  "components_breakdown": [
+    "DynamicButton (default export, forwardRef): primary button component with measured content width",
+    "Hidden measure span: absolutely-positioned, opacity-0 mirror of content used to compute target width without reflow flashes",
+    "Animated icon slot: inline-grid size-15px container with AnimatePresence popLayout exit/enter",
+    "Animated label slot: inline-grid overflow-hidden container with AnimatePresence popLayout for the text"
+  ],
+  "key_features": [
+    "Content-driven width spring (measures scrollWidth + padding + borders, animates via motion)",
+    "Per-slot AnimatePresence with popLayout mode for icon and label",
+    "ResizeObserver + window resize listener to keep width in sync on container changes",
+    "Reduced-motion branch collapses all transforms to opacity fades and skips the width spring",
+    "Secondary variant (white fill, neutral-200 border, hover neutral-50/300)",
+    "active:scale-[0.97] press feedback"
+  ],
+  "interactions": [
+    "Hover: bg/border color transitions (secondary lightens to neutral-50 with neutral-300 border)",
+    "Press: active:scale-[0.97] tactile feedback",
+    "Content change (children/icon/stateKey): old content exits up/fades, new content enters from below/fades in, button width springs",
+    "Keyboard: standard button behavior (no custom key handlers)"
+  ],
+  "when_to_use": [
+    "Secondary submit/process actions where the label morphs to a 'Processing…' state with a spinner icon swap",
+    "Low-emphasis action buttons in SaaS forms needing smooth state morphing",
+    "Anywhere you want to convey state change without a layout jump"
+  ],
+  "when_not_to_use": [
+    "Static buttons with never-changing labels — the measurement machinery is overkill",
+    "Buttons with rich/non-string children (children is typed as string)",
+    "High-emphasis primary contexts — use the primary variant instead"
+  ],
+  "accessibility_notes": "Renders a real motion.button with type=button default, forwards ref and props including aria attributes. AnimatePresence popLayout keeps the live content readable; reduced-motion users get opacity-only transitions. No aria-live region, so screen readers may not announce state changes — pair with a separate status region.",
+  "customization_guide": "The buttonClasses record controls the primary/secondary palettes — swap the neutral-200 utilities to retheme. Pass a stateKey (Key) to force re-mount of the icon even when children is identical. To convert this preset to the primary variant, set variant=\"primary\".",
+  "dependencies": {
+    "runtime": ["motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 235,
+  "tags": [
+    "button",
+    "animation",
+    "framer-motion",
+    "motion-react",
+    "micro-interaction",
+    "content-morph",
+    "spring",
+    "reduced-motion",
+    "tailwind",
+    "saas",
+    "processing-state",
+    "secondary-variant"
+  ],
+  "similar_components": ["dqnamo/dynamic-button"]
+}

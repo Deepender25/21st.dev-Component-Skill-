@@ -1,0 +1,58 @@
+{
+  "uid": "ibelick/components/ibelick/border-trail/with-form",
+  "name": "BorderTrail",
+  "slug": "border-trail",
+  "author": "ibelick",
+  "source_path": "components/ibelick/border-trail/with-form.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/border-trail/with-form",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the BorderTrail primitive, identical source to the base component. Intended to demo the BorderTrail composited around a form container so a small square dot continuously traces the form's border via CSS offset-path. Configurable size, transition, and delay.",
+  "design_language": "Same pure visual-effect primitive as the base — pointer-events-none overlay with masked border, animated square dot on a rounded-rect offset-path. Default zinc-500 dot color suits most form containers.",
+  "aesthetic": "Animated border trace utility, form-container demo.",
+  "components_breakdown": [
+    "BorderTrail: overlay that animates a square dot along the form's border via offset-path rect()"
+  ],
+  "key_features": [
+    "CSS offset-path rect() with rounded corners for border tracing",
+    "Configurable size and transition (default 5s linear loop)",
+    "Optional delay and onAnimationComplete callback",
+    "Mask-composite reveals only the border area",
+    "Forwards className and style"
+  ],
+  "interactions": [
+    "Continuously animates by default",
+    "No direct user interaction"
+  ],
+  "when_to_use": [
+    "Login or signup forms that should feel alive",
+    "Auth card containers needing a premium accent",
+    "Newsletter signup cards"
+  ],
+  "when_not_to_use": [
+    "Forms where motion would distract from data entry",
+    "Multi-card layouts where the trace would compete with other motion"
+  ],
+  "accessibility_notes": "Purely decorative; ensure a real focus indicator exists for form fields.",
+  "customization_guide": "Tune `size`, `transition`, and `delay`. Override the dot color via className.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 48,
+  "tags": ["border", "trail", "motion-primitive", "framer-motion", "offset-path", "tailwind", "visual-effect", "form", "auth", "loop"],
+  "similar_components": ["ibelick/border-trail", "magicui/border-beam", "ibelick/glow-effect"]
+}

@@ -1,0 +1,80 @@
+{
+  "uid": "sean0205/components/sean0205/button-1/full-width",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/button-1/full-width.tsx",
+  "url": "https://21st.dev/@reui/components/button-1/full-width",
+  "preview_url": "https://cdn.21st.dev/sean0205/button-1/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1230,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": "Renders a clickable button or an element styled as a button with advance options",
+  "what_it_does": "Registry showcase variant of sean0205/button-1 demonstrating full-width usage. The underlying CVA primitive uses `inline-flex items-center justify-center` with `whitespace-nowrap`, so to make it span its container the consumer adds a `w-full` className. This entry previews that stretched configuration — typically used for stacked form-submit CTAs and mobile-first action rows.",
+  "design_language": "Same flat SaaS system as the parent. Full-width is achieved by composing Tailwind utilities onto the existing variant surface rather than a dedicated variant — keeping the API surface flat. The button's flex centering ensures labels stay optically centered regardless of width.",
+  "aesthetic": "Mobile-first form CTA — full-width stacked action button.",
+  "components_breakdown": [
+    "Button — same CVA primitive, showcased with w-full className",
+    "ButtonArrow — trailing icon helper (still right-aligned via ms-auto)",
+    "buttonVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Composable w-full pattern (no dedicated variant needed)",
+    "inline-flex items-center justify-center keeps label centered",
+    "whitespace-nowrap prevents label wrapping (override with whitespace-normal for multi-line)",
+    "Works with any variant, size, and the autoHeight flag",
+    "ButtonArrow remains right-anchored via ms-auto"
+  ],
+  "interactions": [
+    "Hover — variant-specific background dim or fill",
+    "Focus-visible — ring-2 ring-ring with offset",
+    "Disabled — pointer-events-none, 60% opacity"
+  ],
+  "when_to_use": [
+    "Mobile-first form submit buttons",
+    "Auth screens (login, signup, MFA) with a single dominant action",
+    "Onboarding 'Continue' steps where one path is the obvious next step",
+    "Bottom-of-modal confirm/deny CTAs"
+  ],
+  "when_not_to_use": [
+    "Desktop toolbars and inline action rows — full-width kills visual rhythm",
+    "Multi-action forms where two CTAs side-by-side is clearer",
+    "Card footers with multiple secondary actions"
+  ],
+  "accessibility_notes": "Full-width buttons can be hard to scan in long forms; keep labels short and unambiguous. Inherits the parent's focus-visible ring handling.",
+  "customization_guide": "Add w-full (or w-[calc(100%-1rem)] for inset layouts) via the className prop. Combine with size='lg' for touch-friendly mobile targets.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react", "radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 412,
+  "tags": [
+    "button",
+    "full-width",
+    "mobile-first",
+    "form-cta",
+    "cva",
+    "radix-slot",
+    "tailwind",
+    "design-system",
+    "saas",
+    "auth",
+    "stacked-action"
+  ],
+  "similar_components": [
+    "sean0205/button-1",
+    "sean0205/button-1/size",
+    "sean0205/button-1/with-icon",
+    "sean0205/button-1/loading"
+  ]
+}

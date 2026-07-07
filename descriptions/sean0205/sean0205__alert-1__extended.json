@@ -1,0 +1,69 @@
+{
+  "uid": "sean0205/components/sean0205/alert-1/extended",
+  "name": "alert-1",
+  "slug": "alert-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/alert-1/extended.tsx",
+  "url": "https://21st.dev/@reui/components/alert-1/extended",
+  "preview_url": "https://cdn.21st.dev/sean0205/alert-1/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 215,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": "Displays a callout for user attention, such as a success message, warning, or error.",
+  "what_it_does": "The full alert-1 component library exported as a single module: the Alert root plus AlertTitle, AlertIcon, AlertDescription, AlertContent, and AlertToolbar slots, all driven by a single cva config covering seven variants (secondary, primary, destructive, success, info, mono, warning), four appearances (solid, outline, light, stroke) and three sizes. The 'extended' filename denotes the complete slot set including AlertContent (stacked title+description) and AlertToolbar (action buttons), enabling rich multi-line alerts with action affordances.",
+  "design_language": "Class-variance-authority driven shadcn primitive — design tokens via CSS custom properties, hairline borders, rounded corners, dark-mode-aware classes. The extended slot set mirrors Radix-style composable primitives where each piece is a thin wrapper around a div with a data-slot attribute.",
+  "aesthetic": "Enterprise design system — composable, semantic, dark-mode-aware.",
+  "components_breakdown": [
+    "Alert: root role='alert' container with optional dismiss button",
+    "AlertTitle: tracking-tight grow slot",
+    "AlertIcon: shrink-0 icon wrapper with semantic compounds",
+    "AlertDescription: text-sm relaxed paragraph slot",
+    "AlertContent: stacked layout wrapper that bolds AlertTitle",
+    "AlertToolbar: actions slot for buttons/links",
+    "alertVariants: cva config with full variant x appearance x size x icon matrix"
+  ],
+  "key_features": [
+    "Six composable slots via data-slot attributes for targeted styling",
+    "Compound variants map icon colors onto every variant x appearance combo",
+    "Toaster-aware width via group-[.toaster]:w-(--width)",
+    "Optional dismiss button with aria-label and hover opacity transition",
+    "Three sizes (lg/md/sm) with proportional icon and close-button sizing",
+    "Full dark-mode support"
+  ],
+  "interactions": [
+    "Click dismiss button triggers onClose callback",
+    "Hover on close button fades opacity 60% → 100%",
+    "Icon color responds to variant+appearance compound rules"
+  ],
+  "when_to_use": [
+    "Rich notification banners with title, description, and action button",
+    "Onboarding callouts that need an inline CTA",
+    "Subscription or trial expiry warnings with a 'Renew' toolbar action",
+    "Inline system status messages with multiple actions",
+    "Toast notifications inside a Sonner-style toaster"
+  ],
+  "when_not_to_use": [
+    "Tiny inline field messages (use FormMessage)",
+    "Modal-style blocking dialogs (use Dialog)",
+    "Long-form content blocks (use Card)"
+  ],
+  "accessibility_notes": "Root sets role='alert' so screen readers announce the content. Dismiss button has aria-label='Dismiss'. Using div slots rather than heading/paragraph tags weakens semantic hierarchy for nested content.",
+  "customization_guide": "The cva config is the single source of truth — adding a new variant requires entries in the variants map plus matching compound className strings. Per-instance overrides work via the className prop merged through cn(). Theming is centralized through CSS custom properties like --color-success, --color-info, --color-warning.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 264,
+  "tags": ["alert", "callout", "banner", "shadcn", "cva", "composable", "notification", "feedback", "design-system", "slots", "dark-mode", "toaster"],
+  "similar_components": ["sean0205/alert-1/mono", "sean0205/alert-1/actions", "sean0205/sonner"]
+}

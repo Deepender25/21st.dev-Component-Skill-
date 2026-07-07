@@ -1,0 +1,62 @@
+{
+  "uid": "coss.com/components/coss.com/input-otp/large",
+  "name": "InputOTP",
+  "slug": "input-otp",
+  "author": "coss.com",
+  "source_path": "components/coss.com/input-otp/large.tsx",
+  "url": "https://21st.dev/@coss.com/components/input-otp",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `InputOTP` system. The large-size variant is built into the base via the `InputOTPGroup`'s `size=\"lg\"` prop, which sets `data-size=lg` and bumps the slot sizing from 9px to 10px (sm: 8px → 9px). No example composition ships in the variant file; the consumer enables large by passing `size=\"lg\"` to InputOTPGroup.",
+  "design_language": "Same modern shadcn OTP styling as the base. Large slots are 10px (sm: 9px) instead of the default 9px (sm: 8px), with the same rounded-lg borders, 1px inset shadows, focus ring, fake caret, and destructive aria-invalid styling.",
+  "aesthetic": "Polished SaaS OTP input — large slot variant support baked in.",
+  "components_breakdown": [
+    "InputOTP: root OTPInput with spellCheck=false",
+    "InputOTPGroup: flex gap-2 grouping container with size=default|lg data attribute",
+    "InputOTPSlot: per-digit slot — reads parent group's data-size=lg to scale up",
+    "InputOTPSeparator: decorative separator",
+    "InputOTPPrimitive (OTPInput): re-exported underlying primitive"
+  ],
+  "key_features": [
+    "Large slot size (10px default, 9px sm:) when InputOTPGroup size=lg",
+    "Per-digit slot rendering with active/fake-caret/invalid states",
+    "Disabled state dims to 64% opacity",
+    "No pre-built large demo composition — consumer passes size=\"lg\" themselves"
+  ],
+  "interactions": [
+    "Typing fills consecutive slots",
+    "Active slot shows ring and fake caret",
+    "Paste fills multiple slots (via input-otp primitive)"
+  ],
+  "when_to_use": [
+    "OTP entry on touch-first interfaces where larger tap targets help",
+    "Marketing-style verification screens emphasizing the code input",
+    "Anywhere the default slot size feels cramped"
+  ],
+  "when_not_to_use": [
+    "When you expect a pre-built large-size demo — only the primitive ships here",
+    "Dense forms where smaller slots fit the visual rhythm better"
+  ],
+  "accessibility_notes": "Larger slots improve tap target size for motor-impaired users; the underlying input-otp primitive still handles keyboard, paste, and screen reader announcements.",
+  "customization_guide": "Pass `size=\"lg\"` to InputOTPGroup to activate the large slot variant. To customize beyond the two shipped sizes, edit the InputOTPSlot className's `in-[[data-slot=input-otp-group][data-size=lg]]:size-10` selector or add a new size value to the InputOTPSize type.",
+  "dependencies": {
+    "runtime": ["input-otp"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 105,
+  "tags": ["input-otp", "form-control", "large-size", "input-otp-lib", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/input-otp"]
+}

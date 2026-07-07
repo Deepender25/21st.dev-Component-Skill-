@@ -1,0 +1,74 @@
+{
+  "uid": "base-ui/components/base-ui/button-1",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "base-ui",
+  "source_path": "components/base-ui/button-1.tsx",
+  "url": "https://21st.dev/@base-ui/components/button-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": null,
+  "what_it_does": "A minimal interactive counter component rendered inside a rounded panel — a heading, the current count, and two buttons (+ and -) that increment/decrement the value via React useState. Uses the shadcn cn() helper to merge class names.",
+  "design_language": "Minimal flat — flex column centered layout with a 2xl bold heading, xl semibold count display, and unstyled +/- buttons in a row. The outer panel uses rounded-lg padding.",
+  "aesthetic": "Generic starter demo, bare-bones and utilitarian.",
+  "components_breakdown": [
+    "Component (named export) — counter with useState",
+    "h1 — 'Component Example' heading",
+    "h2 — live count display",
+    "Two <button> elements — decrement and increment"
+  ],
+  "key_features": [
+    "useState-driven counter state",
+    "cn() class merging utility from shadcn",
+    "Minimal styling scaffold"
+  ],
+  "interactions": [
+    "Click '-' to decrement",
+    "Click '+' to increment"
+  ],
+  "when_to_use": [
+    "Quick scaffolding for new button demos",
+    "Testing render pipelines",
+    "As a teaching example for useState"
+  ],
+  "when_not_to_use": [
+    "Production interfaces (buttons lack visual treatment)",
+    "Anything needing actual button variants"
+  ],
+  "accessibility_notes": "Buttons are plain <button> elements with no aria-label — readable text ('-' and '+') but minimal. For production, add aria-labels for screen readers.",
+  "customization_guide": "Replace the +/- text with icons or labels, add button variants via shadcn Button, and adjust the count display. The cn() helper allows conditional classes.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "button",
+    "counter",
+    "demo",
+    "minimal",
+    "tailwind",
+    "shadcn",
+    "starter",
+    "useState"
+  ],
+  "similar_components": [
+    "base-ui/button-1__button-group",
+    "base-ui/button-1__button-loading",
+    "base-ui/button-1__button-shape",
+    "base-ui/button-1__button-variants",
+    "base-ui/button-1__button-with-icon"
+  ]
+}

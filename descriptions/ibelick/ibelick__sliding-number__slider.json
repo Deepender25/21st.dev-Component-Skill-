@@ -1,0 +1,59 @@
+{
+  "uid": "ibelick/components/ibelick/sliding-number/slider",
+  "name": "SlidingNumber",
+  "slug": "sliding-number",
+  "author": "ibelick",
+  "source_path": "components/ibelick/sliding-number/slider.tsx",
+  "url": "https://21st.dev/@motion-primitives/components/sliding-number/slider",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-24T19:06:40.065218",
+  "original_prompt": null,
+  "what_it_does": "Variant example file for the SlidingNumber primitive, identical source to the base. Intended to demo driving SlidingNumber from a range slider so the digits roll smoothly as the user drags. Per-digit spring animation handles the rolling update with shortest-path direction.",
+  "design_language": "Same motion primitive as the base — tabular-nums, 1ch-wide columns, overflow-y-clip, spring (stiffness 280, damping 18, mass 0.3).",
+  "aesthetic": "Slider-driven rolling number, interactive input demo.",
+  "components_breakdown": [
+    "SlidingNumber: top-level that splits value into per-place digits and animates each",
+    "Digit: per-place column",
+    "Number: single numeral that slides via useTransform"
+  ],
+  "key_features": [
+    "Per-digit spring-driven sliding animation",
+    "Shortest-path direction",
+    "Handles padStart and decimals",
+    "tabular-nums for consistent widths"
+  ],
+  "interactions": [
+    "Updates animate when value changes",
+    "Intended to be driven by an external slider's onChange"
+  ],
+  "when_to_use": [
+    "Slider value displays with rolling number flair",
+    "Pricing calculators that update with input",
+    "Interactive dashboards with live values"
+  ],
+  "when_not_to_use": [
+    "Static numbers — use plain text",
+    "Rapidly-updating values where the spring can't keep up"
+  ],
+  "accessibility_notes": "Renders real digits; ensure the paired slider has a proper label and keyboard support.",
+  "customization_guide": "Bind value to slider state. Tune spring via the TRANSITION constant. Use padStart for fixed-width displays.",
+  "dependencies": {
+    "runtime": ["motion", "react-use-measure"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["number", "counter", "rolling", "slider", "interactive", "motion-primitive", "framer-motion", "tabular-nums", "spring", "input"],
+  "similar_components": ["ibelick/sliding-number", "ibelick/sliding-number/clock", "ibelick/animated-number"]
+}

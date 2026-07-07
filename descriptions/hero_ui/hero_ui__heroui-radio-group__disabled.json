@@ -1,0 +1,58 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-radio-group/disabled",
+  "name": "heroui-radio-group",
+  "slug": "heroui-radio-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-radio-group/disabled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-radio-group/disabled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-radio-group/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-radio-group/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 RadioGroup — accessible radio group with orientation, validation, variants, custom indicator, and disabled options.",
+  "what_it_does": "Re-exports HeroUI v3's RadioGroup and Radio primitives in the disabled variant, where individual Radio options can be marked disabled so they can't be selected or focused. This is a thin client wrapper that imports HeroUI styles and re-exports the primitives.",
+  "design_language": "HeroUI v3 token-driven form-field styling with disabled options rendered in a muted, non-interactive state via the theme's disabled token. Visual treatment otherwise matches the standard RadioGroup.",
+  "aesthetic": "minimalist radio group with disabled options",
+  "components_breakdown": [
+    "RadioGroup — HeroUI accessible single-select radio group container",
+    "Radio — individual radio option element (supports isDisabled)"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 RadioGroup and Radio with per-option disabled support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Disabled options skipped during keyboard navigation"
+  ],
+  "interactions": [
+    "Disabled options can't be selected or focused",
+    "Arrow keys skip disabled options per WAI-ARIA"
+  ],
+  "when_to_use": [
+    "Permission-gated forms where some options aren't available",
+    "Conditional forms where certain options are temporarily unavailable",
+    "HeroUI v3 apps needing accessible disabled radio options"
+  ],
+  "when_not_to_use": [
+    "Forms where every option is always selectable",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Disabled options are exposed via aria-disabled so screen readers announce them as unavailable. Keyboard navigation skips disabled options.",
+  "customization_guide": "Disabled state is set per Radio via the isDisabled prop at the call site; theme tokens control the muted appearance. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["radio-group", "single-select", "disabled", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-radio-group", "hero_ui/heroui-list-box__with-disabled-items"]
+}

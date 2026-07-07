@@ -1,0 +1,52 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-progress/steps",
+  "name": "Progress",
+  "slug": "Progress",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-progress/steps.tsx",
+  "url": "https://21st.dev/@jshguo/components/Progress",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to the base interfaces-progress.tsx: a thin shadcn-style Progress wrapper over Radix UI's ProgressPrimitive that renders a 2px rounded track with a translateX-driven indicator that fills based on the value prop. The file is registered under a 'steps' variant path but the code itself supports any 0–100 value, not a discrete step widget.",
+  "design_language": "Flat shadcn minimalism with primary-tinted track and indicator, rounded-full ends, and a transition-all fill. No labels, stripes, or step markers.",
+  "aesthetic": "Plain shadcn progress primitive — no visual distinction from the base file.",
+  "components_breakdown": [
+    "Progress — Radix-backed progress bar with translateX-based fill indicator"
+  ],
+  "key_features": [
+    "Radix ProgressPrimitive under the hood",
+    "Tailwind token-driven colors (bg-primary/20, bg-primary)",
+    "Smooth transition-all on value change",
+    "data-slot attributes for child targeting"
+  ],
+  "interactions": [
+    "Updates indicator position when value prop changes"
+  ],
+  "when_to_use": [
+    "Determinate progress scenarios such as uploads or processing",
+    "Anywhere the shadcn Progress primitive is expected"
+  ],
+  "when_not_to_use": [
+    "If you actually need a multi-step wizard UI — this is just a progress bar",
+    "Indeterminate loading states"
+  ],
+  "accessibility_notes": "Inherits Radix's role=\"progressbar\" and ARIA value attributes; no extra a11y work added.",
+  "customization_guide": "Tweak height, color, or radius via className. Changing the indicator styling requires editing the JSX directly.",
+  "dependencies": { "runtime": ["@radix-ui/react-progress"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 31,
+  "tags": ["progress", "shadcn", "radix", "primitive", "form", "feedback", "minimalist", "tailwind", "ui-primitive"],
+  "similar_components": ["jshguo/interfaces-progress"]
+}

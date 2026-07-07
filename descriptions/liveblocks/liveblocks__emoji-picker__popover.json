@@ -1,0 +1,66 @@
+{
+  "uid": "liveblocks/components/liveblocks/emoji-picker/popover",
+  "name": "EmojiPicker",
+  "slug": "emoji-picker",
+  "author": "liveblocks",
+  "source_path": "components/liveblocks/emoji-picker/popover.tsx",
+  "url": "https://21st.dev/@liveblocks/components/emoji-picker/popover",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/emoji-picker/default/preview.png?v=1",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 88,
+  "likes": 0,
+  "bookmarks": 20,
+  "created_at": "2025-04-01T14:49:33.192896",
+  "original_prompt": "A lightweight, unstyled, and composable emoji picker for React.",
+  "what_it_does": "Identical source to liveblocks/emoji-picker.tsx — a styled frimousse wrapper exporting four composable parts (EmojiPicker Root, EmojiPickerSearch, EmojiPickerContent with loading/empty/list, and EmojiPickerFooter with active-emoji preview). Despite the 'popover' variant filename, the code does not include any Popover wrapper.",
+  "design_language": "shadcn-style emoji picker using popover tokens. Compact layout: 9-height search row, 7x7 emoji buttons, sticky category headers, footer with active emoji + label. LoaderIcon spin for loading, 'No emoji found.' empty state.",
+  "aesthetic": "Polished shadcn-style emoji picker built on frimousse (variant copy)",
+  "components_breakdown": [
+    "EmojiPicker: Root wrapper",
+    "EmojiPickerSearch: search row with SearchIcon",
+    "EmojiPickerContent: Viewport wrapping Loading, Empty, and List",
+    "EmojiPickerRow / EmojiPickerEmoji / EmojiPickerCategoryHeader: list components",
+    "EmojiPickerFooter: ActiveEmoji preview"
+  ],
+  "key_features": [
+    "Built on frimousse primitive",
+    "Four composable parts",
+    "Loading and empty states",
+    "Active-emoji footer preview",
+    "data-slot styling hooks",
+    "shadcn token theming",
+    "All emoji are real button elements"
+  ],
+  "interactions": [
+    "Type in search: filters emoji list",
+    "Hover/active emoji: bg-accent highlight",
+    "Click emoji: frimousse onEmojiChange"
+  ],
+  "when_to_use": [
+    "Chat or comment composer emoji pickers",
+    "Reaction pickers",
+    "Apps already using frimousse + shadcn"
+  ],
+  "when_not_to_use": [
+    "Apps without frimousse",
+    "Cases needing an actual Popover wrapper (not in this code)",
+    "Simple one-off emoji buttons"
+  ],
+  "accessibility_notes": "Each emoji is a real button. frimousse handles keyboard nav and ARIA. Loading and empty states lack aria-live — consider adding it to the viewport.",
+  "customization_guide": "Each part accepts className. The four parts must be composed by the caller. To wrap in an actual Popover (as the filename suggests), use shadcn Popover around the Root.",
+  "dependencies": {
+    "runtime": ["frimousse", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 166,
+  "tags": ["emoji-picker", "picker", "frimousse", "shadcn", "tailwind", "use-client", "composable", "lucide-react", "chat", "reactions", "variant"],
+  "similar_components": ["liveblocks/EmojiPicker"]
+}

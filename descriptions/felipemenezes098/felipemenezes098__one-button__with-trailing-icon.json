@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/with-trailing-icon",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/with-trailing-icon.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/with-trailing-icon",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as the 'with-trailing-icon' variant of the one-button registry family, but the actual source code renders only a default shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. No icon, no gap-2 layout, no lucide-react import is present; consumers would need to insert an icon after the label themselves.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling. The intended trailing-icon treatment typically renders the label followed by a small lucide-react icon (like ChevronRight or ArrowRight) with a gap-2 between them, but the source does not include it.",
+  "aesthetic": "Placeholder example file for a button with a trailing icon.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (no trailing icon)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies trailing icon, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Trailing-icon appearance requires manually inserting an icon after the label"
+  ],
+  "interactions": [
+    "Click — native button click (no icon rendered)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a trailing-icon button",
+    "When you want the basic Button01 example under a 'with-trailing-icon' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need a trailing icon — add a lucide-react icon (ChevronRight, ArrowRight) as the last child",
+    "When you need icon-only or leading-icon layouts"
+  ],
+  "accessibility_notes": "Decorative trailing icons should be aria-hidden. The source currently has no icon, so this is a future concern.",
+  "customization_guide": "Insert an icon (e.g. <ArrowRight aria-hidden />) as the last child and ensure inline-flex items-center gap-2 layout via the Button's className prop.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "trailing-icon", "icon", "demo", "variant", "placeholder", "minimal", "ui", "example"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

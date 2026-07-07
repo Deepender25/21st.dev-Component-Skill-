@@ -1,0 +1,54 @@
+{
+  "uid": "jshguo/components/jshguo/interfaces-carousel/vertical",
+  "name": "Carousel",
+  "slug": "Carousel",
+  "author": "jshguo",
+  "source_path": "components/jshguo/interfaces-carousel/vertical.tsx",
+  "url": "https://21st.dev/@jshguo/components/Carousel",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Identical source to interfaces-carousel.tsx: the full shadcn Carousel primitive built on embla-carousel-react, exporting Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext, and CarouselApi. The 'vertical' filename suggests a vertically-scrolling carousel demo, but the code itself ships only the primitive (defaulting to horizontal) — consumers enable vertical by passing orientation=\"vertical\" at usage time.",
+  "design_language": "Standard shadcn carousel — the vertical orientation (when enabled) flips the inner row to flex-col, moves gutters to pt-4, and repositions Previous/Next buttons to -top-12/-bottom-12 with a 90-degree rotation. No variant-specific styling in the file.",
+  "aesthetic": "Plain shadcn Carousel primitive — visually indistinguishable from the base file.",
+  "components_breakdown": [
+    "Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext — primitive set identical to the base file",
+    "useCarousel — context hook",
+    "CarouselApi — exported type"
+  ],
+  "key_features": [
+    "embla-carousel-react under the hood with orientation prop for vertical mode",
+    "Vertical mode repositions buttons above/below and rotates chevrons 90deg",
+    "ArrowLeft/ArrowRight keyboard nav",
+    "canScrollPrev/canScrollNext tracking"
+  ],
+  "interactions": [
+    "Click Previous/Next, ArrowLeft/ArrowRight keyboard nav, button disable at boundaries"
+  ],
+  "when_to_use": [
+    "Vertical image strips, mobile-style feeds where you'll pass orientation=\"vertical\"",
+    "Anywhere you need the shadcn Carousel primitive"
+  ],
+  "when_not_to_use": [
+    "If you need a pre-baked vertical demo with sample items — this is just the primitive",
+    "Horizontal galleries"
+  ],
+  "accessibility_notes": "Inherits the base file's ARIA roles and keyboard nav. Note that keyboard arrows remain Left/Right even in vertical mode — consider adding Up/Down handlers for vertical carousels.",
+  "customization_guide": "Pass orientation=\"vertical\" at the call site to enable vertical scrolling. Otherwise identical customization surface to the base file.",
+  "dependencies": { "runtime": ["embla-carousel-react", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 241,
+  "tags": ["carousel", "slider", "shadcn", "embla", "primitive", "tailwind", "lucide", "ui-primitive", "vertical", "variant"],
+  "similar_components": ["jshguo/interfaces-carousel"]
+}

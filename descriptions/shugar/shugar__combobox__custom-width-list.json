@@ -1,0 +1,54 @@
+{
+  "uid": "shugar/components/shugar/combobox/custom-width-list",
+  "name": "combobox",
+  "slug": "combobox",
+  "author": "shugar",
+  "source_path": "components/shugar/combobox/custom-width-list.tsx",
+  "url": "https://21st.dev/@shugar/components/combobox/custom-width-list",
+  "preview_url": "https://cdn.21st.dev/shugar/combobox/default/preview.1752568679204.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 52,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-07-15T08:38:17.281849",
+  "original_prompt": "Filters large lists to selectable options based on the matching query.",
+  "what_it_does": "Same Combobox component as the base entry; the variant preview demonstrates the `maxWidth` prop on Combobox.List, which caps the dropdown panel's width via inline style. Useful when the input is narrow but option labels are long, so the dropdown can expand beyond the input width up to maxWidth.",
+  "design_language": "Identical Geist/Vercel combobox — the dropdown panel is left-1/2 translated -translate-x-1/2 and now also constrained by maxWidth. Same Material elevation, p-2 padding, and rounded options.",
+  "aesthetic": "Combobox with a wider dropdown panel.",
+  "components_breakdown": [
+    "Combobox.List — accepts maxWidth prop, applied via inline style alongside the position",
+    "Combobox / Input / Option — same compound subcomponents as base"
+  ],
+  "key_features": [
+    "maxWidth prop caps the dropdown panel width",
+    "Panel stays centered on the input via left-1/2 -translate-x-1/2",
+    "All base Combobox features (filter, smart-position, clear-X, empty message, sizes) preserved"
+  ],
+  "interactions": [
+    "Focus opens the dropdown, which expands up to maxWidth",
+    "Option clicks still work the same way",
+    "Smart positioning (above/below) still applies"
+  ],
+  "when_to_use": [
+    "Narrow inputs with long option labels (e.g. a 200px input for full user names)",
+    "Comboboxes in tight table cells where the dropdown should expand for readability",
+    "Anywhere the option content is wider than the input field"
+  ],
+  "when_not_to_use": [
+    "When the input and options are similar width — the default w-full is fine"
+  ],
+  "accessibility_notes": "Same as base — List and Options lack role=\"option\"/aria-selected. The wider panel doesn't affect a11y but ensure it doesn't overflow the viewport on small screens.",
+  "customization_guide": "Pass a number (px) as maxWidth to Combobox.List. The panel uses maxWidth alongside the computed top/bottom position; both are inline-styled.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 339,
+  "tags": ["combobox", "autocomplete", "search", "custom-width", "dropdown-width", "geist", "vercel-style", "tailwind", "shadcn-pattern", "compound-component"],
+  "similar_components": ["shugar/combobox", "shugar/combobox/custom-width-input", "shugar/select-1"]
+}

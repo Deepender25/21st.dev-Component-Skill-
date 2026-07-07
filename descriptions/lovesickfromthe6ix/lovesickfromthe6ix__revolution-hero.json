@@ -1,0 +1,62 @@
+{
+  "uid": "lovesickfromthe6ix/components/lovesickfromthe6ix/revolution-hero",
+  "name": "revolution-hero",
+  "slug": "revolution-hero",
+  "author": "lovesickfromthe6ix",
+  "source_path": "components/lovesickfromthe6ix/revolution-hero.tsx",
+  "url": "https://21st.dev/@Scottclayton3d/components/revolution-hero",
+  "preview_url": "https://cdn.21st.dev/lovesickfromthe6ix/revolution-hero/default/preview.1756677697356.png",
+  "video_url": null,
+  "license": "",
+  "registry": "blocks",
+  "downloads": 89,
+  "likes": 0,
+  "bookmarks": 410,
+  "created_at": "2025-08-31T13:14:22.929444",
+  "original_prompt": null,
+  "what_it_does": "A WebGL hero that compiles a hand-written fragment shader (curl noise, fbm, voronoi, plasma, multi-stop palette, chromatic aberration, bloom, vignette, scanlines, film grain) onto a fullscreen quad. On mouse move, the shader's u_mouse uniform updates and GSAP eases a global intensity spike. Oversized nav links (IGNITE/TRANSFORM/DOMINATE/EVOLVE) tilt and brighten on hover.",
+  "design_language": "Acid-electric maximalism: hot pink, electric orange, purple, blue, cyan, deep purple, and yellow palette blended through smoothstep gradients. Heavy post-processing (bloom, chromatic aberration, scanlines, film grain, vignette) over a near-black background. Nav links use background-clip:text with white-to-grey gradients and 3D GSAP hover transforms.",
+  "aesthetic": "High-energy WebGL shader hero with electric color palette and oversized nav links.",
+  "components_breakdown": [
+    "WebGLHero: default export that initializes WebGL context, shaders, uniforms, mouse tracking, and the animate loop",
+    "NavLink: hover-driven component that uses GSAP to scale, rotateX, and translate-Z on enter/leave",
+    "Component: thin wrapper that renders WebGLHero",
+    "vertexShader/fragmentShader: GLSL strings compiled at runtime"
+  ],
+  "key_features": [
+    "Custom WebGL fragment shader with curl noise, fbm, voronoi, and plasma functions",
+    "Multi-stop cosine palette with 7 electric colors blended via smoothstep",
+    "Mouse-driven intensity spike via GSAP with smooth decay back to baseline",
+    "Chromatic aberration, bloom, vignette, scanlines, and film grain in-shader",
+    "Oversized nav links (text-4xl to text-8xl) with 3D GSAP hover transforms",
+    "Mouse parallax text shadow on hover"
+  ],
+  "interactions": [
+    "Move mouse to push shader intensity up and influence distortion",
+    "Hover nav links to scale, rotateX, and add text-shadow",
+    "Mouse position uniform drives curl noise field in the shader"
+  ],
+  "when_to_use": [
+    "Bold marketing campaigns that need a high-impact visual statement",
+    "Creative agency or studio intros with personality",
+    "Product launches targeting a young, design-literate audience",
+    "WebGL portfolios showcasing shader authoring skills"
+  ],
+  "when_not_to_use": [
+    "Corporate B2B contexts where electric maximalism feels off-brand",
+    "Mobile pages without GPU fallback (heavy per-pixel shader work)",
+    "Accessibility-critical pages (no reduced-motion guard, low text contrast)"
+  ],
+  "accessibility_notes": "No reduced-motion handling; intense motion and color may cause vestibular discomfort. Nav links are real anchors but the experience relies on motion. Color contrast for body copy is low (gray-300/gray-400 on dark).",
+  "customization_guide": "Swap navLinks array for your own routes and gradients. Tweak fragment shader color vectors (color1-color7) for different palettes. Adjust GSAP intensity spike multiplier in handleMouseMove. Hero copy in JSX is easy to replace.",
+  "dependencies": { "runtime": ["gsap"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "advanced",
+  "lines_of_code": 579,
+  "tags": ["hero", "webgl", "shader", "glsl", "curl-noise", "voronoi", "plasma", "chromatic-aberration", "bloom", "maximalist", "marketing", "gsap"],
+  "similar_components": []
+}

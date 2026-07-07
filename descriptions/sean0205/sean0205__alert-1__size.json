@@ -1,0 +1,69 @@
+{
+  "uid": "sean0205/components/sean0205/alert-1/size",
+  "name": "alert-1",
+  "slug": "alert-1",
+  "author": "sean0205",
+  "source_path": "components/sean0205/alert-1/size.tsx",
+  "url": "https://21st.dev/@reui/components/alert-1/size",
+  "preview_url": "https://cdn.21st.dev/sean0205/alert-1/default/preview.1751434599072.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 215,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-02T05:37:27.763737",
+  "original_prompt": "Displays a callout for user attention, such as a success message, warning, or error.",
+  "what_it_does": "The alert-1 cva callout packaged to highlight the size dimension. Three sizes (lg, md, sm) scale padding, gap, text size, icon size, and close-button offset proportionally — lg uses p-4/gap-3/text-base with size-6 icons, md uses p-3.5/gap-2.5/text-sm with size-5 icons, and sm uses px-3 py-2.5/gap-2/text-xs with size-4 icons. Same seven variants, four appearances, composable slots, optional dismiss button as the rest of the alert-1 family.",
+  "design_language": "Shadcn-style alert with proportional scaling driven by cva size variants. Each size entry carefully tunes padding, gap, icon SVG size, and close-button margin so the alert reads correctly at any density.",
+  "aesthetic": "Enterprise SaaS — density-aware notification banner.",
+  "components_breakdown": [
+    "Alert: root role='alert' container with optional dismiss button",
+    "AlertTitle: tracking-tight grow slot",
+    "AlertIcon: shrink-0 icon wrapper",
+    "AlertDescription: text-sm paragraph slot",
+    "AlertContent: stacked layout wrapper",
+    "AlertToolbar: actions slot",
+    "alertVariants: cva config including the size variant ladder (lg/md/sm)"
+  ],
+  "key_features": [
+    "Three size scales (lg, md, sm) with proportional icon/close-button sizing",
+    "Size variant also adjusts icon SVG size via descendant selectors",
+    "Seven semantic variants across four appearance modes",
+    "Optional dismiss button with hover opacity transition",
+    "Full dark-mode support",
+    "Toaster-aware width via group-[.toaster]:w-(--width)"
+  ],
+  "interactions": [
+    "Click dismiss button triggers onClose callback",
+    "Hover on close button fades opacity 60% → 100%",
+    "Icon size scales with the chosen alert size"
+  ],
+  "when_to_use": [
+    "Compact sm alerts inside dense tables or list rows",
+    "Default md alerts for typical in-app notifications",
+    "Large lg alerts for landing pages or onboarding banners",
+    "Mixed density dashboards where the same alert needs to fit multiple zones",
+    "Mobile UIs where sm size keeps the alert visible without dominating"
+  ],
+  "when_not_to_use": [
+    "Hero-scale announcement banners (use Banner/Hero components)",
+    "Tiny inline form errors that need FormMessage",
+    "Modal dialogs (use Dialog)"
+  ],
+  "accessibility_notes": "Root sets role='alert' for screen-reader announcement. The smallest size (sm) uses size-4 icons and size-3.5 close SVG which may fall below the 24px touch target guideline — verify interactive target size in your consumer layout.",
+  "customization_guide": "Adjust the size variant entries in alertVariants to tune padding, gap, and icon SVG sizing. The size variant uses descendant selector overrides like [&>[data-slot=alert-icon]>svg]:size-6 so adding new icon slots requires updating those selectors. Per-instance overrides work via className merged through cn().",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 264,
+  "tags": ["alert", "callout", "banner", "shadcn", "cva", "size-variants", "notification", "feedback", "design-system", "density", "responsive", "dark-mode"],
+  "similar_components": ["sean0205/alert-1/mono", "sean0205/alert-1/light", "sean0205/alert-1/outline"]
+}

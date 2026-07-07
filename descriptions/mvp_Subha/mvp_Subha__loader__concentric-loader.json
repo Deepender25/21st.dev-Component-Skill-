@@ -1,0 +1,55 @@
+{
+  "uid": "mvp_Subha/components/mvp_Subha/loader/concentric-loader",
+  "name": "loader",
+  "slug": "loader",
+  "author": "mvp_Subha",
+  "source_path": "components/mvp_Subha/loader/concentric-loader.tsx",
+  "url": "https://21st.dev/@mvp_Subha/components/loader",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders a 40×40px primary-colored spinning ring loader with a 4px border and transparent top segment. Uses Tailwind's animate-spin for continuous rotation. The component is named 'concentric-loader' but the actual code is a single classic spinning ring.",
+  "design_language": "Minimalist classic spinner — border-primary with border-t-transparent creating the spinning-segment effect, rounded-full, h-10 w-10 dimensions. Pure CSS animation via animate-spin.",
+  "aesthetic": "Standard loading spinner for shadcn-style apps.",
+  "components_breakdown": [
+    "ClassicLoader — default export rendering a single spinning ring div"
+  ],
+  "key_features": [
+    "40×40px spinning ring (h-10 w-10)",
+    "4px border with border-t-transparent for segment effect",
+    "border-primary color",
+    "animate-spin Tailwind utility",
+    "rounded-full",
+    "Single-line component"
+  ],
+  "interactions": [
+    "Continuous CSS spin animation"
+  ],
+  "when_to_use": [
+    "Inline loading indicators in buttons or form actions",
+    "Page or section loading states",
+    "Anywhere a small unobtrusive spinner is needed"
+  ],
+  "when_not_to_use": [
+    "Loading states needing progress percentage",
+    "Skeleton loading (use skeleton components instead)"
+  ],
+  "accessibility_notes": "No role=status or aria-label; the loader is not announced to assistive tech. Wrap in a container with role='status' and aria-label='Loading' for accessibility.",
+  "customization_guide": "Change border-primary for color, h-10 w-10 for size, and border-4 for thickness. The animate-spin utility handles rotation.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["loader", "spinner", "ring", "css-animation", "minimalist", "primitive"],
+  "similar_components": ["mvp_Subha/loader", "mvp_Subha/loader/modified-classic-loader", "mvp_Subha/loader/spiral-loader", "msasaadarsalan/spinner"]
+}

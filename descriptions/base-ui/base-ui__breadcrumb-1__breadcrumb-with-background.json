@@ -1,0 +1,75 @@
+{
+  "uid": "base-ui/components/base-ui/breadcrumb-1/breadcrumb-with-background",
+  "name": "breadcrumb-1",
+  "slug": "breadcrumb-1",
+  "author": "base-ui",
+  "source_path": "components/base-ui/breadcrumb-1/breadcrumb-with-background.tsx",
+  "url": "https://21st.dev/@base-ui/components/breadcrumb-1/breadcrumb-with-background",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T17:35:00.611357",
+  "original_prompt": null,
+  "what_it_does": "A breadcrumb navigation demo with three custom-separator variants (slash, double chevrons-right, minus) stacked vertically. Identical source to the parent breadcrumb-1 component, using shadcn/ui Breadcrumb primitives with lucide-react icons and Next.js Link.",
+  "design_language": "Minimal flat text links with configurable lucide icons as separators. Each breadcrumb shows a Home → Components → Breadcrumb path with the final item rendered as BreadcrumbPage.",
+  "aesthetic": "Design-system breadcrumb demo with separator variants.",
+  "components_breakdown": [
+    "BreadcrumbCustomSeparator (default) — three stacked examples",
+    "Breadcrumb / BreadcrumbList / BreadcrumbItem — shadcn primitives",
+    "BreadcrumbLink / BreadcrumbPage — link and terminal page",
+    "BreadcrumbSeparator — custom icon wrapper",
+    "SlashIcon / ChevronsRightIcon / MinusIcon — lucide separators"
+  ],
+  "key_features": [
+    "Three separator variants in one demo",
+    "shadcn/ui primitive composition",
+    "Next.js Link integration",
+    "Stacked vertical layout for comparison"
+  ],
+  "interactions": [
+    "Hover breadcrumb links",
+    "Click to navigate (placeholder hrefs)"
+  ],
+  "when_to_use": [
+    "Breadcrumb variants demonstration with background context",
+    "Page hierarchy navigation",
+    "Separator customization reference"
+  ],
+  "when_not_to_use": [
+    "Single-level navigation",
+    "Mobile where space is tight"
+  ],
+  "accessibility_notes": "shadcn Breadcrumb renders proper nav/ol semantics with aria-label='breadcrumb' and aria-current='page' on the terminal item.",
+  "customization_guide": "Swap the lucide separator icon and href values; pick one Breadcrumb block for production use rather than the demo stack.",
+  "dependencies": {
+    "runtime": ["lucide-react", "next"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 77,
+  "tags": [
+    "breadcrumb",
+    "navigation",
+    "shadcn",
+    "lucide",
+    "separator",
+    "background",
+    "minimal",
+    "tailwind",
+    "demo"
+  ],
+  "similar_components": [
+    "base-ui/breadcrumb-1",
+    "base-ui/breadcrumb-1__breadcrumb-tabs",
+    "base-ui/breadcrumb-1__breadcrumb-with-icon"
+  ]
+}

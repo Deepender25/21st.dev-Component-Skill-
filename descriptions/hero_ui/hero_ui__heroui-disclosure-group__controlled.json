@@ -1,0 +1,62 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-disclosure-group/controlled",
+  "name": "heroui-disclosure-group",
+  "slug": "heroui-disclosure-group",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-disclosure-group/controlled.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-disclosure-group/controlled",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-disclosure-group/default/preview.1782139249741.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2026-06-01T01:41:39.898372",
+  "original_prompt": "Container from HeroUI v3 that coordinates Disclosure items and manages their expanded state. Includes default and controlled examples with accessible triggers and panels built on React Aria.",
+  "what_it_does": "The controlled variant of the hero_ui DisclosureGroup wrapper. The wrapper re-exports `DisclosureGroup`, `Disclosure`, `DisclosureTrigger`, `useDisclosureGroupNavigation`, and an aliased `DisclosurePanel` from `@heroui/react`; this showcase passes expanded-state and an onChange handler so the parent owns which Disclosure items are open. All accessibility, keyboard navigation, and animation behavior is provided by HeroUI v3 + React Aria.",
+  "design_language": "Standard HeroUI v3 design system. Controlled mode does not change the visual treatment; expanded items receive the standard HeroUI highlight.",
+  "aesthetic": "HeroUI v3 design-system accordion group in controlled mode.",
+  "components_breakdown": [
+    "DisclosureGroup — re-exported from @heroui/react, accepts expandedKeys + onExpandedChange for controlled usage",
+    "Disclosure — re-exported from @heroui/react",
+    "DisclosureTrigger — re-exported from @heroui/react",
+    "DisclosurePanel — alias for `Disclosure.Content`",
+    "useDisclosureGroupNavigation — re-exported hook"
+  ],
+  "key_features": [
+    "Controlled mode via expandedKeys + onExpandedChange",
+    "Accessible triggers and panels built on React Aria",
+    "Keyboard navigation between items via `useDisclosureGroupNavigation` hook",
+    "Optional single-open accordion behavior"
+  ],
+  "interactions": [
+    "Click a trigger to fire `onExpandedChange` with the updated key set",
+    "Keyboard arrows navigate between triggers",
+    "Enter/Space toggles the focused trigger"
+  ],
+  "when_to_use": [
+    "Multi-step forms where the open section drives other UI",
+    "Settings panels where the parent needs to programmatically expand/collapse items",
+    "FAQ accordions with deep-linking to specific questions"
+  ],
+  "when_not_to_use": [
+    "Simple accordions where uncontrolled state is sufficient",
+    "Single collapsibles — use Disclosure directly"
+  ],
+  "accessibility_notes": "Accessibility behavior is delegated to `@heroui/react`; the controlled mode does not affect ARIA semantics.",
+  "customization_guide": "Controlled usage is a prop swap on `DisclosureGroup`; the wrapper itself adds nothing. Theme via HeroUI tokens.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 21,
+  "tags": ["disclosure-group", "controlled", "accordion", "heroui", "design-system", "react-aria", "accessibility", "wrapper"],
+  "similar_components": ["hero_ui/heroui-disclosure-group", "hero_ui/heroui-disclosure"]
+}

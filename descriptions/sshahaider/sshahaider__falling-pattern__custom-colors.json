@@ -1,0 +1,71 @@
+{
+  "uid": "sshahaider/components/sshahaider/falling-pattern/custom-colors",
+  "name": "falling-pattern",
+  "slug": "falling-pattern",
+  "author": "sshahaider",
+  "source_path": "components/sshahaider/falling-pattern/custom-colors.tsx",
+  "url": "https://21st.dev/@efferd/components/falling-pattern",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the FallingPattern background with custom color props surfaced. Renders a full-size animated layer of stacked radial-gradient streaks that fall downward over a 150-second loop, plus a frosted-glass blur overlay with a micro-dot grid. Color, background color, duration, blur and density are all configurable.",
+  "design_language": "Generative CSS-art background — same as the default variant, this example emphasizes custom-color usage by accepting theme tokens or hex values for the falling streaks and the overlay tint.",
+  "aesthetic": "Ambient falling-light rain backdrop — calm, ethereal, configurable.",
+  "components_breakdown": [
+    "FallingPattern — main wrapper with falling motion layer + blur overlay",
+    "generateBackgroundImage — produces the stacked radial-gradient string"
+  ],
+  "key_features": [
+    "35+ stacked radial-gradient streaks driven by background-position animation",
+    "Custom color, background color, duration, blur intensity and density props",
+    "Infinite linear loop (default 150 seconds)",
+    "Frosted-glass overlay with backdrop-filter blur and dot grid",
+    "Per-row backgroundSize variations for natural randomness",
+    "Dark-mode brightness boost on overlay"
+  ],
+  "interactions": [
+    "Auto-animates continuously — no user input"
+  ],
+  "when_to_use": [
+    "Hero section needing ambient motion without WebGL cost",
+    "Brand pages where the falling-streak color must match the palette",
+    "Auth or coming-soon pages with atmospheric backgrounds",
+    "Behind CTAs that want subtle motion depth"
+  ],
+  "when_not_to_use": [
+    "Content-dense sections where motion competes with reading",
+    "Performance-tight pages where large animated backgrounds hurt frame rate",
+    "Accessibility-sensitive contexts where motion must be disabled"
+  ],
+  "accessibility_notes": "The background is purely decorative but the component does not implement prefers-reduced-motion handling. The continuous 150-second motion could affect motion-sensitive users.",
+  "customization_guide": "Pass color (any CSS color or theme token), backgroundColor, duration, blurIntensity and density props to retune the look. The pattern row positions and end positions are hard-coded constants — generating new falling patterns requires editing those arrays.",
+  "dependencies": {
+    "runtime": ["framer-motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 169,
+  "tags": [
+    "background-effect",
+    "animation",
+    "framer-motion",
+    "ambient",
+    "gradient",
+    "css-art",
+    "custom-colors",
+    "marketing",
+    "ethereal"
+  ],
+  "similar_components": ["sshahaider/falling-pattern"]
+}

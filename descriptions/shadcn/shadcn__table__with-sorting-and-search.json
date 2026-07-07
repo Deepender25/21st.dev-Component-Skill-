@@ -1,0 +1,66 @@
+{
+  "uid": "shadcn/components/shadcn/table/with-sorting-and-search",
+  "name": "Table",
+  "slug": "table",
+  "author": "shadcn",
+  "source_path": "components/shadcn/table/with-sorting-and-search.tsx",
+  "url": "https://21st.dev/@shadcn/components/table/with-sorting-and-search",
+  "preview_url": "https://cdn.21st.dev/user_shadcn/table.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 356,
+  "likes": 6,
+  "bookmarks": 28,
+  "created_at": "2024-10-09T17:44:39.444624",
+  "original_prompt": "A responsive table component.",
+  "what_it_does": "Provides the shadcn Table primitive set (Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, TableCaption) that serves as the structural foundation for the `with-sorting-and-search` demo. Each primitive is a forwardRef wrapper around its native HTML element with hairline borders and hover row tinting. The sorting and search UI is layered on top by the demo; this source file ships only the primitives.",
+  "design_language": "Swiss-minimal flat table: hairline row borders, muted header text, hover-tinted rows, and an overflow-auto wrapper for horizontal scroll. Header cells use `h-12 px-4` and body cells `p-4`.",
+  "aesthetic": "Clean admin-dashboard data grid skeleton.",
+  "components_breakdown": [
+    "Table: scrollable wrapper div + native <table>",
+    "TableHeader: <thead> with bottom-bordered rows",
+    "TableBody: <tbody> with last-row border zeroed",
+    "TableFooter: <tfoot> with muted background",
+    "TableRow: <tr> with hover and selected-state styling",
+    "TableHead: <th> with muted-foreground text",
+    "TableCell: <td> with checkbox-aware padding",
+    "TableCaption: <caption> with muted-foreground small text"
+  ],
+  "key_features": [
+    "Eight composable primitives covering the full HTML table model",
+    "Horizontal scroll containment via overflow-auto wrapper",
+    "Row hover and `data-[state=selected]` accent states",
+    "Checkbox-aware padding for selection columns",
+    "Forwarded refs and passthrough props throughout"
+  ],
+  "interactions": [
+    "Row hover highlights with muted background",
+    "Selected rows get a stronger muted tint",
+    "Horizontal scroll when content overflows"
+  ],
+  "when_to_use": [
+    "Admin dashboards with search inputs and sortable headers layered on top",
+    "Data tables with pagination and filtering",
+    "Anywhere a semantic <table> with shadcn styling is required"
+  ],
+  "when_not_to_use": [
+    "Virtualized grids handling very large datasets",
+    "Mobile card-list layouts where dense tables don't fit"
+  ],
+  "accessibility_notes": "Uses semantic HTML table elements so screen readers announce structure natively. Authors should add scope/headers attributes for complex tables.",
+  "customization_guide": "Padding, header height, and color tokens are Tailwind-driven and overrideable per instance via `className`. The overflow wrapper is structural.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": ["table", "data-grid", "shadcn", "tailwind", "ui-primitive", "admin", "dashboard", "minimal", "responsive", "scrollable"],
+  "similar_components": ["shadcn/table", "shadcn/data-table"]
+}

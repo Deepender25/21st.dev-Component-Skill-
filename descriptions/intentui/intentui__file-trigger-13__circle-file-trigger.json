@@ -1,0 +1,76 @@
+{
+  "uid": "intentui/components/intentui/file-trigger-13/circle-file-trigger",
+  "name": "file-trigger-13",
+  "slug": "file-trigger-13",
+  "author": "intentui",
+  "source_path": "components/intentui/file-trigger-13/circle-file-trigger.tsx",
+  "url": "https://21st.dev/@intentui/components/file-trigger-13/circle-file-trigger",
+  "preview_url": "https://cdn.21st.dev/larsen66/file-trigger-13/default/preview.1756779282114.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 20,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-09-02T02:15:06.282524",
+  "original_prompt": "Here is File Trigger component",
+  "what_it_does": "Ships the IntentUI FileTrigger component intended to be demonstrated in its circular (rounded-full) shape variant. The source wraps react-aria-components FileTriggerPrimitive in an inlined IntentUI Button with the same intent/size/isCircle/isDisabled/isPending variants as the standalone button; the circle variant is enabled by passing isCircle to the composed component, typically with a square (sq-*) size for an icon-only circular upload button.",
+  "design_language": "IntentUI design-system file trigger that composes the FileTriggerPrimitive with an inlined Button. The circle variant applies rounded-full for a pill/circular upload affordance, ideal for compact icon-only attach buttons in chats, toolbars, or FABs.",
+  "aesthetic": "Design-system file trigger / react-aria accessible file input button (circle variant showcase)",
+  "components_breakdown": [
+    "buttonStyles: inlined tailwind-variants tv() definition matching the IntentUI Button",
+    "Button: inlined internal Button component wrapping ButtonPrimitive (not exported)",
+    "FileTriggerProps: extends FileTriggerPrimitiveProps and VariantProps<typeof buttonStyles>",
+    "FileTrigger: wraps FileTriggerPrimitive, picks intent/size/isCircle, and renders icon+label or Loader+label"
+  ],
+  "key_features": [
+    "Built on react-aria FileTriggerPrimitive so it inherits accessible file-input semantics",
+    "isCircle toggle for rounded-lg (square) vs rounded-full (circle)",
+    "Auto-switches leading icon: camera for defaultCamera, folder for acceptDirectory, paperclip otherwise",
+    "Swaps icon for a Loader while isPending is true",
+    "Inherits the full IntentUI Button variant system (intent, size, isDisabled, isPending)"
+  ],
+  "interactions": [
+    "Click opens the native file picker (or camera/directory picker when those props are set)",
+    "Pending state replaces the icon with a Loader and dims the button to 50% opacity",
+    "Disabled state renders the button inert at 50% opacity"
+  ],
+  "when_to_use": [
+    "Compact icon-only attach buttons in chat inputs or toolbars",
+    "Showcasing the rounded-full shape of the IntentUI FileTrigger",
+    "FAB-style upload affordances where a pill/circle button fits the layout"
+  ],
+  "when_not_to_use": [
+    "Apps not using react-aria-components or tailwind-variants",
+    "Cases needing a labeled rectangular upload button (use the default file-trigger-13 variant)",
+    "Long-text buttons where a circle would look awkward"
+  ],
+  "accessibility_notes": "Built on react-aria FileTriggerPrimitive so the underlying input gets proper labeling and keyboard support. Circular icon-only file triggers should carry an aria-label so screen-reader users understand the action.",
+  "customization_guide": "Pass isCircle={true} (typically combined with a sq-* size for icon-only layout) to render the circle variant. The icon swap and label adaptation work identically to the default variant.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "tailwind-variants", "@intentui/icons"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 183,
+  "tags": [
+    "file-trigger",
+    "circle-button",
+    "react-aria",
+    "intentui",
+    "design-system",
+    "tailwind-variants",
+    "accessible",
+    "button",
+    "icon-swap",
+    "loader",
+    "icon-only",
+    "form-input"
+  ],
+  "similar_components": []
+}

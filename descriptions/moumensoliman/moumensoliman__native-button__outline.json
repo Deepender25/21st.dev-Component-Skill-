@@ -1,0 +1,57 @@
+{
+  "uid": "moumensoliman/components/moumensoliman/native-button/outline",
+  "name": "native-button",
+  "slug": "native-button",
+  "author": "moumensoliman",
+  "source_path": "components/moumensoliman/native-button/outline.tsx",
+  "url": "https://21st.dev/@moumensoliman/components/native-button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-12T04:32:45.941613",
+  "original_prompt": null,
+  "what_it_does": "Renders the NativeButton primitive (same source as native-button.tsx) intended to demonstrate the outline variant. When variant='outline', the button uses muted text-foreground/80 text and a subtle hover bg-foreground/5, providing a quieter secondary-action alternative to the primary default. Still supports loading, glow, and disabled props.",
+  "design_language": "Outline variant of the polished button primitive — muted text-foreground/80 with a faint hover bg-foreground/5 (no solid fill). Spring hover/tap and shadow-md remain. Pairs visually with a primary button for primary/secondary action clusters.",
+  "aesthetic": "Secondary outline button for two-button CTA clusters.",
+  "components_breakdown": [
+    "NativeButton — wrapped shadcn Button accepting variant='outline'",
+    "Outline styling — text-foreground/80 hover:bg-foreground/5 conditionally applied",
+    "Spring hover/tap — motion.div with scale 1.02/0.98",
+    "Optional glow halo — when glow=true"
+  ],
+  "key_features": [
+    "variant='outline' uses muted text + subtle hover bg",
+    "Spring hover/tap scale (stiffness 400)",
+    "Still supports loading and glow props",
+    "Pairs with primary variant in CTA clusters",
+    "useReducedMotion honored"
+  ],
+  "interactions": [
+    "Hover: spring scale 1.02, hover bg-foreground/5",
+    "Tap: spring scale 0.98"
+  ],
+  "when_to_use": [
+    "Secondary CTAs alongside a primary button",
+    "Cancel/dismiss actions in form footers",
+    "Quiet nav or toolbar buttons"
+  ],
+  "when_not_to_use": [
+    "Primary actions (use default variant instead)"
+  ],
+  "accessibility_notes": "Inherits shadcn Button accessibility; outline variant relies on sufficient contrast between text-foreground/80 and the surrounding background — verify in your theme.",
+  "customization_guide": "Pass variant='outline' to activate. The outline-specific styling (text-foreground/80, hover:bg-foreground/5) is in the glassmorphismClassName conditional and can be tuned.",
+  "dependencies": { "runtime": ["framer-motion", "lucide-react"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 90,
+  "tags": ["button", "outline", "secondary", "framer-motion", "shadcn", "primitive", "cta"],
+  "similar_components": ["moumensoliman/native-button", "moumensoliman/native-button/glow", "moumensoliman/native-button/disabled"]
+}

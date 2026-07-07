@@ -1,0 +1,81 @@
+{
+  "uid": "originui/originui/table/vertical-table",
+  "name": "Table",
+  "slug": "table",
+  "author": "originui",
+  "source_path": "components/originui/table/vertical-table.tsx",
+  "url": "https://21st.dev/@originui/components/table/vertical-table",
+  "preview_url": "https://cdn.21st.dev/user_originui/table/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 2053,
+  "likes": 89,
+  "bookmarks": 19,
+  "created_at": "2025-01-20T07:29:51.194516",
+  "original_prompt": "Shadcn table with enhanced appearance",
+  "what_it_does": "A set of eight forwardRef table primitives — Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, TableCaption — that wrap the native HTML table elements with shadcn-style className merging. The root <Table> wraps a relative overflow-auto scroll container around the <table>. Catalog variant where the table is transposed — attributes run down the left column, values across — typically for small key/value reference tables. The source ships the Table primitives; the vertical orientation is achieved by composing <th> in the body and adjusting column widths.",
+  "design_language": "Borderless minimalist table: hairline border-b on rows, hover:bg-muted/50 row highlight, selected-row state via data-[state=selected], muted-foreground header text at h-12, and a border-t bg-muted/50 footer. Cell padding is a tight p-3 with align-middle, and checkbox cells auto-collapse to w-px via :has([role=checkbox]) selectors.",
+  "aesthetic": "Clean SaaS data-table, themeable, dense by default.",
+  "components_breakdown": [
+    "Table — wraps <table> in a relative overflow-auto div for horizontal scrolling",
+    "TableHeader — thin <thead> wrapper that forwards className",
+    "TableBody — <tbody> with last-row border removed via [&_tr:last-child]:border-0",
+    "TableFooter — <tfoot> with border-t, bg-muted/50, font-medium",
+    "TableRow — <tr> with border-b, hover:bg-muted/50, data-[state=selected]:bg-muted",
+    "TableHead — <th> at h-12, muted-foreground, auto-collapses width when a checkbox is inside",
+    "TableCell — <td> with p-3 align-middle, checkbox-aware padding",
+    "TableCaption — <caption> with mt-4 muted-foreground text"
+  ],
+  "key_features": [
+    "forwardRef on every subcomponent for ref forwarding",
+    "Selected-row state via data-[state=selected] attribute",
+    "Checkbox-aware column width (auto-collapses via :has([role=checkbox]))",
+    "Horizontal scroll handled by an overflow-auto wrapper at the root",
+    "Tailwind theme tokens (border-border, bg-muted) for dark-mode readiness",
+    "Hover affordance on rows (bg-muted/50)"
+  ],
+  "interactions": [
+    "Row hover shows a muted background",
+    "Selected rows (data-[state=selected]) get a stronger muted background",
+    "Horizontal scroll appears automatically when content overflows"
+  ],
+  "when_to_use": [
+    "Small key/value reference tables (settings, metadata)",
+    "Product spec tables with attribute/value rows",
+    "Audit/detail panels showing one record's fields"
+  ],
+  "when_not_to_use": [
+    "Multi-row datasets — horizontal tables scan better",
+    "Wide attribute lists where a definition list is simpler"
+  ],
+  "accessibility_notes": "Uses semantic <table>, <thead>, <tbody>, <tfoot>, <tr>, <th>, <td>, <caption> elements so screen-reader table navigation works out of the box. No ARIA is added beyond the native semantics; sortable headers and row-selection checkboxes would need additional aria-sort / aria-label wiring by the consumer.",
+  "customization_guide": "Every subcomponent accepts a className that is merged with cn(), so borders, padding, hover tints, and header text colour are all tweakable. Cell-level overrides happen by passing className to <TableCell> / <TableHead>; structural changes (sticky headers, column pinning) require composition on top of the primitives.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 95,
+  "tags": [
+    "table",
+    "vertical-table",
+    "key-value",
+    "reference",
+    "shadcn",
+    "tailwind",
+    "minimalist",
+    "saas",
+    "spec-table",
+    "detail"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,88 @@
+{
+  "uid": "sean0205/components/sean0205/card",
+  "name": "card",
+  "slug": "card",
+  "author": "sean0205",
+  "source_path": "components/sean0205/card.tsx",
+  "url": "https://21st.dev/@reui/components/card",
+  "preview_url": "https://cdn.21st.dev/sean0205/card/default/preview.1751360999319.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-01T07:29:22.753268",
+  "original_prompt": null,
+  "what_it_does": "A composable Card primitive built on CVA with a React Context-driven variant system. The Card root sets a variant ('default' bordered or 'accent' muted-background padded) that propagates via context to all child subcomponents (CardHeader, CardContent, CardTable, CardFooter) so they automatically adjust their borders and backgrounds. Ships nine subcomponents including CardHeading, CardToolbar, CardTitle, and CardDescription for content structuring.",
+  "design_language": "Standard SaaS card system — rounded-xl surface with hairline border-border and shadow-xs black/5 lift (default variant) or bg-muted p-1 inset wrapper with bg-card inner surface (accent variant). Header and footer use min-h-14 with horizontal padding; content area uses p-5. The accent variant creates a 'card-in-card' look where the outer muted frame holds an inner white card.",
+  "aesthetic": "Calm SaaS card — bordered, contextual, section-ready.",
+  "components_breakdown": [
+    "Card — root with CardContext.Provider (default or accent variant)",
+    "CardHeader — min-h-14 px-5 with bottom border (default) or no border (accent)",
+    "CardContent — p-5 grow area (default) or bg-card rounded-t-xl (accent)",
+    "CardTable — grid grow area (default) or bg-card rounded-xl (accent)",
+    "CardFooter — min-h-14 px-5 with top border (default) or bg-card rounded-b-xl (accent)",
+    "CardHeading — space-y-1 wrapper for title + description",
+    "CardToolbar — flex items-center gap-2.5 for header actions",
+    "CardTitle — h3 text-base font-semibold leading-none tracking-tight",
+    "CardDescription — div text-sm text-muted-foreground"
+  ],
+  "key_features": [
+    "Context-driven variant propagation (default vs accent) via React Context",
+    "Two variants: default (bordered, shadow-xs) and accent (muted wrapper, inner card)",
+    "Nine subcomponents covering header / content / table / footer / heading / toolbar / title / description",
+    "Accent variant creates a 'card-in-card' look with bg-muted p-1 outer and bg-card inner",
+    "CardTable variant for embedding tables that fill the card width",
+    "Composable with any Tailwind-styled child content"
+  ],
+  "interactions": [
+    "No built-in hover state (consumer adds via className)",
+    "No built-in focus state (consumer adds via className)",
+    "Context propagation is static (variant is set at Card root)"
+  ],
+  "when_to_use": [
+    "Dashboard panels and KPI cards (default variant)",
+    "Settings sections with grouped controls (accent variant for inset look)",
+    "Data tables with header/footer actions (CardTable + CardToolbar)",
+    "Pricing cards, profile cards, and product cards"
+  ],
+  "when_not_to_use": [
+    "Marketing hero sections — Card is too restrained for bold layouts",
+    "Mobile-first list items — the rounded-xl surface feels too 'desktop' for compact lists",
+    "Anywhere a flat full-bleed layout is needed — Card's borders and padding add structure"
+  ],
+  "accessibility_notes": "CardTitle renders as an <h3> for proper heading hierarchy. Card itself has no role — consumers should add role='region' and aria-label for landmark cards.",
+  "customization_guide": "Override variant colors via Tailwind's --card, --border, and --muted tokens. Add a new variant by extending the CVA variant maps for all five context-aware subcomponents (CardHeader, CardContent, CardTable, CardFooter, plus the Card root).",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 147,
+  "tags": [
+    "card",
+    "primitive",
+    "cva",
+    "react-context",
+    "tailwind",
+    "design-system",
+    "saas",
+    "dashboard",
+    "panel",
+    "section",
+    "bordered",
+    "shadow"
+  ],
+  "similar_components": [
+    "sean0205/card/accent",
+    "sean0205/alert-1",
+    "sean0205/badge-2",
+    "sean0205/avatar"
+  ]
+}

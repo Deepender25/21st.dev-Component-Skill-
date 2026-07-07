@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/note",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note.tsx",
+  "url": "https://21st.dev/@shugar/components/note",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Renders a flexible inline Note / callout banner with twelve color types (default, success, warning, error, alert, secondary, violet, cyan, lite, ghost, tertiary, rotate-ccw), three sizes (small/medium/large), an optional type-specific leading icon, an optional string label, and an optional action slot on the right. The `fill` prop swaps between transparent and tinted background variants per type.",
+  "design_language": "Vercel/Geist Note callout — rounded-md box with hairline border, type-tinted text + icon (success=blue, warning=amber, error/alert=red, violet=purple, cyan=teal, others=gray). Each type pairs a 16px line icon (info, check, triangle, octagon) with the matching color. CSS variable --geist-link-color drives link color inside the note.",
+  "aesthetic": "Calm SaaS callout banner.",
+  "components_breakdown": [
+    "Note — single export; renders a flex row with icon + label + children + action",
+    "DefaultIcon / SuccessIcon / WarningIcon / ErrorIcon — inline 16x16 SVG icons used per type",
+    "linkColor map — CSS variable values per type for --geist-link-color",
+    "sizes map — small/medium/large padding and min-height"
+  ],
+  "key_features": [
+    "Twelve type variants covering default, success, warning, error/alert, secondary, violet, cyan, lite, ghost, tertiary, rotate-ccw",
+    "Three size presets (small 34px, medium 40px, large 48px min-height)",
+    "Optional leading icon — type-specific (info/check/triangle/octagon)",
+    "Optional string label rendered as bold prefix with a colon",
+    "Optional action slot on the right (any ReactNode)",
+    "fill prop toggles transparent vs tinted background per type",
+    "Disabled state mutes colors to gray-700 with note-disabled class"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is fully user-controlled (typically a button or link)",
+    "Hover behavior depends on the action element passed in"
+  ],
+  "when_to_use": [
+    "Form/validation feedback (success/warning/error)",
+    "Inline page banners for important notices",
+    "Detail-page callouts with optional action button (e.g. \"Upgrade now\")",
+    "Anywhere a labeled, color-coded callout improves scannability"
+  ],
+  "when_not_to_use": [
+    "Critical blocking dialogs — use a Modal instead",
+    "Transient notifications — use a Toast",
+    "Long-form content — Notes are short callouts, not articles"
+  ],
+  "accessibility_notes": "Color is paired with an icon and text label, not used alone — good practice. The note container has no role; for important alerts consider role=\"status\" or role=\"alert\" on the wrapper. The disabled state relies on a CSS class, not aria-disabled.",
+  "customization_guide": "Colors per type live in the clsx conditionals — swap Tailwind tokens to retheme. The linkColor map controls --geist-link-color for any links inside. Adding a new type means extending TNoteType, the linkColor map, the icon switch, and the clsx conditionals.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "alert", "status", "geist", "vercel-style", "tailwind", "variants", "feedback"],
+  "similar_components": ["shugar/tooltip", "shugar/snippet-1", "shugar/modal"]
+}

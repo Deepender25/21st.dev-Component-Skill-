@@ -1,0 +1,60 @@
+{
+  "uid": "shugar/components/shugar/drawer",
+  "name": "drawer",
+  "slug": "drawer",
+  "author": "shugar",
+  "source_path": "components/shugar/drawer.tsx",
+  "url": "https://21st.dev/@shugar/components/drawer",
+  "preview_url": "https://cdn.21st.dev/shugar/drawer/default/preview.1751387529749.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 45,
+  "likes": 0,
+  "bookmarks": 1,
+  "created_at": "2025-07-01T16:32:17.071271",
+  "original_prompt": "Display content in a separate view from the existing context.",
+  "what_it_does": "Renders a bottom-anchored mobile-style Drawer overlay with a fixed backdrop and a sliding panel. The panel slides up from the bottom on `show=true` and back down on hide. Click-outside the panel (via useClickOutside) calls onDismiss. Content scrolls inside the panel if it overflows.",
+  "design_language": "Geist/Vercel bottom sheet — full-width panel anchored to bottom with rounded-t-lg corners, hairline border via Material elevation, and a fixed bg-overlay backdrop at z-99999 / panel at z-999999. The panel slides via translate-y-0 ↔ translate-y-full over 300ms.",
+  "aesthetic": "Mobile bottom-sheet drawer.",
+  "components_breakdown": [
+    "Drawer — single export; renders backdrop + Material panel + inner content wrapper",
+    "Material — imported from @/components/ui/material-1 for elevation styling",
+    "useClickOutside — imported hook that fires onDismiss on outside clicks"
+  ],
+  "key_features": [
+    "Bottom-anchored panel with rounded-t-lg corners",
+    "300ms translate-y slide transition on open/close",
+    "Click-outside dismiss via useClickOutside hook",
+    "Backdrop at z-99999, panel at z-999999 (above backdrop)",
+    "Panel content scrolls if it overflows (overflow-y-auto, hide-scrollbar)",
+    "Optional `height` prop to constrain the panel height"
+  ],
+  "interactions": [
+    "Click on backdrop triggers onDismiss via useClickOutside",
+    "Show prop toggles the slide animation",
+    "Content scrolls inside the panel on overflow"
+  ],
+  "when_to_use": [
+    "Mobile-friendly modals / bottom sheets",
+    "Filter or settings panels on small screens",
+    "Anywhere a side or bottom drawer is more natural than a centered modal"
+  ],
+  "when_not_to_use": [
+    "Desktop-first centered modals — use the Modal component (which falls back to Drawer on mobile)",
+    "Critical information that must not be dismissable by clicking outside",
+    "When you need Escape-to-close — this component only handles click-outside"
+  ],
+  "accessibility_notes": "No focus trap, Escape handler, or aria-modal attributes; the panel is keyboard-reachable only by tabbing through content. Pair with a focus management wrapper for production a11y.",
+  "customization_guide": "Pass `height` to constrain the panel; otherwise it's max-h-full. Material elevation comes from the imported Material component — swap there to change shadow/border treatment. Transition duration (300ms) is hardcoded in the clsx string.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 39,
+  "tags": ["drawer", "bottom-sheet", "overlay", "mobile", "geist", "vercel-style", "tailwind", "shadcn-pattern", "slide-animation", "click-outside"],
+  "similar_components": ["shugar/modal", "shugar/tooltip", "shugar/note"]
+}

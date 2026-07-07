@@ -1,0 +1,60 @@
+{
+  "uid": "haydenbleasel/components/haydenbleasel/tree/simple-tree",
+  "name": "tree",
+  "slug": "tree",
+  "author": "haydenbleasel",
+  "source_path": "components/haydenbleasel/tree/simple-tree.tsx",
+  "url": "https://21st.dev/@haydenbleasel/components/tree",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Simple-tree variant of the tree component — identical source to tree.tsx. A composable file-tree with expand/collapse, multi-select (Ctrl-click), animated expand via framer-motion, optional guide lines, and default lucide folder/file icons. Useful as a starting point for minimal tree configurations.",
+  "design_language": "VS Code-style file tree — rounded-md hover:bg-accent/50 rows, bg-accent/80 selected state, vertical guide lines at border-border/40, chevron-right expander rotating 90deg, lucide FolderOpen/Folder/File icons.",
+  "aesthetic": "IDE file-tree (simple variant copy)",
+  "components_breakdown": [
+    "TreeProvider: Context with expandedIds, selectedIds, toggleExpanded, handleSelection",
+    "TreeView / TreeNode / TreeNodeTrigger / TreeLines / TreeNodeContent / TreeExpander / TreeIcon / TreeLabel: Composable tree primitives"
+  ],
+  "key_features": [
+    "Expand/collapse with framer-motion AnimatePresence",
+    "Multi-select with Ctrl/Cmd-click",
+    "Optional guide lines and icons",
+    "Configurable indent and animateExpand",
+    "Identical source to tree.tsx"
+  ],
+  "interactions": [
+    "Click a node row toggles expand and selects",
+    "Click expander chevron toggles expand only",
+    "Hover row tints bg-accent/50",
+    "Selected row shows bg-accent/80"
+  ],
+  "when_to_use": [
+    "Simple file-tree or hierarchical navigation use cases",
+    "Demos of the basic tree API"
+  ],
+  "when_not_to_use": [
+    "Apps without motion/react installed",
+    "Complex trees needing custom variants — extend the source"
+  ],
+  "accessibility_notes": "Tree nodes lack role=treeitem and aria-expanded. No keyboard arrow navigation. Source identical to tree.tsx.",
+  "customization_guide": "Compose <TreeProvider><TreeView><TreeNode>...</TreeNode></TreeView></TreeProvider> with TreeExpander/TreeIcon/TreeLabel/TreeNodeContent inside each node. Source is identical to the parent tree.tsx.",
+  "dependencies": {
+    "runtime": ["lucide-react", "motion"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 445,
+  "tags": ["tree", "file-tree", "framer-motion", "motion", "shadcn", "lucide", "simple", "compound-component"],
+  "similar_components": ["haydenbleasel/tree"]
+}

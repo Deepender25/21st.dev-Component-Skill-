@@ -1,0 +1,80 @@
+{
+  "uid": "micka_design/components/micka_design/slider/value-right",
+  "name": "Slider",
+  "slug": "slider",
+  "author": "micka_design",
+  "source_path": "components/micka_design/slider/value-right.tsx",
+  "url": "https://21st.dev/@micka_design/components/slider",
+  "preview_url": "https://cdn.21st.dev/larsen66/slider/demos/default/preview.1773165393889.png",
+  "video_url": "https://cdn.21st.dev/larsen66/slider/demos/default/video.1773165393889.webm",
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": "A fluid range slider with spring animations, hover preview tooltips, editable values, and step indicators. Built on Radix UI with Framer Motion.",
+  "what_it_does": "A slider component variant showcasing the valuePosition=\"right\" mode, where the editable value chip sits to the right of the slider track in a horizontal row. The component supports single and range values, pointer-drag with step snapping, hover preview, and an inline-editable value chip. Built on Radix Slider primitives with Framer Motion springs.",
+  "design_language": "Pill-shaped minimal slider with rounded-[20px] track, color-mix-derived tints, and 18px thumbs that grow on hover/press. The value chip aligns in a flex-row layout with the track; spring physics drive thumb position and tooltip motion. Variable font weights shift with interaction state.",
+  "aesthetic": "Refined SaaS control surface with motion-driven precision.",
+  "components_breakdown": [
+    "Slider — main forwardRef component handling pointer drag, value clamping, hover preview, and step snapping",
+    "ValueDisplay — inline editable value chip positioned to the right of the track",
+    "TooltipValue — floating tooltip shown on hover (disabled in left/right modes)"
+  ],
+  "key_features": [
+    "Single value and range ([number, number]) modes",
+    "Pointer-capture drag with snapping to step",
+    "Hover preview shows snapped value and tints proposed fill",
+    "Click-to-edit value with Enter/Escape keyboard commit",
+    "Optional step dots that scale on hover",
+    "valuePosition=\"right\" renders slider and value in a horizontal flex row",
+    "ResizeObserver keeps thumb positions in sync with track width"
+  ],
+  "interactions": [
+    "Pointer down on track snaps thumb to cursor and begins drag",
+    "Pointer move during drag updates value with step snapping",
+    "Mouse hover over track shows snapped value tooltip",
+    "Click value text to enter inline edit mode",
+    "Keyboard focus shows ring around focused thumb"
+  ],
+  "when_to_use": [
+    "Control panels where the value should sit beside the slider (conventional right-aligned)",
+    "Volume / brightness controls needing precise feedback",
+    "Settings rows with label-on-left, value-on-right conventions",
+    "Dashboard filters with step-quantized inputs"
+  ],
+  "when_not_to_use": [
+    "Narrow mobile layouts where horizontal space is limited",
+    "Touch-only interfaces where hover preview is moot",
+    "Apps without Framer Motion or Radix UI available"
+  ],
+  "accessibility_notes": "Wraps a visually hidden Radix Slider primitive that provides keyboard arrow, Home/End support and ARIA slider roles. The value input has aria-labels and the inline edit mode supports Enter/Escape.",
+  "customization_guide": "Adjust THUMB_SIZE, TRACK_HEIGHT, and DOT_SIZE constants to change geometry. The `springs` and `fontWeights` objects control motion timing and label weight. Pass valuePosition=\"right\" (or \"left\") to control horizontal layout.",
+  "dependencies": {
+    "runtime": ["framer-motion", "@radix-ui/react-slider", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 565,
+  "tags": [
+    "slider",
+    "range-slider",
+    "drag-and-drop",
+    "spring-animation",
+    "radix-ui",
+    "framer-motion",
+    "minimalist",
+    "saas",
+    "form-control",
+    "dark-mode",
+    "tooltip",
+    "horizontal-layout"
+  ],
+  "similar_components": []
+}

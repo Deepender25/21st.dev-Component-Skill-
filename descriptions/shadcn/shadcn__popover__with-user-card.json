@@ -1,0 +1,60 @@
+{
+  "uid": "shadcn/components/shadcn/popover/with-user-card",
+  "name": "Popover",
+  "slug": "popover",
+  "author": "shadcn",
+  "source_path": "components/shadcn/popover/with-user-card.tsx",
+  "url": "https://21st.dev/@shadcn/components/popover/with-user-card",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the with-user-card file name, the source is the base shadcn Popover primitive: a three-piece Radix PopoverPrimitive wrapper with Root, Trigger, and Content (default w-72, p-4, center align, 4px sideOffset, zoom+fade+slide animations). No user card content (avatar, name, email) is pre-wired.",
+  "design_language": "Flat shadcn popover — rounded-md surface with border, shadow-md, bg-popover, p-4 padding. Zoom+fade+side-aware slide animations.",
+  "aesthetic": "SaaS app popover, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Popover — Radix Root re-export",
+    "PopoverTrigger — Radix Trigger re-export",
+    "PopoverContent — portal-rendered panel with align/sideOffset"
+  ],
+  "key_features": [
+    "Built on Radix PopoverPrimitive for accessibility",
+    "Default align=center, sideOffset=4",
+    "Default w-72, p-4",
+    "Side-aware slide animations",
+    "Portal-rendered"
+  ],
+  "interactions": [
+    "Click trigger toggles",
+    "Click outside or Esc closes",
+    "Content repositions on viewport overflow"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Popover (no user card is bundled)",
+    "As a starting point for composing a user card popover",
+    "Inline profile previews"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built user card with avatar/name/email — this file does not provide it"
+  ],
+  "accessibility_notes": "Radix PopoverPrimitive handles aria-haspopup, aria-expanded, and focus management. User card content should include the user's name as text for screen reader announcement.",
+  "customization_guide": "Compose a with-user-card popover by placing a flex row with shadcn Avatar + a column of name/email inside PopoverContent. Add action buttons below for Message, Follow, etc.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-popover"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 32,
+  "tags": ["popover", "shadcn", "primitive", "radix", "tailwind", "ui-primitive", "minimalist", "user", "profile", "overlay"],
+  "similar_components": ["shadcn/components/shadcn/popover", "shadcn/components/shadcn/avatar", "shadcn/components/shadcn/popover/with-title"]
+}

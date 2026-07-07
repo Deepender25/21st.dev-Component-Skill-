@@ -1,0 +1,72 @@
+{
+  "uid": "sean0205/sean0205/statistics-card-15",
+  "name": "statistics-card-15",
+  "slug": "statistics-card-15",
+  "author": "sean0205",
+  "source_path": "components/sean0205/statistics-card-15.tsx",
+  "url": "https://21st.dev/@reui/components/statistics-card-15",
+  "preview_url": "https://cdn.21st.dev/sean0205/statistics-card-15/default/preview.1753373727364.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 28,
+  "likes": 0,
+  "bookmarks": 34,
+  "created_at": "2025-07-24T16:15:36.785168",
+  "original_prompt": "Statistics Card is designed to present key metrics and insights featuring unique layouts, data visualizations, and styling options. Perfect for dashboards, admin panels, and analytics pages.",
+  "what_it_does": "A minimal React counter demo component. It renders a centered column with an h1 heading, an h2 showing the current count, and two buttons (- and +) that decrement/increment a useState counter. Despite the catalog filename, the actual source is a generic counter example, not a statistics card or accordion.",
+  "design_language": "Pure Tailwind utility classes: flex-col centered, gap-4, p-4 rounded-lg container, bold text-2xl heading, semibold text-xl count. No design tokens, no shadows, no borders \u2014 just typography and spacing.",
+  "aesthetic": "Barebones placeholder / starter example.",
+  "components_breakdown": [
+    "Component \u2014 default export rendering the counter UI"
+  ],
+  "key_features": [
+    "useState-based counter",
+    "Functional updates (prev => prev + 1)",
+    "Tailwind utility styling only",
+    "Default export named Component"
+  ],
+  "interactions": [
+    "Click + button \u2014 increments count",
+    "Click - button \u2014 decrements count"
+  ],
+  "when_to_use": [
+    "Quick smoke test of a React + Tailwind setup",
+    "Starter template for teaching useState",
+    "Placeholder in a demo grid"
+  ],
+  "when_not_to_use": [
+    "Actual statistics cards (no KPIs, no charts, no data binding)",
+    "Accordion UI (despite one filename, there is no expand/collapse logic)",
+    "Production dashboards \u2014 replace with a real statistics card"
+  ],
+  "accessibility_notes": "Buttons are native <button> elements with text labels (+ / -), so they are keyboard-accessible. The heading hierarchy (h1 to h2) is reasonable, though the buttons lack aria-labels describing their action.",
+  "customization_guide": "Swap the useState initial value or add a step prop. To turn this into a real statistics card, replace the h1/h2 with KPI label/value, wire to data, and add a trend indicator.",
+  "dependencies": {
+    "runtime": [],
+    "peer": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "counter",
+    "demo",
+    "placeholder",
+    "react",
+    "tailwind",
+    "use-state",
+    "minimal",
+    "example",
+    "starter",
+    "tailwind-utilities"
+  ],
+  "similar_components": []
+}

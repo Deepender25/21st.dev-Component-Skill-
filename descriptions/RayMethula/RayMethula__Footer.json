@@ -1,0 +1,68 @@
+{
+  "uid": "RayMethula/components/RayMethula/footer",
+  "name": "Footer",
+  "slug": "Footer",
+  "author": "RayMethula",
+  "source_path": "components/RayMethula/footer.tsx",
+  "url": "https://21st.dev/@RayMethula/components/Footer",
+  "preview_url": "https://cdn.21st.dev/raymethula/footer/default/preview.1778550004317.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T00:00:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Renders a fully data-driven marketing footer: brand block (name + description + dot-separated social links) on the left, and a 2-3 column grid of icon-prefixed link lists on the right. An optional copyright row appears below a top border. The component accepts `brand`, `socialLinks`, `columns`, and `copyright` props — there are no defaults, all content is caller-supplied.",
+  "design_language": "Clean modern SaaS marketing footer. 12-column lg grid (4 columns for brand block, 8 for link columns). Brand block uses text-xl font-semibold for the name, text-sm text-foreground/60 for description, and inline dot-separated social links. Link columns use text-sm font-semibold titles with space-y-2.5 lists of text-sm text-foreground/60 links; each link has an inline Lucide icon (h-4 stroke-2) that brightens on hover. Copyright row sits below a border-t with mt-20 pt-6 pb-8.",
+  "aesthetic": "Modern minimalist SaaS marketing footer — Lucide-icon link lists with hover-brighten transitions.",
+  "components_breakdown": [
+    "Footer (forwardRef, named export): the full footer with brand block + columns + copyright",
+    "Brand block: name (anchor), description, and dot-separated social links row",
+    "Columns grid: 2 columns on mobile, 3 on md, justify-end on lg — each column has a title + ul of icon-prefixed links",
+    "Copyright row: optional border-t separated row with mt-20 pt-6 pb-8",
+    "SocialLink / FooterLink / FooterColumn interfaces: shape of the data props",
+    "FooterProps: brand, socialLinks, columns, copyright?"
+  ],
+  "key_features": [
+    "Fully data-driven via `brand`, `socialLinks`, `columns`, `copyright` props — no defaults",
+    "Responsive grid: 1 column on mobile, 2 on md, lg splits 4/8 between brand and columns",
+    "Social links rendered inline with ' • ' separators between them",
+    "Each footer link has an inline Lucide icon (or any SVG React.FC) that animates colour on group hover",
+    "Last column gets mt-12 on mobile / md to avoid awkward wrap alignment",
+    "Optional copyright row conditionally rendered with border-t separator",
+    "forwardRef'd for ref forwarding to the root div"
+  ],
+  "interactions": [
+    "Social links open in a new tab (target='_blank' rel='noopener noreferrer')",
+    "All links use hover:text-foreground/90 + group-hover:stroke-foreground/90 transition",
+    "Social links use hover:text-foreground/90 transition",
+    "No JS state — purely presentational"
+  ],
+  "when_to_use": [
+    "Marketing site footer for a SaaS or dev-tool product",
+    "Footer with brand block, social links, and multiple columns of icon-prefixed navigation",
+    "Apps that want a clean minimalist footer without the 8bitcn / shadcn styled look"
+  ],
+  "when_not_to_use": [
+    "Apps wanting a pre-styled footer with defaults — every field is required",
+    "Footers needing a newsletter signup, locale switcher, or theme toggle — this is links-only",
+    "Apps without lucide-react installed (icons are passed in as LucideIcon | React.FC<SVGProps>)"
+  ],
+  "accessibility_notes": "Semantic h3 column titles and ul/li list markup for the link columns. Social links correctly use target=_blank + rel=noopener noreferrer. Links use colour-only hover indication (foreground/60 -> foreground/90) which may not meet WCAG 1.4.11 non-text contrast; consider adding underline-on-hover. No aria-label on social links (they use the link text which is fine).",
+  "customization_guide": "Pass the `brand` ({ name, description }), `socialLinks` ({ name, href }[]), `columns` ({ title, links: { name, Icon, href }[] }[]), and optional `copyright` props. Icon accepts any LucideIcon or React.FC<SVGProps<SVGSVGElement>>. Override top padding via the `className` prop (default pt-24). Theme tokens (foreground, primary) flow through Tailwind opacity modifiers.",
+  "dependencies": {
+    "runtime": ["lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 100,
+  "tags": ["footer", "marketing", "navigation", "lucide-icons", "data-driven", "responsive", "links", "minimalist", "client-component", "block"],
+  "similar_components": ["RayMethula/Testimonial", "RayMethula/TestimonialCarousel"]
+}

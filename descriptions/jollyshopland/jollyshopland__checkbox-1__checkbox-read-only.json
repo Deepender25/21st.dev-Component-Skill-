@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/checkbox-1/checkbox-read-only",
+  "name": "checkbox-1",
+  "slug": "checkbox-1/checkbox-read-only",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/checkbox-1/checkbox-read-only.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/checkbox-1/checkbox-read-only",
+  "preview_url": "https://cdn.21st.dev/larsen66/checkbox-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Checkbox component",
+  "what_it_does": "Variant registry entry for the jollyshopland checkbox primitive library. The checkbox-read-only variant demonstrates react-aria-components' isReadOnly prop on Checkbox: the checked state is shown but cannot be toggled by the user. The file is byte-identical to checkbox-1.tsx and ships the same Checkbox, CheckboxGroup, JollyCheckboxGroup exports.",
+  "design_language": "shadcn-style checkbox in read-only mode — same size-4 bordered box with Check/Minus icons, but interaction is gated by react-aria's isReadOnly prop.",
+  "aesthetic": "Enterprise SaaS form checkbox, read-only state.",
+  "components_breakdown": [
+    "CheckboxGroup: re-export of AriaCheckboxGroup",
+    "Checkbox: aria checkbox respecting isReadOnly prop",
+    "JollyCheckboxGroup: composed component passing isReadOnly through"
+  ],
+  "key_features": [
+    "Read-only state via react-aria-components isReadOnly prop",
+    "Selected state still rendered (Check icon) but not toggleable",
+    "Built on react-aria for proper readonly semantics",
+    "Compatible with label, description, error slots"
+  ],
+  "interactions": [
+    "Read-only checkbox shows the value but blocks toggling",
+    "Keyboard focus still allowed but Space/Enter does not toggle",
+    "Visual selected state preserved"
+  ],
+  "when_to_use": [
+    "Audit/history views that display stored checkbox values",
+    "Settings pages where some checkboxes are admin-locked",
+    "Forms that show context but block edits"
+  ],
+  "when_not_to_use": [
+    "Editable checkboxes (use the base checkbox-1 component)",
+    "Truly hidden controls (use conditional rendering)"
+  ],
+  "accessibility_notes": "Read-only checkboxes inherit react-aria's isReadOnly semantics; the value is announced as read-only to screen readers.",
+  "customization_guide": "Pass isReadOnly to Checkbox or JollyCheckboxGroup to activate the read-only state. Add a custom visual cue via className if a stronger affordance is needed.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": [
+    "checkbox",
+    "read-only",
+    "form",
+    "react-aria",
+    "shadcn",
+    "accessible",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "readonly",
+    "input"
+  ],
+  "similar_components": [
+    "jollyshopland/checkbox-1",
+    "shadcn/checkbox"
+  ]
+}

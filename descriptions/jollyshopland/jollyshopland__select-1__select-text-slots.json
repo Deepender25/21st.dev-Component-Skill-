@@ -1,0 +1,79 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/select-1/select-text-slots",
+  "name": "select-1",
+  "slug": "select-1/select-text-slots",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/select-1/select-text-slots.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/select-1/select-text-slots",
+  "preview_url": "https://cdn.21st.dev/larsen66/select-1/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is Select component",
+  "what_it_does": "Variant registry entry for the jollyshopland select primitive library. The text-slots variant highlights the description slot on JollySelect and the SelectValue's slot-based rendering (the [slot=description] child is hidden inside the trigger via CSS). The file is byte-identical to select-1.tsx and ships the same Select, SelectTrigger, SelectValue, SelectPopover, SelectListBox, SelectItem, SelectHeader, SelectSection, SelectCollection and JollySelect exports.",
+  "design_language": "shadcn-flavored form control with composed description and error Text slots rendered below the trigger using muted-foreground and destructive tones.",
+  "aesthetic": "Enterprise SaaS form control with helper text.",
+  "components_breakdown": [
+    "Select: re-export of AriaSelect",
+    "SelectValue: hides its inner [slot=description] to keep trigger clean",
+    "SelectTrigger: bordered h-10 button with ChevronDown",
+    "SelectPopover: width-matched popover wrapper",
+    "SelectListBox: scrollable listbox",
+    "SelectItem/Header/Section/Collection: list-box re-exports",
+    "JollySelect: composed component with label, description, error slots"
+  ],
+  "key_features": [
+    "Description slot rendered as muted-foreground helper text below the trigger",
+    "FieldError slot rendered with destructive color for validation errors",
+    "SelectValue hides description child to prevent trigger clutter",
+    "Built on react-aria-components Text/FieldError primitives"
+  ],
+  "interactions": [
+    "Helper text persists under the trigger while typing/closed",
+    "Error message replaces helper when validation fails",
+    "Click trigger opens dropdown without affecting text slots"
+  ],
+  "when_to_use": [
+    "Forms where helper or contextual text must accompany the select",
+    "Settings panels with validation feedback",
+    "Anywhere description and error messaging need to live alongside a select"
+  ],
+  "when_not_to_use": [
+    "Minimal selects with no helper text needed",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Description and error text use react-aria-components' Text slot=description and FieldError, which wire proper aria-describedby and aria-invalid associations for screen readers.",
+  "customization_guide": "Pass description and errorMessage props to JollySelect to populate the slots. Style them via the className on FormDescription/FieldError in the underlying text-field-basic module.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 160,
+  "tags": [
+    "select",
+    "dropdown",
+    "form",
+    "helper-text",
+    "validation",
+    "react-aria",
+    "shadcn",
+    "popover",
+    "minimalist",
+    "tailwind",
+    "saas"
+  ],
+  "similar_components": [
+    "jollyshopland/select-1",
+    "shadcn/select"
+  ]
+}

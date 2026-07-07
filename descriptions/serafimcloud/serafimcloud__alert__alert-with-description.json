@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/alert/alert-with-description",
+  "name": "Alert",
+  "slug": "alert",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/alert/alert-with-description.tsx",
+  "url": "https://21st.dev/@serafim/components/alert/alert-with-description",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yYFh/alert/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 391,
+  "likes": 15,
+  "bookmarks": 7,
+  "created_at": "2025-01-21T09:43:38.691063",
+  "original_prompt": "Alert in shadcn/ui format",
+  "what_it_does": "Packages the shadcn-style Alert primitive for an icon + title + supporting description layout. The forwardRef div carries role='alert', cva variants (default/warning/error/success/info), two sizes (sm/lg), an isNotification floating mode and a layout prop ('row' or 'complex'). The companion AlertDescription subcomponent renders muted-foreground text-sm copy that pairs naturally with AlertTitle — and the complex layout stacks icon, title and description vertically so the description gets its own line.",
+  "design_language": "Shadcn flat design with rounded-lg, hairline borders, 50%-opacity semantic colors. AlertDescription uses text-sm text-muted-foreground to establish a clear primary/secondary text hierarchy, while AlertContent wraps title + description in a space-y-1 stack.",
+  "aesthetic": "Editorial inline alert with title + body copy, design-system grade.",
+  "components_breakdown": [
+    "Alert — forwardRef role='alert' container with CVA variants and icon/action slots",
+    "AlertTitle — h5 text-sm font-medium for the headline",
+    "AlertDescription — text-sm muted-foreground supporting body",
+    "AlertContent — space-y-1 wrapper to group title + description",
+    "alertVariants — exported CVA function"
+  ],
+  "key_features": [
+    "Two-tier text hierarchy via AlertTitle + AlertDescription",
+    "AlertContent provides a space-y-1 stack for title/description groupings",
+    "Five semantic variants, two sizes, isNotification floating mode",
+    "Complex layout reserves its own line for the description"
+  ],
+  "interactions": [
+    "Standard alert — interaction is limited to whatever action slot is passed (button, link, etc.)"
+  ],
+  "when_to_use": [
+    "Inline alerts that need a headline plus a one-sentence explanation",
+    "Form validation summaries with a list of errors and a hint",
+    "Feature-change announcements that need more than a single line of copy"
+  ],
+  "when_not_to_use": [
+    "Single-line notices (skip AlertDescription and keep the row layout)",
+    "Long-form content over two sentences — switch to a dedicated callout or modal"
+  ],
+  "accessibility_notes": "AlertDescription is a div, not a paragraph — fine for short copy but a <p> may be more semantic. The role='alert' container announces the entire alert contents on mount, so keep descriptions concise to avoid verbose screen reader output.",
+  "customization_guide": "Wrap AlertTitle and AlertDescription inside AlertContent for the stacked layout, or place them directly as children. The muted-foreground color and 50%-opacity border tokens are easy to retheme through tailwind.config or by editing alertVariants.",
+  "dependencies": {
+    "runtime": ["class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 122,
+  "tags": ["alert", "description", "shadcn", "cva", "design-system", "notification", "content-hierarchy", "semantic-colors", "forwardref", "primitive"],
+  "similar_components": ["serafimcloud/alert", "serafimcloud/alert-with-list", "serafimcloud/alert-with-action"]
+}

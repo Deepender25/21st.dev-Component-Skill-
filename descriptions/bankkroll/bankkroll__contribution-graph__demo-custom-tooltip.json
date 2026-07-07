@@ -1,0 +1,62 @@
+{
+  "uid": "bankkroll/components/bankkroll/contribution-graph/demo-custom-tooltip",
+  "name": "contribution-graph",
+  "slug": "contribution-graph",
+  "author": "bankkroll",
+  "source_path": "components/bankkroll/contribution-graph/demo-custom-tooltip.tsx",
+  "url": "https://21st.dev/@bankkroll/components/contribution-graph",
+  "preview_url": "https://cdn.21st.dev/bankkroll/contribution-graph/default/preview.1748670550794.png",
+  "video_url": "https://cdn.21st.dev/bankkroll/contribution-graph/default/video.1748670550794.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-05-31T05:49:11.779079",
+  "original_prompt": "Contribution Graph",
+  "what_it_does": "Demo variant of the bankkroll ContributionGraph that ships the exact same source as the main contribution-graph.tsx. The ContributionGraphTooltip component accepts a render-prop child ({date, count}) => ReactNode, which this demo is intended to showcase with custom tooltip content (e.g. icons, links, or richer layouts).",
+  "design_language": "Identical to the main contribution-graph.tsx: GitHub-style heatmap with five color levels via CSS variables, rounded square cells, tiny muted labels, and a hover tooltip. The tooltip supports a custom render-prop child for fully custom content.",
+  "aesthetic": "GitHub-style contribution heatmap demo with custom tooltip content.",
+  "components_breakdown": [
+    "ContributionGraph - context provider that builds the weeks matrix",
+    "ContributionGraphGrid - heatmap grid with month/day labels",
+    "ContributionGraphTooltip - hover tooltip accepting a render-prop child for custom content",
+    "ContributionGraphLegend - Less -> More color legend",
+    "useContributionGraph - context hook for child components"
+  ],
+  "key_features": [
+    "Same five-color heatmap as the main contribution-graph.tsx",
+    "ContributionGraphTooltip accepts a render-prop child ({date, count}) => ReactNode",
+    "Default tooltip falls back to formatCount + formatDate",
+    "Configurable cellSize, cellRadius and gap",
+    "Horizontal scroll for long date ranges",
+    "Hover tooltip with absolute positioning"
+  ],
+  "interactions": [
+    "Hover a cell to show the tooltip (default or custom render)",
+    "Mouse leave hides the tooltip"
+  ],
+  "when_to_use": [
+    "Heatmap UIs needing rich tooltips (icons, links, mini-charts)",
+    "Analytics dashboards with custom tooltip layouts",
+    "Profile pages with contextual hover information",
+    "Activity displays where the default count + date isn't enough"
+  ],
+  "when_not_to_use": [
+    "Use the main contribution-graph.tsx instead if you don't need a separate copy",
+    "Mobile-only contexts where hover tooltips are unavailable",
+    "Apps without the contribution CSS variables defined"
+  ],
+  "accessibility_notes": "Cells are divs without role or tabindex, so they are not keyboard-accessible. The tooltip is decorative (pointer-events-none) and not announced by screen readers. Consumers should add aria-labels or a tabular alternative.",
+  "customization_guide": "Pass a render-prop child to ContributionGraphTooltip: <ContributionGraphTooltip>{({date, count}) => <CustomContent />}</ContributionGraphTooltip>. The default tooltip uses formatCount and formatDate. This file duplicates the main module; prefer importing from contribution-graph.tsx unless you need a separate copy.",
+  "dependencies": { "runtime": ["clsx", "tailwind-merge"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 584,
+  "tags": ["heatmap", "contribution-graph", "github", "data-viz", "calendar", "demo", "custom-tooltip", "tooltip", "legend", "dark-mode", "dashboard", "activity"],
+  "similar_components": ["bankkroll/contribution-graph", "bankkroll/contribution-graph/demo-github"]
+}

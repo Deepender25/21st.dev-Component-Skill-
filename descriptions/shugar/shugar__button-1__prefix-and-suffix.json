@@ -1,0 +1,73 @@
+{
+  "uid": "shugar/components/shugar/button-1/prefix-and-suffix",
+  "name": "button-1",
+  "slug": "button-1",
+  "author": "shugar",
+  "source_path": "components/shugar/button-1/prefix-and-suffix.tsx",
+  "url": "https://21st.dev/@shugar/components/button-1/prefix-and-suffix",
+  "preview_url": "https://cdn.21st.dev/shugar/button-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 355,
+  "likes": 0,
+  "bookmarks": 2,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "Trigger an action or event, such as submitting a form or displaying a dialog.",
+  "what_it_does": "Same Button component as the default, demonstrated with prefix and suffix slots populated. The `prefix` and `suffix` props accept arbitrary ReactNode and render on either side of the button label inside a flex row with `gap-0.5`. The loading state still overrides the prefix with a Spinner when active.",
+  "design_language": "Vercel/Geist monochrome — prefix and suffix sit inline with the label in a tightly spaced (gap-0.5) flex row. The label itself is wrapped in a span with overflow-ellipsis and whitespace-nowrap so long text gracefully truncates.",
+  "aesthetic": "SaaS dashboard button with icon adornments, Vercel Geist style.",
+  "components_breakdown": [
+    "Button — polymorphic button with prefix/suffix slot demo",
+    "prefix/suffix — ReactNode props rendered on either side of the label"
+  ],
+  "key_features": [
+    "Arbitrary ReactNode for prefix and suffix (icons, badges, etc.)",
+    "Label wrapped in overflow-ellipsis span for graceful truncation",
+    "Loading replaces prefix with Spinner while suffix is hidden",
+    "Works with all sizes, shapes, and types"
+  ],
+  "interactions": [
+    "Prefix/suffix are non-interactive (no separate handlers)",
+    "Click bubbles through to the parent button onClick"
+  ],
+  "when_to_use": [
+    "Submit buttons with a leading check icon or trailing arrow",
+    "Buttons that need an external-link indicator suffix",
+    "Form actions paired with brand glyphs"
+  ],
+  "when_not_to_use": [
+    "Buttons that need multiple interactive elements inside (use a custom component)",
+    "When prefix/suffix should change on hover — they are static"
+  ],
+  "accessibility_notes": "Prefix and suffix content is rendered as part of the button label; ensure any icons include their own aria-label or are decorative. No additional ARIA is added by the component.",
+  "customization_guide": "Prefix/suffix accept any ReactNode, so icons, small badges, or text all work. The gap-0.5 spacing is hard-coded — increase for looser layouts. While loading, the suffix is hidden which may surprise users; refactor the conditional if you need the suffix to persist.",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 117,
+  "tags": [
+    "button",
+    "prefix-suffix",
+    "icon-button",
+    "ui-primitive",
+    "vercel-geist",
+    "monochrome",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/button-1",
+    "shadcn/button",
+    "shugar/input"
+  ]
+}

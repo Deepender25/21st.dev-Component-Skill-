@@ -1,0 +1,56 @@
+{
+  "uid": "danielpetho/components/danielpetho/gooey-filter/tabs",
+  "name": "GooeyFilter",
+  "slug": "gooey-filter",
+  "author": "danielpetho",
+  "source_path": "components/danielpetho/gooey-filter/tabs.tsx",
+  "url": "https://21st.dev/@danielpetho/components/gooey-filter/tabs",
+  "preview_url": "https://cdn.21st.dev/user_danielpetho/gooey-filter/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": null,
+  "what_it_does": "Variant of the GooeyFilter intended for tab indicators. The source file is a byte-identical copy of the base gooey-filter.tsx — it renders the same hidden SVG filter (feGaussianBlur + feColorMatrix with the 19 -9 alpha-contrast values) that consumers reference via CSS so tab pill indicators can morph and stick together as the user switches tabs.",
+  "design_language": "Same pure SVG filter primitive as the base variant — hidden SVG, configurable id and strength.",
+  "aesthetic": "Liquid tab indicator that bleeds between active and inactive states.",
+  "components_breakdown": [
+    "GooeyFilter — hidden SVG that defines a #goo-filter filter"
+  ],
+  "key_features": [
+    "Configurable filter id and strength props",
+    "Standard feGaussianBlur + feColorMatrix metaball pipeline",
+    "Zero render footprint via Tailwind 'hidden absolute'"
+  ],
+  "interactions": [
+    "No interaction — apply via CSS filter: url(#id) on tab indicator elements"
+  ],
+  "when_to_use": [
+    "Tab bars where the active pill should morph into adjacent tabs",
+    "Segmented controls that want a liquid sliding indicator",
+    "Filter chip groups with sticky hover states"
+  ],
+  "when_not_to_use": [
+    "Static tab bars that don't benefit from the liquid effect",
+    "Tab text where the blur would hurt legibility",
+    "Older browsers without SVG filter support"
+  ],
+  "accessibility_notes": "Purely decorative; the underlying tab semantics should still be provided by the consumer's tab markup.",
+  "customization_guide": "Render <GooeyFilter id='goo-filter' /> once, then apply filter: url(#goo-filter) to the tab indicator container.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 31,
+  "tags": ["svg-filter", "gooey", "metaball", "tabs", "liquid-indicator", "filter-effect", "decorative", "tailwind"],
+  "similar_components": ["danielpetho/gooey-filter", "deltacomponents/tabs-6"]
+}

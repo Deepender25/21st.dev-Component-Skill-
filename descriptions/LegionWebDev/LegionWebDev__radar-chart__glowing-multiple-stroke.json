@@ -1,0 +1,73 @@
+{
+  "uid": "LegionWebDev/components/LegionWebDev/radar-chart/glowing-multiple-stroke",
+  "name": "radar-chart",
+  "slug": "radar-chart",
+  "author": "LegionWebDev",
+  "source_path": "components/LegionWebDev/radar-chart/glowing-multiple-stroke.tsx",
+  "url": "https://21st.dev/@LegionWebDev/components/radar-chart/glowing-multiple-stroke",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": null,
+  "original_prompt": null,
+  "what_it_does": "Implements the shadcn/ui chart-container harness — a React context wrapper around Recharts' ResponsiveContainer that injects per-series CSS variables (`--color-<key>`) for theming, exposes ChartTooltip and ChartLegend content components, and restyles Recharts internals to match shadcn design tokens. The file is byte-identical across all LegionWebDev chart variants; the consumer composes the actual Recharts `<RadarChart>` whose multiple `<Radar>` polygons each have a neon glow stroke on top of this harness.",
+  "design_language": "Calm shadcn / Tailwind design-token styling for the container; glow strokes are supplied per-series by the consumer via SVG filters or CSS drop-shadows on each radar polygon. Per-theme CSS variables for series colors, muted-foreground axis text, softened polar grid lines, shadcn-styled tooltips.",
+  "aesthetic": "shadcn chart-container harness — glowing-stroke multi-series radar chart variant.",
+  "components_breakdown": [
+    "ChartContainer — Recharts ResponsiveContainer wrapper with ChartContext",
+    "ChartStyle — injects per-chart CSS variables for series colors (light + dark)",
+    "ChartTooltip / ChartTooltipContent — shadcn-styled tooltip with dot/line/dashed indicators",
+    "ChartLegend / ChartLegendContent — shadcn-styled legend with icon or swatch",
+    "getPayloadConfigFromPayload — payload-to-config resolver"
+  ],
+  "key_features": [
+    "Recharts ResponsiveContainer wrapper with unique chart id",
+    "ChartConfig supports per-key color or per-theme color map (light + .dark) — essential for multi-series",
+    "Tooltip with dot / line / dashed indicator styles",
+    "Restyles Recharts polar grid, reference lines, sectors",
+    "Designed to be composed with multiple `<Radar>` polygons, each with its own glow filter"
+  ],
+  "interactions": [
+    "Hover a radar vertex to trigger the shadcn-styled tooltip showing all series at that axis"
+  ],
+  "when_to_use": [
+    "Dark-themed multi-series comparisons (e.g. player vs. opponent skill radar)",
+    "Marketing / creative analytics with multiple glowing radar polygons",
+    "Hero charts where each series needs a distinct neon identity"
+  ],
+  "when_not_to_use": [
+    "Print or light-themed reports where the glow loses contrast",
+    "Apps that don't use Recharts",
+    "Accessibility-critical contexts where glow reduces stroke clarity"
+  ],
+  "accessibility_notes": "The container has no role or aria-label — authors should add `role=\"img\"` and an `aria-label`. Multi-series radars are already hard to read; adding glow per series can further reduce clarity. Pair with a data table for screen-reader users.",
+  "customization_guide": "Pass a `config` prop mapping each series key to its label, color, and glow color. Compose with a Recharts `<RadarChart>` containing multiple `<Radar>` polygons, each with its own `filter: drop-shadow(...)` class or SVG `<filter>` reference. Tune the glow intensity per series.",
+  "dependencies": {
+    "runtime": ["recharts"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 353,
+  "tags": [
+    "chart",
+    "radar-chart",
+    "glow",
+    "neon",
+    "multiple-series",
+    "shadcn",
+    "recharts",
+    "data-viz",
+    "dark-mode",
+    "comparison"
+  ],
+  "similar_components": ["LegionWebDev/radar-chart", "LegionWebDev/radar-chart/glow-stroke-radar-chart"]
+}

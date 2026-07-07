@@ -1,0 +1,63 @@
+{
+  "uid": "shadcn/components/shadcn/sheet/login",
+  "name": "Sheet",
+  "slug": "sheet",
+  "author": "shadcn",
+  "source_path": "components/shadcn/sheet/login.tsx",
+  "url": "https://21st.dev/@shadcn/components/sheet/login",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2024-10-09T15:23:37.415379",
+  "original_prompt": null,
+  "what_it_does": "Despite the login file name, the source is the full base shadcn Sheet primitive: a 10-piece Radix DialogPrimitive wrapper with four side variants (default right), an X close button, and Header/Footer/Title/Description layout slots. No login form fields are pre-wired.",
+  "design_language": "Flat shadcn sheet — full-height panel sliding from one edge with shadow-lg and bg-background. Open animation 500ms, close 300ms; overlay black/80 fade.",
+  "aesthetic": "SaaS app drawer, minimalist, neutral-palette.",
+  "components_breakdown": [
+    "Sheet — Radix Root re-export",
+    "SheetTrigger / SheetClose / SheetPortal — Radix re-exports",
+    "SheetOverlay — bg-black/80 fade overlay",
+    "SheetContent — slide-in panel with side variant and X close",
+    "SheetHeader / SheetFooter — layout slots",
+    "SheetTitle / SheetDescription — accessible Radix primitives"
+  ],
+  "key_features": [
+    "Built on Radix DialogPrimitive for accessibility",
+    "Four side variants",
+    "Different open/close durations",
+    "Auto-included X close button",
+    "Default right panel: w-3/4 with sm:max-w-sm"
+  ],
+  "interactions": [
+    "Click trigger opens, X/overlay/Esc closes",
+    "Panel slides in/out",
+    "Focus trap inside the sheet"
+  ],
+  "when_to_use": [
+    "Anywhere you need the base shadcn Sheet (no login form is bundled)",
+    "As a starting point for a login sheet",
+    "Side-panel forms and mobile drawers"
+  ],
+  "when_not_to_use": [
+    "If you specifically need a pre-built login form inside a sheet — this file does not provide it"
+  ],
+  "accessibility_notes": "Radix DialogPrimitive provides role=\"dialog\", aria-modal, focus trap, and Esc-to-close. SheetTitle and SheetDescription are required for screen reader announcement.",
+  "customization_guide": "Compose a login sheet by placing shadcn Input + Label inside SheetContent for email/password, with SheetFooter containing a submit Button. Use side=\"left\" for a left-sliding login panel.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-dialog", "class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 141,
+  "tags": ["sheet", "shadcn", "primitive", "radix", "drawer", "tailwind", "ui-primitive", "minimalist", "auth", "overlay"],
+  "similar_components": ["shadcn/components/shadcn/sheet", "shadcn/components/shadcn/sheet/with-form", "shadcn/components/shadcn/dialog/login"]
+}

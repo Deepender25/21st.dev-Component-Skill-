@@ -1,0 +1,74 @@
+{
+  "uid": "shadcn/components/shadcn/calendar-with-disabled-days",
+  "name": "calendar-with-disabled-days",
+  "slug": "calendar-with-disabled-days",
+  "author": "shadcn",
+  "source_path": "components/shadcn/calendar-with-disabled-days.tsx",
+  "url": "https://21st.dev/@shadcn/components/calendar-with-disabled-days",
+  "preview_url": "https://cdn.21st.dev/larsen66/calendar-with-disabled-days/default/preview.1749428163831.png",
+  "video_url": "https://cdn.21st.dev/larsen66/calendar-with-disabled-days/default/video.1749428163831.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 13,
+  "created_at": "2025-06-09T00:16:10.083537",
+  "original_prompt": "Here is modern shadcn calendar with disabled days",
+  "what_it_does": "Intended to render a modern shadcn Calendar with certain dates disabled (e.g., weekends, past dates, or specific blackout dates). The preview image, video, and original prompt confirm a calendar with disabled-day indicators. The shipped source file is a minimal placeholder component rendering a counter with +/- buttons inside a flex-col card — the actual calendar logic is not present in this file. Consumers should treat this as a registry entry whose real implementation lives in the @/components/ui/calendar dependency.",
+  "design_language": "Placeholder uses shadcn utility classes (flex flex-col items-center gap-4 p-4 rounded-lg) with text-2xl/text-xl sizing. The actual calendar visual in the preview follows shadcn Calendar aesthetic — bg-background, rounded-md, disabled days shown as muted and non-interactive.",
+  "aesthetic": "Placeholder is minimal counter; intended visual is shadcn calendar with disabled-day indicators.",
+  "components_breakdown": [
+    "Component — single default-exported function component rendering a counter"
+  ],
+  "key_features": [
+    "Source file is a placeholder — actual calendar implementation is external",
+    "Uses shadcn cn() utility for className merging",
+    "useState for local counter state",
+    "Intended component is a shadcn Calendar with disabled-day modifiers"
+  ],
+  "interactions": [
+    "Placeholder: + and - buttons increment/decrement a counter",
+    "Intended calendar: disabled days are non-clickable and visually muted"
+  ],
+  "when_to_use": [
+    "Date pickers that should exclude weekends",
+    "Date pickers that should exclude past dates",
+    "Booking calendars with blackout dates",
+    "Forms where only certain dates are valid (e.g., business days only)"
+  ],
+  "when_not_to_use": [
+    "Unconstrained date pickers (use base shadcn Calendar)",
+    "Range pickers with disabled ranges (use calendar-with-range-selection variant)",
+    "Cases where the source file's placeholder counter is the only thing needed"
+  ],
+  "accessibility_notes": "The placeholder file has no ARIA semantics beyond native button elements. The intended calendar (built on react-day-picker) marks disabled dates with aria-disabled so screen readers announce them as unavailable and skips them during keyboard navigation.",
+  "customization_guide": "The placeholder file only demonstrates cn() usage — to build the real calendar, import Calendar from @/components/ui/calendar and pass a disabled prop (a Date array, a date matcher function, or a DayMatcher). Style disabled days via the rd-day_disabled utility.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 17,
+  "tags": [
+    "calendar",
+    "disabled-days",
+    "date-picker",
+    "shadcn",
+    "tailwind",
+    "minimal",
+    "placeholder",
+    "booking",
+    "ui-primitive",
+    "modern"
+  ],
+  "similar_components": [
+    "shadcn/calendar-with-booked-days",
+    "shadcn/calendar-input",
+    "shadcn/dual-calendar"
+  ]
+}

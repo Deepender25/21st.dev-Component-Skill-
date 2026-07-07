@@ -1,0 +1,57 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-search-field/validation",
+  "name": "heroui-search-field",
+  "slug": "heroui-search-field",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-search-field/validation.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-search-field/validation",
+  "preview_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/preview.1782324890364.png",
+  "video_url": "https://cdn.21st.dev/larsen66/heroui-search-field/default/video.1782324890364.mp4",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-22T13:15:26.804209",
+  "original_prompt": "HeroUI v3 SearchField — search input with built-in search icon, custom icons, controlled state, validation, variants, full-width, and disabled state.",
+  "what_it_does": "Re-exports HeroUI v3's SearchField primitive in the validation variant, which demonstrates inline validation (e.g., minimum length, required) with errors surfaced via FieldError. This is a thin client wrapper that imports HeroUI styles and re-exports SearchField.",
+  "design_language": "HeroUI v3 token-driven form-field styling with a leading search icon, bordered/filled variants, consistent focus rings, and error states rendered in the destructive palette. Validation behaviour is configured via props on the underlying primitive.",
+  "aesthetic": "minimalist validated search input",
+  "components_breakdown": [
+    "SearchField — HeroUI accessible search input primitive with validation support"
+  ],
+  "key_features": [
+    "Re-exports HeroUI v3 SearchField with validation support",
+    "Bundles HeroUI base styles",
+    "Client component ('use client' directive)",
+    "Pairs with FieldError for accessible inline error messages"
+  ],
+  "interactions": [
+    "Invalid values surface an error message via FieldError",
+    "Form submission blocked while the field is invalid"
+  ],
+  "when_to_use": [
+    "Search forms requiring a minimum query length",
+    "Required search fields with clear validation messaging",
+    "HeroUI v3 apps wanting accessible search validation"
+  ],
+  "when_not_to_use": [
+    "Free-form search without validation",
+    "Projects not on @heroui/react"
+  ],
+  "accessibility_notes": "Accessibility is delegated to the HeroUI SearchField primitive. Validation errors are announced via FieldError's ARIA live region and associated with the field via aria-describedby.",
+  "customization_guide": "Validation rules (isRequired, minLength, custom validate) are set via props at the call site; theme tokens control error colors. The wrapper only controls imports and re-exports.",
+  "dependencies": {
+    "runtime": ["@heroui/react", "@heroui/styles"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 7,
+  "tags": ["search-field", "search-input", "validation", "heroui", "client-component", "ui-primitive", "re-export"],
+  "similar_components": ["hero_ui/heroui-search-field", "hero_ui/heroui-field-error"]
+}

@@ -1,0 +1,65 @@
+{
+  "uid": "hero_ui/components/hero_ui/heroui-description/text-field",
+  "name": "Description",
+  "slug": "heroui-description",
+  "author": "hero_ui",
+  "source_path": "components/hero_ui/heroui-description/text-field.tsx",
+  "url": "https://21st.dev/@hero_ui/components/heroui-description/text-field",
+  "preview_url": "https://cdn.21st.dev/reapollo/heroui-description/default/preview.1780351337826.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-06-01T01:41:43.017597",
+  "original_prompt": "Provides supplementary text for form fields and other components.",
+  "what_it_does": "The text-field variant of the hero_ui Description component. The same self-contained `TextField` context provider is here used in its simplest form — a label, an input, and a description wired together via auto-generated IDs. The component exposes both context-aware (`TextFieldLabel`/`TextFieldInput`/`TextFieldDescription`) and plain (`Label`/`Input`/`Description`) primitives so consumers can choose the wiring level.",
+  "design_language": "Dark-mode-first design system styled via an injected `<style>` block scoped to `.heroui-description-scope`. Inputs are 36px tall with 12px radius, perceptually-uniform `lab()` colors, and a violet focus ring (`oklab(0.62 -0.054 -0.187 / 0.58)`). The text-field variant uses the default 13rem input width; a `.heroui-description-input-wide` class bumps it to 16rem.",
+  "aesthetic": "Modern SaaS dark UI text-field with paired description.",
+  "components_breakdown": [
+    "TextField — context provider that auto-generates id and descriptionId, accepts `type`, `isDisabled`, `isInvalid`",
+    "TextFieldLabel — context-aware label that auto-sets `htmlFor`",
+    "TextFieldInput — context-aware input that auto-sets `id`, `aria-describedby`, `disabled`, `type`",
+    "TextFieldDescription — context-aware description that auto-sets `id`",
+    "Label / Input / Description — non-context-aware primitives for manual wiring",
+    "HeroUIStyles — injects the scoped CSS string"
+  ],
+  "key_features": [
+    "Auto-generated stable IDs via `React.useId`",
+    "Context-driven `htmlFor`, `id`, and `aria-describedby` wiring",
+    "`type` prop support (text, email, password, etc.)",
+    "Disabled state via `data-disabled` attribute that dims the label and description",
+    "Invalid state via `aria-invalid` plus a red ring box-shadow",
+    "Light and dark theme support via `.light`/`[data-theme=\"light\"]` selectors"
+  ],
+  "interactions": [
+    "Focus the input to see the violet box-shadow ring",
+    "Disabled inputs are non-interactive with 55% opacity",
+    "Invalid inputs get a 1px red ring"
+  ],
+  "when_to_use": [
+    "Simple text inputs that need a label and description",
+    "Forms where each field benefits from a helper text",
+    "Settings panels with optional input types (email, password)"
+  ],
+  "when_not_to_use": [
+    "Complex multi-input fields — compose multiple TextFields instead",
+    "Forms that already use a different field primitive"
+  ],
+  "accessibility_notes": "The `TextField` context wires `htmlFor`, `id`, and `aria-describedby` so screen readers correctly announce the helper text. Invalid state is exposed via `aria-invalid` on the input.",
+  "customization_guide": "Recolor by overriding the `lab()` literals in the injected `<style>` block, or by adding overrides under `.heroui-description-scope`. Use the `type` prop on `TextField` to switch the input type, and `isInvalid` on `Input` for inline validation.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": false,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 227,
+  "tags": ["text-field", "description", "form-field", "label", "input", "accessibility", "context-provider", "design-system", "heroui", "dark-mode"],
+  "similar_components": ["hero_ui/heroui-description", "hero_ui/heroui-description__with-form-fields"]
+}

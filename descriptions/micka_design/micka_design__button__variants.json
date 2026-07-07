@@ -1,0 +1,79 @@
+{
+  "uid": "micka_design/components/micka_design/button/variants",
+  "name": "Button",
+  "slug": "button",
+  "author": "micka_design",
+  "source_path": "components/micka_design/button/variants.tsx",
+  "url": "https://21st.dev/@micka_design/components/button",
+  "preview_url": null,
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-24T18:06:10.099666",
+  "original_prompt": null,
+  "what_it_does": "The Button component (showcased across all four variant styles). A pill-shaped button with primary (foreground-on-background), secondary (accent), tertiary (bordered), and ghost (transparent-with-muted) variants, plus six sizes. Supports leading/trailing Lucide icons, loading state with animated SVG spinner, and asChild composition via Radix Slot.",
+  "design_language": "Pill-shaped minimal button with rounded-full corners. Variants: primary (bg-foreground text-background), secondary (bg-accent text-foreground), tertiary (border border-border bg-transparent), ghost (text-muted-foreground bg-transparent). Hover/active states fade opacity rather than shift hue. 80ms transitions throughout.",
+  "aesthetic": "Refined SaaS button system across visual variants.",
+  "components_breakdown": [
+    "Button — forwardRef component with variant, size, asChild, loading, leadingIcon, trailingIcon props (all four variants shown)",
+    "buttonVariants — cva definition with primary/secondary/tertiary/ghost variants",
+    "Inline <style> — defines spinner-move and spinner-dash keyframes for the loading animation"
+  ],
+  "key_features": [
+    "Four variants: primary, secondary, tertiary, ghost",
+    "Six sizes: sm, md, lg, icon-sm, icon, icon-lg",
+    "Loading state with animated infinity-loop SVG spinner",
+    "Leading and trailing Lucide icons with hover stroke-width morph",
+    "asChild composition via Radix Slot",
+    "Focus-visible ring with #6B97FF accent",
+    "Disabled state with opacity-50 and pointer-events-none"
+  ],
+  "interactions": [
+    "Hover darkens background (opacity-based) and increases icon stroke-width from 1.5 to 2",
+    "Active state further reduces opacity",
+    "Loading state replaces content with spinner and disables the button",
+    "Focus shows #6B97FF ring"
+  ],
+  "when_to_use": [
+    "Design systems needing multiple button visual styles",
+    "SaaS UIs wanting primary/secondary/tertiary/ghost hierarchy",
+    "Forms with multiple action priorities",
+    "Toolbar groups mixing variants"
+  ],
+  "when_not_to_use": [
+    "Apps needing a single button style only",
+    "Forms where native button styling is preferred",
+    "Apps without Radix Slot, cva, or lucide-react available"
+  ],
+  "accessibility_notes": "Uses native <button> element with disabled state set when loading. Focus-visible ring is implemented. Ghost variant relies on muted-foreground color — ensure contrast meets WCAG AA in your theme.",
+  "customization_guide": "Pass variant=\"primary\" | \"secondary\" | \"tertiary\" | \"ghost\". Add new variants in the buttonVariants cva definition. The spinner keyframes can be tuned in the inline <style> block. Colors use Tailwind tokens so theming happens via CSS variables.",
+  "dependencies": {
+    "runtime": ["@radix-ui/react-slot", "class-variance-authority", "lucide-react", "clsx", "tailwind-merge"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 149,
+  "tags": [
+    "button",
+    "pill",
+    "variants",
+    "primary",
+    "secondary",
+    "tertiary",
+    "ghost",
+    "radix-slot",
+    "cva",
+    "minimalist",
+    "saas",
+    "hover-animation"
+  ],
+  "similar_components": []
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "shugar/components/shugar/toggle-1/custom-color",
+  "name": "toggle-1",
+  "slug": "toggle-1",
+  "author": "shugar",
+  "source_path": "components/shugar/toggle-1/custom-color.tsx",
+  "url": "https://21st.dev/@shugar/components/toggle-1/custom-color",
+  "preview_url": "https://cdn.21st.dev/shugar/toggle-1/default/preview.1752154497273.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 24,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-10T13:35:00.368745",
+  "original_prompt": "Displays a boolean value.",
+  "what_it_does": "Source file for the Toggle component shown in the 'custom color' example — demonstrates passing the color prop (one of blue, red, amber, green, teal, purple, pink, gray) to color the unchecked-state track. The checked state uses bg-gray-100 with the color's fill; the unchecked state uses the color's backgroundColor and fill. Same underlying implementation as the base toggle-1.",
+  "design_language": "Geist toggle with custom color presets — saturated 700-level fills for the unchecked track (e.g. bg-blue-700, bg-red-600) with dark-mode aware fill colors. Checked state flips to bg-gray-100 background but keeps the color's fill for the icon if one is provided.",
+  "aesthetic": "color-themed boolean switch, branded settings UI",
+  "components_breakdown": [
+    "Toggle — main export taking color prop plus standard toggle props",
+    "getClasses — helper that applies color backgroundColor/fill when color is set",
+    "colors map — eight color presets each with backgroundColor and fill (dark-mode aware)"
+  ],
+  "key_features": [
+    "Eight color presets: blue, red, amber, green, teal, purple, pink, gray",
+    "Unchecked state uses color's backgroundColor and fill",
+    "Checked state uses bg-gray-100 background with color's fill",
+    "Dark-mode aware via dark: variants in each preset's fill",
+    "Works with both small and large sizes",
+    "Optional custom icons still supported"
+  ],
+  "interactions": [
+    "Click → toggles state and fires onChange",
+    "Track color swaps between color's backgroundColor (unchecked) and gray-100 (checked)"
+  ],
+  "when_to_use": [
+    "Branded toggles matching a product's color identity",
+    "Status-aware toggles (red for destructive, green for safe)",
+    "Categorized settings where color helps distinguish groups",
+    "Anywhere the default success-green isn't appropriate"
+  ],
+  "when_not_to_use": [
+    "Default settings (omit color prop for success-green)",
+    "Where multiple colors in one row would be visually noisy",
+    "Critical actions where color might imply safety (use explicit text)"
+  ],
+  "accessibility_notes": "Hidden native checkbox input handles screen-reader announcement. Color is decorative; the label and aria-pressed (implicit on checkbox) carry the meaning.",
+  "customization_guide": "Pass color='blue' (or any of the eight presets) to color the unchecked track. The colors map can be extended with new entries; each preset needs backgroundColor and fill (with dark: variant).",
+  "dependencies": {
+    "runtime": ["clsx"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 126,
+  "tags": ["toggle", "switch", "custom-color", "color-presets", "boolean-input", "form", "tailwind", "vercel", "design-system", "ui", "controlled", "themed"],
+  "similar_components": ["shugar/toggle-1", "shugar/toggle-1/sizes", "shugar/toggle"]
+}

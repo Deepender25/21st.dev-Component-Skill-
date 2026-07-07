@@ -1,0 +1,56 @@
+{
+  "uid": "lina.sameer/components/lina.sameer/scroll-area-1/timezone-select",
+  "name": "scroll-area-1",
+  "slug": "scroll-area-1",
+  "author": "lina.sameer",
+  "source_path": "components/lina.sameer/scroll-area-1/timezone-select.tsx",
+  "url": "https://21st.dev/@lina.sameer/components/scroll-area-1/timezone-select",
+  "preview_url": "https://cdn.21st.dev/larsen66/scroll-area-1/default/preview.1756365537905.png",
+  "video_url": "https://cdn.21st.dev/larsen66/scroll-area-1/default/video.1756365537905.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 19,
+  "likes": 0,
+  "bookmarks": 12,
+  "created_at": "2025-08-28T07:19:35.776055",
+  "original_prompt": "Here is Scroll Area component",
+  "what_it_does": "Despite the variant filename promising a timezone select, the actual source is identical to the base scroll-area-1 demo — a vertical shadcn ScrollArea (h-72 w-48) showing 50 descending version-tag strings separated by hairline Separators. No timezone or select logic is present.",
+  "design_language": "Same shadcn ScrollArea demo as the base component — bg-background, rounded-md border, vertical layout, text-sm tag rows.",
+  "aesthetic": "Minimal shadcn scroll area demo (variant copy)",
+  "components_breakdown": [
+    "ScrollAreaDemo: default-exported demo rendering shadcn ScrollArea with header and 50 tag rows"
+  ],
+  "key_features": [
+    "shadcn ScrollArea primitive (vertical)",
+    "50 generated tag strings (v1.2.0-beta.N)",
+    "Hairline Separator between rows",
+    "Fixed h-72 w-48 dimensions",
+    "No props — purely a demo"
+  ],
+  "interactions": [
+    "Scroll: vertical only"
+  ],
+  "when_to_use": [
+    "As a starting point for shadcn ScrollArea",
+    "Quick demo or documentation example"
+  ],
+  "when_not_to_use": [
+    "Cases actually needing a timezone select (not implemented)",
+    "Production lists needing real data"
+  ],
+  "accessibility_notes": "shadcn ScrollArea provides keyboard-scrollable region. Tags are plain text divs.",
+  "customization_guide": "Hardcoded demo. To implement an actual timezone select, replace the tags array with timezone data and add a Select component.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 23,
+  "tags": ["scroll-area", "shadcn", "demo", "list", "tailwind", "minimal", "tags", "variant"],
+  "similar_components": ["lina.sameer/scroll-area-1"]
+}

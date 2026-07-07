@@ -1,0 +1,60 @@
+{
+  "uid": "serafimcloud/components/serafimcloud/banner/banner-with-link-and-close-button",
+  "name": "Banner",
+  "slug": "banner",
+  "author": "serafimcloud",
+  "source_path": "components/serafimcloud/banner/banner-with-link-and-close-button.tsx",
+  "url": "https://21st.dev/@serafim/components/banner/banner-with-link-and-close-button",
+  "preview_url": "https://cdn.21st.dev/user_2nElBLvklOKlAURm6W1PTu6yFh/banner/default/preview.png?v=1",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 269,
+  "likes": 7,
+  "bookmarks": 12,
+  "created_at": "2025-01-21T10:13:10.377863",
+  "original_prompt": "Banner alert inspired by shadcn/ui format",
+  "what_it_does": "Ships the shadcn-style Banner primitive for a link + dismissable close combination. The forwardRef div carries cva variants (default, muted dark, border-bottom), three sizes (sm/default/lg), a rounded toggle, an isClosable flag with onClose callback, and a layout prop ('row' | 'center' | 'complex'). The action slot is intended for a link CTA while the close button (a shadcn ghost Button with a lucide X icon) is rendered automatically when isClosable is true — the X gets a subtle opacity-on-hover affordance.",
+  "design_language": "Shadcn flat design with relative w-full surface. The action + close cluster uses gap-3 spacing; the X close button has a transparent hover background and animates its icon opacity from 60% to 100% on group hover, giving a subtle 'dismissable' affordance.",
+  "aesthetic": "Dismissible banner with link CTA, design-system grade.",
+  "components_breakdown": [
+    "Banner — forwardRef container with cva variants and layout prop",
+    "Action slot — hosts the link CTA (anchor or Button-as-link)",
+    "Close button — shadcn Button (ghost) with lucide X, aria-label='Close banner', opacity-on-hover affordance",
+    "bannerVariants — exported cva function"
+  ],
+  "key_features": [
+    "isClosable flag auto-renders a ghost Button with lucide X icon",
+    "Close button's X transitions opacity on group-hover (60% → 100%)",
+    "Three CVA variants (default, muted dark, border-bottom)",
+    "Three sizes, rounded toggle, row/center/complex layouts"
+  ],
+  "interactions": [
+    "Click the link CTA in the action slot",
+    "Click the X close button — fires onClose — when isClosable is set"
+  ],
+  "when_to_use": [
+    "Dismissible site-wide announcement strips with a 'Read more' link",
+    "Promo banners users can dismiss after seeing",
+    "Cookie-style notices with a 'Manage' link and an X to close"
+  ],
+  "when_not_to_use": [
+    "Persistent non-dismissable banners (set isClosable to false)",
+    "Inline form errors (use Alert)"
+  ],
+  "accessibility_notes": "The close button has aria-label='Close banner' and the X icon is aria-hidden, which is correct. The banner itself has no role — add role='region' with an aria-label if used for site-wide announcements.",
+  "customization_guide": "Pass a link into the action prop and set isClosable to render the close button; wire onClose to your dismiss state. The dark muted variant gives an emphasized dismissible strip.",
+  "dependencies": {
+    "runtime": ["class-variance-authority", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 113,
+  "tags": ["banner", "link", "close-button", "dismissible", "shadcn", "cva", "design-system", "announcement", "strip", "primitive"],
+  "similar_components": ["serafimcloud/banner", "serafimcloud/banner-with-link", "serafimcloud/centered-banner-with-button"]
+}

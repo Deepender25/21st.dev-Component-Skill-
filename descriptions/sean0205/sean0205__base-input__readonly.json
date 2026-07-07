@@ -1,0 +1,61 @@
+{
+  "uid": "sean0205/components/sean0205/base-input/readonly",
+  "name": "base-input",
+  "slug": "base-input",
+  "author": "sean0205",
+  "source_path": "components/sean0205/base-input/readonly.tsx",
+  "url": "https://21st.dev/@reui/components/base-input/readonly",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the readonly variant of the base-input registry entry. The actual code is the full composable input system built on Base UI's Input primitive. Readonly state is styled via [&[readonly]]:bg-muted/80 and [&[readonly]]:cursor-not-allowed Tailwind utilities, giving the field a muted background and a not-allowed cursor while remaining focusable for accessibility.",
+  "design_language": "Tailwind-driven design system with hairline borders, subtle shadows, focus rings, and consistent rounded-md shapes. Readonly state uses bg-muted/80 to visually distinguish non-editable fields.",
+  "aesthetic": "Minimal SaaS form controls with adaptive group composition.",
+  "components_breakdown": [
+    "Input — bare input with size variants and [&[readonly]] styling",
+    "InputAddon — non-interactive side element",
+    "InputGroup — auto-collapsing border container",
+    "InputWrapper — border + focus-ring wrapper"
+  ],
+  "key_features": [
+    "Readonly state via native [readonly] attribute with bg-muted/80 background and not-allowed cursor",
+    "Three sizes (sm, md, lg)",
+    "aria-invalid state with destructive tokens",
+    "Auto-collapsing borders in InputGroup"
+  ],
+  "interactions": [
+    "Readonly fields remain focusable but show muted background",
+    "Focus-visible still triggers 3px ring + border color change",
+    "Disabled state (separate from readonly) dims opacity to 60%"
+  ],
+  "when_to_use": [
+    "Read-only summary views of submitted form data",
+    "Pre-filled fields that should not be edited but need to be copied",
+    "Audit logs and history displays"
+  ],
+  "when_not_to_use": [
+    "Editable fields (omit the readonly attribute)",
+    "Completely disabled fields (use disabled instead)"
+  ],
+  "accessibility_notes": "Readonly inputs remain focusable and screen-reader accessible, which is correct for read-only-but-readable content. Disabled fields would remove them from the a11y tree.",
+  "customization_guide": "Readonly styling is token-driven via Tailwind utilities on the [readonly] attribute selector. Toggle the state by setting the readonly attribute on the Input.",
+  "dependencies": {
+    "runtime": ["@base-ui-components/react", "class-variance-authority"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 161,
+  "tags": ["input", "form", "readonly", "design-system", "tailwind", "base-ui", "cva", "addon", "group", "dark-mode", "saas", "minimal"],
+  "similar_components": ["shadcn/input", "reui/input"]
+}

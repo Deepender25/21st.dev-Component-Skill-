@@ -1,0 +1,53 @@
+{
+  "uid": "SubframeApp/components/SubframeApp/checkbox-group-1/checkbox-group-horizontal",
+  "name": "Checkbox Group Horizontal",
+  "slug": "checkbox-group-1",
+  "author": "SubframeApp",
+  "source_path": "components/SubframeApp/checkbox-group-1/checkbox-group-horizontal.tsx",
+  "url": "https://21st.dev/@SubframeApp/components/checkbox-group-1",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "",
+  "original_prompt": null,
+  "what_it_does": "Variant of the Subframe checkbox-group component with `horizontal=true`. Identical source to the base — renders a labeled checkbox group with optional helpText and error state. When `horizontal` is true, children (checkboxes) render in a flex-row wrap layout with gap-4; otherwise they stack vertically.",
+  "design_language": "Subframe form-field aesthetic — label (text-sm font-medium), help text (text-xs), and children container; error state tints label and help text to red-700. Light/dark variants.",
+  "aesthetic": "Horizontal SaaS checkbox group with label and help text.",
+  "components_breakdown": [
+    "Component (default export, forwardRef): field wrapper with label, children container (horizontal or vertical), and helpText"
+  ],
+  "key_features": [
+    "`horizontal` prop toggles between flex-row (horizontal) and flex-col (vertical) children layout",
+    "Label and helpText with error-state red-700 tinting",
+    "Light and dark variants",
+    "Children are consumer-supplied checkboxes"
+  ],
+  "interactions": [
+    "No direct interaction — wrapper delegates to children"
+  ],
+  "when_to_use": [
+    "Filter bars with multiple inline checkboxes",
+    "Forms with multi-select options in a horizontal row",
+    "Catalog variant explicitly labeled horizontal"
+  ],
+  "when_not_to_use": [
+    "Vertical checkbox lists (use base checkbox-group-1)",
+    "Projects not using Subframe utility classes"
+  ],
+  "accessibility_notes": "Renders plain divs and spans; consumers must wire their own fieldset/legend or aria-labelledby. The error state is conveyed by color only (red-700) which won't reach screen readers without an aria-invalid or role='alert'.",
+  "customization_guide": "Pass `horizontal label=\"Label\" helpText=\"Help\"` and place checkboxes as children. Toggle `error` to switch label/help text to red-700.",
+  "dependencies": { "runtime": [], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 101,
+  "tags": ["checkbox-group", "form", "saas", "subframe", "ui", "horizontal", "field", "label", "error-state", "variant"],
+  "similar_components": ["SubframeApp/checkbox-group-1", "SubframeApp/checkbox-1", "SubframeApp/checkbox-card"]
+}

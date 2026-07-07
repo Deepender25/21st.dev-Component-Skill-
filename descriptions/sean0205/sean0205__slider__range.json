@@ -1,0 +1,59 @@
+{
+  "uid": "sean0205/components/sean0205/slider/range",
+  "name": "slider",
+  "slug": "slider",
+  "author": "sean0205",
+  "source_path": "components/sean0205/slider/range.tsx",
+  "url": "https://21st.dev/@reui/components/slider/range",
+  "preview_url": "",
+  "video_url": "",
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-10-06T10:16:25.863281",
+  "original_prompt": null,
+  "what_it_does": "Source for the range variant of the slider registry entry. The actual code is the full Radix Slider wrapper with Slider and SliderThumb components. The range variant demonstrates multi-thumb usage where two SliderThumb instances bound a range — the Range fill (bg-primary) automatically renders between the two thumbs.",
+  "design_language": "Tailwind-driven minimalist slider with rounded-full track, primary-colored range fill that bridges two thumbs, and bordered circular thumbs.",
+  "aesthetic": "Clean SaaS range slider with dual thumbs for range selection.",
+  "components_breakdown": [
+    "Slider — Radix Slider.Root with track and range fill",
+    "SliderThumb — Radix Slider.Thumb (rendered twice for range bounds)"
+  ],
+  "key_features": [
+    "Multi-thumb support via Radix Slider.Root's value array",
+    "Range fill renders between thumbs automatically",
+    "Touch-friendly (touch-none select-none)",
+    "Rounded-full track with bg-accent"
+  ],
+  "interactions": [
+    "Drag either thumb to change its bound",
+    "Range fill updates between thumbs",
+    "Keyboard arrows to nudge focused thumb"
+  ],
+  "when_to_use": [
+    "Price range filters with min and max bounds",
+    "Date range selectors",
+    "Numeric range inputs in dashboards"
+  ],
+  "when_not_to_use": [
+    "Single-value sliders (omit the second thumb)",
+    "Discrete option selection"
+  ],
+  "accessibility_notes": "Radix Slider provides WAI-ARIA semantics for each thumb, but ensure each has a distinct aria-label to differentiate the lower and upper bound.",
+  "customization_guide": "Pass an array of two values to Slider's value prop. Each SliderThumb should have an aria-label indicating its role (min/max).",
+  "dependencies": {
+    "runtime": ["radix-ui"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 35,
+  "tags": ["slider", "range-input", "dual-thumb", "range-selector", "radix", "design-system", "tailwind", "form", "minimal", "saas", "touch-friendly", "control"],
+  "similar_components": ["shadcn/slider", "reui/slider"]
+}

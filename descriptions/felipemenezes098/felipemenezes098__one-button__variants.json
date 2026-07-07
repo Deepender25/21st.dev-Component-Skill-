@@ -1,0 +1,56 @@
+{
+  "uid": "felipemenezes098/components/felipemenezes098/one-button/variants",
+  "name": "one-button",
+  "slug": "one-button",
+  "author": "felipemenezes098",
+  "source_path": "components/felipemenezes098/one-button/variants.tsx",
+  "url": "https://21st.dev/@felipemenezes098/components/one-button/variants",
+  "preview_url": "https://cdn.21st.dev/larsen66/one-button/default/preview.1780007091520.png",
+  "video_url": null,
+  "license": "",
+  "registry": "icons",
+  "downloads": 1,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-05-28T22:25:28.449023",
+  "original_prompt": "",
+  "what_it_does": "Intended as a gallery of the shadcn Button variants (default, destructive, outline, secondary, ghost, link), but the actual source code renders only a single default shadcn Button with the literal text 'Button' — identical to the base one-button.tsx. No variant prop is passed, so only the default primary style is shown.",
+  "design_language": "Same shadcn minimalism as the base one-button: a single rounded-md button rendered with default primary styling. The intended variants showcase would render multiple buttons each using a different cva variant token, but the source does not include them.",
+  "aesthetic": "Placeholder example file for a button variants showcase.",
+  "components_breakdown": [
+    "Button01 — renders a default shadcn Button with literal text 'Button' (only the default variant shown)"
+  ],
+  "key_features": [
+    "Single shadcn Button re-exported as Button01",
+    "Variant filename implies multiple variant showcase, but source is identical to the base file",
+    "Zero local state, zero custom styling",
+    "Full variant gallery requires manually rendering one Button per variant value"
+  ],
+  "interactions": [
+    "Click — native button click (no other variants shown)",
+    "Focus — visible focus ring inherited from the shadcn primitive"
+  ],
+  "when_to_use": [
+    "As a placeholder slot in a registry that will be re-built to show a full variants gallery",
+    "When you want the basic Button01 example under a 'variants' label"
+  ],
+  "when_not_to_use": [
+    "When you actually need to show every Button variant — render multiple <Button variant='...'> instances manually",
+    "When you need a single non-default variant — pass the variant prop explicitly"
+  ],
+  "accessibility_notes": "The source does not currently demonstrate any variant beyond default. No special a11y concerns beyond the shadcn Button baseline.",
+  "customization_guide": "Render an array of buttons iterating over ['default','destructive','outline','secondary','ghost','link'] to build a real variants showcase. Add a flex gap-2 container to lay them out horizontally.",
+  "dependencies": {
+    "runtime": [],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "trivial",
+  "lines_of_code": 5,
+  "tags": ["button", "shadcn", "variants", "showcase", "demo", "placeholder", "minimal", "ui", "example", "design-system"],
+  "similar_components": ["felipemenezes098/one-button"]
+}

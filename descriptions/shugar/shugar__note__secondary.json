@@ -1,0 +1,56 @@
+{
+  "uid": "shugar/components/shugar/note/secondary",
+  "name": "note",
+  "slug": "note",
+  "author": "shugar",
+  "source_path": "components/shugar/note/secondary.tsx",
+  "url": "https://21st.dev/@shugar/components/note/secondary",
+  "preview_url": "https://cdn.21st.dev/shugar/note/default/preview.1752227531327.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 6,
+  "created_at": "2025-07-11T09:52:36.917321",
+  "original_prompt": "Display text that requires attention or provides additional information.",
+  "what_it_does": "Same Note component as the base entry; the variant preview demonstrates `type=\"secondary\"`. Secondary notes use gray-900 text and the default info-style icon, with a transparent or gray-alpha-200 filled background (depending on the `fill` prop). The link color CSS variable is set to ds-gray-1000. A quieter alternative to the default type.",
+  "design_language": "Geist/Vercel secondary Note — gray-900 text and icon (no colored tint), with hairline gray-alpha-400 border (or transparent border + gray-alpha-200 fill when fill=true). The default info-style icon in gray-900.",
+  "aesthetic": "Quieter secondary callout.",
+  "components_breakdown": [
+    "Note — root; type=\"secondary\" selects gray tokens with optional gray-alpha-200 fill",
+    "DefaultIcon — leading info icon (circle-i) in gray-900",
+    "linkColor.secondary — sets --geist-link-color to var(--ds-gray-1000)"
+  ],
+  "key_features": [
+    "Gray-900 text and icon (no semantic color)",
+    "Transparent or gray-alpha-200 filled background based on fill prop",
+    "Default info-style leading icon",
+    "All base Note features (sizes, label, action, disabled) preserved"
+  ],
+  "interactions": [
+    "Pure display — no built-in interactions",
+    "Action slot is user-controlled"
+  ],
+  "when_to_use": [
+    "Secondary informational callouts that shouldn't compete with primary content",
+    "Quieter hints where the default type would feel too prominent",
+    "Page sections that need a subtle info banner"
+  ],
+  "when_not_to_use": [
+    "Success/warning/error messaging — use the dedicated types for semantic clarity",
+    "When the default type's neutral styling is already correct"
+  ],
+  "accessibility_notes": "Color paired with icon and text — good practice. Gray-900 on light backgrounds meets WCAG AA contrast.",
+  "customization_guide": "Pass type=\"secondary\" to enable. Color tokens are in the clsx conditionals — swap gray-* tokens to retheme.",
+  "dependencies": { "runtime": ["clsx"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 158,
+  "tags": ["note", "callout", "banner", "secondary", "gray", "informational", "geist", "vercel-style", "tailwind", "feedback"],
+  "similar_components": ["shugar/note", "shugar/note/cyan", "shugar/note/disabled"]
+}

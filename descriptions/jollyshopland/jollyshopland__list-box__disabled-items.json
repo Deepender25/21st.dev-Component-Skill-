@@ -1,0 +1,75 @@
+{
+  "uid": "jollyshopland/components/jollyshopland/list-box/disabled-items",
+  "name": "list-box",
+  "slug": "list-box/disabled-items",
+  "author": "jollyshopland",
+  "source_path": "components/jollyshopland/list-box/disabled-items.tsx",
+  "url": "https://21st.dev/@jollyshopland/components/list-box/disabled-items",
+  "preview_url": "https://cdn.21st.dev/larsen66/list-box/default/preview.1754518288565.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 40,
+  "likes": 0,
+  "bookmarks": 3,
+  "created_at": "2025-08-06T22:11:44.559001",
+  "original_prompt": "Here is ListBox component",
+  "what_it_does": "Variant registry entry for the jollyshopland list-box primitive library. The disabled-items variant showcases the ListBoxItem's data-[disabled] styling: pointer-events-none and opacity-50, with react-aria-components blocking selection and keyboard focus. The file is byte-identical to list-box.tsx and ships the same ListBox, ListBoxItem, ListBoxHeader, ListBoxSection, ListBoxCollection exports.",
+  "design_language": "shadcn-style listbox with explicit per-item disabled affordance — 50% opacity and pointer-events-none on disabled items, preserving the rounded-sm hover/focus accent for enabled items.",
+  "aesthetic": "Enterprise SaaS list panel with disabled items.",
+  "components_breakdown": [
+    "ListBox: aria listbox",
+    "ListBoxItem: aria item with data-[disabled] opacity-50 and pointer-events-none",
+    "ListBoxHeader/Section/Collection: re-exports for grouping"
+  ],
+  "key_features": [
+    "Per-item disabled styling via data-[disabled] Tailwind variants",
+    "Built on react-aria-components for proper disabled item semantics",
+    "Disabled items skipped during keyboard navigation (react-aria)",
+    "All other selection/hover/focus styling still applies"
+  ],
+  "interactions": [
+    "Disabled items are non-interactive on click",
+    "Keyboard navigation skips disabled items",
+    "Hover/focus accent does not apply to disabled items"
+  ],
+  "when_to_use": [
+    "Lists where some items are unavailable (e.g., out-of-stock options)",
+    "Permission-gated lists where some items are locked",
+    "Anywhere some list items need explicit disabled affordance"
+  ],
+  "when_not_to_use": [
+    "Lists where all items are always enabled",
+    "Apps not using react-aria-components"
+  ],
+  "accessibility_notes": "Disabled items inherit react-aria's isDisabled semantics, exposing aria-disabled and skipping them during keyboard navigation.",
+  "customization_guide": "Pass isDisabled to individual ListBoxItem instances. Adjust dimming via the data-[disabled] utilities.",
+  "dependencies": {
+    "runtime": ["react-aria-components", "lucide-react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 98,
+  "tags": [
+    "list-box",
+    "disabled",
+    "selection",
+    "form",
+    "react-aria",
+    "shadcn",
+    "minimalist",
+    "tailwind",
+    "saas",
+    "filter",
+    "readonly"
+  ],
+  "similar_components": [
+    "jollyshopland/list-box",
+    "shadcn/command"
+  ]
+}

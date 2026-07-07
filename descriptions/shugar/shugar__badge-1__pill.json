@@ -1,0 +1,70 @@
+{
+  "uid": "shugar/components/shugar/badge-1/pill",
+  "name": "badge-1",
+  "slug": "badge-1",
+  "author": "shugar",
+  "source_path": "components/shugar/badge-1/pill.tsx",
+  "url": "https://21st.dev/@shugar/components/badge-1/pill",
+  "preview_url": "https://cdn.21st.dev/shugar/badge-1/default/preview.1751968744644.png",
+  "video_url": null,
+  "license": "",
+  "registry": "ui",
+  "downloads": 144,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-07-08T09:59:24.582725",
+  "original_prompt": "A pill badge with color variants, sizes, and optional icon.",
+  "what_it_does": "Same Badge component as the default, demonstrated with the `variant=\"pill\"` prop. The pill variant uses a transparent background with a hairline gray-alpha-400 border, foreground-colored text/fill, and the standard pill radius. Reads as a subtle, neutral outline chip — useful when the badge should not visually compete with surrounding content.",
+  "design_language": "Vercel/Geist outline pill — transparent background, hairline border (border-gray-alpha-400), and foreground-colored text/fill. Same rounded-[9999px] radius and tabular-nums typography as the solid variants.",
+  "aesthetic": "SaaS outline pill badge, Vercel Geist style.",
+  "components_breakdown": [
+    "Badge — exported pill badge component, pill variant demo"
+  ],
+  "key_features": [
+    "Transparent background + hairline border (border-gray-alpha-400)",
+    "Foreground-colored text and fill (text-foreground / fill-foreground)",
+    "Same rounded-[9999px] pill radius as other variants",
+    "Works with all three sizes and the optional icon"
+  ],
+  "interactions": [
+    "Display-only — no interaction"
+  ],
+  "when_to_use": [
+    "Neutral category tags that should not compete with content",
+    "Outline-style status pills alongside solid badges",
+    "Filter chips that don't need an active state"
+  ],
+  "when_not_to_use": [
+    "Status indicators needing strong color cues — use a solid variant",
+    "Apps without the gray-alpha / foreground token system"
+  ],
+  "accessibility_notes": "Same as default — no role/aria added. Outline-only badges rely on text color for legibility; verify contrast against the surrounding background.",
+  "customization_guide": "Pass `variant=\"pill\"`. The pill variant uses background/foreground tokens that must be defined in your Tailwind config — remap to your theme tokens if needed.",
+  "dependencies": {
+    "runtime": ["clsx", "next"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": false,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 94,
+  "tags": [
+    "badge",
+    "pill",
+    "outline",
+    "neutral",
+    "vercel-geist",
+    "tailwind",
+    "saas",
+    "design-system",
+    "shugar"
+  ],
+  "similar_components": [
+    "shugar/badge-1",
+    "shugar/badge-1/with-icons",
+    "shadcn/badge"
+  ]
+}

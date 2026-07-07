@@ -1,0 +1,66 @@
+{
+  "uid": "mapcn/components/mapcn/mapcn-marker-content",
+  "name": "MarkerContent",
+  "slug": "mapcn-marker-content",
+  "author": "mapcn",
+  "source_path": "components/mapcn/mapcn-marker-content.tsx",
+  "url": "https://21st.dev/@mapcn/components/mapcn-marker-content",
+  "preview_url": "https://cdn.21st.dev/mapcn/mapcn-marker-content/default/preview.1755259770000.png",
+  "video_url": "https://cdn.21st.dev/mapcn/mapcn-marker-content/default/video.1755259770000.mp4",
+  "license": "",
+  "registry": "ui",
+  "downloads": 87,
+  "likes": 0,
+  "bookmarks": 142,
+  "created_at": "2025-08-15T11:25:00.000000",
+  "original_prompt": null,
+  "what_it_does": "Bundles a focused subset of the mapcn maplibre library: Map, useMap, MapMarker, MarkerContent, MarkerTooltip, and MarkerLabel. MarkerContent portals children (or a default blue-dot icon) into the parent marker's DOM element, enabling arbitrary React JSX as a marker icon.",
+  "design_language": "Same shadcn-flavoured maplibre token system: default marker is h-4 w-4 rounded-full border-2 border-white bg-blue-500 shadow-lg; custom children render inside a relative cursor-pointer wrapper.",
+  "aesthetic": "content-focused maplibre wrapper subset",
+  "components_breakdown": [
+    "Map — base map container with theme detection",
+    "useMap — context hook",
+    "MapMarker — marker with click/hover/drag handlers and MarkerContext",
+    "MarkerContent — portals children into the marker element (or default blue dot)",
+    "MarkerTooltip — hover-triggered popup attached to a marker",
+    "MarkerLabel — absolutely positioned top/bottom text label"
+  ],
+  "key_features": [
+    "React children portalled into MapLibreGL.Marker's element",
+    "Default blue-dot icon when no children provided",
+    "cursor-pointer on the wrapper",
+    "Compose with MarkerTooltip and MarkerLabel for richer markers",
+    "Lighter bundle than the full mapcn library"
+  ],
+  "interactions": [
+    "Click the marker content to fire MapMarker's onClick",
+    "Hover the marker content to fire onMouseEnter",
+    "Mouse leave to fire onMouseLeave"
+  ],
+  "when_to_use": [
+    "Custom marker icons (image, badge, mini-card)",
+    "Maps needing React-driven marker content",
+    "Apps where the default maplibre pin is too plain",
+    "Composing tooltips and labels with custom marker visuals"
+  ],
+  "when_not_to_use": [
+    "Many markers (use circle layers via LayerMarkers for performance)",
+    "Apps without maplibre-gl",
+    "Cases where the default maplibre marker is sufficient"
+  ],
+  "accessibility_notes": "Marker content is rendered via portal into a div without role or tabindex. Consider adding role='button' and tabindex to interactive custom marker content. The default blue dot is decorative.",
+  "customization_guide": "Nest MarkerContent inside MapMarker. Pass any JSX as children to replace the default blue dot. className styles the wrapper div. Combine with MarkerTooltip for hover info and MarkerLabel for a persistent caption.",
+  "dependencies": {
+    "runtime": ["maplibre-gl"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 355,
+  "tags": ["map", "marker", "content", "maplibre", "geospatial", "shadcn", "tailwind", "dark-mode", "icon"],
+  "similar_components": ["mapcn/mapcn-marker-label", "mapcn/mapcn-marker-tooltip", "mapcn/mapcn-map-marker"]
+}

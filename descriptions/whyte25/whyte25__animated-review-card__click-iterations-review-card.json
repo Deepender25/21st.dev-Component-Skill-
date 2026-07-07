@@ -1,0 +1,59 @@
+{
+  "uid": "whyte25/components/whyte25/animated-review-card/click-iterations-review-card",
+  "name": "animated-review-card",
+  "slug": "animated-review-card",
+  "author": "whyte25",
+  "source_path": "components/whyte25/animated-review-card/click-iterations-review-card.tsx",
+  "url": "https://21st.dev/@whyte25/components/animated-review-card",
+  "preview_url": "https://cdn.21st.dev/4b8e8d72-d4d2-446e-8a9c-1d48e6d3c3c4/default/preview/1736972387226.png",
+  "video_url": null,
+  "license": "MIT",
+  "registry": "ui",
+  "downloads": 245,
+  "likes": 12,
+  "bookmarks": 28,
+  "created_at": "2025-01-15T17:39:47.279127",
+  "original_prompt": "Animated review cards click iterations",
+  "what_it_does": "The same stacked animated review cards component, this filename highlighting the click-iteration mode: set `interactionType='click'` to advance cards on click instead of drag. The full feature set (5 themes, auto-rotate every 6s, BorderBeam on top card, mobile-aware offsets) is identical to the other variants in this family.",
+  "design_language": "CVA-driven theming — five theme presets (default, primary, elegant, vibrant, minimal). In click mode the cursor is `cursor-pointer` instead of `cursor-grab/grabbing`. Cards stack with index-based scale/y/x offsets.",
+  "aesthetic": "click-to-advance stacked review cards",
+  "components_breakdown": [
+    "AnimatedReviewCards (named export) — main component",
+    "cardVariants (cva) — theme × cursor variants (drag → grab, click → pointer)",
+    "nameVariants / textVariants / starColorVariants — per-theme color maps",
+    "onClick handler — moves clicked card to bottom of stack"
+  ],
+  "key_features": [
+    "Click-to-advance interaction (alternative to drag)",
+    "300ms interaction lock to prevent rapid double-clicks",
+    "Same 5 themes + auto-rotate as other variants",
+    "BorderBeam accent on top card",
+    "Mobile-aware horizontal offset disabling"
+  ],
+  "interactions": [
+    "Click any card — moves to bottom of stack",
+    "Auto-rotate every 6s when not interacting",
+    "Cursor changes to pointer in click mode"
+  ],
+  "when_to_use": [
+    "Mobile contexts where drag conflicts with scroll",
+    "Anywhere click-to-advance feels more natural than drag",
+    "A/B testing drag vs click for review browsing"
+  ],
+  "when_not_to_use": [
+    "Desktop-only contexts where drag feels more tactile",
+    "Where long text needs scroll inside the card"
+  ],
+  "accessibility_notes": "Click mode is more accessible than drag (works with keyboard activation via button semantics, though cards aren't buttons). Auto-rotation has no pause. Consider adding tabbable controls.",
+  "customization_guide": "Set `interactionType='click'`. All other props (theme, reviews, rotateInterval, showBorderBeam, classNames) work identically to the drag variant.",
+  "dependencies": { "runtime": ["framer-motion", "lucide-react", "class-variance-authority"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 266,
+  "tags": ["review-card", "testimonials", "click", "iterations", "themes", "framer-motion", "shadcn", "cva", "stack", "border-beam"],
+  "similar_components": ["whyte25/floating-elements", "waleedkibhen/profile-card", "waleedkibhen/progressive-blur-card"]
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "originui/components/originui/calendar/range-calendar-with-presets",
+  "name": "Calendar",
+  "slug": "calendar",
+  "author": "originui",
+  "source_path": "components/originui/calendar/range-calendar-with-presets.tsx",
+  "url": "https://21st.dev/@originui/components/calendar/range-calendar-with-presets",
+  "preview_url": "https://cdn.21st.dev/user_originui/calendar/default/preview.1737991983843.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 1925,
+  "likes": 25,
+  "bookmarks": 11,
+  "created_at": "2025-01-21T18:04:25.565486",
+  "original_prompt": "Calendar [React Day Picker]",
+  "what_it_does": "Provides the originui Calendar primitive intended for a range calendar paired with preset shortcuts — a styled wrapper around react-day-picker's DayPicker. The default theme defines `range_start`, `range_end` and `range_middle` modifier classes that render a contiguous selection as a connected pill. Consumers compose this Calendar inside a Popover alongside buttons that jump the selection to common ranges (Today, Last 7 days, This month, etc.). The shipped source is the generic Calendar; the listing preview shows it wired up with such presets.",
+  "design_language": "Swiss-minimal shadcn-derived design with hairline rounded-lg day cells, ghost-variant nav buttons, muted-foreground secondary text and a primary-tinted selected state. Range start/middle/end cells use squared inner corners via group utility classes to visually connect into a continuous pill.",
+  "aesthetic": "Quiet, professional SaaS range picker augmented with quick-pick presets.",
+  "components_breakdown": [
+    "Calendar: forwardRef wrapper around react-day-picker DayPicker with merged default and user-supplied classNames/components",
+    "Chevron: inline custom icon renderer that swaps ChevronLeft/ChevronRight based on orientation prop"
+  ],
+  "key_features": [
+    "Built on react-day-picker DayPicker — range mode supported via props",
+    "Range start/end/middle modifier classes produce a continuous pill selection",
+    "Merges user-supplied classNames with cn() so consumers override individual slots",
+    "Pluggable component override mechanism (userComponents) for full DayPicker slot customization",
+    "Today indicator dot adapts color for selected/disabled states"
+  ],
+  "interactions": [
+    "Click first day to set range start, click second day to set range end",
+    "Click a preset button (in surrounding UI) to jump selection to a predefined range",
+    "Hover a day cell to lift background to accent colour",
+    "Click previous/next chevron buttons to navigate months"
+  ],
+  "when_to_use": [
+    "Analytics dashboards with date-range filters plus common shortcuts (7d, 30d, this month)",
+    "Reporting tools where users toggle between presets and custom ranges",
+    "Admin panels that filter activity logs by relative date windows"
+  ],
+  "when_not_to_use": [
+    "Single-date selection where a simpler date picker suffices",
+    "Multiple non-contiguous date selection (use multiple mode instead)",
+    "Inline date entry where a text input is faster"
+  ],
+  "accessibility_notes": "Built on react-day-picker which provides ARIA roles and keyboard navigation; ensure any preset buttons in the surrounding UI are themselves keyboard-accessible and clearly labelled.",
+  "customization_guide": "Compose the Calendar inside a Popover with `mode=\"range\"` and pass preset buttons that call `setSelected(DateRange)`. Override the `range_start`/`range_end`/`range_middle` slots to retune the pill styling, and `day_button` to change hover/selected colours.",
+  "dependencies": { "runtime": ["react-day-picker", "lucide-react", "@radix-ui/react-icons"], "peer": ["react", "react-dom"] },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "simple",
+  "lines_of_code": 86,
+  "tags": ["calendar", "date-range-picker", "react-day-picker", "shadcn", "radix", "tailwind", "form-input", "presets", "range-selection", "saas"],
+  "similar_components": ["originui/calendar", "originui/calendar/range-calendar", "originui/calendar/date-range-picker", "shadcn/calendar"]
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "deltacomponents/components/deltacomponents/modal-drop",
+  "name": "modal-drop",
+  "slug": "modal-drop",
+  "author": "deltacomponents",
+  "source_path": "components/deltacomponents/modal-drop.tsx",
+  "url": "https://21st.dev/@deltacomponents/components/modal-drop",
+  "preview_url": "https://cdn.21st.dev/larsen66/modal-drop/default/preview.1756840409389.png",
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 26,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2025-01-29T14:50:23.925651",
+  "original_prompt": "Here is Modal component",
+  "what_it_does": "A portal-rendered modal that drops in from above or scales from center, with three backdrop types (overlay, blur, none), an optional title/subtitle header, an ESC key + backdrop-click close (gated by allowEasyClose), a body-scroll lock with scrollbar-width padding compensation, and a close button with an ESC key hint. Renders only after mount to avoid SSR issues.",
+  "design_language": "shadcn-style tokens (bg-background, border-border, text-card-foreground, bg-muted, text-muted-foreground) with rounded-2xl, border, and shadow-lg. Backdrop types: bg-black/50 overlay, bg-background/60 backdrop-blur-[2px] blur, or shadow-only none. Spring physics (stiffness 400/500, damping 30/32) drive both animation variants.",
+  "aesthetic": "shadcn-style accessible modal with drop and scale animations, suitable for SaaS dialogs.",
+  "components_breakdown": [
+    "Modal (default export) — portal-rendered modal with backdrop, header (optional title/subtitle), close button, ESC + backdrop-click close, scroll lock, and configurable animation"
+  ],
+  "key_features": [
+    "Two animation types: drop (slide up from bottom) and scale (grow from center)",
+    "Three backdrop types: overlay (bg-black/50), blur (backdrop-blur-[2px]), none (shadow only)",
+    "allowEasyClose gates ESC and backdrop-click closing (for confirmation flows)",
+    "Body scroll lock with scrollbar-width padding compensation",
+    "Optional title + subtitle header with border-b, plus ESC key hint badge",
+    "Configurable vertical position via the position prop",
+    "Renders only after mount (SSR-safe via createPortal)"
+  ],
+  "interactions": [
+    "Press Escape to close (when allowEasyClose is true)",
+    "Click backdrop to close (when allowEasyClose is true)",
+    "Click close button to close",
+    "Body scroll locked while open"
+  ],
+  "when_to_use": [
+    "SaaS dialogs, confirmations, and forms",
+    "Anywhere a shadcn-style accessible modal with drop/scale animation is needed",
+    "Blur-background overlays for focused workflows"
+  ],
+  "when_not_to_use": [
+    "Server components (declares \"use client\")",
+    "Projects without Tailwind + shadcn tokens",
+    "Critical alerts that need a more aggressive focus trap"
+  ],
+  "accessibility_notes": "Close button has aria-label='Close modal'. The ESC key hint is shown as a visual badge but the actual ESC handling is via a document keydown listener. No explicit focus trap or focus restore — add these for full WCAG dialog compliance.",
+  "customization_guide": "Pass isOpen, onClose, children, title, subtitle, type ('overlay'|'blur'|'none'), animationType ('drop'|'scale'), allowEasyClose, showCloseButton, showEscText, borderBottom, position, disablePadding, and className. The component handles the rest.",
+  "dependencies": {
+    "runtime": ["motion", "@phosphor-icons/react"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": true,
+  "uses_framer_motion": true,
+  "uses_three_js": false,
+  "complexity": "complex",
+  "lines_of_code": 292,
+  "tags": ["modal", "dialog", "portal", "shadcn", "motion", "spring-physics", "accessibility", "scroll-lock", "backdrop-blur", "saas", "drop-animation"],
+  "similar_components": ["deltacomponents/basic-dropdown", "deltacomponents/code-snippets-3"]
+}

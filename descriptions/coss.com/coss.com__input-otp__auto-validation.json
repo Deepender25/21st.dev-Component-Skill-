@@ -1,0 +1,63 @@
+{
+  "uid": "coss.com/components/coss.com/input-otp/auto-validation",
+  "name": "InputOTP",
+  "slug": "input-otp",
+  "author": "coss.com",
+  "source_path": "components/coss.com/input-otp/auto-validation.tsx",
+  "url": "https://21st.dev/@coss.com/components/input-otp",
+  "preview_url": null,
+  "video_url": null,
+  "license": "mit",
+  "registry": "ui",
+  "downloads": 0,
+  "likes": 0,
+  "bookmarks": 0,
+  "created_at": "2026-03-24T12:48:25.431066",
+  "original_prompt": null,
+  "what_it_does": "Source is identical to the base `InputOTP` system — four composable parts (InputOTP, InputOTPGroup, InputOTPSlot, InputOTPSeparator) wrapping the `input-otp` library. No auto-validation logic is pre-wired; the consumer implements auto-validation by listening to the `onChange` / `onComplete` callback of OTPInput and triggering validation when the code reaches full length.",
+  "design_language": "Same modern shadcn OTP styling as the base: rounded-lg bordered slots with 1px inset shadows, focus ring on active slots, destructive border under aria-invalid, fake blinking caret via animate-caret-blink.",
+  "aesthetic": "Polished SaaS OTP input — auto-validation glue is consumer-side.",
+  "components_breakdown": [
+    "InputOTP: root OTPInput with spellCheck=false",
+    "InputOTPGroup: flex gap-2 grouping container with size=default|lg",
+    "InputOTPSlot: per-digit slot reading OTPInputContext for char/caret/active/invalid state",
+    "InputOTPSeparator: decorative rounded-full bg-input h-0.5 w-3 separator",
+    "InputOTPPrimitive (OTPInput): re-exported underlying primitive"
+  ],
+  "key_features": [
+    "Per-digit slot rendering with active/fake-caret/invalid states",
+    "Two group sizes (default, lg) with responsive sm: breakpoints",
+    "Disabled state dims to 64% opacity",
+    "No actual auto-validation callback wired — consumer must use onComplete or onChange"
+  ],
+  "interactions": [
+    "Typing fills consecutive slots",
+    "Active slot shows ring and fake caret",
+    "Paste fills multiple slots (via input-otp primitive)",
+    "Auto-validation must be implemented by consumer via onComplete/onChange"
+  ],
+  "when_to_use": [
+    "OTP flows where you want to auto-submit once all digits are entered",
+    "Verification flows with real-time server validation as the user types",
+    "Standard OTP entry needs"
+  ],
+  "when_not_to_use": [
+    "When you expect pre-built auto-validation logic — only the primitive ships here",
+    "Long-form text input"
+  ],
+  "accessibility_notes": "The input-otp primitive handles keyboard, paste, and screen reader announcements. Wire aria-invalid to your validation state to trigger destructive styling on the slots.",
+  "customization_guide": "Implement auto-validation by passing `onComplete={(code) => validate(code)}` to InputOTP. To auto-submit, trigger your submit handler inside onComplete when the code is valid.",
+  "dependencies": {
+    "runtime": ["input-otp"],
+    "peer": ["react", "react-dom"]
+  },
+  "uses_client_directive": true,
+  "uses_tailwind": true,
+  "uses_shadcn_ui": false,
+  "uses_framer_motion": false,
+  "uses_three_js": false,
+  "complexity": "moderate",
+  "lines_of_code": 105,
+  "tags": ["input-otp", "form-control", "auto-validation", "input-otp-lib", "tailwind", "design-system", "primitive", "ui-kit"],
+  "similar_components": ["@coss.com/input-otp"]
+}
